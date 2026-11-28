@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-11-29T01:33:25+02:00",
-  "generated_at_ms": 1795908805092,
+  "generated_at": "2026-11-29T01:43:29+02:00",
+  "generated_at_ms": 1795909409597,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1795908805047,
-    "end_ms": 1796081605047,
-    "start": "2026-11-29T01:33:25+02:00",
-    "end": "2026-12-01T01:33:25+02:00"
+    "start_ms": 1795909409550,
+    "end_ms": 1796082209550,
+    "start": "2026-11-29T01:43:29+02:00",
+    "end": "2026-12-01T01:43:29+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Baby Sense",
-          "kind": "episode",
-          "start_ms": 1795907239670,
-          "end_ms": 1795909039670,
-          "start": "2026-11-29T01:07:19+02:00",
-          "end": "2026-11-29T01:37:19+02:00",
-          "show": "Traffic Light",
-          "year": 2009
-        },
         {
           "title": "Raising the Bar",
           "kind": "episode",
