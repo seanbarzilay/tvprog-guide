@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-11-29T00:32:58+02:00",
-  "generated_at_ms": 1795905178342,
+  "generated_at": "2026-11-29T00:43:02+02:00",
+  "generated_at_ms": 1795905782853,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1795905178290,
-    "end_ms": 1796077978290,
-    "start": "2026-11-29T00:32:58+02:00",
-    "end": "2026-12-01T00:32:58+02:00"
+    "start_ms": 1795905782792,
+    "end_ms": 1796078582792,
+    "start": "2026-11-29T00:43:02+02:00",
+    "end": "2026-12-01T00:43:02+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Eilat",
-          "kind": "episode",
-          "start_ms": 1795903628226,
-          "end_ms": 1795905439670,
-          "start": "2026-11-29T00:07:08+02:00",
-          "end": "2026-11-29T00:37:19+02:00",
-          "show": "Traffic Light",
-          "year": 2009
-        },
         {
           "title": "Criminal Novelist",
           "kind": "episode",
