@@ -1,0 +1,50 @@
+{
+  "timezone": "Asia/Jerusalem",
+  "notes": [
+    "02:00–06:00 is off-air filler (Japanese CMs and trailers) on 120, 121, and 123. 124 runs around the clock.",
+    "Exact times are in the daily guide. Breaks can shift times a few minutes."
+  ],
+  "channels": [
+    {
+      "number": 120,
+      "name": "Sitcoms (JP CMs)",
+      "hours": "06:00–02:00",
+      "title": "The War at Home + Traffic Light"
+    },
+    {
+      "number": 121,
+      "name": "Seinfeld (JP CMs)",
+      "hours": "06:00–02:00",
+      "highlight": true,
+      "days": [
+        {
+          "dow": "sun",
+          "title": "Sunday Mix",
+          "blocks": [
+            { "hours": "06:00–12:00", "title": "All Seinfeld" },
+            { "hours": "12:00–20:00", "title": "Baseball block" },
+            { "hours": "20:00–02:00", "title": "Epic episodes" }
+          ]
+        },
+        { "dow": "mon", "title": "Kramer Day" },
+        { "dow": "tue", "title": "George Day" },
+        { "dow": "wed", "title": "Elaine Day" },
+        { "dow": "thu", "title": "Jerry Day" },
+        { "dow": "fri", "title": "Dating Day" },
+        { "dow": "sat", "title": "Newman Day" }
+      ]
+    },
+    {
+      "number": 123,
+      "name": "Harry Potter",
+      "hours": "06:00–02:00",
+      "title": "Harry Potter films"
+    },
+    {
+      "number": 124,
+      "name": "Slapstick Movies",
+      "hours": "24/7",
+      "title": "Slapstick movies"
+    }
+  ]
+}
