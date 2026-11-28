@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-11-29T00:02:44+02:00",
-  "generated_at_ms": 1795903364839,
+  "generated_at": "2026-11-29T00:12:49+02:00",
+  "generated_at_ms": 1795903969339,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1795903364788,
-    "end_ms": 1796076164788,
-    "start": "2026-11-29T00:02:44+02:00",
-    "end": "2026-12-01T00:02:44+02:00"
+    "start_ms": 1795903969290,
+    "end_ms": 1796076769290,
+    "start": "2026-11-29T00:12:49+02:00",
+    "end": "2026-12-01T00:12:49+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Replacement Woman",
-          "kind": "episode",
-          "start_ms": 1795903273054,
-          "end_ms": 1795903628226,
-          "start": "2026-11-29T00:01:13+02:00",
-          "end": "2026-11-29T00:07:08+02:00",
-          "show": "Traffic Light",
-          "year": 2009
-        },
         {
           "title": "Eilat",
           "kind": "episode",
