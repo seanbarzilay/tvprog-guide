@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="color-scheme" content="dark light">
   <meta name="theme-color" content="#10131a">
+  <link rel="icon" href="data:,">
   <title>TV Guide</title>
   <script src="https://telegram.org/js/telegram-web-app.js"></script>
   <style>
@@ -206,13 +207,14 @@
     }
     .next { margin-top: 8px; padding-top: 8px; border-top: 1px solid var(--line); }
     .next strong { color: var(--ink); font-weight: 650; }
-    .days {
+    .days, .views {
       display: flex;
       gap: 8px;
       flex-wrap: wrap;
-      margin: 28px 0 12px;
     }
-    .days button {
+    .days { margin: 28px 0 12px; }
+    .views { margin: 0 0 18px; }
+    .days button, .views button {
       font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
       border: 1px solid var(--line);
       background: var(--bg-elev);
@@ -223,7 +225,8 @@
       font-weight: 600;
       cursor: pointer;
     }
-    .days button[aria-selected="true"] {
+    .days button[aria-selected="true"],
+    .views button[aria-selected="true"] {
       background: var(--ink);
       color: var(--bg);
       border-color: transparent;
@@ -356,6 +359,126 @@
       font-size: 11px;
       color: var(--faint);
     }
+    .week-scroll {
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+      overscroll-behavior-x: contain;
+    }
+    .week {
+      width: 100%;
+      min-width: 720px;
+      border-collapse: separate;
+      border-spacing: 0;
+      table-layout: fixed;
+    }
+    .week col.day-col { width: 108px; }
+    .week th, .week td {
+      border-bottom: 1px solid var(--line);
+      border-right: 1px solid var(--line);
+      vertical-align: top;
+      text-align: left;
+      padding: 10px 12px;
+      background: var(--bg-elev);
+    }
+    .week th:last-child, .week td:last-child { border-right: 0; }
+    .week tr:last-child th, .week tr:last-child td { border-bottom: 0; }
+    .week .day, .week .dayh {
+      position: sticky;
+      left: 0;
+      z-index: 1;
+      padding-left: 10px;
+      padding-right: 10px;
+      box-shadow: 1px 0 0 var(--line);
+    }
+    .week thead .dayh { z-index: 2; }
+    .week .dow {
+      font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+      font-size: 11px;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      font-weight: 700;
+      color: var(--muted);
+    }
+    .week .dom {
+      font-size: 16px;
+      font-weight: 600;
+      letter-spacing: -0.03em;
+      margin-top: 2px;
+    }
+    .week .num { font-size: 16px; display: block; }
+    .week .cname {
+      display: block;
+      max-width: none;
+      white-space: normal;
+      overflow: visible;
+      text-overflow: unset;
+      font-size: 11px;
+      line-height: 1.3;
+      margin-top: 2px;
+    }
+    .week .wh {
+      font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+      font-variant-numeric: tabular-nums;
+      font-size: 11px;
+      color: var(--muted);
+      margin: 4px 0 0;
+    }
+    .wt {
+      font-size: 15px;
+      line-height: 1.25;
+      font-weight: 600;
+      margin: 0;
+    }
+    .wb {
+      list-style: none;
+      margin: 8px 0 0;
+      padding: 0;
+    }
+    .wb li {
+      font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+      font-size: 12px;
+      line-height: 1.3;
+      margin-top: 6px;
+    }
+    .wb .bh {
+      display: block;
+      font-size: 10px;
+      color: var(--faint);
+      font-variant-numeric: tabular-nums;
+    }
+    .week td.highlight {
+      background: color-mix(in srgb, var(--accent) 16%, var(--bg-elev));
+      box-shadow: inset 3px 0 0 var(--accent);
+    }
+    .week tr.today .day {
+      background: color-mix(in srgb, var(--accent) 22%, var(--bg-elev));
+    }
+    .week tr.today td {
+      background: color-mix(in srgb, var(--accent) 8%, var(--bg-elev));
+    }
+    .week tr.today td.highlight {
+      background: color-mix(in srgb, var(--accent) 28%, var(--bg-elev));
+      box-shadow: inset 3px 0 0 var(--accent);
+    }
+    .today-tag {
+      display: inline-block;
+      margin-top: 6px;
+      font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+      font-size: 10px;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      font-weight: 700;
+      color: var(--accent-ink);
+      background: var(--accent);
+      border-radius: 999px;
+      padding: 2px 6px;
+    }
+    .week-note { display: block; }
+    .week-note + .week-note { margin-top: 6px; }
+    @media (max-width: 420px) {
+      .week th, .week td { padding: 8px; }
+      .wt { font-size: 14px; }
+    }
   </style>
 </head>
 <body>
@@ -371,26 +494,48 @@
         <div class="meta" id="date-line"></div>
       </div>
     </header>
-    <h2>Now / next</h2>
-    <div class="now-grid" id="now"></div>
-    <div class="days" id="days" role="tablist" aria-label="Guide day"></div>
-    <h2>Schedule</h2>
-    <div class="grid-shell">
-      <div class="grid-scroll" id="scroller">
-        <div class="grid" id="grid"></div>
-      </div>
+    <div class="views" role="tablist" aria-label="View">
+      <button type="button" role="tab" id="tab-guide" aria-selected="true" aria-controls="guide-view">Guide</button>
+      <button type="button" role="tab" id="tab-week" aria-selected="false" aria-controls="week-view">This week</button>
     </div>
-    <p class="error" id="error" hidden></p>
-    <footer id="foot">Times are shown in Asia/Jerusalem.</footer>
+    <div id="guide-view" role="tabpanel" aria-labelledby="tab-guide">
+      <h2>Now / next</h2>
+      <div class="now-grid" id="now"></div>
+      <div class="days" id="days" role="tablist" aria-label="Guide day"></div>
+      <h2>Schedule</h2>
+      <div class="grid-shell">
+        <div class="grid-scroll" id="scroller">
+          <div class="grid" id="grid"></div>
+        </div>
+      </div>
+      <p class="error" id="error" hidden></p>
+      <footer id="foot">Times are shown in Asia/Jerusalem.</footer>
+    </div>
+    <div id="week-view" role="tabpanel" aria-labelledby="tab-week" hidden>
+      <h2 id="week-range">This week</h2>
+      <div class="grid-shell" id="week-shell" hidden>
+        <div class="week-scroll" id="week-scroll">
+          <table class="week" id="week" aria-labelledby="week-range"></table>
+        </div>
+      </div>
+      <p class="error" id="week-error" hidden></p>
+      <footer id="week-foot" hidden></footer>
+    </div>
   </div>
   <script>
     const TZ = "Asia/Jerusalem";
     const HOUR_PX = 160;
     const LABEL_W = 72;
     const DATA_URL = "guide.json";
+    const THEMES_URL = "themes.json";
+    const DOW = ["sun", "mon", "tue", "wed", "thu", "fri", "sat"];
+    const DOW_LABEL = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"];
     const tg = window.Telegram && window.Telegram.WebApp;
     let guide = null;
+    let themes = null;
     let selectedDay = null;
+    let view = "guide";
+    let weekStamp = "";
 
     function applyTheme() {
       const scheme = (tg && tg.colorScheme) ||
@@ -672,6 +817,97 @@
       renderGrid();
     }
 
+    function currentWeek() {
+      const t = nowMs();
+      const p = parts(t);
+      const todayDow = DOW_LABEL.indexOf(
+        new Intl.DateTimeFormat("en-US", { timeZone: TZ, weekday: "short" }).format(new Date(t))
+      );
+      const startDow = todayDow < 0 ? 0 : todayDow;
+      const y = Number(p.year), m = Number(p.month), d = Number(p.day);
+      const todayKey = ymd(t);
+      const days = [];
+      for (let i = 0; i < 7; i++) {
+        const dt = new Date(Date.UTC(y, m - 1, d + (i - startDow)));
+        const year = dt.getUTCFullYear();
+        const month = dt.getUTCMonth() + 1;
+        const day = dt.getUTCDate();
+        const key = `${year}-${pad(month)}-${pad(day)}`;
+        days.push({ year, month, day, dow: i, key, today: key === todayKey });
+      }
+      return days;
+    }
+
+    function shortDay(day) {
+      const ms = zonedMs(day.year, day.month, day.day, 12, 0, 0);
+      return new Intl.DateTimeFormat("en-GB", { timeZone: TZ, day: "numeric", month: "short" }).format(new Date(ms));
+    }
+
+    function themeCell(channel, day) {
+      const list = Array.isArray(channel.days) ? channel.days : [];
+      const spec = list.find(item => String(item && item.dow || "").toLowerCase() === DOW[day.dow]) || null;
+      const title = (spec && spec.title) || channel.title || "";
+      const hours = (spec && spec.hours) || channel.hours || "";
+      const highlight = spec && typeof spec.highlight === "boolean" ? spec.highlight : !!channel.highlight;
+      const blocks = spec && Array.isArray(spec.blocks) ? spec.blocks : [];
+      const blocksHtml = blocks.map(block => {
+        const when = block && block.hours ? `<span class="bh">${esc(block.hours)}</span>` : "";
+        return `<li>${when}${esc(block && block.title)}</li>`;
+      }).join("");
+      return `<td class="${highlight ? "highlight" : ""}">
+        <p class="wt">${esc(title)}</p>
+        ${hours ? `<p class="wh">${esc(hours)}</p>` : ""}
+        ${blocksHtml ? `<ul class="wb">${blocksHtml}</ul>` : ""}
+      </td>`;
+    }
+
+    function renderWeek() {
+      const days = currentWeek();
+      document.getElementById("week-range").textContent = `${shortDay(days[0])} – ${shortDay(days[6])}`;
+      const shell = document.getElementById("week-shell");
+      if (!themes) {
+        shell.hidden = true;
+        return;
+      }
+      const channels = Array.isArray(themes.channels) ? themes.channels : [];
+      const stamp = days.map(day => day.key + (day.today ? "*" : "")).join();
+      shell.hidden = false;
+      if (stamp === weekStamp && document.getElementById("week").tBodies.length) return;
+      weekStamp = stamp;
+      const head = `<thead><tr>
+        <th class="dayh" scope="col"><span class="dow">Day</span></th>
+        ${channels.map(ch => `<th class="ch-col" scope="col"><span class="num">${esc(ch.number)}</span><span class="cname">${esc(ch.name)}</span></th>`).join("")}
+      </tr></thead>`;
+      const body = days.map(day => `<tr class="${day.today ? "today" : ""}">
+        <th class="day" scope="row"${day.today ? ' aria-current="date"' : ""}>
+          <div class="dow">${DOW_LABEL[day.dow]}</div>
+          <div class="dom">${esc(shortDay(day))}</div>
+          ${day.today ? '<span class="today-tag">Today</span>' : ""}
+        </th>
+        ${channels.map(ch => themeCell(ch, day)).join("")}
+      </tr>`).join("");
+      const cols = `<colgroup><col class="day-col">${channels.map(() => "<col>").join("")}</colgroup>`;
+      document.getElementById("week").innerHTML = `${cols}${head}<tbody>${body}</tbody>`;
+      const notes = Array.isArray(themes.notes) ? themes.notes : [];
+      const foot = document.getElementById("week-foot");
+      foot.hidden = notes.length === 0;
+      foot.innerHTML = notes.map(note => `<span class="week-note">${esc(note)}</span>`).join("");
+    }
+
+    function setView(next) {
+      view = next === "week" ? "week" : "guide";
+      const guideOn = view === "guide";
+      document.getElementById("guide-view").hidden = !guideOn;
+      document.getElementById("week-view").hidden = guideOn;
+      document.getElementById("tab-guide").setAttribute("aria-selected", guideOn ? "true" : "false");
+      document.getElementById("tab-week").setAttribute("aria-selected", guideOn ? "false" : "true");
+      if (guideOn) {
+        if (guide) renderGrid();
+      } else {
+        renderWeek();
+      }
+    }
+
     async function load() {
       const err = document.getElementById("error");
       try {
@@ -686,8 +922,31 @@
       }
     }
 
+    async function loadThemes() {
+      const err = document.getElementById("week-error");
+      try {
+        const res = await fetch(`${THEMES_URL}?t=${Date.now()}`, { cache: "no-store" });
+        if (!res.ok) throw new Error("themes");
+        themes = await res.json();
+        weekStamp = "";
+        err.hidden = true;
+        renderWeek();
+      } catch (e) {
+        err.hidden = false;
+        err.textContent = "This week's themes are not available right now.";
+      }
+    }
+
+    document.getElementById("tab-guide").addEventListener("click", () => setView("guide"));
+    document.getElementById("tab-week").addEventListener("click", () => setView("week"));
+
     load();
-    setInterval(() => { renderClock(); if (guide) { renderNow(); renderGrid(); } }, 15000);
+    loadThemes();
+    setInterval(() => {
+      renderClock();
+      if (guide) { renderNow(); renderGrid(); }
+      if (view === "week") renderWeek();
+    }, 15000);
     setInterval(load, 5 * 60 * 1000);
   </script>
 </body>
