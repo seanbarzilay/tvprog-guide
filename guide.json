@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-11-29T00:43:02+02:00",
-  "generated_at_ms": 1795905782853,
+  "generated_at": "2026-11-29T01:03:11+02:00",
+  "generated_at_ms": 1795906991611,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1795905782792,
-    "end_ms": 1796078582792,
-    "start": "2026-11-29T00:43:02+02:00",
-    "end": "2026-12-01T00:43:02+02:00"
+    "start_ms": 1795906991562,
+    "end_ms": 1796079791562,
+    "start": "2026-11-29T01:03:11+02:00",
+    "end": "2026-12-01T01:03:11+02:00"
   },
   "channels": [
     {
@@ -177,16 +177,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "Seinfeld.S06E02.The.Big.Salad",
-          "kind": "episode",
-          "start_ms": 1795905029909,
-          "end_ms": 1795906829961,
-          "start": "2026-11-29T00:30:29+02:00",
-          "end": "2026-11-29T01:00:29+02:00",
-          "show": "Seinfeld",
-          "year": 2007
-        },
         {
           "title": "The Scofflaw",
           "kind": "episode",
