@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-11-29T07:05:53+02:00",
-  "generated_at_ms": 1795928753095,
+  "generated_at": "2026-11-29T07:36:06+02:00",
+  "generated_at_ms": 1795930566594,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1795928753045,
-    "end_ms": 1796101553045,
-    "start": "2026-11-29T07:05:53+02:00",
-    "end": "2026-12-01T07:05:53+02:00"
+    "start_ms": 1795930566545,
+    "end_ms": 1796103366545,
+    "start": "2026-11-29T07:36:06+02:00",
+    "end": "2026-12-01T07:36:06+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Handicapped Tag",
-          "kind": "episode",
-          "start_ms": 1795928324227,
-          "end_ms": 1795930168021,
-          "start": "2026-11-29T06:58:44+02:00",
-          "end": "2026-11-29T07:29:28+02:00",
-          "show": "Traffic Light",
-          "year": 2011
-        },
         {
           "title": "The Nutritionist",
           "kind": "episode",
