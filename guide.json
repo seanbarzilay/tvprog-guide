@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-11-29T01:43:29+02:00",
-  "generated_at_ms": 1795909409597,
+  "generated_at": "2026-11-29T02:03:38+02:00",
+  "generated_at_ms": 1795910618609,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1795909409550,
-    "end_ms": 1796082209550,
-    "start": "2026-11-29T01:43:29+02:00",
-    "end": "2026-12-01T01:43:29+02:00"
+    "start_ms": 1795910618560,
+    "end_ms": 1796083418560,
+    "start": "2026-11-29T02:03:38+02:00",
+    "end": "2026-12-01T02:03:38+02:00"
   },
   "channels": [
     {
@@ -158,16 +158,6 @@
       "name": "Seinfeld (JP CMs)",
       "programs": [
         {
-          "title": "Seinfeld.S07E01.The.Engagement",
-          "kind": "episode",
-          "start_ms": 1795908610000,
-          "end_ms": 1795910193470,
-          "start": "2026-11-29T01:30:10+02:00",
-          "end": "2026-11-29T01:56:33+02:00",
-          "show": "Seinfeld",
-          "year": 2007
-        },
-        {
           "title": "Off air",
           "kind": "off",
           "start_ms": 1795910193470,
@@ -292,15 +282,6 @@
       "number": 124,
       "name": "Slapstick Movies",
       "programs": [
-        {
-          "title": "Airplane II: The Sequel",
-          "kind": "movie",
-          "start_ms": 1795904198477,
-          "end_ms": 1795910257590,
-          "start": "2026-11-29T00:16:38+02:00",
-          "end": "2026-11-29T01:57:37+02:00",
-          "year": 1982
-        },
         {
           "title": "National Lampoon's Vacation",
           "kind": "movie",
