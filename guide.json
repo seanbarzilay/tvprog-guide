@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-11-29T02:03:38+02:00",
-  "generated_at_ms": 1795910618609,
+  "generated_at": "2026-11-29T02:13:43+02:00",
+  "generated_at_ms": 1795911223102,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1795910618560,
-    "end_ms": 1796083418560,
-    "start": "2026-11-29T02:03:38+02:00",
-    "end": "2026-12-01T02:03:38+02:00"
+    "start_ms": 1795911223045,
+    "end_ms": 1796084023045,
+    "start": "2026-11-29T02:13:43+02:00",
+    "end": "2026-12-01T02:13:43+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Raising the Bar",
-          "kind": "episode",
-          "start_ms": 1795909039670,
-          "end_ms": 1795910844577,
-          "start": "2026-11-29T01:37:19+02:00",
-          "end": "2026-11-29T02:07:24+02:00",
-          "show": "Traffic Light",
-          "year": 2009
-        },
         {
           "title": "Night Life",
           "kind": "episode",
