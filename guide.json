@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-11-29T09:06:47+02:00",
-  "generated_at_ms": 1795936007110,
+  "generated_at": "2026-11-29T10:07:14+02:00",
+  "generated_at_ms": 1795939634118,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1795936007050,
-    "end_ms": 1796108807050,
-    "start": "2026-11-29T09:06:47+02:00",
-    "end": "2026-12-01T09:06:47+02:00"
+    "start_ms": 1795939634051,
+    "end_ms": 1796112434051,
+    "start": "2026-11-29T10:07:14+02:00",
+    "end": "2026-12-01T10:07:14+02:00"
   },
   "channels": [
     {
@@ -117,16 +117,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "Seinfeld.S04E03-4.The.Pitch.and.The.Ticket",
-          "kind": "episode",
-          "start_ms": 1795935615000,
-          "end_ms": 1795939215061,
-          "start": "2026-11-29T09:00:15+02:00",
-          "end": "2026-11-29T10:00:15+02:00",
-          "show": "Seinfeld",
-          "year": 2007
-        },
         {
           "title": "Seinfeld.S06E02.The.Big.Salad",
           "kind": "episode",
@@ -304,14 +294,6 @@
       "name": "Harry Potter",
       "programs": [
         {
-          "title": "Off air",
-          "kind": "off",
-          "start_ms": 1795932000000,
-          "end_ms": 1795939215998,
-          "start": "2026-11-29T08:00:00+02:00",
-          "end": "2026-11-29T10:00:15+02:00"
-        },
-        {
           "title": "Harry Potter and the Goblet of Fire",
           "kind": "movie",
           "start_ms": 1795939215998,
@@ -353,15 +335,6 @@
       "number": 124,
       "name": "Slapstick Movies",
       "programs": [
-        {
-          "title": "The Pink Panther",
-          "kind": "movie",
-          "start_ms": 1795932057411,
-          "end_ms": 1795939230116,
-          "start": "2026-11-29T08:00:57+02:00",
-          "end": "2026-11-29T10:00:30+02:00",
-          "year": 1963
-        },
         {
           "title": "Ernest Goes to Camp",
           "kind": "movie",
