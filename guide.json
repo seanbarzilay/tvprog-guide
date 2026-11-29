@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-11-29T02:54:01+02:00",
-  "generated_at_ms": 1795913641091,
+  "generated_at": "2026-11-29T03:14:09+02:00",
+  "generated_at_ms": 1795914849841,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1795913641044,
-    "end_ms": 1796086441044,
-    "start": "2026-11-29T02:54:01+02:00",
-    "end": "2026-12-01T02:54:01+02:00"
+    "start_ms": 1795914849790,
+    "end_ms": 1796087649790,
+    "start": "2026-11-29T03:14:09+02:00",
+    "end": "2026-12-01T03:14:09+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "How Much Should We Give?",
-          "kind": "episode",
-          "start_ms": 1795912681182,
-          "end_ms": 1795914499748,
-          "start": "2026-11-29T02:38:01+02:00",
-          "end": "2026-11-29T03:08:19+02:00",
-          "show": "Traffic Light",
-          "year": 2009
-        },
         {
           "title": "Dr. Shdema",
           "kind": "episode",
