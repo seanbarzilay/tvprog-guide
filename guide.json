@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-11-29T02:13:43+02:00",
-  "generated_at_ms": 1795911223102,
+  "generated_at": "2026-11-29T02:43:56+02:00",
+  "generated_at_ms": 1795913036586,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1795911223045,
-    "end_ms": 1796084023045,
-    "start": "2026-11-29T02:13:43+02:00",
-    "end": "2026-12-01T02:13:43+02:00"
+    "start_ms": 1795913036542,
+    "end_ms": 1796085836542,
+    "start": "2026-11-29T02:43:56+02:00",
+    "end": "2026-12-01T02:43:56+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Night Life",
-          "kind": "episode",
-          "start_ms": 1795910844577,
-          "end_ms": 1795912681182,
-          "start": "2026-11-29T02:07:24+02:00",
-          "end": "2026-11-29T02:38:01+02:00",
-          "show": "Traffic Light",
-          "year": 2009
-        },
         {
           "title": "How Much Should We Give?",
           "kind": "episode",
