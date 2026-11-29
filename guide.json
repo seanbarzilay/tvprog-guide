@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-11-29T08:06:20+02:00",
-  "generated_at_ms": 1795932380096,
+  "generated_at": "2026-11-29T08:36:33+02:00",
+  "generated_at_ms": 1795934193600,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1795932380044,
-    "end_ms": 1796105180044,
-    "start": "2026-11-29T08:06:20+02:00",
-    "end": "2026-12-01T08:06:20+02:00"
+    "start_ms": 1795934193542,
+    "end_ms": 1796106993542,
+    "start": "2026-11-29T08:36:33+02:00",
+    "end": "2026-12-01T08:36:33+02:00"
   },
   "channels": [
     {
@@ -117,16 +117,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Revenge",
-          "kind": "episode",
-          "start_ms": 1795932029744,
-          "end_ms": 1795933814848,
-          "start": "2026-11-29T08:00:29+02:00",
-          "end": "2026-11-29T08:30:14+02:00",
-          "show": "Seinfeld",
-          "year": 1991
-        },
         {
           "title": "The Boyfriend (2)",
           "kind": "episode",
