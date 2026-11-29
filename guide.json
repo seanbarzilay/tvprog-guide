@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-11-29T05:35:12+02:00",
-  "generated_at_ms": 1795923312587,
+  "generated_at": "2026-11-29T06:05:26+02:00",
+  "generated_at_ms": 1795925126098,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1795923312542,
-    "end_ms": 1796096112542,
-    "start": "2026-11-29T05:35:12+02:00",
-    "end": "2026-12-01T05:35:12+02:00"
+    "start_ms": 1795925126046,
+    "end_ms": 1796097926046,
+    "start": "2026-11-29T06:05:26+02:00",
+    "end": "2026-12-01T06:05:26+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Genetic counseling",
-          "kind": "episode",
-          "start_ms": 1795922750694,
-          "end_ms": 1795924592379,
-          "start": "2026-11-29T05:25:50+02:00",
-          "end": "2026-11-29T05:56:32+02:00",
-          "show": "Traffic Light",
-          "year": 2011
-        },
         {
           "title": "Won't Let Me Rest",
           "kind": "episode",
@@ -312,15 +302,6 @@
       "number": 124,
       "name": "Slapstick Movies",
       "programs": [
-        {
-          "title": "Top Secret!",
-          "kind": "movie",
-          "start_ms": 1795917578453,
-          "end_ms": 1795924929090,
-          "start": "2026-11-29T03:59:38+02:00",
-          "end": "2026-11-29T06:02:09+02:00",
-          "year": 1984
-        },
         {
           "title": "The Kid",
           "kind": "movie",
