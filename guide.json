@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-01T01:15:02+02:00",
-  "generated_at_ms": 1796080502727,
+  "generated_at": "2026-12-01T01:35:11+02:00",
+  "generated_at_ms": 1796081711471,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796080502681,
-    "end_ms": 1796253302681,
-    "start": "2026-12-01T01:15:02+02:00",
-    "end": "2026-12-03T01:15:02+02:00"
+    "start_ms": 1796081711423,
+    "end_ms": 1796254511423,
+    "start": "2026-12-01T01:35:11+02:00",
+    "end": "2026-12-03T01:35:11+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Handicapped Tag",
-          "kind": "episode",
-          "start_ms": 1796079726064,
-          "end_ms": 1796081514469,
-          "start": "2026-12-01T01:02:06+02:00",
-          "end": "2026-12-01T01:31:54+02:00",
-          "show": "Traffic Light",
-          "year": 2011
-        },
         {
           "title": "The Nutritionist",
           "kind": "episode",
@@ -117,16 +107,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Wait Out",
-          "kind": "episode",
-          "start_ms": 1796079947480,
-          "end_ms": 1796081660133,
-          "start": "2026-12-01T01:05:47+02:00",
-          "end": "2026-12-01T01:34:20+02:00",
-          "show": "Seinfeld",
-          "year": 1996
-        },
         {
           "title": "The Chicken Roaster",
           "kind": "episode",
@@ -261,15 +241,6 @@
       "number": 123,
       "name": "Harry Potter",
       "programs": [
-        {
-          "title": "Harry Potter and the Prisoner of Azkaban",
-          "kind": "movie",
-          "start_ms": 1796075964343,
-          "end_ms": 1796081605716,
-          "start": "2026-11-30T23:59:24+02:00",
-          "end": "2026-12-01T01:33:25+02:00",
-          "year": 2004
-        },
         {
           "title": "Off air",
           "kind": "off",
