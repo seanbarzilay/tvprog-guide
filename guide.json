@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-11-30T15:40:49+02:00",
-  "generated_at_ms": 1796046049723,
+  "generated_at": "2026-11-30T16:00:58+02:00",
+  "generated_at_ms": 1796047258471,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796046049676,
-    "end_ms": 1796218849676,
-    "start": "2026-11-30T15:40:49+02:00",
-    "end": "2026-12-02T15:40:49+02:00"
+    "start_ms": 1796047258422,
+    "end_ms": 1796220058422,
+    "start": "2026-11-30T16:00:58+02:00",
+    "end": "2026-12-02T16:00:58+02:00"
   },
   "channels": [
     {
@@ -16,9 +16,9 @@
         {
           "title": "Feeling Old",
           "kind": "episode",
-          "start_ms": 1796045485697,
+          "start_ms": 1796046876900,
           "end_ms": 1796047570761,
-          "start": "2026-11-30T15:31:25+02:00",
+          "start": "2026-11-30T15:54:36+02:00",
           "end": "2026-11-30T16:06:10+02:00",
           "show": "Traffic Light",
           "year": 2009
@@ -177,11 +177,49 @@
           "title": "Won't Let Me Rest",
           "kind": "episode",
           "start_ms": 1796075915284,
-          "end_ms": 1796076515284,
+          "end_ms": 1796077627804,
           "start": "2026-11-30T23:58:35+02:00",
-          "end": "2026-12-01T00:08:35+02:00",
+          "end": "2026-12-01T00:27:07+02:00",
           "show": "Traffic Light",
           "year": 2011
+        },
+        {
+          "title": "Hormone Tali",
+          "kind": "episode",
+          "start_ms": 1796077627804,
+          "end_ms": 1796079726064,
+          "start": "2026-12-01T00:27:07+02:00",
+          "end": "2026-12-01T01:02:06+02:00",
+          "show": "Traffic Light",
+          "year": 2011
+        },
+        {
+          "title": "Handicapped Tag",
+          "kind": "episode",
+          "start_ms": 1796079726064,
+          "end_ms": 1796081514469,
+          "start": "2026-12-01T01:02:06+02:00",
+          "end": "2026-12-01T01:31:54+02:00",
+          "show": "Traffic Light",
+          "year": 2011
+        },
+        {
+          "title": "The Nutritionist",
+          "kind": "episode",
+          "start_ms": 1796081514469,
+          "end_ms": 1796083344755,
+          "start": "2026-12-01T01:31:54+02:00",
+          "end": "2026-12-01T02:02:24+02:00",
+          "show": "Traffic Light",
+          "year": 2011
+        },
+        {
+          "title": "Off air",
+          "kind": "off",
+          "start_ms": 1796083344755,
+          "end_ms": 1796097600000,
+          "start": "2026-12-01T02:02:24+02:00",
+          "end": "2026-12-01T06:00:00+02:00"
         }
       ]
     },
@@ -190,14 +228,12 @@
       "name": "Seinfeld (JP CMs)",
       "programs": [
         {
-          "title": "The Voice",
-          "kind": "episode",
-          "start_ms": 1796045613301,
+          "title": "Off air",
+          "kind": "off",
+          "start_ms": 1796047200000,
           "end_ms": 1796047281069,
-          "start": "2026-11-30T15:33:33+02:00",
-          "end": "2026-11-30T16:01:21+02:00",
-          "show": "Seinfeld",
-          "year": 1997
+          "start": "2026-11-30T16:00:00+02:00",
+          "end": "2026-11-30T16:01:21+02:00"
         },
         {
           "title": "The Merv Griffin Show",
@@ -353,11 +389,59 @@
           "title": "The Hot Tub",
           "kind": "episode",
           "start_ms": 1796074562456,
-          "end_ms": 1796076332568,
+          "end_ms": 1796076347501,
           "start": "2026-11-30T23:36:02+02:00",
-          "end": "2026-12-01T00:05:32+02:00",
+          "end": "2026-12-01T00:05:47+02:00",
           "show": "Seinfeld",
           "year": 1995
+        },
+        {
+          "title": "The Pool Guy",
+          "kind": "episode",
+          "start_ms": 1796076347501,
+          "end_ms": 1796078260796,
+          "start": "2026-12-01T00:05:47+02:00",
+          "end": "2026-12-01T00:37:40+02:00",
+          "show": "Seinfeld",
+          "year": 1995
+        },
+        {
+          "title": "The Caddy",
+          "kind": "episode",
+          "start_ms": 1796078260796,
+          "end_ms": 1796079947480,
+          "start": "2026-12-01T00:37:40+02:00",
+          "end": "2026-12-01T01:05:47+02:00",
+          "show": "Seinfeld",
+          "year": 1996
+        },
+        {
+          "title": "The Wait Out",
+          "kind": "episode",
+          "start_ms": 1796079947480,
+          "end_ms": 1796081660133,
+          "start": "2026-12-01T01:05:47+02:00",
+          "end": "2026-12-01T01:34:20+02:00",
+          "show": "Seinfeld",
+          "year": 1996
+        },
+        {
+          "title": "The Chicken Roaster",
+          "kind": "episode",
+          "start_ms": 1796081660133,
+          "end_ms": 1796083069627,
+          "start": "2026-12-01T01:34:20+02:00",
+          "end": "2026-12-01T01:57:49+02:00",
+          "show": "Seinfeld",
+          "year": 1996
+        },
+        {
+          "title": "Off air",
+          "kind": "off",
+          "start_ms": 1796083069627,
+          "end_ms": 1796092200000,
+          "start": "2026-12-01T01:57:49+02:00",
+          "end": "2026-12-01T04:30:00+02:00"
         }
       ]
     },
@@ -368,9 +452,9 @@
         {
           "title": "Fantastic Beasts: The Secrets of Dumbledore",
           "kind": "movie",
-          "start_ms": 1796039603663,
+          "start_ms": 1796046618074,
           "end_ms": 1796049613583,
-          "start": "2026-11-30T13:53:23+02:00",
+          "start": "2026-11-30T15:50:18+02:00",
           "end": "2026-11-30T16:40:13+02:00",
           "year": 2022
         },
@@ -396,10 +480,18 @@
           "title": "Harry Potter and the Prisoner of Azkaban",
           "kind": "movie",
           "start_ms": 1796071844576,
-          "end_ms": 1796076564343,
+          "end_ms": 1796081605716,
           "start": "2026-11-30T22:50:44+02:00",
-          "end": "2026-12-01T00:09:24+02:00",
+          "end": "2026-12-01T01:33:25+02:00",
           "year": 2004
+        },
+        {
+          "title": "Off air",
+          "kind": "off",
+          "start_ms": 1796081605716,
+          "end_ms": 1796092200000,
+          "start": "2026-12-01T01:33:25+02:00",
+          "end": "2026-12-01T04:30:00+02:00"
         }
       ]
     },
@@ -410,9 +502,9 @@
         {
           "title": "Ernest Scared Stupid",
           "kind": "movie",
-          "start_ms": 1796043007604,
+          "start_ms": 1796047153040,
           "end_ms": 1796049445752,
-          "start": "2026-11-30T14:50:07+02:00",
+          "start": "2026-11-30T15:59:13+02:00",
           "end": "2026-11-30T16:37:25+02:00",
           "year": 1991
         },
@@ -447,10 +539,28 @@
           "title": "Naked Gun 33⅓: The Final Insult",
           "kind": "movie",
           "start_ms": 1796070239347,
-          "end_ms": 1796076049734,
+          "end_ms": 1796076169755,
           "start": "2026-11-30T22:23:59+02:00",
-          "end": "2026-12-01T00:00:49+02:00",
+          "end": "2026-12-01T00:02:49+02:00",
           "year": 1994
+        },
+        {
+          "title": "The Mask",
+          "kind": "movie",
+          "start_ms": 1796076169755,
+          "end_ms": 1796083332241,
+          "start": "2026-12-01T00:02:49+02:00",
+          "end": "2026-12-01T02:02:12+02:00",
+          "year": 1994
+        },
+        {
+          "title": "A Shot in the Dark",
+          "kind": "movie",
+          "start_ms": 1796083332241,
+          "end_ms": 1796090480786,
+          "start": "2026-12-01T02:02:12+02:00",
+          "end": "2026-12-01T04:01:20+02:00",
+          "year": 1964
         }
       ]
     }
