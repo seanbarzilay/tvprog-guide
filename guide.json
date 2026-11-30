@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-11-30T20:02:44+02:00",
-  "generated_at_ms": 1796061764977,
+  "generated_at": "2026-11-30T20:12:49+02:00",
+  "generated_at_ms": 1796062369526,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796061764926,
-    "end_ms": 1796234564926,
-    "start": "2026-11-30T20:02:44+02:00",
-    "end": "2026-12-02T20:02:44+02:00"
+    "start_ms": 1796062369467,
+    "end_ms": 1796235169467,
+    "start": "2026-11-30T20:12:49+02:00",
+    "end": "2026-12-02T20:12:49+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Raising the Bar",
-          "kind": "episode",
-          "start_ms": 1796061618176,
-          "end_ms": 1796061865731,
-          "start": "2026-11-30T20:00:18+02:00",
-          "end": "2026-11-30T20:04:25+02:00",
-          "show": "Traffic Light",
-          "year": 2009
-        },
         {
           "title": "Night Life",
           "kind": "episode",
@@ -177,16 +167,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "Seinfeld.S04E02.The.Trip.Part2",
-          "kind": "episode",
-          "start_ms": 1796061483267,
-          "end_ms": 1796061992602,
-          "start": "2026-11-30T19:58:03+02:00",
-          "end": "2026-11-30T20:06:32+02:00",
-          "show": "Seinfeld",
-          "year": 2007
-        },
         {
           "title": "The Junior Mint",
           "kind": "episode",
@@ -412,15 +392,6 @@
       "number": 124,
       "name": "Slapstick Movies",
       "programs": [
-        {
-          "title": "Encino Man",
-          "kind": "movie",
-          "start_ms": 1796061110236,
-          "end_ms": 1796061853812,
-          "start": "2026-11-30T19:51:50+02:00",
-          "end": "2026-11-30T20:04:13+02:00",
-          "year": 1992
-        },
         {
           "title": "Home Alone 2: Lost in New York",
           "kind": "movie",
