@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-11-30T13:19:47+02:00",
-  "generated_at_ms": 1796037587728,
+  "generated_at": "2026-11-30T13:39:56+02:00",
+  "generated_at_ms": 1796038796485,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796037587675,
-    "end_ms": 1796210387675,
-    "start": "2026-11-30T13:19:47+02:00",
-    "end": "2026-12-02T13:19:47+02:00"
+    "start_ms": 1796038796435,
+    "end_ms": 1796211596435,
+    "start": "2026-11-30T13:39:56+02:00",
+    "end": "2026-12-02T13:39:56+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Funeral Clown",
-          "kind": "episode",
-          "start_ms": 1796036625255,
-          "end_ms": 1796038425139,
-          "start": "2026-11-30T13:03:45+02:00",
-          "end": "2026-11-30T13:33:45+02:00",
-          "show": "Traffic Light",
-          "year": 2008
-        },
         {
           "title": "Substitute Mother",
           "kind": "episode",
@@ -239,16 +229,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Wait Out",
-          "kind": "episode",
-          "start_ms": 1796036481278,
-          "end_ms": 1796038281709,
-          "start": "2026-11-30T13:01:21+02:00",
-          "end": "2026-11-30T13:31:21+02:00",
-          "show": "Seinfeld",
-          "year": 1996
-        },
         {
           "title": "The Chicken Roaster",
           "kind": "episode",
