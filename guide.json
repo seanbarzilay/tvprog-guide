@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-11-30T06:06:36+02:00",
-  "generated_at_ms": 1796011596238,
+  "generated_at": "2026-11-30T06:36:49+02:00",
+  "generated_at_ms": 1796013409490,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796011596186,
-    "end_ms": 1796184396186,
-    "start": "2026-11-30T06:06:36+02:00",
-    "end": "2026-12-02T06:06:36+02:00"
+    "start_ms": 1796013409435,
+    "end_ms": 1796186209435,
+    "start": "2026-11-30T06:36:49+02:00",
+    "end": "2026-12-02T06:36:49+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "The White Shadow",
-          "kind": "episode",
-          "start_ms": 1796011214848,
-          "end_ms": 1796013030097,
-          "start": "2026-11-30T06:00:14+02:00",
-          "end": "2026-11-30T06:30:30+02:00",
-          "show": "The War at Home",
-          "year": 2007
-        },
         {
           "title": "The War of the Golds",
           "kind": "episode",
@@ -219,16 +209,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Alternate Side",
-          "kind": "episode",
-          "start_ms": 1796011214869,
-          "end_ms": 1796013142248,
-          "start": "2026-11-30T06:00:14+02:00",
-          "end": "2026-11-30T06:32:22+02:00",
-          "show": "Seinfeld",
-          "year": 1991
-        },
         {
           "title": "The Letter",
           "kind": "episode",
