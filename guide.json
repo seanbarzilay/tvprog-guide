@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-11-30T10:08:20+02:00",
-  "generated_at_ms": 1796026100709,
+  "generated_at": "2026-11-30T10:38:36+02:00",
+  "generated_at_ms": 1796027916221,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796026100653,
-    "end_ms": 1796198900653,
-    "start": "2026-11-30T10:08:20+02:00",
-    "end": "2026-12-02T10:08:20+02:00"
+    "start_ms": 1796027916173,
+    "end_ms": 1796200716173,
+    "start": "2026-11-30T10:38:36+02:00",
+    "end": "2026-12-02T10:38:36+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "The Painting",
-          "kind": "episode",
-          "start_ms": 1796025682625,
-          "end_ms": 1796027543175,
-          "start": "2026-11-30T10:01:22+02:00",
-          "end": "2026-11-30T10:32:23+02:00",
-          "show": "Traffic Light",
-          "year": 2008
-        },
         {
           "title": "The Gay Friend",
           "kind": "episode",
@@ -219,16 +209,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "Seinfeld.S06E02.The.Big.Salad",
-          "kind": "episode",
-          "start_ms": 1796025696186,
-          "end_ms": 1796027481069,
-          "start": "2026-11-30T10:01:36+02:00",
-          "end": "2026-11-30T10:31:21+02:00",
-          "show": "Seinfeld",
-          "year": 2007
-        },
         {
           "title": "The Doorman",
           "kind": "episode",
