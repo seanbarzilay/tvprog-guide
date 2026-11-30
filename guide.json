@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-11-30T07:37:16+02:00",
-  "generated_at_ms": 1796017036236,
+  "generated_at": "2026-11-30T08:07:29+02:00",
+  "generated_at_ms": 1796018849505,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796017036182,
-    "end_ms": 1796189836182,
-    "start": "2026-11-30T07:37:16+02:00",
-    "end": "2026-12-02T07:37:16+02:00"
+    "start_ms": 1796018849434,
+    "end_ms": 1796191649434,
+    "start": "2026-11-30T08:07:29+02:00",
+    "end": "2026-12-02T08:07:29+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "The Graduate",
-          "kind": "episode",
-          "start_ms": 1796016615766,
-          "end_ms": 1796018429930,
-          "start": "2026-11-30T07:30:15+02:00",
-          "end": "2026-11-30T08:00:29+02:00",
-          "show": "The War at Home",
-          "year": 2007
-        },
         {
           "title": "Dog Friend",
           "kind": "episode",
@@ -177,9 +167,89 @@
           "title": "Feeling Old",
           "kind": "episode",
           "start_ms": 1796045485697,
-          "end_ms": 1796047257060,
+          "end_ms": 1796047570761,
           "start": "2026-11-30T15:31:25+02:00",
-          "end": "2026-11-30T16:00:57+02:00",
+          "end": "2026-11-30T16:06:10+02:00",
+          "show": "Traffic Light",
+          "year": 2009
+        },
+        {
+          "title": "Handyman",
+          "kind": "episode",
+          "start_ms": 1796047570761,
+          "end_ms": 1796049588169,
+          "start": "2026-11-30T16:06:10+02:00",
+          "end": "2026-11-30T16:39:48+02:00",
+          "show": "Traffic Light",
+          "year": 2009
+        },
+        {
+          "title": "Chain Mail",
+          "kind": "episode",
+          "start_ms": 1796049588169,
+          "end_ms": 1796051300225,
+          "start": "2026-11-30T16:39:48+02:00",
+          "end": "2026-11-30T17:08:20+02:00",
+          "show": "Traffic Light",
+          "year": 2009
+        },
+        {
+          "title": "Homework",
+          "kind": "episode",
+          "start_ms": 1796051300225,
+          "end_ms": 1796053194453,
+          "start": "2026-11-30T17:08:20+02:00",
+          "end": "2026-11-30T17:39:54+02:00",
+          "show": "Traffic Light",
+          "year": 2009
+        },
+        {
+          "title": "Replacement Woman",
+          "kind": "episode",
+          "start_ms": 1796053194453,
+          "end_ms": 1796055032740,
+          "start": "2026-11-30T17:39:54+02:00",
+          "end": "2026-11-30T18:10:32+02:00",
+          "show": "Traffic Light",
+          "year": 2009
+        },
+        {
+          "title": "Eilat",
+          "kind": "episode",
+          "start_ms": 1796055032740,
+          "end_ms": 1796056822590,
+          "start": "2026-11-30T18:10:32+02:00",
+          "end": "2026-11-30T18:40:22+02:00",
+          "show": "Traffic Light",
+          "year": 2009
+        },
+        {
+          "title": "Criminal Novelist",
+          "kind": "episode",
+          "start_ms": 1796056822590,
+          "end_ms": 1796058528951,
+          "start": "2026-11-30T18:40:22+02:00",
+          "end": "2026-11-30T19:08:48+02:00",
+          "show": "Traffic Light",
+          "year": 2009
+        },
+        {
+          "title": "Baby Sense",
+          "kind": "episode",
+          "start_ms": 1796058528951,
+          "end_ms": 1796060251949,
+          "start": "2026-11-30T19:08:48+02:00",
+          "end": "2026-11-30T19:37:31+02:00",
+          "show": "Traffic Light",
+          "year": 2009
+        },
+        {
+          "title": "Raising the Bar",
+          "kind": "episode",
+          "start_ms": 1796060251949,
+          "end_ms": 1796061835616,
+          "start": "2026-11-30T19:37:31+02:00",
+          "end": "2026-11-30T20:03:55+02:00",
           "show": "Traffic Light",
           "year": 2009
         }
@@ -189,16 +259,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "Seinfeld.S04E02.The.Trip.Part2",
-          "kind": "episode",
-          "start_ms": 1796016680109,
-          "end_ms": 1796018481026,
-          "start": "2026-11-30T07:31:20+02:00",
-          "end": "2026-11-30T08:01:21+02:00",
-          "show": "Seinfeld",
-          "year": 2007
-        },
         {
           "title": "The Junior Mint",
           "kind": "episode",
@@ -353,11 +413,91 @@
           "title": "The Voice",
           "kind": "episode",
           "start_ms": 1796045613301,
-          "end_ms": 1796047266093,
+          "end_ms": 1796047281069,
           "start": "2026-11-30T15:33:33+02:00",
-          "end": "2026-11-30T16:01:06+02:00",
+          "end": "2026-11-30T16:01:21+02:00",
           "show": "Seinfeld",
           "year": 1997
+        },
+        {
+          "title": "The Merv Griffin Show",
+          "kind": "episode",
+          "start_ms": 1796047281069,
+          "end_ms": 1796049081090,
+          "start": "2026-11-30T16:01:21+02:00",
+          "end": "2026-11-30T16:31:21+02:00",
+          "show": "Seinfeld",
+          "year": 1997
+        },
+        {
+          "title": "The Strike",
+          "kind": "episode",
+          "start_ms": 1796049081090,
+          "end_ms": 1796050951279,
+          "start": "2026-11-30T16:31:21+02:00",
+          "end": "2026-11-30T17:02:31+02:00",
+          "show": "Seinfeld",
+          "year": 1997
+        },
+        {
+          "title": "Seinfeld.S09E11.The.Dealership",
+          "kind": "episode",
+          "start_ms": 1796050951279,
+          "end_ms": 1796052767031,
+          "start": "2026-11-30T17:02:31+02:00",
+          "end": "2026-11-30T17:32:47+02:00",
+          "show": "Seinfeld",
+          "year": 2007
+        },
+        {
+          "title": "The Wizard",
+          "kind": "episode",
+          "start_ms": 1796052767031,
+          "end_ms": 1796054480962,
+          "start": "2026-11-30T17:32:47+02:00",
+          "end": "2026-11-30T18:01:20+02:00",
+          "show": "Seinfeld",
+          "year": 1998
+        },
+        {
+          "title": "The Alternate Side",
+          "kind": "episode",
+          "start_ms": 1796054480962,
+          "end_ms": 1796056296056,
+          "start": "2026-11-30T18:01:20+02:00",
+          "end": "2026-11-30T18:31:36+02:00",
+          "show": "Seinfeld",
+          "year": 1991
+        },
+        {
+          "title": "The Letter",
+          "kind": "episode",
+          "start_ms": 1796056296056,
+          "end_ms": 1796058081026,
+          "start": "2026-11-30T18:31:36+02:00",
+          "end": "2026-11-30T19:01:21+02:00",
+          "show": "Seinfeld",
+          "year": 1992
+        },
+        {
+          "title": "Seinfeld.S04E01.The.Trip.Part1",
+          "kind": "episode",
+          "start_ms": 1796058081026,
+          "end_ms": 1796059991741,
+          "start": "2026-11-30T19:01:21+02:00",
+          "end": "2026-11-30T19:33:11+02:00",
+          "show": "Seinfeld",
+          "year": 2007
+        },
+        {
+          "title": "Seinfeld.S04E02.The.Trip.Part2",
+          "kind": "episode",
+          "start_ms": 1796059991741,
+          "end_ms": 1796061633867,
+          "start": "2026-11-30T19:33:11+02:00",
+          "end": "2026-11-30T20:00:33+02:00",
+          "show": "Seinfeld",
+          "year": 2007
         }
       ]
     },
@@ -368,9 +508,9 @@
         {
           "title": "Harry Potter and the Deathly Hallows: Part 2",
           "kind": "movie",
-          "start_ms": 1796011370869,
+          "start_ms": 1796018315312,
           "end_ms": 1796020706312,
-          "start": "2026-11-30T06:02:50+02:00",
+          "start": "2026-11-30T07:58:35+02:00",
           "end": "2026-11-30T08:38:26+02:00",
           "year": 2011
         },
@@ -396,10 +536,28 @@
           "title": "Fantastic Beasts: The Secrets of Dumbledore",
           "kind": "movie",
           "start_ms": 1796039603663,
-          "end_ms": 1796047363799,
+          "end_ms": 1796049613583,
           "start": "2026-11-30T13:53:23+02:00",
-          "end": "2026-11-30T16:02:43+02:00",
+          "end": "2026-11-30T16:40:13+02:00",
           "year": 2022
+        },
+        {
+          "title": "Harry Potter and the Philosopher's Stone",
+          "kind": "movie",
+          "start_ms": 1796049613583,
+          "end_ms": 1796060457980,
+          "start": "2026-11-30T16:40:13+02:00",
+          "end": "2026-11-30T19:40:57+02:00",
+          "year": 2001
+        },
+        {
+          "title": "Harry Potter and the Chamber of Secrets",
+          "kind": "movie",
+          "start_ms": 1796060457980,
+          "end_ms": 1796061752712,
+          "start": "2026-11-30T19:40:57+02:00",
+          "end": "2026-11-30T20:02:32+02:00",
+          "year": 2002
         }
       ]
     },
@@ -407,15 +565,6 @@
       "number": 124,
       "name": "Slapstick Movies",
       "programs": [
-        {
-          "title": "Ernest Goes to Camp",
-          "kind": "movie",
-          "start_ms": 1796011230116,
-          "end_ms": 1796018569828,
-          "start": "2026-11-30T06:00:30+02:00",
-          "end": "2026-11-30T08:02:49+02:00",
-          "year": 1987
-        },
         {
           "title": "The Naked Gun: From the Files of Police Squad!",
           "kind": "movie",
@@ -456,10 +605,28 @@
           "title": "Ernest Scared Stupid",
           "kind": "movie",
           "start_ms": 1796043007604,
-          "end_ms": 1796047753040,
+          "end_ms": 1796049445752,
           "start": "2026-11-30T14:50:07+02:00",
-          "end": "2026-11-30T16:09:13+02:00",
+          "end": "2026-11-30T16:37:25+02:00",
           "year": 1991
+        },
+        {
+          "title": "The Naked Gun 2½: The Smell of Fear",
+          "kind": "movie",
+          "start_ms": 1796049445752,
+          "end_ms": 1796055455939,
+          "start": "2026-11-30T16:37:25+02:00",
+          "end": "2026-11-30T18:17:35+02:00",
+          "year": 1991
+        },
+        {
+          "title": "Encino Man",
+          "kind": "movie",
+          "start_ms": 1796055455939,
+          "end_ms": 1796061703540,
+          "start": "2026-11-30T18:17:35+02:00",
+          "end": "2026-11-30T20:01:43+02:00",
+          "year": 1992
         }
       ]
     }
