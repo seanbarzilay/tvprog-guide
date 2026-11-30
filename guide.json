@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-11-30T23:44:20+02:00",
-  "generated_at_ms": 1796075060692,
+  "generated_at": "2026-12-01T00:04:32+02:00",
+  "generated_at_ms": 1796076272229,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796075060651,
-    "end_ms": 1796247860651,
-    "start": "2026-11-30T23:44:20+02:00",
-    "end": "2026-12-02T23:44:20+02:00"
+    "start_ms": 1796076272174,
+    "end_ms": 1796249072174,
+    "start": "2026-12-01T00:04:32+02:00",
+    "end": "2026-12-03T00:04:32+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Genetic counseling",
-          "kind": "episode",
-          "start_ms": 1796074068146,
-          "end_ms": 1796075915284,
-          "start": "2026-11-30T23:27:48+02:00",
-          "end": "2026-11-30T23:58:35+02:00",
-          "show": "Traffic Light",
-          "year": 2011
-        },
         {
           "title": "Won't Let Me Rest",
           "kind": "episode",
@@ -95,11 +85,51 @@
           "title": "Episode #3.12",
           "kind": "episode",
           "start_ms": 1796101627766,
-          "end_ms": 1796105212697,
+          "end_ms": 1796105228904,
           "start": "2026-12-01T07:07:07+02:00",
-          "end": "2026-12-01T08:06:52+02:00",
+          "end": "2026-12-01T08:07:08+02:00",
           "show": "Traffic Light",
           "year": 2011
+        },
+        {
+          "title": "The Ferret",
+          "kind": "episode",
+          "start_ms": 1796105228904,
+          "end_ms": 1796108827865,
+          "start": "2026-12-01T08:07:08+02:00",
+          "end": "2026-12-01T09:07:07+02:00",
+          "show": "Traffic Light",
+          "year": 2014
+        },
+        {
+          "title": "Reducing Arrivals",
+          "kind": "episode",
+          "start_ms": 1796108827865,
+          "end_ms": 1796112427566,
+          "start": "2026-12-01T09:07:07+02:00",
+          "end": "2026-12-01T10:07:07+02:00",
+          "show": "Traffic Light",
+          "year": 2014
+        },
+        {
+          "title": "Cigarette Break",
+          "kind": "episode",
+          "start_ms": 1796112427566,
+          "end_ms": 1796116027766,
+          "start": "2026-12-01T10:07:07+02:00",
+          "end": "2026-12-01T11:07:07+02:00",
+          "show": "Traffic Light",
+          "year": 2014
+        },
+        {
+          "title": "Sex Because We Have To",
+          "kind": "episode",
+          "start_ms": 1796116027766,
+          "end_ms": 1796119612697,
+          "start": "2026-12-01T11:07:07+02:00",
+          "end": "2026-12-01T12:06:52+02:00",
+          "show": "Traffic Light",
+          "year": 2014
         }
       ]
     },
@@ -108,14 +138,12 @@
       "name": "Seinfeld (JP CMs)",
       "programs": [
         {
-          "title": "The Hot Tub",
-          "kind": "episode",
-          "start_ms": 1796074562456,
+          "title": "Off air",
+          "kind": "off",
+          "start_ms": 1796076000000,
           "end_ms": 1796076347501,
-          "start": "2026-11-30T23:36:02+02:00",
-          "end": "2026-12-01T00:05:47+02:00",
-          "show": "Seinfeld",
-          "year": 1995
+          "start": "2026-12-01T00:00:00+02:00",
+          "end": "2026-12-01T00:05:47+02:00"
         },
         {
           "title": "The Pool Guy",
@@ -209,11 +237,71 @@
           "title": "The Bubble Boy",
           "kind": "episode",
           "start_ms": 1796104814976,
-          "end_ms": 1796105414976,
+          "end_ms": 1796106615139,
           "start": "2026-12-01T08:00:14+02:00",
-          "end": "2026-12-01T08:10:14+02:00",
+          "end": "2026-12-01T08:30:15+02:00",
           "show": "Seinfeld",
           "year": 1992
+        },
+        {
+          "title": "The Lip Reader",
+          "kind": "episode",
+          "start_ms": 1796106615139,
+          "end_ms": 1796108475650,
+          "start": "2026-12-01T08:30:15+02:00",
+          "end": "2026-12-01T09:01:15+02:00",
+          "show": "Seinfeld",
+          "year": 1993
+        },
+        {
+          "title": "The Barber",
+          "kind": "episode",
+          "start_ms": 1796108475650,
+          "end_ms": 1796110214997,
+          "start": "2026-12-01T09:01:15+02:00",
+          "end": "2026-12-01T09:30:14+02:00",
+          "show": "Seinfeld",
+          "year": 1993
+        },
+        {
+          "title": "The Dinner Party",
+          "kind": "episode",
+          "start_ms": 1796110214997,
+          "end_ms": 1796112143308,
+          "start": "2026-12-01T09:30:14+02:00",
+          "end": "2026-12-01T10:02:23+02:00",
+          "show": "Seinfeld",
+          "year": 1994
+        },
+        {
+          "title": "The Raincoats (2) / The Fire",
+          "kind": "episode",
+          "start_ms": 1796112143308,
+          "end_ms": 1796115721666,
+          "start": "2026-12-01T10:02:23+02:00",
+          "end": "2026-12-01T11:02:01+02:00",
+          "show": "Seinfeld",
+          "year": 1994
+        },
+        {
+          "title": "The Secretary",
+          "kind": "episode",
+          "start_ms": 1796115721666,
+          "end_ms": 1796117446786,
+          "start": "2026-12-01T11:02:01+02:00",
+          "end": "2026-12-01T11:30:46+02:00",
+          "show": "Seinfeld",
+          "year": 1994
+        },
+        {
+          "title": "The Label Maker",
+          "kind": "episode",
+          "start_ms": 1796117446786,
+          "end_ms": 1796119258154,
+          "start": "2026-12-01T11:30:46+02:00",
+          "end": "2026-12-01T12:00:58+02:00",
+          "show": "Seinfeld",
+          "year": 1995
         }
       ]
     },
@@ -224,9 +312,9 @@
         {
           "title": "Harry Potter and the Prisoner of Azkaban",
           "kind": "movie",
-          "start_ms": 1796071844576,
+          "start_ms": 1796075964343,
           "end_ms": 1796081605716,
-          "start": "2026-11-30T22:50:44+02:00",
+          "start": "2026-11-30T23:59:24+02:00",
           "end": "2026-12-01T01:33:25+02:00",
           "year": 2004
         },
@@ -242,10 +330,28 @@
           "title": "Harry Potter and the Goblet of Fire",
           "kind": "movie",
           "start_ms": 1796097615998,
-          "end_ms": 1796105328549,
+          "end_ms": 1796108885739,
           "start": "2026-12-01T06:00:15+02:00",
-          "end": "2026-12-01T08:08:48+02:00",
+          "end": "2026-12-01T09:08:05+02:00",
           "year": 2005
+        },
+        {
+          "title": "Harry Potter and the Order of the Phoenix",
+          "kind": "movie",
+          "start_ms": 1796108885739,
+          "end_ms": 1796118747915,
+          "start": "2026-12-01T09:08:05+02:00",
+          "end": "2026-12-01T11:52:27+02:00",
+          "year": 2007
+        },
+        {
+          "title": "Harry Potter and the Half-Blood Prince",
+          "kind": "movie",
+          "start_ms": 1796118747915,
+          "end_ms": 1796119347915,
+          "start": "2026-12-01T11:52:27+02:00",
+          "end": "2026-12-01T12:02:27+02:00",
+          "year": 2009
         }
       ]
     },
@@ -253,15 +359,6 @@
       "number": 124,
       "name": "Slapstick Movies",
       "programs": [
-        {
-          "title": "Naked Gun 33⅓: The Final Insult",
-          "kind": "movie",
-          "start_ms": 1796070239347,
-          "end_ms": 1796076169755,
-          "start": "2026-11-30T22:23:59+02:00",
-          "end": "2026-12-01T00:02:49+02:00",
-          "year": 1994
-        },
         {
           "title": "The Mask",
           "kind": "movie",
@@ -302,9 +399,27 @@
           "title": "Happy Gilmore",
           "kind": "movie",
           "start_ms": 1796103914917,
-          "end_ms": 1796105255164,
+          "end_ms": 1796110203991,
           "start": "2026-12-01T07:45:14+02:00",
-          "end": "2026-12-01T08:07:35+02:00",
+          "end": "2026-12-01T09:30:03+02:00",
+          "year": 1996
+        },
+        {
+          "title": "Kingpin",
+          "kind": "movie",
+          "start_ms": 1796110203991,
+          "end_ms": 1796118203146,
+          "start": "2026-12-01T09:30:03+02:00",
+          "end": "2026-12-01T11:43:23+02:00",
+          "year": 1996
+        },
+        {
+          "title": "Spy Hard",
+          "kind": "movie",
+          "start_ms": 1796118203146,
+          "end_ms": 1796119475524,
+          "start": "2026-12-01T11:43:23+02:00",
+          "end": "2026-12-01T12:04:35+02:00",
           "year": 1996
         }
       ]
