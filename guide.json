@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-11-30T11:39:02+02:00",
-  "generated_at_ms": 1796031542990,
+  "generated_at": "2026-11-30T12:09:16+02:00",
+  "generated_at_ms": 1796033356274,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796031542936,
-    "end_ms": 1796204342936,
-    "start": "2026-11-30T11:39:02+02:00",
-    "end": "2026-12-02T11:39:02+02:00"
+    "start_ms": 1796033356214,
+    "end_ms": 1796206156214,
+    "start": "2026-11-30T12:09:16+02:00",
+    "end": "2026-12-02T12:09:16+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "The Parking Officer",
-          "kind": "episode",
-          "start_ms": 1796031210190,
-          "end_ms": 1796033009225,
-          "start": "2026-11-30T11:33:30+02:00",
-          "end": "2026-11-30T12:03:29+02:00",
-          "show": "Traffic Light",
-          "year": 2008
-        },
         {
           "title": "The Male Maid",
           "kind": "episode",
@@ -177,11 +167,91 @@
           "title": "Raising the Bar",
           "kind": "episode",
           "start_ms": 1796060251949,
-          "end_ms": 1796061835616,
+          "end_ms": 1796061865731,
           "start": "2026-11-30T19:37:31+02:00",
-          "end": "2026-11-30T20:03:55+02:00",
+          "end": "2026-11-30T20:04:25+02:00",
           "show": "Traffic Light",
           "year": 2009
+        },
+        {
+          "title": "Night Life",
+          "kind": "episode",
+          "start_ms": 1796061865731,
+          "end_ms": 1796063763705,
+          "start": "2026-11-30T20:04:25+02:00",
+          "end": "2026-11-30T20:36:03+02:00",
+          "show": "Traffic Light",
+          "year": 2009
+        },
+        {
+          "title": "How Much Should We Give?",
+          "kind": "episode",
+          "start_ms": 1796063763705,
+          "end_ms": 1796065641132,
+          "start": "2026-11-30T20:36:03+02:00",
+          "end": "2026-11-30T21:07:21+02:00",
+          "show": "Traffic Light",
+          "year": 2009
+        },
+        {
+          "title": "Dr. Shdema",
+          "kind": "episode",
+          "start_ms": 1796065641132,
+          "end_ms": 1796068506619,
+          "start": "2026-11-30T21:07:21+02:00",
+          "end": "2026-11-30T21:55:06+02:00",
+          "show": "Traffic Light",
+          "year": 2011
+        },
+        {
+          "title": "Coleslaw",
+          "kind": "episode",
+          "start_ms": 1796068506619,
+          "end_ms": 1796070493120,
+          "start": "2026-11-30T21:55:06+02:00",
+          "end": "2026-11-30T22:28:13+02:00",
+          "show": "Traffic Light",
+          "year": 2011
+        },
+        {
+          "title": "Who saved you?",
+          "kind": "episode",
+          "start_ms": 1796070493120,
+          "end_ms": 1796072162224,
+          "start": "2026-11-30T22:28:13+02:00",
+          "end": "2026-11-30T22:56:02+02:00",
+          "show": "Traffic Light",
+          "year": 2011
+        },
+        {
+          "title": "Flowers for Elisha",
+          "kind": "episode",
+          "start_ms": 1796072162224,
+          "end_ms": 1796074068146,
+          "start": "2026-11-30T22:56:02+02:00",
+          "end": "2026-11-30T23:27:48+02:00",
+          "show": "Traffic Light",
+          "year": 2011
+        },
+        {
+          "title": "Genetic counseling",
+          "kind": "episode",
+          "start_ms": 1796074068146,
+          "end_ms": 1796075915284,
+          "start": "2026-11-30T23:27:48+02:00",
+          "end": "2026-11-30T23:58:35+02:00",
+          "show": "Traffic Light",
+          "year": 2011
+        },
+        {
+          "title": "Won't Let Me Rest",
+          "kind": "episode",
+          "start_ms": 1796075915284,
+          "end_ms": 1796076515284,
+          "start": "2026-11-30T23:58:35+02:00",
+          "end": "2026-12-01T00:08:35+02:00",
+          "show": "Traffic Light",
+          "year": 2011
         }
       ]
     },
@@ -189,16 +259,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Hot Tub",
-          "kind": "episode",
-          "start_ms": 1796031161254,
-          "end_ms": 1796032881069,
-          "start": "2026-11-30T11:32:41+02:00",
-          "end": "2026-11-30T12:01:21+02:00",
-          "show": "Seinfeld",
-          "year": 1995
-        },
         {
           "title": "The Pool Guy",
           "kind": "episode",
@@ -353,11 +413,91 @@
           "title": "Seinfeld.S04E02.The.Trip.Part2",
           "kind": "episode",
           "start_ms": 1796059991741,
-          "end_ms": 1796061633867,
+          "end_ms": 1796061992602,
           "start": "2026-11-30T19:33:11+02:00",
-          "end": "2026-11-30T20:00:33+02:00",
+          "end": "2026-11-30T20:06:32+02:00",
           "show": "Seinfeld",
           "year": 2007
+        },
+        {
+          "title": "The Junior Mint",
+          "kind": "episode",
+          "start_ms": 1796061992602,
+          "end_ms": 1796063747475,
+          "start": "2026-11-30T20:06:32+02:00",
+          "end": "2026-11-30T20:35:47+02:00",
+          "show": "Seinfeld",
+          "year": 1993
+        },
+        {
+          "title": "The Bris",
+          "kind": "episode",
+          "start_ms": 1796063747475,
+          "end_ms": 1796065547549,
+          "start": "2026-11-30T20:35:47+02:00",
+          "end": "2026-11-30T21:05:47+02:00",
+          "show": "Seinfeld",
+          "year": 1993
+        },
+        {
+          "title": "The Conversion",
+          "kind": "episode",
+          "start_ms": 1796065547549,
+          "end_ms": 1796067431514,
+          "start": "2026-11-30T21:05:47+02:00",
+          "end": "2026-11-30T21:37:11+02:00",
+          "show": "Seinfeld",
+          "year": 1993
+        },
+        {
+          "title": "Seinfeld.S06E01.The.Chaperone",
+          "kind": "episode",
+          "start_ms": 1796067431514,
+          "end_ms": 1796069162477,
+          "start": "2026-11-30T21:37:11+02:00",
+          "end": "2026-11-30T22:06:02+02:00",
+          "show": "Seinfeld",
+          "year": 2007
+        },
+        {
+          "title": "Seinfeld.S06E02.The.Big.Salad",
+          "kind": "episode",
+          "start_ms": 1796069162477,
+          "end_ms": 1796071066916,
+          "start": "2026-11-30T22:06:02+02:00",
+          "end": "2026-11-30T22:37:46+02:00",
+          "show": "Seinfeld",
+          "year": 2007
+        },
+        {
+          "title": "The Doorman",
+          "kind": "episode",
+          "start_ms": 1796071066916,
+          "end_ms": 1796072859769,
+          "start": "2026-11-30T22:37:46+02:00",
+          "end": "2026-11-30T23:07:39+02:00",
+          "show": "Seinfeld",
+          "year": 1995
+        },
+        {
+          "title": "The Fusilli Jerry",
+          "kind": "episode",
+          "start_ms": 1796072859769,
+          "end_ms": 1796074562456,
+          "start": "2026-11-30T23:07:39+02:00",
+          "end": "2026-11-30T23:36:02+02:00",
+          "show": "Seinfeld",
+          "year": 1995
+        },
+        {
+          "title": "The Hot Tub",
+          "kind": "episode",
+          "start_ms": 1796074562456,
+          "end_ms": 1796076332568,
+          "start": "2026-11-30T23:36:02+02:00",
+          "end": "2026-12-01T00:05:32+02:00",
+          "show": "Seinfeld",
+          "year": 1995
         }
       ]
     },
@@ -368,9 +508,9 @@
         {
           "title": "Fantastic Beasts: The Crimes of Grindelwald",
           "kind": "movie",
-          "start_ms": 1796030201433,
+          "start_ms": 1796032299563,
           "end_ms": 1796039603663,
-          "start": "2026-11-30T11:16:41+02:00",
+          "start": "2026-11-30T11:51:39+02:00",
           "end": "2026-11-30T13:53:23+02:00",
           "year": 2018
         },
@@ -396,10 +536,19 @@
           "title": "Harry Potter and the Chamber of Secrets",
           "kind": "movie",
           "start_ms": 1796060457980,
-          "end_ms": 1796061752712,
+          "end_ms": 1796071844576,
           "start": "2026-11-30T19:40:57+02:00",
-          "end": "2026-11-30T20:02:32+02:00",
+          "end": "2026-11-30T22:50:44+02:00",
           "year": 2002
+        },
+        {
+          "title": "Harry Potter and the Prisoner of Azkaban",
+          "kind": "movie",
+          "start_ms": 1796071844576,
+          "end_ms": 1796076564343,
+          "start": "2026-11-30T22:50:44+02:00",
+          "end": "2026-12-01T00:09:24+02:00",
+          "year": 2004
         }
       ]
     },
@@ -410,9 +559,9 @@
         {
           "title": "Home Alone",
           "kind": "movie",
-          "start_ms": 1796030247004,
+          "start_ms": 1796032302975,
           "end_ms": 1796037508211,
-          "start": "2026-11-30T11:17:27+02:00",
+          "start": "2026-11-30T11:51:42+02:00",
           "end": "2026-11-30T13:18:28+02:00",
           "year": 1990
         },
@@ -447,10 +596,28 @@
           "title": "Encino Man",
           "kind": "movie",
           "start_ms": 1796055455939,
-          "end_ms": 1796061703540,
+          "end_ms": 1796061853812,
           "start": "2026-11-30T18:17:35+02:00",
-          "end": "2026-11-30T20:01:43+02:00",
+          "end": "2026-11-30T20:04:13+02:00",
           "year": 1992
+        },
+        {
+          "title": "Home Alone 2: Lost in New York",
+          "kind": "movie",
+          "start_ms": 1796061853812,
+          "end_ms": 1796070239347,
+          "start": "2026-11-30T20:04:13+02:00",
+          "end": "2026-11-30T22:23:59+02:00",
+          "year": 1992
+        },
+        {
+          "title": "Naked Gun 33⅓: The Final Insult",
+          "kind": "movie",
+          "start_ms": 1796070239347,
+          "end_ms": 1796076049734,
+          "start": "2026-11-30T22:23:59+02:00",
+          "end": "2026-12-01T00:00:49+02:00",
+          "year": 1994
         }
       ]
     }
