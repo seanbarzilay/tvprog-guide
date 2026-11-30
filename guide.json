@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-11-30T16:41:15+02:00",
-  "generated_at_ms": 1796049675969,
+  "generated_at": "2026-11-30T17:11:29+02:00",
+  "generated_at_ms": 1796051489243,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796049675924,
-    "end_ms": 1796222475924,
-    "start": "2026-11-30T16:41:15+02:00",
-    "end": "2026-12-02T16:41:15+02:00"
+    "start_ms": 1796051489195,
+    "end_ms": 1796224289195,
+    "start": "2026-11-30T17:11:29+02:00",
+    "end": "2026-12-02T17:11:29+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Chain Mail",
-          "kind": "episode",
-          "start_ms": 1796049588169,
-          "end_ms": 1796051300225,
-          "start": "2026-11-30T16:39:48+02:00",
-          "end": "2026-11-30T17:08:20+02:00",
-          "show": "Traffic Light",
-          "year": 2009
-        },
         {
           "title": "Homework",
           "kind": "episode",
@@ -207,16 +197,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Strike",
-          "kind": "episode",
-          "start_ms": 1796049081090,
-          "end_ms": 1796050951279,
-          "start": "2026-11-30T16:31:21+02:00",
-          "end": "2026-11-30T17:02:31+02:00",
-          "show": "Seinfeld",
-          "year": 1997
-        },
         {
           "title": "Seinfeld.S09E11.The.Dealership",
           "kind": "episode",
