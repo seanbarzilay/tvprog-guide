@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-11-30T20:12:49+02:00",
-  "generated_at_ms": 1796062369526,
+  "generated_at": "2026-11-30T20:43:02+02:00",
+  "generated_at_ms": 1796064182966,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796062369467,
-    "end_ms": 1796235169467,
-    "start": "2026-11-30T20:12:49+02:00",
-    "end": "2026-12-02T20:12:49+02:00"
+    "start_ms": 1796064182923,
+    "end_ms": 1796236982923,
+    "start": "2026-11-30T20:43:02+02:00",
+    "end": "2026-12-02T20:43:02+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Night Life",
-          "kind": "episode",
-          "start_ms": 1796061865731,
-          "end_ms": 1796063763705,
-          "start": "2026-11-30T20:04:25+02:00",
-          "end": "2026-11-30T20:36:03+02:00",
-          "show": "Traffic Light",
-          "year": 2009
-        },
         {
           "title": "How Much Should We Give?",
           "kind": "episode",
@@ -167,16 +157,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Junior Mint",
-          "kind": "episode",
-          "start_ms": 1796061992602,
-          "end_ms": 1796063747475,
-          "start": "2026-11-30T20:06:32+02:00",
-          "end": "2026-11-30T20:35:47+02:00",
-          "show": "Seinfeld",
-          "year": 1993
-        },
         {
           "title": "The Bris",
           "kind": "episode",
