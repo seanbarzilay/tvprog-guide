@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-11-30T21:43:29+02:00",
-  "generated_at_ms": 1796067809976,
+  "generated_at": "2026-11-30T22:03:38+02:00",
+  "generated_at_ms": 1796069018728,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796067809926,
-    "end_ms": 1796240609926,
-    "start": "2026-11-30T21:43:29+02:00",
-    "end": "2026-12-02T21:43:29+02:00"
+    "start_ms": 1796069018674,
+    "end_ms": 1796241818674,
+    "start": "2026-11-30T22:03:38+02:00",
+    "end": "2026-12-02T22:03:38+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Dr. Shdema",
-          "kind": "episode",
-          "start_ms": 1796065641132,
-          "end_ms": 1796068506619,
-          "start": "2026-11-30T21:07:21+02:00",
-          "end": "2026-11-30T21:55:06+02:00",
-          "show": "Traffic Light",
-          "year": 2011
-        },
         {
           "title": "Coleslaw",
           "kind": "episode",
