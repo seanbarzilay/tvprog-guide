@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-01T01:04:58+02:00",
-  "generated_at_ms": 1796079898476,
+  "generated_at": "2026-12-01T01:15:02+02:00",
+  "generated_at_ms": 1796080502727,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796079898421,
-    "end_ms": 1796252698421,
-    "start": "2026-12-01T01:04:58+02:00",
-    "end": "2026-12-03T01:04:58+02:00"
+    "start_ms": 1796080502681,
+    "end_ms": 1796253302681,
+    "start": "2026-12-01T01:15:02+02:00",
+    "end": "2026-12-03T01:15:02+02:00"
   },
   "channels": [
     {
@@ -117,16 +117,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Caddy",
-          "kind": "episode",
-          "start_ms": 1796078260796,
-          "end_ms": 1796079947480,
-          "start": "2026-12-01T00:37:40+02:00",
-          "end": "2026-12-01T01:05:47+02:00",
-          "show": "Seinfeld",
-          "year": 1996
-        },
         {
           "title": "The Wait Out",
           "kind": "episode",
