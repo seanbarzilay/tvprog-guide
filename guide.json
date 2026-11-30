@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-01T00:34:45+02:00",
-  "generated_at_ms": 1796078085467,
+  "generated_at": "2026-12-01T00:44:49+02:00",
+  "generated_at_ms": 1796078689718,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796078085417,
-    "end_ms": 1796250885417,
-    "start": "2026-12-01T00:34:45+02:00",
-    "end": "2026-12-03T00:34:45+02:00"
+    "start_ms": 1796078689673,
+    "end_ms": 1796251489673,
+    "start": "2026-12-01T00:44:49+02:00",
+    "end": "2026-12-03T00:44:49+02:00"
   },
   "channels": [
     {
@@ -127,16 +127,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Pool Guy",
-          "kind": "episode",
-          "start_ms": 1796076347501,
-          "end_ms": 1796078260796,
-          "start": "2026-12-01T00:05:47+02:00",
-          "end": "2026-12-01T00:37:40+02:00",
-          "show": "Seinfeld",
-          "year": 1995
-        },
         {
           "title": "The Caddy",
           "kind": "episode",
