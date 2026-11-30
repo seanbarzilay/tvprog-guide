@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-11-30T22:03:38+02:00",
-  "generated_at_ms": 1796069018728,
+  "generated_at": "2026-11-30T22:13:43+02:00",
+  "generated_at_ms": 1796069623226,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796069018674,
-    "end_ms": 1796241818674,
-    "start": "2026-11-30T22:03:38+02:00",
-    "end": "2026-12-02T22:03:38+02:00"
+    "start_ms": 1796069623169,
+    "end_ms": 1796242423169,
+    "start": "2026-11-30T22:13:43+02:00",
+    "end": "2026-12-02T22:13:43+02:00"
   },
   "channels": [
     {
@@ -137,16 +137,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "Seinfeld.S06E01.The.Chaperone",
-          "kind": "episode",
-          "start_ms": 1796067431514,
-          "end_ms": 1796069162477,
-          "start": "2026-11-30T21:37:11+02:00",
-          "end": "2026-11-30T22:06:02+02:00",
-          "show": "Seinfeld",
-          "year": 2007
-        },
         {
           "title": "Seinfeld.S06E02.The.Big.Salad",
           "kind": "episode",
