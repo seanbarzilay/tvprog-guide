@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-01T00:44:49+02:00",
-  "generated_at_ms": 1796078689718,
+  "generated_at": "2026-12-01T01:04:58+02:00",
+  "generated_at_ms": 1796079898476,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796078689673,
-    "end_ms": 1796251489673,
-    "start": "2026-12-01T00:44:49+02:00",
-    "end": "2026-12-03T00:44:49+02:00"
+    "start_ms": 1796079898421,
+    "end_ms": 1796252698421,
+    "start": "2026-12-01T01:04:58+02:00",
+    "end": "2026-12-03T01:04:58+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Hormone Tali",
-          "kind": "episode",
-          "start_ms": 1796077627804,
-          "end_ms": 1796079726064,
-          "start": "2026-12-01T00:27:07+02:00",
-          "end": "2026-12-01T01:02:06+02:00",
-          "show": "Traffic Light",
-          "year": 2011
-        },
         {
           "title": "Handicapped Tag",
           "kind": "episode",
