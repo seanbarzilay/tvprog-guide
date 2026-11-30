@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-11-30T12:39:29+02:00",
-  "generated_at_ms": 1796035169749,
+  "generated_at": "2026-11-30T13:09:43+02:00",
+  "generated_at_ms": 1796036983232,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796035169674,
-    "end_ms": 1796207969674,
-    "start": "2026-11-30T12:39:29+02:00",
-    "end": "2026-12-02T12:39:29+02:00"
+    "start_ms": 1796036983176,
+    "end_ms": 1796209783176,
+    "start": "2026-11-30T13:09:43+02:00",
+    "end": "2026-12-02T13:09:43+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Dogs Psychologist",
-          "kind": "episode",
-          "start_ms": 1796034810142,
-          "end_ms": 1796036625255,
-          "start": "2026-11-30T12:33:30+02:00",
-          "end": "2026-11-30T13:03:45+02:00",
-          "show": "Traffic Light",
-          "year": 2008
-        },
         {
           "title": "Funeral Clown",
           "kind": "episode",
@@ -249,16 +239,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Caddy",
-          "kind": "episode",
-          "start_ms": 1796034681093,
-          "end_ms": 1796036481278,
-          "start": "2026-11-30T12:31:21+02:00",
-          "end": "2026-11-30T13:01:21+02:00",
-          "show": "Seinfeld",
-          "year": 1996
-        },
         {
           "title": "The Wait Out",
           "kind": "episode",
