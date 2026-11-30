@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-11-30T02:11:50+02:00",
-  "generated_at_ms": 1795997510765,
+  "generated_at": "2026-11-30T02:22:20+02:00",
+  "generated_at_ms": 1795998140733,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1795997510678,
-    "end_ms": 1796170310678,
-    "start": "2026-11-30T02:11:50+02:00",
-    "end": "2026-12-02T02:11:50+02:00"
+    "start_ms": 1795998140658,
+    "end_ms": 1796170940658,
+    "start": "2026-11-30T02:22:20+02:00",
+    "end": "2026-12-02T02:22:20+02:00"
   },
   "channels": [
     {
@@ -14,122 +14,182 @@
       "name": "Sitcoms (JP CMs)",
       "programs": [
         {
-          "title": "Yardena's First Birthday",
-          "kind": "episode",
-          "start_ms": 1795997172613,
-          "end_ms": 1796000875109,
-          "start": "2026-11-30T02:06:12+02:00",
-          "end": "2026-11-30T03:07:55+02:00",
-          "show": "Traffic Light",
-          "year": 2014
-        },
-        {
-          "title": "Pilot",
-          "kind": "episode",
-          "start_ms": 1796000875109,
-          "end_ms": 1796002675109,
-          "start": "2026-11-30T03:07:55+02:00",
-          "end": "2026-11-30T03:37:55+02:00",
-          "show": "The War at Home",
-          "year": 2005
-        },
-        {
-          "title": "I.M. What I.M.",
-          "kind": "episode",
-          "start_ms": 1796002675109,
-          "end_ms": 1796004475109,
-          "start": "2026-11-30T03:37:55+02:00",
-          "end": "2026-11-30T04:07:55+02:00",
-          "show": "The War at Home",
-          "year": 2005
-        },
-        {
-          "title": "High Crimes",
-          "kind": "episode",
-          "start_ms": 1796004475109,
-          "end_ms": 1796006275109,
-          "start": "2026-11-30T04:07:55+02:00",
-          "end": "2026-11-30T04:37:55+02:00",
-          "show": "The War at Home",
-          "year": 2005
-        },
-        {
-          "title": "Guess Who's Coming to BBQ?",
-          "kind": "episode",
-          "start_ms": 1796006275109,
-          "end_ms": 1796008075109,
-          "start": "2026-11-30T04:37:55+02:00",
-          "end": "2026-11-30T05:07:55+02:00",
-          "show": "The War at Home",
-          "year": 2005
-        },
-        {
-          "title": "Like a Virgin",
-          "kind": "episode",
-          "start_ms": 1796008075109,
-          "end_ms": 1796009880170,
-          "start": "2026-11-30T05:07:55+02:00",
-          "end": "2026-11-30T05:38:00+02:00",
-          "show": "The War at Home",
-          "year": 2005
-        },
-        {
-          "title": "The Bigger They Come",
-          "kind": "episode",
-          "start_ms": 1796009880170,
-          "end_ms": 1796011675109,
-          "start": "2026-11-30T05:38:00+02:00",
-          "end": "2026-11-30T06:07:55+02:00",
-          "show": "The War at Home",
-          "year": 2005
-        },
-        {
-          "title": "Cheers",
-          "kind": "episode",
-          "start_ms": 1796011675109,
-          "end_ms": 1796013475109,
-          "start": "2026-11-30T06:07:55+02:00",
-          "end": "2026-11-30T06:37:55+02:00",
-          "show": "The War at Home",
-          "year": 2005
-        },
-        {
-          "title": "The Empire Spanks Back",
-          "kind": "episode",
-          "start_ms": 1796013475109,
-          "end_ms": 1796015280085,
-          "start": "2026-11-30T06:37:55+02:00",
-          "end": "2026-11-30T07:08:00+02:00",
-          "show": "The War at Home",
-          "year": 2005
-        },
-        {
-          "title": "Dave Get Your Gun",
-          "kind": "episode",
-          "start_ms": 1796015280085,
-          "end_ms": 1796016970260,
-          "start": "2026-11-30T07:08:00+02:00",
-          "end": "2026-11-30T07:36:10+02:00",
-          "show": "The War at Home",
-          "year": 2005
-        },
-        {
-          "title": "Breaking Up Is Hard to Do",
-          "kind": "episode",
-          "start_ms": 1796016970260,
-          "end_ms": 1796018410000,
-          "start": "2026-11-30T07:36:10+02:00",
-          "end": "2026-11-30T08:00:10+02:00",
-          "show": "The War at Home",
-          "year": 2005
-        },
-        {
           "title": "Off air",
           "kind": "off",
-          "start_ms": 1796018410000,
-          "end_ms": 1796040000000,
-          "start": "2026-11-30T08:00:10+02:00",
-          "end": "2026-11-30T14:00:00+02:00"
+          "start_ms": 1795996800000,
+          "end_ms": 1796011214848,
+          "start": "2026-11-30T02:00:00+02:00",
+          "end": "2026-11-30T06:00:14+02:00"
+        },
+        {
+          "title": "The White Shadow",
+          "kind": "episode",
+          "start_ms": 1796011214848,
+          "end_ms": 1796013030097,
+          "start": "2026-11-30T06:00:14+02:00",
+          "end": "2026-11-30T06:30:30+02:00",
+          "show": "The War at Home",
+          "year": 2007
+        },
+        {
+          "title": "The War of the Golds",
+          "kind": "episode",
+          "start_ms": 1796013030097,
+          "end_ms": 1796014814912,
+          "start": "2026-11-30T06:30:30+02:00",
+          "end": "2026-11-30T07:00:14+02:00",
+          "show": "The War at Home",
+          "year": 2007
+        },
+        {
+          "title": "A Bitter Pill to Swallow",
+          "kind": "episode",
+          "start_ms": 1796014814912,
+          "end_ms": 1796016615766,
+          "start": "2026-11-30T07:00:14+02:00",
+          "end": "2026-11-30T07:30:15+02:00",
+          "show": "The War at Home",
+          "year": 2007
+        },
+        {
+          "title": "The Graduate",
+          "kind": "episode",
+          "start_ms": 1796016615766,
+          "end_ms": 1796018429930,
+          "start": "2026-11-30T07:30:15+02:00",
+          "end": "2026-11-30T08:00:29+02:00",
+          "show": "The War at Home",
+          "year": 2007
+        },
+        {
+          "title": "Dog Friend",
+          "kind": "episode",
+          "start_ms": 1796018429930,
+          "end_ms": 1796020262738,
+          "start": "2026-11-30T08:00:29+02:00",
+          "end": "2026-11-30T08:31:02+02:00",
+          "show": "Traffic Light",
+          "year": 2008
+        },
+        {
+          "title": "Parsley",
+          "kind": "episode",
+          "start_ms": 1796020262738,
+          "end_ms": 1796022062631,
+          "start": "2026-11-30T08:31:02+02:00",
+          "end": "2026-11-30T09:01:02+02:00",
+          "show": "Traffic Light",
+          "year": 2008
+        },
+        {
+          "title": "Pictures of Surfers",
+          "kind": "episode",
+          "start_ms": 1796022062631,
+          "end_ms": 1796023877947,
+          "start": "2026-11-30T09:01:02+02:00",
+          "end": "2026-11-30T09:31:17+02:00",
+          "show": "Traffic Light",
+          "year": 2008
+        },
+        {
+          "title": "Mega Friendly",
+          "kind": "episode",
+          "start_ms": 1796023877947,
+          "end_ms": 1796025682625,
+          "start": "2026-11-30T09:31:17+02:00",
+          "end": "2026-11-30T10:01:22+02:00",
+          "show": "Traffic Light",
+          "year": 2008
+        },
+        {
+          "title": "The Painting",
+          "kind": "episode",
+          "start_ms": 1796025682625,
+          "end_ms": 1796027543175,
+          "start": "2026-11-30T10:01:22+02:00",
+          "end": "2026-11-30T10:32:23+02:00",
+          "show": "Traffic Light",
+          "year": 2008
+        },
+        {
+          "title": "The Gay Friend",
+          "kind": "episode",
+          "start_ms": 1796027543175,
+          "end_ms": 1796029343218,
+          "start": "2026-11-30T10:32:23+02:00",
+          "end": "2026-11-30T11:02:23+02:00",
+          "show": "Traffic Light",
+          "year": 2008
+        },
+        {
+          "title": "Mama Nature",
+          "kind": "episode",
+          "start_ms": 1796029343218,
+          "end_ms": 1796031210190,
+          "start": "2026-11-30T11:02:23+02:00",
+          "end": "2026-11-30T11:33:30+02:00",
+          "show": "Traffic Light",
+          "year": 2008
+        },
+        {
+          "title": "The Parking Officer",
+          "kind": "episode",
+          "start_ms": 1796031210190,
+          "end_ms": 1796033009225,
+          "start": "2026-11-30T11:33:30+02:00",
+          "end": "2026-11-30T12:03:29+02:00",
+          "show": "Traffic Light",
+          "year": 2008
+        },
+        {
+          "title": "The Male Maid",
+          "kind": "episode",
+          "start_ms": 1796033009225,
+          "end_ms": 1796034810142,
+          "start": "2026-11-30T12:03:29+02:00",
+          "end": "2026-11-30T12:33:30+02:00",
+          "show": "Traffic Light",
+          "year": 2008
+        },
+        {
+          "title": "Dogs Psychologist",
+          "kind": "episode",
+          "start_ms": 1796034810142,
+          "end_ms": 1796036625255,
+          "start": "2026-11-30T12:33:30+02:00",
+          "end": "2026-11-30T13:03:45+02:00",
+          "show": "Traffic Light",
+          "year": 2008
+        },
+        {
+          "title": "Funeral Clown",
+          "kind": "episode",
+          "start_ms": 1796036625255,
+          "end_ms": 1796038425139,
+          "start": "2026-11-30T13:03:45+02:00",
+          "end": "2026-11-30T13:33:45+02:00",
+          "show": "Traffic Light",
+          "year": 2008
+        },
+        {
+          "title": "Substitute Mother",
+          "kind": "episode",
+          "start_ms": 1796038425139,
+          "end_ms": 1796040189055,
+          "start": "2026-11-30T13:33:45+02:00",
+          "end": "2026-11-30T14:03:09+02:00",
+          "show": "Traffic Light",
+          "year": 2008
+        },
+        {
+          "title": "Changing Lights",
+          "kind": "episode",
+          "start_ms": 1796040189055,
+          "end_ms": 1796041538365,
+          "start": "2026-11-30T14:03:09+02:00",
+          "end": "2026-11-30T14:25:38+02:00",
+          "show": "Traffic Light",
+          "year": 2008
         }
       ]
     },
@@ -138,92 +198,182 @@
       "name": "Seinfeld (JP CMs)",
       "programs": [
         {
-          "title": "The Revenge",
+          "title": "Off air",
+          "kind": "off",
+          "start_ms": 1795996800000,
+          "end_ms": 1796011214869,
+          "start": "2026-11-30T02:00:00+02:00",
+          "end": "2026-11-30T06:00:14+02:00"
+        },
+        {
+          "title": "The Alternate Side",
           "kind": "episode",
-          "start_ms": 1795996968261,
-          "end_ms": 1795998763285,
-          "start": "2026-11-30T02:02:48+02:00",
-          "end": "2026-11-30T02:32:43+02:00",
+          "start_ms": 1796011214869,
+          "end_ms": 1796013142248,
+          "start": "2026-11-30T06:00:14+02:00",
+          "end": "2026-11-30T06:32:22+02:00",
           "show": "Seinfeld",
           "year": 1991
         },
         {
-          "title": "The Boyfriend (2)",
+          "title": "The Letter",
           "kind": "episode",
-          "start_ms": 1795998763285,
-          "end_ms": 1796000563285,
-          "start": "2026-11-30T02:32:43+02:00",
-          "end": "2026-11-30T03:02:43+02:00",
+          "start_ms": 1796013142248,
+          "end_ms": 1796015041673,
+          "start": "2026-11-30T06:32:22+02:00",
+          "end": "2026-11-30T07:04:01+02:00",
           "show": "Seinfeld",
           "year": 1992
         },
         {
-          "title": "Seinfeld.S04E03-4.The.Pitch.and.The.Ticket",
+          "title": "Seinfeld.S04E01.The.Trip.Part1",
           "kind": "episode",
-          "start_ms": 1796000563285,
-          "end_ms": 1796003649620,
-          "start": "2026-11-30T03:02:43+02:00",
-          "end": "2026-11-30T03:54:09+02:00",
+          "start_ms": 1796015041673,
+          "end_ms": 1796016680109,
+          "start": "2026-11-30T07:04:01+02:00",
+          "end": "2026-11-30T07:31:20+02:00",
           "show": "Seinfeld",
           "year": 2007
         },
         {
-          "title": "Off air",
-          "kind": "off",
-          "start_ms": 1796003649620,
-          "end_ms": 1796018416207,
-          "start": "2026-11-30T03:54:09+02:00",
-          "end": "2026-11-30T08:00:16+02:00"
-        },
-        {
-          "title": "Seinfeld.S01E01.The.Seinfeld.Chronicles",
+          "title": "Seinfeld.S04E02.The.Trip.Part2",
           "kind": "episode",
-          "start_ms": 1796018416207,
-          "end_ms": 1796020210000,
-          "start": "2026-11-30T08:00:16+02:00",
-          "end": "2026-11-30T08:30:10+02:00",
+          "start_ms": 1796016680109,
+          "end_ms": 1796018481026,
+          "start": "2026-11-30T07:31:20+02:00",
+          "end": "2026-11-30T08:01:21+02:00",
           "show": "Seinfeld",
           "year": 2007
         },
         {
-          "title": "Seinfeld.S01E03.The.Stake.Out",
+          "title": "The Junior Mint",
           "kind": "episode",
-          "start_ms": 1796020210000,
-          "end_ms": 1796027522886,
-          "start": "2026-11-30T08:30:10+02:00",
-          "end": "2026-11-30T10:32:02+02:00",
+          "start_ms": 1796018481026,
+          "end_ms": 1796020408601,
+          "start": "2026-11-30T08:01:21+02:00",
+          "end": "2026-11-30T08:33:28+02:00",
+          "show": "Seinfeld",
+          "year": 1993
+        },
+        {
+          "title": "The Bris",
+          "kind": "episode",
+          "start_ms": 1796020408601,
+          "end_ms": 1796022166891,
+          "start": "2026-11-30T08:33:28+02:00",
+          "end": "2026-11-30T09:02:46+02:00",
+          "show": "Seinfeld",
+          "year": 1993
+        },
+        {
+          "title": "The Conversion",
+          "kind": "episode",
+          "start_ms": 1796022166891,
+          "end_ms": 1796023959925,
+          "start": "2026-11-30T09:02:46+02:00",
+          "end": "2026-11-30T09:32:39+02:00",
+          "show": "Seinfeld",
+          "year": 1993
+        },
+        {
+          "title": "Seinfeld.S06E01.The.Chaperone",
+          "kind": "episode",
+          "start_ms": 1796023959925,
+          "end_ms": 1796025696186,
+          "start": "2026-11-30T09:32:39+02:00",
+          "end": "2026-11-30T10:01:36+02:00",
           "show": "Seinfeld",
           "year": 2007
         },
         {
-          "title": "Male Unbonding",
+          "title": "Seinfeld.S06E02.The.Big.Salad",
           "kind": "episode",
-          "start_ms": 1796027522886,
-          "end_ms": 1796029335908,
-          "start": "2026-11-30T10:32:02+02:00",
-          "end": "2026-11-30T11:02:15+02:00",
-          "show": "Seinfeld",
-          "year": 1990
-        },
-        {
-          "title": "The Stock Tip",
-          "kind": "episode",
-          "start_ms": 1796029335908,
-          "end_ms": 1796031015580,
-          "start": "2026-11-30T11:02:15+02:00",
-          "end": "2026-11-30T11:30:15+02:00",
-          "show": "Seinfeld",
-          "year": 1990
-        },
-        {
-          "title": "Seinfeld.S02E01.The.Ex-Girlfriend",
-          "kind": "episode",
-          "start_ms": 1796031015580,
-          "end_ms": 1796032872173,
-          "start": "2026-11-30T11:30:15+02:00",
-          "end": "2026-11-30T12:01:12+02:00",
+          "start_ms": 1796025696186,
+          "end_ms": 1796027481069,
+          "start": "2026-11-30T10:01:36+02:00",
+          "end": "2026-11-30T10:31:21+02:00",
           "show": "Seinfeld",
           "year": 2007
+        },
+        {
+          "title": "The Doorman",
+          "kind": "episode",
+          "start_ms": 1796027481069,
+          "end_ms": 1796029383407,
+          "start": "2026-11-30T10:31:21+02:00",
+          "end": "2026-11-30T11:03:03+02:00",
+          "show": "Seinfeld",
+          "year": 1995
+        },
+        {
+          "title": "The Fusilli Jerry",
+          "kind": "episode",
+          "start_ms": 1796029383407,
+          "end_ms": 1796031161254,
+          "start": "2026-11-30T11:03:03+02:00",
+          "end": "2026-11-30T11:32:41+02:00",
+          "show": "Seinfeld",
+          "year": 1995
+        },
+        {
+          "title": "The Hot Tub",
+          "kind": "episode",
+          "start_ms": 1796031161254,
+          "end_ms": 1796032881069,
+          "start": "2026-11-30T11:32:41+02:00",
+          "end": "2026-11-30T12:01:21+02:00",
+          "show": "Seinfeld",
+          "year": 1995
+        },
+        {
+          "title": "The Pool Guy",
+          "kind": "episode",
+          "start_ms": 1796032881069,
+          "end_ms": 1796034681093,
+          "start": "2026-11-30T12:01:21+02:00",
+          "end": "2026-11-30T12:31:21+02:00",
+          "show": "Seinfeld",
+          "year": 1995
+        },
+        {
+          "title": "The Caddy",
+          "kind": "episode",
+          "start_ms": 1796034681093,
+          "end_ms": 1796036481278,
+          "start": "2026-11-30T12:31:21+02:00",
+          "end": "2026-11-30T13:01:21+02:00",
+          "show": "Seinfeld",
+          "year": 1996
+        },
+        {
+          "title": "The Wait Out",
+          "kind": "episode",
+          "start_ms": 1796036481278,
+          "end_ms": 1796038281709,
+          "start": "2026-11-30T13:01:21+02:00",
+          "end": "2026-11-30T13:31:21+02:00",
+          "show": "Seinfeld",
+          "year": 1996
+        },
+        {
+          "title": "The Chicken Roaster",
+          "kind": "episode",
+          "start_ms": 1796038281709,
+          "end_ms": 1796040081000,
+          "start": "2026-11-30T13:31:21+02:00",
+          "end": "2026-11-30T14:01:21+02:00",
+          "show": "Seinfeld",
+          "year": 1996
+        },
+        {
+          "title": "The Abstinence",
+          "kind": "episode",
+          "start_ms": 1796040081000,
+          "end_ms": 1796041486150,
+          "start": "2026-11-30T14:01:21+02:00",
+          "end": "2026-11-30T14:24:46+02:00",
+          "show": "Seinfeld",
+          "year": 1996
         }
       ]
     },
@@ -232,30 +382,48 @@
       "name": "Harry Potter",
       "programs": [
         {
+          "title": "Off air",
+          "kind": "off",
+          "start_ms": 1795996800000,
+          "end_ms": 1796011370869,
+          "start": "2026-11-30T02:00:00+02:00",
+          "end": "2026-11-30T06:02:50+02:00"
+        },
+        {
+          "title": "Harry Potter and the Deathly Hallows: Part 2",
+          "kind": "movie",
+          "start_ms": 1796011370869,
+          "end_ms": 1796020706312,
+          "start": "2026-11-30T06:02:50+02:00",
+          "end": "2026-11-30T08:38:26+02:00",
+          "year": 2011
+        },
+        {
           "title": "Fantastic Beasts and Where to Find Them",
           "kind": "movie",
-          "start_ms": 1795990904164,
-          "end_ms": 1796000292112,
-          "start": "2026-11-30T00:21:44+02:00",
-          "end": "2026-11-30T02:58:12+02:00",
+          "start_ms": 1796020706312,
+          "end_ms": 1796030201433,
+          "start": "2026-11-30T08:38:26+02:00",
+          "end": "2026-11-30T11:16:41+02:00",
           "year": 2016
         },
         {
           "title": "Fantastic Beasts: The Crimes of Grindelwald",
           "kind": "movie",
-          "start_ms": 1796000292112,
-          "end_ms": 1796009826124,
-          "start": "2026-11-30T02:58:12+02:00",
-          "end": "2026-11-30T05:37:06+02:00",
+          "start_ms": 1796030201433,
+          "end_ms": 1796039603663,
+          "start": "2026-11-30T11:16:41+02:00",
+          "end": "2026-11-30T13:53:23+02:00",
           "year": 2018
         },
         {
-          "title": "Off air",
-          "kind": "off",
-          "start_ms": 1796009826124,
-          "end_ms": 1796032845061,
-          "start": "2026-11-30T05:37:06+02:00",
-          "end": "2026-11-30T12:00:45+02:00"
+          "title": "Fantastic Beasts: The Secrets of Dumbledore",
+          "kind": "movie",
+          "start_ms": 1796039603663,
+          "end_ms": 1796041600416,
+          "start": "2026-11-30T13:53:23+02:00",
+          "end": "2026-11-30T14:26:40+02:00",
+          "year": 2022
         }
       ]
     },
@@ -264,67 +432,67 @@
       "name": "Slapstick Movies",
       "programs": [
         {
-          "title": "Home Alone 2: Lost in New York",
+          "title": "The Kid",
           "kind": "movie",
-          "start_ms": 1795989853812,
-          "end_ms": 1795998239347,
-          "start": "2026-11-30T00:04:13+02:00",
-          "end": "2026-11-30T02:23:59+02:00",
-          "year": 1992
+          "start_ms": 1795996929090,
+          "end_ms": 1796004057411,
+          "start": "2026-11-30T02:02:09+02:00",
+          "end": "2026-11-30T04:00:57+02:00",
+          "year": 1921
         },
         {
-          "title": "Naked Gun 33⅓: The Final Insult",
+          "title": "The Pink Panther",
           "kind": "movie",
-          "start_ms": 1795998239347,
-          "end_ms": 1796004169755,
-          "start": "2026-11-30T02:23:59+02:00",
-          "end": "2026-11-30T04:02:49+02:00",
-          "year": 1994
+          "start_ms": 1796004057411,
+          "end_ms": 1796011230116,
+          "start": "2026-11-30T04:00:57+02:00",
+          "end": "2026-11-30T06:00:30+02:00",
+          "year": 1963
         },
         {
-          "title": "The Mask",
+          "title": "Ernest Goes to Camp",
           "kind": "movie",
-          "start_ms": 1796004169755,
-          "end_ms": 1796011332241,
-          "start": "2026-11-30T04:02:49+02:00",
-          "end": "2026-11-30T06:02:12+02:00",
-          "year": 1994
+          "start_ms": 1796011230116,
+          "end_ms": 1796018569828,
+          "start": "2026-11-30T06:00:30+02:00",
+          "end": "2026-11-30T08:02:49+02:00",
+          "year": 1987
         },
         {
-          "title": "A Shot in the Dark",
+          "title": "The Naked Gun: From the Files of Police Squad!",
           "kind": "movie",
-          "start_ms": 1796011332241,
-          "end_ms": 1796018510855,
-          "start": "2026-11-30T06:02:12+02:00",
-          "end": "2026-11-30T08:01:50+02:00",
-          "year": 1964
+          "start_ms": 1796018569828,
+          "end_ms": 1796024535007,
+          "start": "2026-11-30T08:02:49+02:00",
+          "end": "2026-11-30T09:42:15+02:00",
+          "year": 1988
         },
         {
-          "title": "The Return of the Pink Panther",
+          "title": "Ernest Goes to Jail",
           "kind": "movie",
-          "start_ms": 1796018510855,
-          "end_ms": 1796025614933,
-          "start": "2026-11-30T08:01:50+02:00",
-          "end": "2026-11-30T10:00:14+02:00",
-          "year": 1975
+          "start_ms": 1796024535007,
+          "end_ms": 1796030247004,
+          "start": "2026-11-30T09:42:15+02:00",
+          "end": "2026-11-30T11:17:27+02:00",
+          "year": 1990
         },
         {
-          "title": "Dracula: Dead and Loving It",
+          "title": "Home Alone",
           "kind": "movie",
-          "start_ms": 1796025614933,
-          "end_ms": 1796031914917,
-          "start": "2026-11-30T10:00:14+02:00",
-          "end": "2026-11-30T11:45:14+02:00",
-          "year": 1995
+          "start_ms": 1796030247004,
+          "end_ms": 1796037508211,
+          "start": "2026-11-30T11:17:27+02:00",
+          "end": "2026-11-30T13:18:28+02:00",
+          "year": 1990
         },
         {
-          "title": "Happy Gilmore",
+          "title": "Problem Child",
           "kind": "movie",
-          "start_ms": 1796031914917,
-          "end_ms": 1796033255164,
-          "start": "2026-11-30T11:45:14+02:00",
-          "end": "2026-11-30T12:07:35+02:00",
-          "year": 1996
+          "start_ms": 1796037508211,
+          "end_ms": 1796041572433,
+          "start": "2026-11-30T13:18:28+02:00",
+          "end": "2026-11-30T14:26:12+02:00",
+          "year": 1990
         }
       ]
     }
