@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-11-30T17:11:29+02:00",
-  "generated_at_ms": 1796051489243,
+  "generated_at": "2026-11-30T17:41:42+02:00",
+  "generated_at_ms": 1796053302465,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796051489195,
-    "end_ms": 1796224289195,
-    "start": "2026-11-30T17:11:29+02:00",
-    "end": "2026-12-02T17:11:29+02:00"
+    "start_ms": 1796053302420,
+    "end_ms": 1796226102420,
+    "start": "2026-11-30T17:41:42+02:00",
+    "end": "2026-12-02T17:41:42+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Homework",
-          "kind": "episode",
-          "start_ms": 1796051300225,
-          "end_ms": 1796053194453,
-          "start": "2026-11-30T17:08:20+02:00",
-          "end": "2026-11-30T17:39:54+02:00",
-          "show": "Traffic Light",
-          "year": 2009
-        },
         {
           "title": "Replacement Woman",
           "kind": "episode",
@@ -197,16 +187,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "Seinfeld.S09E11.The.Dealership",
-          "kind": "episode",
-          "start_ms": 1796050951279,
-          "end_ms": 1796052767031,
-          "start": "2026-11-30T17:02:31+02:00",
-          "end": "2026-11-30T17:32:47+02:00",
-          "show": "Seinfeld",
-          "year": 2007
-        },
         {
           "title": "The Wizard",
           "kind": "episode",
