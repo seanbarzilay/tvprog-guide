@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-01T00:04:32+02:00",
-  "generated_at_ms": 1796076272229,
+  "generated_at": "2026-12-01T00:14:36+02:00",
+  "generated_at_ms": 1796076876720,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796076272174,
-    "end_ms": 1796249072174,
-    "start": "2026-12-01T00:04:32+02:00",
-    "end": "2026-12-03T00:04:32+02:00"
+    "start_ms": 1796076876668,
+    "end_ms": 1796249676668,
+    "start": "2026-12-01T00:14:36+02:00",
+    "end": "2026-12-03T00:14:36+02:00"
   },
   "channels": [
     {
@@ -137,14 +137,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "Off air",
-          "kind": "off",
-          "start_ms": 1796076000000,
-          "end_ms": 1796076347501,
-          "start": "2026-12-01T00:00:00+02:00",
-          "end": "2026-12-01T00:05:47+02:00"
-        },
         {
           "title": "The Pool Guy",
           "kind": "episode",
