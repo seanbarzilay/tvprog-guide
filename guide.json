@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-11-30T12:09:16+02:00",
-  "generated_at_ms": 1796033356274,
+  "generated_at": "2026-11-30T12:39:29+02:00",
+  "generated_at_ms": 1796035169749,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796033356214,
-    "end_ms": 1796206156214,
-    "start": "2026-11-30T12:09:16+02:00",
-    "end": "2026-12-02T12:09:16+02:00"
+    "start_ms": 1796035169674,
+    "end_ms": 1796207969674,
+    "start": "2026-11-30T12:39:29+02:00",
+    "end": "2026-12-02T12:39:29+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "The Male Maid",
-          "kind": "episode",
-          "start_ms": 1796033009225,
-          "end_ms": 1796034810142,
-          "start": "2026-11-30T12:03:29+02:00",
-          "end": "2026-11-30T12:33:30+02:00",
-          "show": "Traffic Light",
-          "year": 2008
-        },
         {
           "title": "Dogs Psychologist",
           "kind": "episode",
@@ -259,16 +249,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Pool Guy",
-          "kind": "episode",
-          "start_ms": 1796032881069,
-          "end_ms": 1796034681093,
-          "start": "2026-11-30T12:01:21+02:00",
-          "end": "2026-11-30T12:31:21+02:00",
-          "show": "Seinfeld",
-          "year": 1995
-        },
         {
           "title": "The Caddy",
           "kind": "episode",
