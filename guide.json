@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-11-30T09:07:56+02:00",
-  "generated_at_ms": 1796022476238,
+  "generated_at": "2026-11-30T09:38:09+02:00",
+  "generated_at_ms": 1796024289479,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796022476177,
-    "end_ms": 1796195276177,
-    "start": "2026-11-30T09:07:56+02:00",
-    "end": "2026-12-02T09:07:56+02:00"
+    "start_ms": 1796024289426,
+    "end_ms": 1796197089426,
+    "start": "2026-11-30T09:38:09+02:00",
+    "end": "2026-12-02T09:38:09+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Pictures of Surfers",
-          "kind": "episode",
-          "start_ms": 1796022062631,
-          "end_ms": 1796023877947,
-          "start": "2026-11-30T09:01:02+02:00",
-          "end": "2026-11-30T09:31:17+02:00",
-          "show": "Traffic Light",
-          "year": 2008
-        },
         {
           "title": "Mega Friendly",
           "kind": "episode",
@@ -239,16 +229,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Conversion",
-          "kind": "episode",
-          "start_ms": 1796022166891,
-          "end_ms": 1796023959925,
-          "start": "2026-11-30T09:02:46+02:00",
-          "end": "2026-11-30T09:32:39+02:00",
-          "show": "Seinfeld",
-          "year": 1993
-        },
         {
           "title": "Seinfeld.S06E01.The.Chaperone",
           "kind": "episode",
