@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-01T11:09:26+02:00",
-  "generated_at_ms": 1796116166488,
+  "generated_at": "2026-12-01T11:39:39+02:00",
+  "generated_at_ms": 1796117979977,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796116166430,
-    "end_ms": 1796288966430,
-    "start": "2026-12-01T11:09:26+02:00",
-    "end": "2026-12-03T11:09:26+02:00"
+    "start_ms": 1796117979923,
+    "end_ms": 1796290779923,
+    "start": "2026-12-01T11:39:39+02:00",
+    "end": "2026-12-03T11:39:39+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "It's a Living",
-          "kind": "episode",
-          "start_ms": 1796115614976,
-          "end_ms": 1796117518421,
-          "start": "2026-12-01T11:00:14+02:00",
-          "end": "2026-12-01T11:31:58+02:00",
-          "show": "The War at Home",
-          "year": 2006
-        },
         {
           "title": "Gimme A Break",
           "kind": "episode",
@@ -199,16 +189,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Secretary",
-          "kind": "episode",
-          "start_ms": 1796115615116,
-          "end_ms": 1796117489907,
-          "start": "2026-12-01T11:00:15+02:00",
-          "end": "2026-12-01T11:31:29+02:00",
-          "show": "Seinfeld",
-          "year": 1994
-        },
         {
           "title": "The Label Maker",
           "kind": "episode",
