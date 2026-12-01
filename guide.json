@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-01T23:34:56+02:00",
-  "generated_at_ms": 1796160896230,
+  "generated_at": "2026-12-01T23:45:00+02:00",
+  "generated_at_ms": 1796161500476,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796160896178,
-    "end_ms": 1796333696178,
-    "start": "2026-12-01T23:34:56+02:00",
-    "end": "2026-12-03T23:34:56+02:00"
+    "start_ms": 1796161500429,
+    "end_ms": 1796334300429,
+    "start": "2026-12-01T23:45:00+02:00",
+    "end": "2026-12-03T23:45:00+02:00"
   },
   "channels": [
     {
@@ -117,16 +117,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Cadillac (1) / The Cadillac (2)",
-          "kind": "episode",
-          "start_ms": 1796157138095,
-          "end_ms": 1796160909233,
-          "start": "2026-12-01T22:32:18+02:00",
-          "end": "2026-12-01T23:35:09+02:00",
-          "show": "Seinfeld",
-          "year": 1996
-        },
         {
           "title": "The Doll",
           "kind": "episode",
