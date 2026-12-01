@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-01T20:43:41+02:00",
-  "generated_at_ms": 1796150621001,
+  "generated_at": "2026-12-01T21:03:49+02:00",
+  "generated_at_ms": 1796151829760,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796150620953,
-    "end_ms": 1796323420953,
-    "start": "2026-12-01T20:43:40+02:00",
-    "end": "2026-12-03T20:43:40+02:00"
+    "start_ms": 1796151829710,
+    "end_ms": 1796324629710,
+    "start": "2026-12-01T21:03:49+02:00",
+    "end": "2026-12-03T21:03:49+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Gaza Strip",
-          "kind": "episode",
-          "start_ms": 1796149815116,
-          "end_ms": 1796151614869,
-          "start": "2026-12-01T20:30:15+02:00",
-          "end": "2026-12-01T21:00:14+02:00",
-          "show": "The War at Home",
-          "year": 2006
-        },
         {
           "title": "Corkscrewed",
           "kind": "episode",
