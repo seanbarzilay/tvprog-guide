@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-01T21:34:02+02:00",
-  "generated_at_ms": 1796153642744,
+  "generated_at": "2026-12-01T22:04:15+02:00",
+  "generated_at_ms": 1796155455978,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796153642694,
-    "end_ms": 1796326442694,
-    "start": "2026-12-01T21:34:02+02:00",
-    "end": "2026-12-03T21:34:02+02:00"
+    "start_ms": 1796155455930,
+    "end_ms": 1796328255930,
+    "start": "2026-12-01T22:04:15+02:00",
+    "end": "2026-12-03T22:04:15+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Love is Blind",
-          "kind": "episode",
-          "start_ms": 1796153414907,
-          "end_ms": 1796155444019,
-          "start": "2026-12-01T21:30:14+02:00",
-          "end": "2026-12-01T22:04:04+02:00",
-          "show": "The War at Home",
-          "year": 2006
-        },
         {
           "title": "Out & In",
           "kind": "episode",
@@ -312,15 +302,6 @@
       "number": 124,
       "name": "Slapstick Movies",
       "programs": [
-        {
-          "title": "Airplane II: The Sequel",
-          "kind": "movie",
-          "start_ms": 1796148998477,
-          "end_ms": 1796155057590,
-          "start": "2026-12-01T20:16:38+02:00",
-          "end": "2026-12-01T21:57:37+02:00",
-          "year": 1982
-        },
         {
           "title": "National Lampoon's Vacation",
           "kind": "movie",
