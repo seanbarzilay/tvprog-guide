@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-01T19:33:10+02:00",
-  "generated_at_ms": 1796146390215,
+  "generated_at": "2026-12-01T19:43:14+02:00",
+  "generated_at_ms": 1796146994465,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796146390171,
-    "end_ms": 1796319190171,
-    "start": "2026-12-01T19:33:10+02:00",
-    "end": "2026-12-03T19:33:10+02:00"
+    "start_ms": 1796146994423,
+    "end_ms": 1796319794423,
+    "start": "2026-12-01T19:43:14+02:00",
+    "end": "2026-12-03T19:43:14+02:00"
   },
   "channels": [
     {
@@ -157,16 +157,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Dinner Party",
-          "kind": "episode",
-          "start_ms": 1796144821884,
-          "end_ms": 1796146561364,
-          "start": "2026-12-01T19:07:01+02:00",
-          "end": "2026-12-01T19:36:01+02:00",
-          "show": "Seinfeld",
-          "year": 1994
-        },
         {
           "title": "The Raincoats (2) / The Fire",
           "kind": "episode",
