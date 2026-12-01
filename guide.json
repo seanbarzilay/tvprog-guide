@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-01T18:32:43+02:00",
-  "generated_at_ms": 1796142763533,
+  "generated_at": "2026-12-01T18:42:47+02:00",
+  "generated_at_ms": 1796143367981,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796142763472,
-    "end_ms": 1796315563472,
-    "start": "2026-12-01T18:32:43+02:00",
-    "end": "2026-12-03T18:32:43+02:00"
+    "start_ms": 1796143367934,
+    "end_ms": 1796316167934,
+    "start": "2026-12-01T18:42:47+02:00",
+    "end": "2026-12-03T18:42:47+02:00"
   },
   "channels": [
     {
@@ -177,16 +177,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Lip Reader",
-          "kind": "episode",
-          "start_ms": 1796140938252,
-          "end_ms": 1796142783160,
-          "start": "2026-12-01T18:02:18+02:00",
-          "end": "2026-12-01T18:33:03+02:00",
-          "show": "Seinfeld",
-          "year": 1993
-        },
         {
           "title": "The Barber",
           "kind": "episode",
