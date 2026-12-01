@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-01T13:00:20+02:00",
-  "generated_at_ms": 1796122820665,
+  "generated_at": "2026-12-01T13:10:20+02:00",
+  "generated_at_ms": 1796123420238,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796122815670,
-    "end_ms": 1796295615670,
-    "start": "2026-12-01T13:00:15+02:00",
-    "end": "2026-12-03T13:00:15+02:00"
+    "start_ms": 1796123420171,
+    "end_ms": 1796296220171,
+    "start": "2026-12-01T13:10:20+02:00",
+    "end": "2026-12-03T13:10:20+02:00"
   },
   "channels": [
     {
@@ -239,16 +239,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Highlights of 100 (1) / The Highlights of 100 (2)",
-          "kind": "episode",
-          "start_ms": 1796119229973,
-          "end_ms": 1796122829909,
-          "start": "2026-12-01T12:00:29+02:00",
-          "end": "2026-12-01T13:00:29+02:00",
-          "show": "Seinfeld",
-          "year": 1995
-        },
         {
           "title": "The Cadillac (1) / The Cadillac (2)",
           "kind": "episode",
