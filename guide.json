@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-02T00:35:20+02:00",
-  "generated_at_ms": 1796164520721,
+  "generated_at": "2026-12-02T01:05:36+02:00",
+  "generated_at_ms": 1796166336529,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796164520668,
-    "end_ms": 1796337320668,
-    "start": "2026-12-02T00:35:20+02:00",
-    "end": "2026-12-04T00:35:20+02:00"
+    "start_ms": 1796166336477,
+    "end_ms": 1796339136477,
+    "start": "2026-12-02T01:05:36+02:00",
+    "end": "2026-12-04T01:05:36+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "No Weddings and a Funeral",
-          "kind": "episode",
-          "start_ms": 1796164444147,
-          "end_ms": 1796166244232,
-          "start": "2026-12-02T00:34:04+02:00",
-          "end": "2026-12-02T01:04:04+02:00",
-          "show": "The War at Home",
-          "year": 2007
-        },
         {
           "title": "Kenny Doesn't Live Here Anymore",
           "kind": "episode",
@@ -177,16 +167,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Finale (1) / The Finale (2)",
-          "kind": "episode",
-          "start_ms": 1796162553299,
-          "end_ms": 1796166223947,
-          "start": "2026-12-02T00:02:33+02:00",
-          "end": "2026-12-02T01:03:43+02:00",
-          "show": "Seinfeld",
-          "year": 1998
-        },
         {
           "title": "The Phone Message",
           "kind": "episode",
