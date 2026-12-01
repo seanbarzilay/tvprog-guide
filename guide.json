@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-01T01:35:11+02:00",
-  "generated_at_ms": 1796081711471,
+  "generated_at": "2026-12-01T02:05:20+02:00",
+  "generated_at_ms": 1796083520706,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796081711423,
-    "end_ms": 1796254511423,
-    "start": "2026-12-01T01:35:11+02:00",
-    "end": "2026-12-03T01:35:11+02:00"
+    "start_ms": 1796083520651,
+    "end_ms": 1796256320651,
+    "start": "2026-12-01T02:05:20+02:00",
+    "end": "2026-12-03T02:05:20+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "The Nutritionist",
-          "kind": "episode",
-          "start_ms": 1796081514469,
-          "end_ms": 1796083344755,
-          "start": "2026-12-01T01:31:54+02:00",
-          "end": "2026-12-01T02:02:24+02:00",
-          "show": "Traffic Light",
-          "year": 2011
-        },
         {
           "title": "Off air",
           "kind": "off",
@@ -107,16 +97,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Chicken Roaster",
-          "kind": "episode",
-          "start_ms": 1796081660133,
-          "end_ms": 1796083069627,
-          "start": "2026-12-01T01:34:20+02:00",
-          "end": "2026-12-01T01:57:49+02:00",
-          "show": "Seinfeld",
-          "year": 1996
-        },
         {
           "title": "Off air",
           "kind": "off",
@@ -282,15 +262,6 @@
       "number": 124,
       "name": "Slapstick Movies",
       "programs": [
-        {
-          "title": "The Mask",
-          "kind": "movie",
-          "start_ms": 1796076169755,
-          "end_ms": 1796083332241,
-          "start": "2026-12-01T00:02:49+02:00",
-          "end": "2026-12-01T02:02:12+02:00",
-          "year": 1994
-        },
         {
           "title": "A Shot in the Dark",
           "kind": "movie",
