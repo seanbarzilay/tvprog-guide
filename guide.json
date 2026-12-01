@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-01T11:39:39+02:00",
-  "generated_at_ms": 1796117979977,
+  "generated_at": "2026-12-01T12:09:53+02:00",
+  "generated_at_ms": 1796119793249,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796117979923,
-    "end_ms": 1796290779923,
-    "start": "2026-12-01T11:39:39+02:00",
-    "end": "2026-12-03T11:39:39+02:00"
+    "start_ms": 1796119793180,
+    "end_ms": 1796292593180,
+    "start": "2026-12-01T12:09:53+02:00",
+    "end": "2026-12-03T12:09:53+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Gimme A Break",
-          "kind": "episode",
-          "start_ms": 1796117518421,
-          "end_ms": 1796119214766,
-          "start": "2026-12-01T11:31:58+02:00",
-          "end": "2026-12-01T12:00:14+02:00",
-          "show": "The War at Home",
-          "year": 2006
-        },
         {
           "title": "Three's Company",
           "kind": "episode",
@@ -182,6 +172,86 @@
           "end": "2026-12-01T20:00:29+02:00",
           "show": "The War at Home",
           "year": 2006
+        },
+        {
+          "title": "Love This",
+          "kind": "episode",
+          "start_ms": 1796148029930,
+          "end_ms": 1796149815116,
+          "start": "2026-12-01T20:00:29+02:00",
+          "end": "2026-12-01T20:30:15+02:00",
+          "show": "The War at Home",
+          "year": 2006
+        },
+        {
+          "title": "Gaza Strip",
+          "kind": "episode",
+          "start_ms": 1796149815116,
+          "end_ms": 1796151614869,
+          "start": "2026-12-01T20:30:15+02:00",
+          "end": "2026-12-01T21:00:14+02:00",
+          "show": "The War at Home",
+          "year": 2006
+        },
+        {
+          "title": "Corkscrewed",
+          "kind": "episode",
+          "start_ms": 1796151614869,
+          "end_ms": 1796153414907,
+          "start": "2026-12-01T21:00:14+02:00",
+          "end": "2026-12-01T21:30:14+02:00",
+          "show": "The War at Home",
+          "year": 2006
+        },
+        {
+          "title": "Love is Blind",
+          "kind": "episode",
+          "start_ms": 1796153414907,
+          "end_ms": 1796155444019,
+          "start": "2026-12-01T21:30:14+02:00",
+          "end": "2026-12-01T22:04:04+02:00",
+          "show": "The War at Home",
+          "year": 2006
+        },
+        {
+          "title": "Out & In",
+          "kind": "episode",
+          "start_ms": 1796155444019,
+          "end_ms": 1796157244104,
+          "start": "2026-12-01T22:04:04+02:00",
+          "end": "2026-12-01T22:34:04+02:00",
+          "show": "The War at Home",
+          "year": 2007
+        },
+        {
+          "title": "Put on a Happy Face",
+          "kind": "episode",
+          "start_ms": 1796157244104,
+          "end_ms": 1796159043955,
+          "start": "2026-12-01T22:34:04+02:00",
+          "end": "2026-12-01T23:04:03+02:00",
+          "show": "The War at Home",
+          "year": 2007
+        },
+        {
+          "title": "It's Not Easy Being Green",
+          "kind": "episode",
+          "start_ms": 1796159043955,
+          "end_ms": 1796160859059,
+          "start": "2026-12-01T23:04:03+02:00",
+          "end": "2026-12-01T23:34:19+02:00",
+          "show": "The War at Home",
+          "year": 2007
+        },
+        {
+          "title": "A Lower-Middle-Upper-Middle-Class Problem",
+          "kind": "episode",
+          "start_ms": 1796160859059,
+          "end_ms": 1796162629171,
+          "start": "2026-12-01T23:34:19+02:00",
+          "end": "2026-12-02T00:03:49+02:00",
+          "show": "The War at Home",
+          "year": 2007
         }
       ]
     },
@@ -189,16 +259,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Label Maker",
-          "kind": "episode",
-          "start_ms": 1796117489907,
-          "end_ms": 1796119229973,
-          "start": "2026-12-01T11:31:29+02:00",
-          "end": "2026-12-01T12:00:29+02:00",
-          "show": "Seinfeld",
-          "year": 1995
-        },
         {
           "title": "The Highlights of 100 (1) / The Highlights of 100 (2)",
           "kind": "episode",
@@ -323,11 +383,61 @@
           "title": "The Raincoats (2) / The Fire",
           "kind": "episode",
           "start_ms": 1796146561364,
-          "end_ms": 1796148587612,
+          "end_ms": 1796149937988,
           "start": "2026-12-01T19:36:01+02:00",
-          "end": "2026-12-01T20:09:47+02:00",
+          "end": "2026-12-01T20:32:17+02:00",
           "show": "Seinfeld",
           "year": 1994
+        },
+        {
+          "title": "The Secretary",
+          "kind": "episode",
+          "start_ms": 1796149937988,
+          "end_ms": 1796151879411,
+          "start": "2026-12-01T20:32:17+02:00",
+          "end": "2026-12-01T21:04:39+02:00",
+          "show": "Seinfeld",
+          "year": 1994
+        },
+        {
+          "title": "The Label Maker",
+          "kind": "episode",
+          "start_ms": 1796151879411,
+          "end_ms": 1796153538159,
+          "start": "2026-12-01T21:04:39+02:00",
+          "end": "2026-12-01T21:32:18+02:00",
+          "show": "Seinfeld",
+          "year": 1995
+        },
+        {
+          "title": "The Highlights of 100 (1) / The Highlights of 100 (2)",
+          "kind": "episode",
+          "start_ms": 1796153538159,
+          "end_ms": 1796157138095,
+          "start": "2026-12-01T21:32:18+02:00",
+          "end": "2026-12-01T22:32:18+02:00",
+          "show": "Seinfeld",
+          "year": 1995
+        },
+        {
+          "title": "The Cadillac (1) / The Cadillac (2)",
+          "kind": "episode",
+          "start_ms": 1796157138095,
+          "end_ms": 1796160909233,
+          "start": "2026-12-01T22:32:18+02:00",
+          "end": "2026-12-01T23:35:09+02:00",
+          "show": "Seinfeld",
+          "year": 1996
+        },
+        {
+          "title": "The Doll",
+          "kind": "episode",
+          "start_ms": 1796160909233,
+          "end_ms": 1796162523183,
+          "start": "2026-12-01T23:35:09+02:00",
+          "end": "2026-12-02T00:02:03+02:00",
+          "show": "Seinfeld",
+          "year": 1996
         }
       ]
     },
@@ -335,15 +445,6 @@
       "number": 123,
       "name": "Harry Potter",
       "programs": [
-        {
-          "title": "Harry Potter and the Chamber of Secrets",
-          "kind": "movie",
-          "start_ms": 1796108414976,
-          "end_ms": 1796119676220,
-          "start": "2026-12-01T09:00:14+02:00",
-          "end": "2026-12-01T12:07:56+02:00",
-          "year": 2002
-        },
         {
           "title": "Harry Potter and the Prisoner of Azkaban",
           "kind": "movie",
@@ -366,10 +467,28 @@
           "title": "Harry Potter and the Order of the Phoenix",
           "kind": "movie",
           "start_ms": 1796140717540,
-          "end_ms": 1796148343390,
+          "end_ms": 1796150530696,
           "start": "2026-12-01T17:58:37+02:00",
-          "end": "2026-12-01T20:05:43+02:00",
+          "end": "2026-12-01T20:42:10+02:00",
           "year": 2007
+        },
+        {
+          "title": "Harry Potter and the Half-Blood Prince",
+          "kind": "movie",
+          "start_ms": 1796150530696,
+          "end_ms": 1796160637452,
+          "start": "2026-12-01T20:42:10+02:00",
+          "end": "2026-12-01T23:30:37+02:00",
+          "year": 2009
+        },
+        {
+          "title": "Harry Potter and the Deathly Hallows: Part 1",
+          "kind": "movie",
+          "start_ms": 1796160637452,
+          "end_ms": 1796169402732,
+          "start": "2026-12-01T23:30:37+02:00",
+          "end": "2026-12-02T01:56:42+02:00",
+          "year": 2010
         }
       ]
     },
@@ -380,9 +499,9 @@
         {
           "title": "A Shot in the Dark",
           "kind": "movie",
-          "start_ms": 1796112852488,
+          "start_ms": 1796119170257,
           "end_ms": 1796120036791,
-          "start": "2026-12-01T10:14:12+02:00",
+          "start": "2026-12-01T11:59:30+02:00",
           "end": "2026-12-01T12:13:56+02:00",
           "year": 1964
         },
@@ -417,10 +536,37 @@
           "title": "Airplane!",
           "kind": "movie",
           "start_ms": 1796142734297,
-          "end_ms": 1796148361006,
+          "end_ms": 1796148998477,
           "start": "2026-12-01T18:32:14+02:00",
-          "end": "2026-12-01T20:06:01+02:00",
+          "end": "2026-12-01T20:16:38+02:00",
           "year": 1980
+        },
+        {
+          "title": "Airplane II: The Sequel",
+          "kind": "movie",
+          "start_ms": 1796148998477,
+          "end_ms": 1796155057590,
+          "start": "2026-12-01T20:16:38+02:00",
+          "end": "2026-12-01T21:57:37+02:00",
+          "year": 1982
+        },
+        {
+          "title": "National Lampoon's Vacation",
+          "kind": "movie",
+          "start_ms": 1796155057590,
+          "end_ms": 1796162378453,
+          "start": "2026-12-01T21:57:37+02:00",
+          "end": "2026-12-01T23:59:38+02:00",
+          "year": 1983
+        },
+        {
+          "title": "Top Secret!",
+          "kind": "movie",
+          "start_ms": 1796162378453,
+          "end_ms": 1796162978453,
+          "start": "2026-12-01T23:59:38+02:00",
+          "end": "2026-12-02T00:09:38+02:00",
+          "year": 1984
         }
       ]
     }
