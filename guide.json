@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-01T15:31:21+02:00",
-  "generated_at_ms": 1796131881046,
+  "generated_at": "2026-12-01T15:41:27+02:00",
+  "generated_at_ms": 1796132487776,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796131880656,
-    "end_ms": 1796304680656,
-    "start": "2026-12-01T15:31:20+02:00",
-    "end": "2026-12-03T15:31:20+02:00"
+    "start_ms": 1796132487506,
+    "end_ms": 1796305287506,
+    "start": "2026-12-01T15:41:27+02:00",
+    "end": "2026-12-03T15:41:27+02:00"
   },
   "channels": [
     {
@@ -189,16 +189,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Finale (1) / The Finale (2)",
-          "kind": "episode",
-          "start_ms": 1796128215046,
-          "end_ms": 1796132034351,
-          "start": "2026-12-01T14:30:15+02:00",
-          "end": "2026-12-01T15:33:54+02:00",
-          "show": "Seinfeld",
-          "year": 1998
-        },
         {
           "title": "The Phone Message",
           "kind": "episode",
