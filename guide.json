@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-01T22:04:15+02:00",
-  "generated_at_ms": 1796155455978,
+  "generated_at": "2026-12-01T22:34:29+02:00",
+  "generated_at_ms": 1796157269476,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796155455930,
-    "end_ms": 1796328255930,
-    "start": "2026-12-01T22:04:15+02:00",
-    "end": "2026-12-03T22:04:15+02:00"
+    "start_ms": 1796157269429,
+    "end_ms": 1796330069429,
+    "start": "2026-12-01T22:34:29+02:00",
+    "end": "2026-12-03T22:34:29+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Out & In",
-          "kind": "episode",
-          "start_ms": 1796155444019,
-          "end_ms": 1796157244104,
-          "start": "2026-12-01T22:04:04+02:00",
-          "end": "2026-12-01T22:34:04+02:00",
-          "show": "The War at Home",
-          "year": 2007
-        },
         {
           "title": "Put on a Happy Face",
           "kind": "episode",
@@ -147,16 +137,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Highlights of 100 (1) / The Highlights of 100 (2)",
-          "kind": "episode",
-          "start_ms": 1796153538159,
-          "end_ms": 1796157138095,
-          "start": "2026-12-01T21:32:18+02:00",
-          "end": "2026-12-01T22:32:18+02:00",
-          "show": "Seinfeld",
-          "year": 1995
-        },
         {
           "title": "The Cadillac (1) / The Cadillac (2)",
           "kind": "episode",
