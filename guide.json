@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-01T06:37:25+02:00",
-  "generated_at_ms": 1796099845984,
+  "generated_at": "2026-12-01T07:07:39+02:00",
+  "generated_at_ms": 1796101659477,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796099845931,
-    "end_ms": 1796272645931,
-    "start": "2026-12-01T06:37:25+02:00",
-    "end": "2026-12-03T06:37:25+02:00"
+    "start_ms": 1796101659419,
+    "end_ms": 1796274459419,
+    "start": "2026-12-01T07:07:39+02:00",
+    "end": "2026-12-03T07:07:39+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "I.M. What I.M.",
-          "kind": "episode",
-          "start_ms": 1796099429953,
-          "end_ms": 1796101230743,
-          "start": "2026-12-01T06:30:29+02:00",
-          "end": "2026-12-01T07:00:30+02:00",
-          "show": "The War at Home",
-          "year": 2005
-        },
         {
           "title": "High Crimes",
           "kind": "episode",
@@ -219,16 +209,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Stranded",
-          "kind": "episode",
-          "start_ms": 1796099432949,
-          "end_ms": 1796101299522,
-          "start": "2026-12-01T06:30:32+02:00",
-          "end": "2026-12-01T07:01:39+02:00",
-          "show": "Seinfeld",
-          "year": 1991
-        },
         {
           "title": "The Limo",
           "kind": "episode",
