@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-01T21:13:54+02:00",
-  "generated_at_ms": 1796152434002,
+  "generated_at": "2026-12-01T21:34:02+02:00",
+  "generated_at_ms": 1796153642744,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796152433934,
-    "end_ms": 1796325233934,
-    "start": "2026-12-01T21:13:53+02:00",
-    "end": "2026-12-03T21:13:53+02:00"
+    "start_ms": 1796153642694,
+    "end_ms": 1796326442694,
+    "start": "2026-12-01T21:34:02+02:00",
+    "end": "2026-12-03T21:34:02+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Corkscrewed",
-          "kind": "episode",
-          "start_ms": 1796151614869,
-          "end_ms": 1796153414907,
-          "start": "2026-12-01T21:00:14+02:00",
-          "end": "2026-12-01T21:30:14+02:00",
-          "show": "The War at Home",
-          "year": 2006
-        },
         {
           "title": "Love is Blind",
           "kind": "episode",
@@ -167,16 +157,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Label Maker",
-          "kind": "episode",
-          "start_ms": 1796151879411,
-          "end_ms": 1796153538159,
-          "start": "2026-12-01T21:04:39+02:00",
-          "end": "2026-12-01T21:32:18+02:00",
-          "show": "Seinfeld",
-          "year": 1995
-        },
         {
           "title": "The Highlights of 100 (1) / The Highlights of 100 (2)",
           "kind": "episode",
