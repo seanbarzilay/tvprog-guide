@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-02T01:05:36+02:00",
-  "generated_at_ms": 1796166336529,
+  "generated_at": "2026-12-02T01:35:49+02:00",
+  "generated_at_ms": 1796168149718,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796166336477,
-    "end_ms": 1796339136477,
-    "start": "2026-12-02T01:05:36+02:00",
-    "end": "2026-12-04T01:05:36+02:00"
+    "start_ms": 1796168149672,
+    "end_ms": 1796340949672,
+    "start": "2026-12-02T01:35:49+02:00",
+    "end": "2026-12-04T01:35:49+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Kenny Doesn't Live Here Anymore",
-          "kind": "episode",
-          "start_ms": 1796166244232,
-          "end_ms": 1796168059287,
-          "start": "2026-12-02T01:04:04+02:00",
-          "end": "2026-12-02T01:34:19+02:00",
-          "show": "The War at Home",
-          "year": 2007
-        },
         {
           "title": "Take This Job and Bleep It",
           "kind": "episode",
@@ -167,16 +157,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Phone Message",
-          "kind": "episode",
-          "start_ms": 1796166223947,
-          "end_ms": 1796167952780,
-          "start": "2026-12-02T01:03:43+02:00",
-          "end": "2026-12-02T01:32:32+02:00",
-          "show": "Seinfeld",
-          "year": 1991
-        },
         {
           "title": "The Stranded",
           "kind": "episode",
