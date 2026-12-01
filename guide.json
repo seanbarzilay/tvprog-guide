@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-01T16:01:36+02:00",
-  "generated_at_ms": 1796133696486,
+  "generated_at": "2026-12-01T16:11:40+02:00",
+  "generated_at_ms": 1796134300983,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796133696433,
-    "end_ms": 1796306496433,
-    "start": "2026-12-01T16:01:36+02:00",
-    "end": "2026-12-03T16:01:36+02:00"
+    "start_ms": 1796134300934,
+    "end_ms": 1796307100934,
+    "start": "2026-12-01T16:11:40+02:00",
+    "end": "2026-12-03T16:11:40+02:00"
   },
   "channels": [
     {
@@ -227,14 +227,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "Off air",
-          "kind": "off",
-          "start_ms": 1796133600000,
-          "end_ms": 1796133738351,
-          "start": "2026-12-01T16:00:00+02:00",
-          "end": "2026-12-01T16:02:18+02:00"
-        },
         {
           "title": "The Stranded",
           "kind": "episode",
