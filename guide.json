@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-01T09:38:45+02:00",
-  "generated_at_ms": 1796110725991,
+  "generated_at": "2026-12-01T10:08:59+02:00",
+  "generated_at_ms": 1796112539525,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796110725925,
-    "end_ms": 1796283525925,
-    "start": "2026-12-01T09:38:45+02:00",
-    "end": "2026-12-03T09:38:45+02:00"
+    "start_ms": 1796112539445,
+    "end_ms": 1796285339445,
+    "start": "2026-12-01T10:08:59+02:00",
+    "end": "2026-12-03T10:08:59+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "The Empire Spanks Back",
-          "kind": "episode",
-          "start_ms": 1796110214933,
-          "end_ms": 1796112029836,
-          "start": "2026-12-01T09:30:14+02:00",
-          "end": "2026-12-01T10:00:29+02:00",
-          "show": "The War at Home",
-          "year": 2005
-        },
         {
           "title": "Dave Get Your Gun",
           "kind": "episode",
@@ -229,16 +219,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Dinner Party",
-          "kind": "episode",
-          "start_ms": 1796110326677,
-          "end_ms": 1796112016880,
-          "start": "2026-12-01T09:32:06+02:00",
-          "end": "2026-12-01T10:00:16+02:00",
-          "show": "Seinfeld",
-          "year": 1994
-        },
         {
           "title": "The Raincoats (2) / The Fire",
           "kind": "episode",
