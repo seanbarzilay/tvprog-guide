@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-01T16:11:40+02:00",
-  "generated_at_ms": 1796134300983,
+  "generated_at": "2026-12-01T16:31:49+02:00",
+  "generated_at_ms": 1796135509978,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796134300934,
-    "end_ms": 1796307100934,
-    "start": "2026-12-01T16:11:40+02:00",
-    "end": "2026-12-03T16:11:40+02:00"
+    "start_ms": 1796135509931,
+    "end_ms": 1796308309931,
+    "start": "2026-12-01T16:31:49+02:00",
+    "end": "2026-12-03T16:31:49+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "The Runaways",
-          "kind": "episode",
-          "start_ms": 1796133614933,
-          "end_ms": 1796135415000,
-          "start": "2026-12-01T16:00:14+02:00",
-          "end": "2026-12-01T16:30:15+02:00",
-          "show": "The War at Home",
-          "year": 2006
-        },
         {
           "title": "Drive Me Crazy",
           "kind": "episode",
