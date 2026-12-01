@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-01T06:07:12+02:00",
-  "generated_at_ms": 1796098032733,
+  "generated_at": "2026-12-01T06:37:25+02:00",
+  "generated_at_ms": 1796099845984,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796098032677,
-    "end_ms": 1796270832677,
-    "start": "2026-12-01T06:07:12+02:00",
-    "end": "2026-12-03T06:07:12+02:00"
+    "start_ms": 1796099845931,
+    "end_ms": 1796272645931,
+    "start": "2026-12-01T06:37:25+02:00",
+    "end": "2026-12-03T06:37:25+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Pilot",
-          "kind": "episode",
-          "start_ms": 1796097631045,
-          "end_ms": 1796099429953,
-          "start": "2026-12-01T06:00:31+02:00",
-          "end": "2026-12-01T06:30:29+02:00",
-          "show": "The War at Home",
-          "year": 2005
-        },
         {
           "title": "I.M. What I.M.",
           "kind": "episode",
@@ -229,16 +219,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Phone Message",
-          "kind": "episode",
-          "start_ms": 1796097732034,
-          "end_ms": 1796099432949,
-          "start": "2026-12-01T06:02:12+02:00",
-          "end": "2026-12-01T06:30:32+02:00",
-          "show": "Seinfeld",
-          "year": 1991
-        },
         {
           "title": "The Stranded",
           "kind": "episode",
