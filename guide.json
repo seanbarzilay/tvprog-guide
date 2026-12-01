@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-02T00:05:05+02:00",
-  "generated_at_ms": 1796162705743,
+  "generated_at": "2026-12-02T00:35:20+02:00",
+  "generated_at_ms": 1796164520721,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796162705687,
-    "end_ms": 1796335505687,
-    "start": "2026-12-02T00:05:05+02:00",
-    "end": "2026-12-04T00:05:05+02:00"
+    "start_ms": 1796164520668,
+    "end_ms": 1796337320668,
+    "start": "2026-12-02T00:35:20+02:00",
+    "end": "2026-12-04T00:35:20+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Zero Tolerance",
-          "kind": "episode",
-          "start_ms": 1796162644147,
-          "end_ms": 1796164444147,
-          "start": "2026-12-02T00:04:04+02:00",
-          "end": "2026-12-02T00:34:04+02:00",
-          "show": "The War at Home",
-          "year": 2007
-        },
         {
           "title": "No Weddings and a Funeral",
           "kind": "episode",
