@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-01T14:30:56+02:00",
-  "generated_at_ms": 1796128256239,
+  "generated_at": "2026-12-01T14:41:00+02:00",
+  "generated_at_ms": 1796128860744,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796128256183,
-    "end_ms": 1796301056183,
-    "start": "2026-12-01T14:30:56+02:00",
-    "end": "2026-12-03T14:30:56+02:00"
+    "start_ms": 1796128860672,
+    "end_ms": 1796301660672,
+    "start": "2026-12-01T14:41:00+02:00",
+    "end": "2026-12-03T14:41:00+02:00"
   },
   "channels": [
     {
@@ -416,15 +416,6 @@
       "number": 124,
       "name": "Slapstick Movies",
       "programs": [
-        {
-          "title": "The Return of the Pink Panther",
-          "kind": "movie",
-          "start_ms": 1796120036791,
-          "end_ms": 1796128278109,
-          "start": "2026-12-01T12:13:56+02:00",
-          "end": "2026-12-01T14:31:18+02:00",
-          "year": 1975
-        },
         {
           "title": "The Pink Panther Strikes Again",
           "kind": "movie",
