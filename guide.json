@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-01T02:05:20+02:00",
-  "generated_at_ms": 1796083520706,
+  "generated_at": "2026-12-01T04:06:38+02:00",
+  "generated_at_ms": 1796090798898,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796083520651,
-    "end_ms": 1796256320651,
-    "start": "2026-12-01T02:05:20+02:00",
-    "end": "2026-12-03T02:05:20+02:00"
+    "start_ms": 1796090778677,
+    "end_ms": 1796263578677,
+    "start": "2026-12-01T04:06:18+02:00",
+    "end": "2026-12-03T04:06:18+02:00"
   },
   "channels": [
     {
@@ -16,80 +16,220 @@
         {
           "title": "Off air",
           "kind": "off",
-          "start_ms": 1796083344755,
-          "end_ms": 1796097615040,
-          "start": "2026-12-01T02:02:24+02:00",
-          "end": "2026-12-01T06:00:15+02:00"
+          "start_ms": 1796090400000,
+          "end_ms": 1796097631045,
+          "start": "2026-12-01T04:00:00+02:00",
+          "end": "2026-12-01T06:00:31+02:00"
         },
         {
-          "title": "Test at Shlomi",
+          "title": "Pilot",
           "kind": "episode",
-          "start_ms": 1796097615040,
-          "end_ms": 1796099645808,
-          "start": "2026-12-01T06:00:15+02:00",
-          "end": "2026-12-01T06:34:05+02:00",
-          "show": "Traffic Light",
-          "year": 2011
+          "start_ms": 1796097631045,
+          "end_ms": 1796099429953,
+          "start": "2026-12-01T06:00:31+02:00",
+          "end": "2026-12-01T06:30:29+02:00",
+          "show": "The War at Home",
+          "year": 2005
         },
         {
-          "title": "Falafel Friend",
+          "title": "I.M. What I.M.",
           "kind": "episode",
-          "start_ms": 1796099645808,
-          "end_ms": 1796101627766,
-          "start": "2026-12-01T06:34:05+02:00",
-          "end": "2026-12-01T07:07:07+02:00",
-          "show": "Traffic Light",
-          "year": 2011
+          "start_ms": 1796099429953,
+          "end_ms": 1796101230743,
+          "start": "2026-12-01T06:30:29+02:00",
+          "end": "2026-12-01T07:00:30+02:00",
+          "show": "The War at Home",
+          "year": 2005
         },
         {
-          "title": "Episode #3.12",
+          "title": "High Crimes",
           "kind": "episode",
-          "start_ms": 1796101627766,
-          "end_ms": 1796105228904,
-          "start": "2026-12-01T07:07:07+02:00",
-          "end": "2026-12-01T08:07:08+02:00",
-          "show": "Traffic Light",
-          "year": 2011
+          "start_ms": 1796101230743,
+          "end_ms": 1796103014506,
+          "start": "2026-12-01T07:00:30+02:00",
+          "end": "2026-12-01T07:30:14+02:00",
+          "show": "The War at Home",
+          "year": 2005
         },
         {
-          "title": "The Ferret",
+          "title": "Guess Who's Coming to BBQ?",
           "kind": "episode",
-          "start_ms": 1796105228904,
-          "end_ms": 1796108827865,
-          "start": "2026-12-01T08:07:08+02:00",
-          "end": "2026-12-01T09:07:07+02:00",
-          "show": "Traffic Light",
-          "year": 2014
+          "start_ms": 1796103014506,
+          "end_ms": 1796104816207,
+          "start": "2026-12-01T07:30:14+02:00",
+          "end": "2026-12-01T08:00:16+02:00",
+          "show": "The War at Home",
+          "year": 2005
         },
         {
-          "title": "Reducing Arrivals",
+          "title": "Like a Virgin",
           "kind": "episode",
-          "start_ms": 1796108827865,
-          "end_ms": 1796112427566,
-          "start": "2026-12-01T09:07:07+02:00",
-          "end": "2026-12-01T10:07:07+02:00",
-          "show": "Traffic Light",
-          "year": 2014
+          "start_ms": 1796104816207,
+          "end_ms": 1796106630185,
+          "start": "2026-12-01T08:00:16+02:00",
+          "end": "2026-12-01T08:30:30+02:00",
+          "show": "The War at Home",
+          "year": 2005
         },
         {
-          "title": "Cigarette Break",
+          "title": "The Bigger They Come",
           "kind": "episode",
-          "start_ms": 1796112427566,
-          "end_ms": 1796116027766,
-          "start": "2026-12-01T10:07:07+02:00",
-          "end": "2026-12-01T11:07:07+02:00",
-          "show": "Traffic Light",
-          "year": 2014
+          "start_ms": 1796106630185,
+          "end_ms": 1796108414805,
+          "start": "2026-12-01T08:30:30+02:00",
+          "end": "2026-12-01T09:00:14+02:00",
+          "show": "The War at Home",
+          "year": 2005
         },
         {
-          "title": "Sex Because We Have To",
+          "title": "Cheers",
           "kind": "episode",
-          "start_ms": 1796116027766,
-          "end_ms": 1796119612697,
-          "start": "2026-12-01T11:07:07+02:00",
-          "end": "2026-12-01T12:06:52+02:00",
-          "show": "Traffic Light",
-          "year": 2014
+          "start_ms": 1796108414805,
+          "end_ms": 1796110214933,
+          "start": "2026-12-01T09:00:14+02:00",
+          "end": "2026-12-01T09:30:14+02:00",
+          "show": "The War at Home",
+          "year": 2005
+        },
+        {
+          "title": "The Empire Spanks Back",
+          "kind": "episode",
+          "start_ms": 1796110214933,
+          "end_ms": 1796112029836,
+          "start": "2026-12-01T09:30:14+02:00",
+          "end": "2026-12-01T10:00:29+02:00",
+          "show": "The War at Home",
+          "year": 2005
+        },
+        {
+          "title": "Dave Get Your Gun",
+          "kind": "episode",
+          "start_ms": 1796112029836,
+          "end_ms": 1796113814933,
+          "start": "2026-12-01T10:00:29+02:00",
+          "end": "2026-12-01T10:30:14+02:00",
+          "show": "The War at Home",
+          "year": 2005
+        },
+        {
+          "title": "Breaking Up Is Hard to Do",
+          "kind": "episode",
+          "start_ms": 1796113814933,
+          "end_ms": 1796115614976,
+          "start": "2026-12-01T10:30:14+02:00",
+          "end": "2026-12-01T11:00:14+02:00",
+          "show": "The War at Home",
+          "year": 2005
+        },
+        {
+          "title": "It's a Living",
+          "kind": "episode",
+          "start_ms": 1796115614976,
+          "end_ms": 1796117518421,
+          "start": "2026-12-01T11:00:14+02:00",
+          "end": "2026-12-01T11:31:58+02:00",
+          "show": "The War at Home",
+          "year": 2006
+        },
+        {
+          "title": "Gimme A Break",
+          "kind": "episode",
+          "start_ms": 1796117518421,
+          "end_ms": 1796119214766,
+          "start": "2026-12-01T11:31:58+02:00",
+          "end": "2026-12-01T12:00:14+02:00",
+          "show": "The War at Home",
+          "year": 2006
+        },
+        {
+          "title": "Three's Company",
+          "kind": "episode",
+          "start_ms": 1796119214766,
+          "end_ms": 1796121014933,
+          "start": "2026-12-01T12:00:14+02:00",
+          "end": "2026-12-01T12:30:14+02:00",
+          "show": "The War at Home",
+          "year": 2006
+        },
+        {
+          "title": "How Do You Spell Relief?",
+          "kind": "episode",
+          "start_ms": 1796121014933,
+          "end_ms": 1796122806291,
+          "start": "2026-12-01T12:30:14+02:00",
+          "end": "2026-12-01T13:00:06+02:00",
+          "show": "The War at Home",
+          "year": 2006
+        },
+        {
+          "title": "Looney Tunes",
+          "kind": "episode",
+          "start_ms": 1796122806291,
+          "end_ms": 1796124615018,
+          "start": "2026-12-01T13:00:06+02:00",
+          "end": "2026-12-01T13:30:15+02:00",
+          "show": "The War at Home",
+          "year": 2006
+        },
+        {
+          "title": "Oh, Grow Up",
+          "kind": "episode",
+          "start_ms": 1796124615018,
+          "end_ms": 1796126415069,
+          "start": "2026-12-01T13:30:15+02:00",
+          "end": "2026-12-01T14:00:15+02:00",
+          "show": "The War at Home",
+          "year": 2006
+        },
+        {
+          "title": "The 17 Year Itch",
+          "kind": "episode",
+          "start_ms": 1796126415069,
+          "end_ms": 1796128230116,
+          "start": "2026-12-01T14:00:15+02:00",
+          "end": "2026-12-01T14:30:30+02:00",
+          "show": "The War at Home",
+          "year": 2006
+        },
+        {
+          "title": "13 Going On $30,000",
+          "kind": "episode",
+          "start_ms": 1796128230116,
+          "end_ms": 1796130014016,
+          "start": "2026-12-01T14:30:30+02:00",
+          "end": "2026-12-01T15:00:14+02:00",
+          "show": "The War at Home",
+          "year": 2006
+        },
+        {
+          "title": "Snow Job",
+          "kind": "episode",
+          "start_ms": 1796130014016,
+          "end_ms": 1796131830046,
+          "start": "2026-12-01T15:00:14+02:00",
+          "end": "2026-12-01T15:30:30+02:00",
+          "show": "The War at Home",
+          "year": 2006
+        },
+        {
+          "title": "The West Palm Beach Story",
+          "kind": "episode",
+          "start_ms": 1796131830046,
+          "end_ms": 1796133614933,
+          "start": "2026-12-01T15:30:30+02:00",
+          "end": "2026-12-01T16:00:14+02:00",
+          "show": "The War at Home",
+          "year": 2006
+        },
+        {
+          "title": "The Runaways",
+          "kind": "episode",
+          "start_ms": 1796133614933,
+          "end_ms": 1796134214933,
+          "start": "2026-12-01T16:00:14+02:00",
+          "end": "2026-12-01T16:10:14+02:00",
+          "show": "The War at Home",
+          "year": 2006
         }
       ]
     },
@@ -100,9 +240,9 @@
         {
           "title": "Off air",
           "kind": "off",
-          "start_ms": 1796083069627,
+          "start_ms": 1796090400000,
           "end_ms": 1796097723055,
-          "start": "2026-12-01T01:57:49+02:00",
+          "start": "2026-12-01T04:00:00+02:00",
           "end": "2026-12-01T06:02:03+02:00"
         },
         {
@@ -214,6 +354,66 @@
           "end": "2026-12-01T12:00:58+02:00",
           "show": "Seinfeld",
           "year": 1995
+        },
+        {
+          "title": "The Highlights of 100 (1) / The Highlights of 100 (2)",
+          "kind": "episode",
+          "start_ms": 1796119258154,
+          "end_ms": 1796122830082,
+          "start": "2026-12-01T12:00:58+02:00",
+          "end": "2026-12-01T13:00:30+02:00",
+          "show": "Seinfeld",
+          "year": 1995
+        },
+        {
+          "title": "The Cadillac (1) / The Cadillac (2)",
+          "kind": "episode",
+          "start_ms": 1796122830082,
+          "end_ms": 1796126415116,
+          "start": "2026-12-01T13:00:30+02:00",
+          "end": "2026-12-01T14:00:15+02:00",
+          "show": "Seinfeld",
+          "year": 1996
+        },
+        {
+          "title": "The Doll",
+          "kind": "episode",
+          "start_ms": 1796126415116,
+          "end_ms": 1796128258154,
+          "start": "2026-12-01T14:00:15+02:00",
+          "end": "2026-12-01T14:30:58+02:00",
+          "show": "Seinfeld",
+          "year": 1996
+        },
+        {
+          "title": "The Finale (1) / The Finale (2)",
+          "kind": "episode",
+          "start_ms": 1796128258154,
+          "end_ms": 1796131898576,
+          "start": "2026-12-01T14:30:58+02:00",
+          "end": "2026-12-01T15:31:38+02:00",
+          "show": "Seinfeld",
+          "year": 1998
+        },
+        {
+          "title": "The Phone Message",
+          "kind": "episode",
+          "start_ms": 1796131898576,
+          "end_ms": 1796133744862,
+          "start": "2026-12-01T15:31:38+02:00",
+          "end": "2026-12-01T16:02:24+02:00",
+          "show": "Seinfeld",
+          "year": 1991
+        },
+        {
+          "title": "The Stranded",
+          "kind": "episode",
+          "start_ms": 1796133744862,
+          "end_ms": 1796134344862,
+          "start": "2026-12-01T16:02:24+02:00",
+          "end": "2026-12-01T16:12:24+02:00",
+          "show": "Seinfeld",
+          "year": 1991
         }
       ]
     },
@@ -224,37 +424,46 @@
         {
           "title": "Off air",
           "kind": "off",
-          "start_ms": 1796081605716,
-          "end_ms": 1796097615998,
-          "start": "2026-12-01T01:33:25+02:00",
-          "end": "2026-12-01T06:00:15+02:00"
+          "start_ms": 1796090400000,
+          "end_ms": 1796097645061,
+          "start": "2026-12-01T04:00:00+02:00",
+          "end": "2026-12-01T06:00:45+02:00"
+        },
+        {
+          "title": "Harry Potter and the Philosopher's Stone",
+          "kind": "movie",
+          "start_ms": 1796097645061,
+          "end_ms": 1796108414976,
+          "start": "2026-12-01T06:00:45+02:00",
+          "end": "2026-12-01T09:00:14+02:00",
+          "year": 2001
+        },
+        {
+          "title": "Harry Potter and the Chamber of Secrets",
+          "kind": "movie",
+          "start_ms": 1796108414976,
+          "end_ms": 1796119676220,
+          "start": "2026-12-01T09:00:14+02:00",
+          "end": "2026-12-01T12:07:56+02:00",
+          "year": 2002
+        },
+        {
+          "title": "Harry Potter and the Prisoner of Azkaban",
+          "kind": "movie",
+          "start_ms": 1796119676220,
+          "end_ms": 1796129483260,
+          "start": "2026-12-01T12:07:56+02:00",
+          "end": "2026-12-01T14:51:23+02:00",
+          "year": 2004
         },
         {
           "title": "Harry Potter and the Goblet of Fire",
           "kind": "movie",
-          "start_ms": 1796097615998,
-          "end_ms": 1796108885739,
-          "start": "2026-12-01T06:00:15+02:00",
-          "end": "2026-12-01T09:08:05+02:00",
+          "start_ms": 1796129483260,
+          "end_ms": 1796134349400,
+          "start": "2026-12-01T14:51:23+02:00",
+          "end": "2026-12-01T16:12:29+02:00",
           "year": 2005
-        },
-        {
-          "title": "Harry Potter and the Order of the Phoenix",
-          "kind": "movie",
-          "start_ms": 1796108885739,
-          "end_ms": 1796118747915,
-          "start": "2026-12-01T09:08:05+02:00",
-          "end": "2026-12-01T11:52:27+02:00",
-          "year": 2007
-        },
-        {
-          "title": "Harry Potter and the Half-Blood Prince",
-          "kind": "movie",
-          "start_ms": 1796118747915,
-          "end_ms": 1796119347915,
-          "start": "2026-12-01T11:52:27+02:00",
-          "end": "2026-12-01T12:02:27+02:00",
-          "year": 2009
         }
       ]
     },
@@ -262,15 +471,6 @@
       "number": 124,
       "name": "Slapstick Movies",
       "programs": [
-        {
-          "title": "A Shot in the Dark",
-          "kind": "movie",
-          "start_ms": 1796083332241,
-          "end_ms": 1796090510855,
-          "start": "2026-12-01T02:02:12+02:00",
-          "end": "2026-12-01T04:01:50+02:00",
-          "year": 1964
-        },
         {
           "title": "The Return of the Pink Panther",
           "kind": "movie",
@@ -311,10 +511,28 @@
           "title": "Spy Hard",
           "kind": "movie",
           "start_ms": 1796118203146,
-          "end_ms": 1796119475524,
+          "end_ms": 1796123816390,
           "start": "2026-12-01T11:43:23+02:00",
-          "end": "2026-12-01T12:04:35+02:00",
+          "end": "2026-12-01T13:16:56+02:00",
           "year": 1996
+        },
+        {
+          "title": "The Nutty Professor",
+          "kind": "movie",
+          "start_ms": 1796123816390,
+          "end_ms": 1796130496053,
+          "start": "2026-12-01T13:16:56+02:00",
+          "end": "2026-12-01T15:08:16+02:00",
+          "year": 1996
+        },
+        {
+          "title": "Austin Powers: International Man of Mystery",
+          "kind": "movie",
+          "start_ms": 1796130496053,
+          "end_ms": 1796133972848,
+          "start": "2026-12-01T15:08:16+02:00",
+          "end": "2026-12-01T16:06:12+02:00",
+          "year": 1997
         }
       ]
     }
