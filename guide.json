@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-02T20:34:12+02:00",
-  "generated_at_ms": 1796236452716,
+  "generated_at": "2026-12-02T20:44:17+02:00",
+  "generated_at_ms": 1796237057225,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796236452668,
-    "end_ms": 1796409252668,
-    "start": "2026-12-02T20:34:12+02:00",
-    "end": "2026-12-04T20:34:12+02:00"
+    "start_ms": 1796237057177,
+    "end_ms": 1796409857177,
+    "start": "2026-12-02T20:44:17+02:00",
+    "end": "2026-12-04T20:44:17+02:00"
   },
   "channels": [
     {
@@ -341,15 +341,6 @@
       "number": 123,
       "name": "Harry Potter",
       "programs": [
-        {
-          "title": "Harry Potter and the Order of the Phoenix",
-          "kind": "movie",
-          "start_ms": 1796234143390,
-          "end_ms": 1796236930696,
-          "start": "2026-12-02T19:55:43+02:00",
-          "end": "2026-12-02T20:42:10+02:00",
-          "year": 2007
-        },
         {
           "title": "Harry Potter and the Half-Blood Prince",
           "kind": "movie",
