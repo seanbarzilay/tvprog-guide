@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-02T11:10:03+02:00",
-  "generated_at_ms": 1796202603224,
+  "generated_at": "2026-12-02T11:40:16+02:00",
+  "generated_at_ms": 1796204416742,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796202603170,
-    "end_ms": 1796375403170,
-    "start": "2026-12-02T11:10:03+02:00",
-    "end": "2026-12-04T11:10:03+02:00"
+    "start_ms": 1796204416690,
+    "end_ms": 1796377216690,
+    "start": "2026-12-02T11:40:16+02:00",
+    "end": "2026-12-04T11:40:16+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "It's a Living",
-          "kind": "episode",
-          "start_ms": 1796202014976,
-          "end_ms": 1796203918421,
-          "start": "2026-12-02T11:00:14+02:00",
-          "end": "2026-12-02T11:31:58+02:00",
-          "show": "The War at Home",
-          "year": 2006
-        },
         {
           "title": "Gimme A Break",
           "kind": "episode",
