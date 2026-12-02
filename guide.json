@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-02T19:33:45+02:00",
-  "generated_at_ms": 1796232825980,
+  "generated_at": "2026-12-02T20:03:59+02:00",
+  "generated_at_ms": 1796234639494,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796232825934,
-    "end_ms": 1796405625934,
-    "start": "2026-12-02T19:33:45+02:00",
-    "end": "2026-12-04T19:33:45+02:00"
+    "start_ms": 1796234639436,
+    "end_ms": 1796407439436,
+    "start": "2026-12-02T20:03:59+02:00",
+    "end": "2026-12-04T20:03:59+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Be Careful What You Wish For",
-          "kind": "episode",
-          "start_ms": 1796232629952,
-          "end_ms": 1796234429930,
-          "start": "2026-12-02T19:30:29+02:00",
-          "end": "2026-12-02T20:00:29+02:00",
-          "show": "The War at Home",
-          "year": 2006
-        },
         {
           "title": "Love This",
           "kind": "episode",
@@ -147,9 +137,49 @@
           "title": "Off air",
           "kind": "off",
           "start_ms": 1796255826336,
-          "end_ms": 1796270400000,
+          "end_ms": 1796270414848,
           "start": "2026-12-03T01:57:06+02:00",
-          "end": "2026-12-03T06:00:00+02:00"
+          "end": "2026-12-03T06:00:14+02:00"
+        },
+        {
+          "title": "The White Shadow",
+          "kind": "episode",
+          "start_ms": 1796270414848,
+          "end_ms": 1796272230097,
+          "start": "2026-12-03T06:00:14+02:00",
+          "end": "2026-12-03T06:30:30+02:00",
+          "show": "The War at Home",
+          "year": 2007
+        },
+        {
+          "title": "The War of the Golds",
+          "kind": "episode",
+          "start_ms": 1796272230097,
+          "end_ms": 1796274014912,
+          "start": "2026-12-03T06:30:30+02:00",
+          "end": "2026-12-03T07:00:14+02:00",
+          "show": "The War at Home",
+          "year": 2007
+        },
+        {
+          "title": "A Bitter Pill to Swallow",
+          "kind": "episode",
+          "start_ms": 1796274014912,
+          "end_ms": 1796275815766,
+          "start": "2026-12-03T07:00:14+02:00",
+          "end": "2026-12-03T07:30:15+02:00",
+          "show": "The War at Home",
+          "year": 2007
+        },
+        {
+          "title": "The Graduate",
+          "kind": "episode",
+          "start_ms": 1796275815766,
+          "end_ms": 1796277629930,
+          "start": "2026-12-03T07:30:15+02:00",
+          "end": "2026-12-03T08:00:29+02:00",
+          "show": "The War at Home",
+          "year": 2007
         }
       ]
     },
@@ -157,16 +187,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "Seinfeld.S06E03.The.Pledge.Drive",
-          "kind": "episode",
-          "start_ms": 1796232614976,
-          "end_ms": 1796234414912,
-          "start": "2026-12-02T19:30:14+02:00",
-          "end": "2026-12-02T20:00:14+02:00",
-          "show": "Seinfeld",
-          "year": 2007
-        },
         {
           "title": "The Soup",
           "kind": "episode",
@@ -291,9 +311,49 @@
           "title": "Off air",
           "kind": "off",
           "start_ms": 1796255626208,
-          "end_ms": 1796263259466,
+          "end_ms": 1796270414933,
           "start": "2026-12-03T01:53:46+02:00",
-          "end": "2026-12-03T04:00:59+02:00"
+          "end": "2026-12-03T06:00:14+02:00"
+        },
+        {
+          "title": "Male Unbonding",
+          "kind": "episode",
+          "start_ms": 1796270414933,
+          "end_ms": 1796272259977,
+          "start": "2026-12-03T06:00:14+02:00",
+          "end": "2026-12-03T06:30:59+02:00",
+          "show": "Seinfeld",
+          "year": 1990
+        },
+        {
+          "title": "Seinfeld.S03E03.The.Dog",
+          "kind": "episode",
+          "start_ms": 1796272259977,
+          "end_ms": 1796274014869,
+          "start": "2026-12-03T06:30:59+02:00",
+          "end": "2026-12-03T07:00:14+02:00",
+          "show": "Seinfeld",
+          "year": 2007
+        },
+        {
+          "title": "The Library",
+          "kind": "episode",
+          "start_ms": 1796274014869,
+          "end_ms": 1796275947468,
+          "start": "2026-12-03T07:00:14+02:00",
+          "end": "2026-12-03T07:32:27+02:00",
+          "show": "Seinfeld",
+          "year": 1991
+        },
+        {
+          "title": "The Good Samaritan",
+          "kind": "episode",
+          "start_ms": 1796275947468,
+          "end_ms": 1796277633088,
+          "start": "2026-12-03T07:32:27+02:00",
+          "end": "2026-12-03T08:00:33+02:00",
+          "show": "Seinfeld",
+          "year": 1992
         }
       ]
     },
@@ -304,9 +364,9 @@
         {
           "title": "Harry Potter and the Order of the Phoenix",
           "kind": "movie",
-          "start_ms": 1796227117540,
+          "start_ms": 1796234143390,
           "end_ms": 1796236930696,
-          "start": "2026-12-02T17:58:37+02:00",
+          "start": "2026-12-02T19:55:43+02:00",
           "end": "2026-12-02T20:42:10+02:00",
           "year": 2007
         },
@@ -332,9 +392,18 @@
           "title": "Off air",
           "kind": "off",
           "start_ms": 1796255802732,
-          "end_ms": 1796263221160,
+          "end_ms": 1796270570869,
           "start": "2026-12-03T01:56:42+02:00",
-          "end": "2026-12-03T04:00:21+02:00"
+          "end": "2026-12-03T06:02:50+02:00"
+        },
+        {
+          "title": "Harry Potter and the Deathly Hallows: Part 2",
+          "kind": "movie",
+          "start_ms": 1796270570869,
+          "end_ms": 1796278115312,
+          "start": "2026-12-03T06:02:50+02:00",
+          "end": "2026-12-03T08:08:35+02:00",
+          "year": 2011
         }
       ]
     },
@@ -345,9 +414,9 @@
         {
           "title": "Airplane!",
           "kind": "movie",
-          "start_ms": 1796229134297,
+          "start_ms": 1796234161006,
           "end_ms": 1796235398477,
-          "start": "2026-12-02T18:32:14+02:00",
+          "start": "2026-12-02T19:56:01+02:00",
           "end": "2026-12-02T20:16:38+02:00",
           "year": 1980
         },
@@ -386,6 +455,24 @@
           "start": "2026-12-03T02:02:09+02:00",
           "end": "2026-12-03T04:00:57+02:00",
           "year": 1921
+        },
+        {
+          "title": "The Pink Panther",
+          "kind": "movie",
+          "start_ms": 1796263257411,
+          "end_ms": 1796270430116,
+          "start": "2026-12-03T04:00:57+02:00",
+          "end": "2026-12-03T06:00:30+02:00",
+          "year": 1963
+        },
+        {
+          "title": "Ernest Goes to Camp",
+          "kind": "movie",
+          "start_ms": 1796270430116,
+          "end_ms": 1796277769828,
+          "start": "2026-12-03T06:00:30+02:00",
+          "end": "2026-12-03T08:02:49+02:00",
+          "year": 1987
         }
       ]
     }
