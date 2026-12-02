@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-02T09:09:10+02:00",
-  "generated_at_ms": 1796195350227,
+  "generated_at": "2026-12-02T09:39:20+02:00",
+  "generated_at_ms": 1796197160713,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796195350166,
-    "end_ms": 1796368150166,
-    "start": "2026-12-02T09:09:10+02:00",
-    "end": "2026-12-04T09:09:10+02:00"
+    "start_ms": 1796197160657,
+    "end_ms": 1796369960657,
+    "start": "2026-12-02T09:39:20+02:00",
+    "end": "2026-12-04T09:39:20+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Cheers",
-          "kind": "episode",
-          "start_ms": 1796194814805,
-          "end_ms": 1796196614933,
-          "start": "2026-12-02T09:00:14+02:00",
-          "end": "2026-12-02T09:30:14+02:00",
-          "show": "The War at Home",
-          "year": 2005
-        },
         {
           "title": "The Empire Spanks Back",
           "kind": "episode",
@@ -239,16 +229,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "Seinfeld.S03E01.The.Note",
-          "kind": "episode",
-          "start_ms": 1796194905241,
-          "end_ms": 1796196726677,
-          "start": "2026-12-02T09:01:45+02:00",
-          "end": "2026-12-02T09:32:06+02:00",
-          "show": "Seinfeld",
-          "year": 2007
-        },
         {
           "title": "Seinfeld.S03E03.The.Dog",
           "kind": "episode",
