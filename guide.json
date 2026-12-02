@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-02T12:00:41+02:00",
-  "generated_at_ms": 1796205641455,
+  "generated_at": "2026-12-02T12:10:26+02:00",
+  "generated_at_ms": 1796206226102,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796205625513,
-    "end_ms": 1796378425513,
-    "start": "2026-12-02T12:00:25+02:00",
-    "end": "2026-12-04T12:00:25+02:00"
+    "start_ms": 1796206226022,
+    "end_ms": 1796379026022,
+    "start": "2026-12-02T12:10:26+02:00",
+    "end": "2026-12-04T12:10:26+02:00"
   },
   "channels": [
     {
@@ -259,14 +259,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "Off air",
-          "kind": "off",
-          "start_ms": 1796205600000,
-          "end_ms": 1796205629973,
-          "start": "2026-12-02T12:00:00+02:00",
-          "end": "2026-12-02T12:00:29+02:00"
-        },
         {
           "title": "Seinfeld.S04E05.The.Wallet",
           "kind": "episode",
@@ -523,15 +515,6 @@
       "number": 123,
       "name": "Harry Potter",
       "programs": [
-        {
-          "title": "Harry Potter and the Chamber of Secrets",
-          "kind": "movie",
-          "start_ms": 1796205280418,
-          "end_ms": 1796206076220,
-          "start": "2026-12-02T11:54:40+02:00",
-          "end": "2026-12-02T12:07:56+02:00",
-          "year": 2002
-        },
         {
           "title": "Harry Potter and the Prisoner of Azkaban",
           "kind": "movie",
