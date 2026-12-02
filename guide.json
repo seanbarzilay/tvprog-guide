@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-02T14:11:20+02:00",
-  "generated_at_ms": 1796213480731,
+  "generated_at": "2026-12-02T14:31:29+02:00",
+  "generated_at_ms": 1796214689562,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796213480660,
-    "end_ms": 1796386280660,
-    "start": "2026-12-02T14:11:20+02:00",
-    "end": "2026-12-04T14:11:20+02:00"
+    "start_ms": 1796214689495,
+    "end_ms": 1796387489495,
+    "start": "2026-12-02T14:31:29+02:00",
+    "end": "2026-12-04T14:31:29+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "The 17 Year Itch",
-          "kind": "episode",
-          "start_ms": 1796212815069,
-          "end_ms": 1796214630116,
-          "start": "2026-12-02T14:00:15+02:00",
-          "end": "2026-12-02T14:30:30+02:00",
-          "show": "The War at Home",
-          "year": 2006
-        },
         {
           "title": "13 Going On $30,000",
           "kind": "episode",
@@ -219,16 +209,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Shoes",
-          "kind": "episode",
-          "start_ms": 1796212911168,
-          "end_ms": 1796214615168,
-          "start": "2026-12-02T14:01:51+02:00",
-          "end": "2026-12-02T14:30:15+02:00",
-          "show": "Seinfeld",
-          "year": 1993
-        },
         {
           "title": "The Outing",
           "kind": "episode",
@@ -486,15 +466,6 @@
       "number": 124,
       "name": "Slapstick Movies",
       "programs": [
-        {
-          "title": "The Return of the Pink Panther",
-          "kind": "movie",
-          "start_ms": 1796206436791,
-          "end_ms": 1796214678109,
-          "start": "2026-12-02T12:13:56+02:00",
-          "end": "2026-12-02T14:31:18+02:00",
-          "year": 1975
-        },
         {
           "title": "The Pink Panther Strikes Again",
           "kind": "movie",
