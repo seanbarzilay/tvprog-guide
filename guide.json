@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-02T16:12:16+02:00",
-  "generated_at_ms": 1796220736977,
+  "generated_at": "2026-12-02T16:32:25+02:00",
+  "generated_at_ms": 1796221945760,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796220736921,
-    "end_ms": 1796393536921,
-    "start": "2026-12-02T16:12:16+02:00",
-    "end": "2026-12-04T16:12:16+02:00"
+    "start_ms": 1796221945703,
+    "end_ms": 1796394745703,
+    "start": "2026-12-02T16:32:25+02:00",
+    "end": "2026-12-04T16:32:25+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "The Runaways",
-          "kind": "episode",
-          "start_ms": 1796220014933,
-          "end_ms": 1796221815000,
-          "start": "2026-12-02T16:00:14+02:00",
-          "end": "2026-12-02T16:30:15+02:00",
-          "show": "The War at Home",
-          "year": 2006
-        },
         {
           "title": "Drive Me Crazy",
           "kind": "episode",
@@ -227,16 +217,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Smelly Car",
-          "kind": "episode",
-          "start_ms": 1796220165617,
-          "end_ms": 1796221815069,
-          "start": "2026-12-02T16:02:45+02:00",
-          "end": "2026-12-02T16:30:15+02:00",
-          "show": "Seinfeld",
-          "year": 1993
-        },
         {
           "title": "Seinfeld.S05E01.The.Mango",
           "kind": "episode",
