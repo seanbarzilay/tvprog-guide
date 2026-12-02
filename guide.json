@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-02T21:34:39+02:00",
-  "generated_at_ms": 1796240079693,
+  "generated_at": "2026-12-02T22:04:53+02:00",
+  "generated_at_ms": 1796241893001,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796240079182,
-    "end_ms": 1796412879182,
-    "start": "2026-12-02T21:34:39+02:00",
-    "end": "2026-12-04T21:34:39+02:00"
+    "start_ms": 1796241892671,
+    "end_ms": 1796414692671,
+    "start": "2026-12-02T22:04:52+02:00",
+    "end": "2026-12-04T22:04:52+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Love is Blind",
-          "kind": "episode",
-          "start_ms": 1796239814907,
-          "end_ms": 1796241844019,
-          "start": "2026-12-02T21:30:14+02:00",
-          "end": "2026-12-02T22:04:04+02:00",
-          "show": "The War at Home",
-          "year": 2006
-        },
         {
           "title": "Out & In",
           "kind": "episode",
@@ -157,16 +147,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Understudy",
-          "kind": "episode",
-          "start_ms": 1796239886065,
-          "end_ms": 1796241615240,
-          "start": "2026-12-02T21:31:26+02:00",
-          "end": "2026-12-02T22:00:15+02:00",
-          "show": "Seinfeld",
-          "year": 1995
-        },
         {
           "title": "Seinfeld.S07E01.The.Engagement",
           "kind": "episode",
@@ -342,15 +322,6 @@
       "number": 124,
       "name": "Slapstick Movies",
       "programs": [
-        {
-          "title": "Airplane II: The Sequel",
-          "kind": "movie",
-          "start_ms": 1796235398477,
-          "end_ms": 1796241457590,
-          "start": "2026-12-02T20:16:38+02:00",
-          "end": "2026-12-02T21:57:37+02:00",
-          "year": 1982
-        },
         {
           "title": "National Lampoon's Vacation",
           "kind": "movie",
