@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-03T01:06:13+02:00",
-  "generated_at_ms": 1796252773245,
+  "generated_at": "2026-12-03T01:36:26+02:00",
+  "generated_at_ms": 1796254586599,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796252773181,
-    "end_ms": 1796425573181,
-    "start": "2026-12-03T01:06:13+02:00",
-    "end": "2026-12-05T01:06:13+02:00"
+    "start_ms": 1796254586422,
+    "end_ms": 1796427386422,
+    "start": "2026-12-03T01:36:26+02:00",
+    "end": "2026-12-05T01:36:26+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Kenny Doesn't Live Here Anymore",
-          "kind": "episode",
-          "start_ms": 1796252644232,
-          "end_ms": 1796254459287,
-          "start": "2026-12-03T01:04:04+02:00",
-          "end": "2026-12-03T01:34:19+02:00",
-          "show": "The War at Home",
-          "year": 2007
-        },
         {
           "title": "Take This Job and Bleep It",
           "kind": "episode",
@@ -167,16 +157,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The English Patient",
-          "kind": "episode",
-          "start_ms": 1796252566030,
-          "end_ms": 1796254218762,
-          "start": "2026-12-03T01:02:46+02:00",
-          "end": "2026-12-03T01:30:18+02:00",
-          "show": "Seinfeld",
-          "year": 1997
-        },
         {
           "title": "The Frogger",
           "kind": "episode",
