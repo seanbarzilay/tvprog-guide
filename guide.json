@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-02T20:44:17+02:00",
-  "generated_at_ms": 1796237057225,
+  "generated_at": "2026-12-02T21:04:25+02:00",
+  "generated_at_ms": 1796238265988,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796237057177,
-    "end_ms": 1796409857177,
-    "start": "2026-12-02T20:44:17+02:00",
-    "end": "2026-12-04T20:44:17+02:00"
+    "start_ms": 1796238265935,
+    "end_ms": 1796411065935,
+    "start": "2026-12-02T21:04:25+02:00",
+    "end": "2026-12-04T21:04:25+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Gaza Strip",
-          "kind": "episode",
-          "start_ms": 1796236215116,
-          "end_ms": 1796238014869,
-          "start": "2026-12-02T20:30:15+02:00",
-          "end": "2026-12-02T21:00:14+02:00",
-          "show": "The War at Home",
-          "year": 2006
-        },
         {
           "title": "Corkscrewed",
           "kind": "episode",
@@ -177,16 +167,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Switch",
-          "kind": "episode",
-          "start_ms": 1796236386050,
-          "end_ms": 1796238030116,
-          "start": "2026-12-02T20:33:06+02:00",
-          "end": "2026-12-02T21:00:30+02:00",
-          "show": "Seinfeld",
-          "year": 1995
-        },
         {
           "title": "The Jimmy",
           "kind": "episode",
