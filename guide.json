@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-02T18:03:05+02:00",
-  "generated_at_ms": 1796227385981,
+  "generated_at": "2026-12-02T18:13:10+02:00",
+  "generated_at_ms": 1796227990239,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796227385921,
-    "end_ms": 1796400185921,
-    "start": "2026-12-02T18:03:05+02:00",
-    "end": "2026-12-04T18:03:05+02:00"
+    "start_ms": 1796227990181,
+    "end_ms": 1796400790181,
+    "start": "2026-12-02T18:13:10+02:00",
+    "end": "2026-12-04T18:13:10+02:00"
   },
   "channels": [
     {
@@ -187,16 +187,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Non-Fat Yogurt",
-          "kind": "episode",
-          "start_ms": 1796225698701,
-          "end_ms": 1796227438181,
-          "start": "2026-12-02T17:34:58+02:00",
-          "end": "2026-12-02T18:03:58+02:00",
-          "show": "Seinfeld",
-          "year": 1993
-        },
         {
           "title": "The Masseuse",
           "kind": "episode",
