@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-02T15:31:59+02:00",
-  "generated_at_ms": 1796218319237,
+  "generated_at": "2026-12-02T16:02:12+02:00",
+  "generated_at_ms": 1796220132491,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796218319172,
-    "end_ms": 1796391119172,
-    "start": "2026-12-02T15:31:59+02:00",
-    "end": "2026-12-04T15:31:59+02:00"
+    "start_ms": 1796220132437,
+    "end_ms": 1796392932437,
+    "start": "2026-12-02T16:02:12+02:00",
+    "end": "2026-12-04T16:02:12+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "The West Palm Beach Story",
-          "kind": "episode",
-          "start_ms": 1796218230046,
-          "end_ms": 1796220014933,
-          "start": "2026-12-02T15:30:30+02:00",
-          "end": "2026-12-02T16:00:14+02:00",
-          "show": "The War at Home",
-          "year": 2006
-        },
         {
           "title": "The Runaways",
           "kind": "episode",
@@ -177,11 +167,59 @@
           "title": "A Lower-Middle-Upper-Middle-Class Problem",
           "kind": "episode",
           "start_ms": 1796247259059,
-          "end_ms": 1796249029171,
+          "end_ms": 1796249044147,
           "start": "2026-12-02T23:34:19+02:00",
-          "end": "2026-12-03T00:03:49+02:00",
+          "end": "2026-12-03T00:04:04+02:00",
           "show": "The War at Home",
           "year": 2007
+        },
+        {
+          "title": "Zero Tolerance",
+          "kind": "episode",
+          "start_ms": 1796249044147,
+          "end_ms": 1796250844147,
+          "start": "2026-12-03T00:04:04+02:00",
+          "end": "2026-12-03T00:34:04+02:00",
+          "show": "The War at Home",
+          "year": 2007
+        },
+        {
+          "title": "No Weddings and a Funeral",
+          "kind": "episode",
+          "start_ms": 1796250844147,
+          "end_ms": 1796252644232,
+          "start": "2026-12-03T00:34:04+02:00",
+          "end": "2026-12-03T01:04:04+02:00",
+          "show": "The War at Home",
+          "year": 2007
+        },
+        {
+          "title": "Kenny Doesn't Live Here Anymore",
+          "kind": "episode",
+          "start_ms": 1796252644232,
+          "end_ms": 1796254459287,
+          "start": "2026-12-03T01:04:04+02:00",
+          "end": "2026-12-03T01:34:19+02:00",
+          "show": "The War at Home",
+          "year": 2007
+        },
+        {
+          "title": "Take This Job and Bleep It",
+          "kind": "episode",
+          "start_ms": 1796254459287,
+          "end_ms": 1796255826336,
+          "start": "2026-12-03T01:34:19+02:00",
+          "end": "2026-12-03T01:57:06+02:00",
+          "show": "The War at Home",
+          "year": 2007
+        },
+        {
+          "title": "Off air",
+          "kind": "off",
+          "start_ms": 1796255826336,
+          "end_ms": 1796270400000,
+          "start": "2026-12-03T01:57:06+02:00",
+          "end": "2026-12-03T06:00:00+02:00"
         }
       ]
     },
@@ -190,14 +228,12 @@
       "name": "Seinfeld (JP CMs)",
       "programs": [
         {
-          "title": "The Implant",
-          "kind": "episode",
-          "start_ms": 1796218212885,
+          "title": "Off air",
+          "kind": "off",
+          "start_ms": 1796220000000,
           "end_ms": 1796220165617,
-          "start": "2026-12-02T15:30:12+02:00",
-          "end": "2026-12-02T16:02:45+02:00",
-          "show": "Seinfeld",
-          "year": 1993
+          "start": "2026-12-02T16:00:00+02:00",
+          "end": "2026-12-02T16:02:45+02:00"
         },
         {
           "title": "The Smelly Car",
@@ -363,11 +399,49 @@
           "title": "The Wig Master",
           "kind": "episode",
           "start_ms": 1796248818743,
-          "end_ms": 1796249418743,
+          "end_ms": 1796250663951,
           "start": "2026-12-03T00:00:18+02:00",
-          "end": "2026-12-03T00:10:18+02:00",
+          "end": "2026-12-03T00:31:03+02:00",
           "show": "Seinfeld",
           "year": 1996
+        },
+        {
+          "title": "The Abstinence",
+          "kind": "episode",
+          "start_ms": 1796250663951,
+          "end_ms": 1796252566030,
+          "start": "2026-12-03T00:31:03+02:00",
+          "end": "2026-12-03T01:02:46+02:00",
+          "show": "Seinfeld",
+          "year": 1996
+        },
+        {
+          "title": "The English Patient",
+          "kind": "episode",
+          "start_ms": 1796252566030,
+          "end_ms": 1796254218762,
+          "start": "2026-12-03T01:02:46+02:00",
+          "end": "2026-12-03T01:30:18+02:00",
+          "show": "Seinfeld",
+          "year": 1997
+        },
+        {
+          "title": "The Frogger",
+          "kind": "episode",
+          "start_ms": 1796254218762,
+          "end_ms": 1796255626208,
+          "start": "2026-12-03T01:30:18+02:00",
+          "end": "2026-12-03T01:53:46+02:00",
+          "show": "Seinfeld",
+          "year": 1998
+        },
+        {
+          "title": "Off air",
+          "kind": "off",
+          "start_ms": 1796255626208,
+          "end_ms": 1796263259466,
+          "start": "2026-12-03T01:53:46+02:00",
+          "end": "2026-12-03T04:00:59+02:00"
         }
       ]
     },
@@ -378,9 +452,9 @@
         {
           "title": "Harry Potter and the Goblet of Fire",
           "kind": "movie",
-          "start_ms": 1796215883260,
+          "start_ms": 1796219424027,
           "end_ms": 1796227117540,
-          "start": "2026-12-02T14:51:23+02:00",
+          "start": "2026-12-02T15:50:24+02:00",
           "end": "2026-12-02T17:58:37+02:00",
           "year": 2005
         },
@@ -410,6 +484,14 @@
           "start": "2026-12-02T23:30:37+02:00",
           "end": "2026-12-03T01:56:42+02:00",
           "year": 2010
+        },
+        {
+          "title": "Off air",
+          "kind": "off",
+          "start_ms": 1796255802732,
+          "end_ms": 1796263221160,
+          "start": "2026-12-03T01:56:42+02:00",
+          "end": "2026-12-03T04:00:21+02:00"
         }
       ]
     },
@@ -420,9 +502,9 @@
         {
           "title": "The Pink Panther Strikes Again",
           "kind": "movie",
-          "start_ms": 1796214678109,
+          "start_ms": 1796219638549,
           "end_ms": 1796221981529,
-          "start": "2026-12-02T14:31:18+02:00",
+          "start": "2026-12-02T15:53:58+02:00",
           "end": "2026-12-02T16:33:01+02:00",
           "year": 1976
         },
@@ -466,10 +548,19 @@
           "title": "Top Secret!",
           "kind": "movie",
           "start_ms": 1796248778453,
-          "end_ms": 1796249378453,
+          "end_ms": 1796256129090,
           "start": "2026-12-02T23:59:38+02:00",
-          "end": "2026-12-03T00:09:38+02:00",
+          "end": "2026-12-03T02:02:09+02:00",
           "year": 1984
+        },
+        {
+          "title": "The Kid",
+          "kind": "movie",
+          "start_ms": 1796256129090,
+          "end_ms": 1796263257411,
+          "start": "2026-12-03T02:02:09+02:00",
+          "end": "2026-12-03T04:00:57+02:00",
+          "year": 1921
         }
       ]
     }
