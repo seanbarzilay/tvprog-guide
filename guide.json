@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-02T20:24:08+02:00",
-  "generated_at_ms": 1796235848257,
+  "generated_at": "2026-12-02T20:34:12+02:00",
+  "generated_at_ms": 1796236452716,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796235848201,
-    "end_ms": 1796408648201,
-    "start": "2026-12-02T20:24:08+02:00",
-    "end": "2026-12-04T20:24:08+02:00"
+    "start_ms": 1796236452668,
+    "end_ms": 1796409252668,
+    "start": "2026-12-02T20:34:12+02:00",
+    "end": "2026-12-04T20:34:12+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Love This",
-          "kind": "episode",
-          "start_ms": 1796234429930,
-          "end_ms": 1796236215116,
-          "start": "2026-12-02T20:00:29+02:00",
-          "end": "2026-12-02T20:30:15+02:00",
-          "show": "The War at Home",
-          "year": 2006
-        },
         {
           "title": "Gaza Strip",
           "kind": "episode",
@@ -187,16 +177,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Soup",
-          "kind": "episode",
-          "start_ms": 1796234414912,
-          "end_ms": 1796236386050,
-          "start": "2026-12-02T20:00:14+02:00",
-          "end": "2026-12-02T20:33:06+02:00",
-          "show": "Seinfeld",
-          "year": 1994
-        },
         {
           "title": "The Switch",
           "kind": "episode",
