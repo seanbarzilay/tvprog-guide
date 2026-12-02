@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-02T13:00:52+02:00",
-  "generated_at_ms": 1796209252171,
+  "generated_at": "2026-12-02T13:10:54+02:00",
+  "generated_at_ms": 1796209854305,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796209251925,
-    "end_ms": 1796382051925,
-    "start": "2026-12-02T13:00:51+02:00",
-    "end": "2026-12-04T13:00:51+02:00"
+    "start_ms": 1796209854241,
+    "end_ms": 1796382654241,
+    "start": "2026-12-02T13:10:54+02:00",
+    "end": "2026-12-04T13:10:54+02:00"
   },
   "channels": [
     {
@@ -239,16 +239,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Watch",
-          "kind": "episode",
-          "start_ms": 1796207429909,
-          "end_ms": 1796209349745,
-          "start": "2026-12-02T12:30:29+02:00",
-          "end": "2026-12-02T13:02:29+02:00",
-          "show": "Seinfeld",
-          "year": 1992
-        },
         {
           "title": "The Opera",
           "kind": "episode",
