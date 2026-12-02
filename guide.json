@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-02T16:02:12+02:00",
-  "generated_at_ms": 1796220132491,
+  "generated_at": "2026-12-02T16:12:16+02:00",
+  "generated_at_ms": 1796220736977,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796220132437,
-    "end_ms": 1796392932437,
-    "start": "2026-12-02T16:02:12+02:00",
-    "end": "2026-12-04T16:02:12+02:00"
+    "start_ms": 1796220736921,
+    "end_ms": 1796393536921,
+    "start": "2026-12-02T16:12:16+02:00",
+    "end": "2026-12-04T16:12:16+02:00"
   },
   "channels": [
     {
@@ -227,14 +227,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "Off air",
-          "kind": "off",
-          "start_ms": 1796220000000,
-          "end_ms": 1796220165617,
-          "start": "2026-12-02T16:00:00+02:00",
-          "end": "2026-12-02T16:02:45+02:00"
-        },
         {
           "title": "The Smelly Car",
           "kind": "episode",
