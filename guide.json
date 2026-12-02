@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-02T22:35:06+02:00",
-  "generated_at_ms": 1796243706433,
+  "generated_at": "2026-12-02T23:05:19+02:00",
+  "generated_at_ms": 1796245519838,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796243706200,
-    "end_ms": 1796416506200,
-    "start": "2026-12-02T22:35:06+02:00",
-    "end": "2026-12-04T22:35:06+02:00"
+    "start_ms": 1796245519679,
+    "end_ms": 1796418319679,
+    "start": "2026-12-02T23:05:19+02:00",
+    "end": "2026-12-04T23:05:19+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Put on a Happy Face",
-          "kind": "episode",
-          "start_ms": 1796243644104,
-          "end_ms": 1796245443955,
-          "start": "2026-12-02T22:34:04+02:00",
-          "end": "2026-12-02T23:04:03+02:00",
-          "show": "The War at Home",
-          "year": 2007
-        },
         {
           "title": "It's Not Easy Being Green",
           "kind": "episode",
@@ -137,16 +127,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "Seinfeld.S07E02.The.Postponement",
-          "kind": "episode",
-          "start_ms": 1796243433875,
-          "end_ms": 1796245219827,
-          "start": "2026-12-02T22:30:33+02:00",
-          "end": "2026-12-02T23:00:19+02:00",
-          "show": "Seinfeld",
-          "year": 2007
-        },
         {
           "title": "The Shower Head",
           "kind": "episode",
