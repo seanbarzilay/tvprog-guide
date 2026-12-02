@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-03T00:05:46+02:00",
-  "generated_at_ms": 1796249146728,
+  "generated_at": "2026-12-03T00:35:59+02:00",
+  "generated_at_ms": 1796250959976,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796249146677,
-    "end_ms": 1796421946677,
-    "start": "2026-12-03T00:05:46+02:00",
-    "end": "2026-12-05T00:05:46+02:00"
+    "start_ms": 1796250959919,
+    "end_ms": 1796423759919,
+    "start": "2026-12-03T00:35:59+02:00",
+    "end": "2026-12-05T00:35:59+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Zero Tolerance",
-          "kind": "episode",
-          "start_ms": 1796249044147,
-          "end_ms": 1796250844147,
-          "start": "2026-12-03T00:04:04+02:00",
-          "end": "2026-12-03T00:34:04+02:00",
-          "show": "The War at Home",
-          "year": 2007
-        },
         {
           "title": "No Weddings and a Funeral",
           "kind": "episode",
@@ -187,16 +177,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Wig Master",
-          "kind": "episode",
-          "start_ms": 1796248818743,
-          "end_ms": 1796250663951,
-          "start": "2026-12-03T00:00:18+02:00",
-          "end": "2026-12-03T00:31:03+02:00",
-          "show": "Seinfeld",
-          "year": 1996
-        },
         {
           "title": "The Abstinence",
           "kind": "episode",
