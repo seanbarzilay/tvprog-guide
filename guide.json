@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-02T18:13:10+02:00",
-  "generated_at_ms": 1796227990239,
+  "generated_at": "2026-12-02T18:33:19+02:00",
+  "generated_at_ms": 1796229199223,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796227990181,
-    "end_ms": 1796400790181,
-    "start": "2026-12-02T18:13:10+02:00",
-    "end": "2026-12-04T18:13:10+02:00"
+    "start_ms": 1796229199174,
+    "end_ms": 1796401999174,
+    "start": "2026-12-02T18:33:19+02:00",
+    "end": "2026-12-04T18:33:19+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Super Dave",
-          "kind": "episode",
-          "start_ms": 1796227215139,
-          "end_ms": 1796229030046,
-          "start": "2026-12-02T18:00:15+02:00",
-          "end": "2026-12-02T18:30:30+02:00",
-          "show": "The War at Home",
-          "year": 2006
-        },
         {
           "title": "Car Wars",
           "kind": "episode",
@@ -187,16 +177,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Masseuse",
-          "kind": "episode",
-          "start_ms": 1796227438181,
-          "end_ms": 1796229014805,
-          "start": "2026-12-02T18:03:58+02:00",
-          "end": "2026-12-02T18:30:14+02:00",
-          "show": "Seinfeld",
-          "year": 1993
-        },
         {
           "title": "The Cigar Store Indian",
           "kind": "episode",
@@ -402,15 +382,6 @@
       "number": 124,
       "name": "Slapstick Movies",
       "programs": [
-        {
-          "title": "Revenge of the Pink Panther",
-          "kind": "movie",
-          "start_ms": 1796221981529,
-          "end_ms": 1796229134297,
-          "start": "2026-12-02T16:33:01+02:00",
-          "end": "2026-12-02T18:32:14+02:00",
-          "year": 1978
-        },
         {
           "title": "Airplane!",
           "kind": "movie",
