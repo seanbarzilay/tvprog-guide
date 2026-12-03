@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-03T21:35:15+02:00",
-  "generated_at_ms": 1796326515228,
+  "generated_at": "2026-12-03T22:05:28+02:00",
+  "generated_at_ms": 1796328328490,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796326515173,
-    "end_ms": 1796499315173,
-    "start": "2026-12-03T21:35:15+02:00",
-    "end": "2026-12-05T21:35:15+02:00"
+    "start_ms": 1796328328432,
+    "end_ms": 1796501128432,
+    "start": "2026-12-03T22:05:28+02:00",
+    "end": "2026-12-05T22:05:28+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Love is Blind",
-          "kind": "episode",
-          "start_ms": 1796326214907,
-          "end_ms": 1796328244019,
-          "start": "2026-12-03T21:30:14+02:00",
-          "end": "2026-12-03T22:04:04+02:00",
-          "show": "The War at Home",
-          "year": 2006
-        },
         {
           "title": "Out & In",
           "kind": "episode",
@@ -157,16 +147,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Smelly Car",
-          "kind": "episode",
-          "start_ms": 1796326270511,
-          "end_ms": 1796328085688,
-          "start": "2026-12-03T21:31:10+02:00",
-          "end": "2026-12-03T22:01:25+02:00",
-          "show": "Seinfeld",
-          "year": 1993
-        },
         {
           "title": "The Non-Fat Yogurt",
           "kind": "episode",
@@ -342,15 +322,6 @@
       "number": 124,
       "name": "Slapstick Movies",
       "programs": [
-        {
-          "title": "Airplane II: The Sequel",
-          "kind": "movie",
-          "start_ms": 1796321798477,
-          "end_ms": 1796327857590,
-          "start": "2026-12-03T20:16:38+02:00",
-          "end": "2026-12-03T21:57:37+02:00",
-          "year": 1982
-        },
         {
           "title": "National Lampoon's Vacation",
           "kind": "movie",
