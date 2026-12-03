@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-03T17:33:28+02:00",
-  "generated_at_ms": 1796312008975,
+  "generated_at": "2026-12-03T17:43:33+02:00",
+  "generated_at_ms": 1796312613246,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796312008926,
-    "end_ms": 1796484808926,
-    "start": "2026-12-03T17:33:28+02:00",
-    "end": "2026-12-05T17:33:28+02:00"
+    "start_ms": 1796312613189,
+    "end_ms": 1796485413189,
+    "start": "2026-12-03T17:43:33+02:00",
+    "end": "2026-12-05T17:43:33+02:00"
   },
   "channels": [
     {
@@ -197,16 +197,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Shower Head",
-          "kind": "episode",
-          "start_ms": 1796310298701,
-          "end_ms": 1796312038181,
-          "start": "2026-12-03T17:04:58+02:00",
-          "end": "2026-12-03T17:33:58+02:00",
-          "show": "Seinfeld",
-          "year": 1996
-        },
         {
           "title": "The Friars Club",
           "kind": "episode",
