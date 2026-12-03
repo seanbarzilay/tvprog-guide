@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-03T17:03:15+02:00",
-  "generated_at_ms": 1796310195489,
+  "generated_at": "2026-12-03T17:13:19+02:00",
+  "generated_at_ms": 1796310799996,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796310195435,
-    "end_ms": 1796482995435,
-    "start": "2026-12-03T17:03:15+02:00",
-    "end": "2026-12-05T17:03:15+02:00"
+    "start_ms": 1796310799943,
+    "end_ms": 1796483599943,
+    "start": "2026-12-03T17:13:19+02:00",
+    "end": "2026-12-05T17:13:19+02:00"
   },
   "channels": [
     {
@@ -207,16 +207,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Wife",
-          "kind": "episode",
-          "start_ms": 1796308259977,
-          "end_ms": 1796310298701,
-          "start": "2026-12-03T16:30:59+02:00",
-          "end": "2026-12-03T17:04:58+02:00",
-          "show": "Seinfeld",
-          "year": 1994
-        },
         {
           "title": "The Shower Head",
           "kind": "episode",
