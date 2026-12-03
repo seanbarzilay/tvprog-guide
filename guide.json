@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-03T20:04:35+02:00",
-  "generated_at_ms": 1796321075255,
+  "generated_at": "2026-12-03T20:24:44+02:00",
+  "generated_at_ms": 1796322284232,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796321075184,
-    "end_ms": 1796493875184,
-    "start": "2026-12-03T20:04:35+02:00",
-    "end": "2026-12-05T20:04:35+02:00"
+    "start_ms": 1796322284180,
+    "end_ms": 1796495084180,
+    "start": "2026-12-03T20:24:44+02:00",
+    "end": "2026-12-05T20:24:44+02:00"
   },
   "channels": [
     {
@@ -411,15 +411,6 @@
       "number": 124,
       "name": "Slapstick Movies",
       "programs": [
-        {
-          "title": "Airplane!",
-          "kind": "movie",
-          "start_ms": 1796320561006,
-          "end_ms": 1796321798477,
-          "start": "2026-12-03T19:56:01+02:00",
-          "end": "2026-12-03T20:16:38+02:00",
-          "year": 1980
-        },
         {
           "title": "Airplane II: The Sequel",
           "kind": "movie",
