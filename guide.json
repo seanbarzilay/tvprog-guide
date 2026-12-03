@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-03T10:30:20+02:00",
-  "generated_at_ms": 1796286620712,
+  "generated_at": "2026-12-03T11:00:35+02:00",
+  "generated_at_ms": 1796288435534,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796286620658,
-    "end_ms": 1796459420658,
-    "start": "2026-12-03T10:30:20+02:00",
-    "end": "2026-12-05T10:30:20+02:00"
+    "start_ms": 1796288435477,
+    "end_ms": 1796461235477,
+    "start": "2026-12-03T11:00:35+02:00",
+    "end": "2026-12-05T11:00:35+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Breaking Up Is Hard to Do",
-          "kind": "episode",
-          "start_ms": 1796286614933,
-          "end_ms": 1796288414976,
-          "start": "2026-12-03T10:30:14+02:00",
-          "end": "2026-12-03T11:00:14+02:00",
-          "show": "The War at Home",
-          "year": 2005
-        },
         {
           "title": "It's a Living",
           "kind": "episode",
