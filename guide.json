@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-03T23:05:55+02:00",
-  "generated_at_ms": 1796331955481,
+  "generated_at": "2026-12-03T23:36:08+02:00",
+  "generated_at_ms": 1796333768748,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796331955434,
-    "end_ms": 1796504755434,
-    "start": "2026-12-03T23:05:55+02:00",
-    "end": "2026-12-05T23:05:55+02:00"
+    "start_ms": 1796333768677,
+    "end_ms": 1796506568677,
+    "start": "2026-12-03T23:36:08+02:00",
+    "end": "2026-12-05T23:36:08+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "It's Not Easy Being Green",
-          "kind": "episode",
-          "start_ms": 1796331843955,
-          "end_ms": 1796333659059,
-          "start": "2026-12-03T23:04:03+02:00",
-          "end": "2026-12-03T23:34:19+02:00",
-          "show": "The War at Home",
-          "year": 2007
-        },
         {
           "title": "A Lower-Middle-Upper-Middle-Class Problem",
           "kind": "episode",
@@ -128,16 +118,6 @@
       "name": "Seinfeld (JP CMs)",
       "programs": [
         {
-          "title": "The Shower Head",
-          "kind": "episode",
-          "start_ms": 1796331685530,
-          "end_ms": 1796333470556,
-          "start": "2026-12-03T23:01:25+02:00",
-          "end": "2026-12-03T23:31:10+02:00",
-          "show": "Seinfeld",
-          "year": 1996
-        },
-        {
           "title": "The Friars Club",
           "kind": "episode",
           "start_ms": 1796333470556,
@@ -241,15 +221,6 @@
       "number": 123,
       "name": "Harry Potter",
       "programs": [
-        {
-          "title": "Harry Potter and the Half-Blood Prince",
-          "kind": "movie",
-          "start_ms": 1796323330696,
-          "end_ms": 1796333437452,
-          "start": "2026-12-03T20:42:10+02:00",
-          "end": "2026-12-03T23:30:37+02:00",
-          "year": 2009
-        },
         {
           "title": "Harry Potter and the Deathly Hallows: Part 1",
           "kind": "movie",
