@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-03T12:41:19+02:00",
-  "generated_at_ms": 1796294479982,
+  "generated_at": "2026-12-03T13:01:28+02:00",
+  "generated_at_ms": 1796295688738,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796294479926,
-    "end_ms": 1796467279926,
-    "start": "2026-12-03T12:41:19+02:00",
-    "end": "2026-12-05T12:41:19+02:00"
+    "start_ms": 1796295688679,
+    "end_ms": 1796468488679,
+    "start": "2026-12-03T13:01:28+02:00",
+    "end": "2026-12-05T13:01:28+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "How Do You Spell Relief?",
-          "kind": "episode",
-          "start_ms": 1796293814933,
-          "end_ms": 1796295606291,
-          "start": "2026-12-03T12:30:14+02:00",
-          "end": "2026-12-03T13:00:06+02:00",
-          "show": "The War at Home",
-          "year": 2006
-        },
         {
           "title": "Looney Tunes",
           "kind": "episode",
@@ -249,16 +239,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "Seinfeld.S03E03.The.Dog",
-          "kind": "episode",
-          "start_ms": 1796293949745,
-          "end_ms": 1796295615046,
-          "start": "2026-12-03T12:32:29+02:00",
-          "end": "2026-12-03T13:00:15+02:00",
-          "show": "Seinfeld",
-          "year": 2007
-        },
         {
           "title": "The Library",
           "kind": "episode",
