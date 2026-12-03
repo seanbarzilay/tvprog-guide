@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-04T00:06:20+02:00",
-  "generated_at_ms": 1796335580709,
+  "generated_at": "2026-12-04T00:36:35+02:00",
+  "generated_at_ms": 1796337395487,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796335580652,
-    "end_ms": 1796508380652,
-    "start": "2026-12-04T00:06:20+02:00",
-    "end": "2026-12-06T00:06:20+02:00"
+    "start_ms": 1796337395440,
+    "end_ms": 1796510195440,
+    "start": "2026-12-04T00:36:35+02:00",
+    "end": "2026-12-06T00:36:35+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Zero Tolerance",
-          "kind": "episode",
-          "start_ms": 1796335444147,
-          "end_ms": 1796337244147,
-          "start": "2026-12-04T00:04:04+02:00",
-          "end": "2026-12-04T00:34:04+02:00",
-          "show": "The War at Home",
-          "year": 2007
-        },
         {
           "title": "No Weddings and a Funeral",
           "kind": "episode",
@@ -187,16 +177,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "Male Unbonding",
-          "kind": "episode",
-          "start_ms": 1796335315772,
-          "end_ms": 1796337217880,
-          "start": "2026-12-04T00:01:55+02:00",
-          "end": "2026-12-04T00:33:37+02:00",
-          "show": "Seinfeld",
-          "year": 1990
-        },
         {
           "title": "Seinfeld.S03E03.The.Dog",
           "kind": "episode",
