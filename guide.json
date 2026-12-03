@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-03T20:44:52+02:00",
-  "generated_at_ms": 1796323492986,
+  "generated_at": "2026-12-03T21:05:01+02:00",
+  "generated_at_ms": 1796324701732,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796323492936,
-    "end_ms": 1796496292936,
-    "start": "2026-12-03T20:44:52+02:00",
-    "end": "2026-12-05T20:44:52+02:00"
+    "start_ms": 1796324701680,
+    "end_ms": 1796497501680,
+    "start": "2026-12-03T21:05:01+02:00",
+    "end": "2026-12-05T21:05:01+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Gaza Strip",
-          "kind": "episode",
-          "start_ms": 1796322615116,
-          "end_ms": 1796324414869,
-          "start": "2026-12-03T20:30:15+02:00",
-          "end": "2026-12-03T21:00:14+02:00",
-          "show": "The War at Home",
-          "year": 2006
-        },
         {
           "title": "Corkscrewed",
           "kind": "episode",
@@ -177,16 +167,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Implant",
-          "kind": "episode",
-          "start_ms": 1796322685758,
-          "end_ms": 1796324541707,
-          "start": "2026-12-03T20:31:25+02:00",
-          "end": "2026-12-03T21:02:21+02:00",
-          "show": "Seinfeld",
-          "year": 1993
-        },
         {
           "title": "The Junior Mint",
           "kind": "episode",
