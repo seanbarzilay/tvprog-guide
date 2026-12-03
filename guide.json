@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-03T16:02:48+02:00",
-  "generated_at_ms": 1796306568786,
+  "generated_at": "2026-12-03T16:33:02+02:00",
+  "generated_at_ms": 1796308382231,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796306568713,
-    "end_ms": 1796479368713,
-    "start": "2026-12-03T16:02:48+02:00",
-    "end": "2026-12-05T16:02:48+02:00"
+    "start_ms": 1796308382180,
+    "end_ms": 1796481182180,
+    "start": "2026-12-03T16:33:02+02:00",
+    "end": "2026-12-05T16:33:02+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "The Runaways",
-          "kind": "episode",
-          "start_ms": 1796306414933,
-          "end_ms": 1796308215000,
-          "start": "2026-12-03T16:00:14+02:00",
-          "end": "2026-12-03T16:30:15+02:00",
-          "show": "The War at Home",
-          "year": 2006
-        },
         {
           "title": "Drive Me Crazy",
           "kind": "episode",
@@ -227,16 +217,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Non-Fat Yogurt",
-          "kind": "episode",
-          "start_ms": 1796306415069,
-          "end_ms": 1796308259977,
-          "start": "2026-12-03T16:00:15+02:00",
-          "end": "2026-12-03T16:30:59+02:00",
-          "show": "Seinfeld",
-          "year": 1993
-        },
         {
           "title": "The Wife",
           "kind": "episode",
@@ -491,15 +471,6 @@
       "number": 124,
       "name": "Slapstick Movies",
       "programs": [
-        {
-          "title": "The Pink Panther Strikes Again",
-          "kind": "movie",
-          "start_ms": 1796306038549,
-          "end_ms": 1796308381529,
-          "start": "2026-12-03T15:53:58+02:00",
-          "end": "2026-12-03T16:33:01+02:00",
-          "year": 1976
-        },
         {
           "title": "Revenge of the Pink Panther",
           "kind": "movie",
