@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-03T21:05:01+02:00",
-  "generated_at_ms": 1796324701732,
+  "generated_at": "2026-12-03T21:35:15+02:00",
+  "generated_at_ms": 1796326515228,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796324701680,
-    "end_ms": 1796497501680,
-    "start": "2026-12-03T21:05:01+02:00",
-    "end": "2026-12-05T21:05:01+02:00"
+    "start_ms": 1796326515173,
+    "end_ms": 1796499315173,
+    "start": "2026-12-03T21:35:15+02:00",
+    "end": "2026-12-05T21:35:15+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Corkscrewed",
-          "kind": "episode",
-          "start_ms": 1796324414869,
-          "end_ms": 1796326214907,
-          "start": "2026-12-03T21:00:14+02:00",
-          "end": "2026-12-03T21:30:14+02:00",
-          "show": "The War at Home",
-          "year": 2006
-        },
         {
           "title": "Love is Blind",
           "kind": "episode",
@@ -167,16 +157,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Junior Mint",
-          "kind": "episode",
-          "start_ms": 1796324541707,
-          "end_ms": 1796326270511,
-          "start": "2026-12-03T21:02:21+02:00",
-          "end": "2026-12-03T21:31:10+02:00",
-          "show": "Seinfeld",
-          "year": 1993
-        },
         {
           "title": "The Smelly Car",
           "kind": "episode",
