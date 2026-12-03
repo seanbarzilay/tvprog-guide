@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-03T09:09:46+02:00",
-  "generated_at_ms": 1796281786729,
+  "generated_at": "2026-12-03T09:39:59+02:00",
+  "generated_at_ms": 1796283599984,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796281786671,
-    "end_ms": 1796454586671,
-    "start": "2026-12-03T09:09:46+02:00",
-    "end": "2026-12-05T09:09:46+02:00"
+    "start_ms": 1796283599931,
+    "end_ms": 1796456399931,
+    "start": "2026-12-03T09:39:59+02:00",
+    "end": "2026-12-05T09:39:59+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Cheers",
-          "kind": "episode",
-          "start_ms": 1796281214805,
-          "end_ms": 1796283014933,
-          "start": "2026-12-03T09:00:14+02:00",
-          "end": "2026-12-03T09:30:14+02:00",
-          "show": "The War at Home",
-          "year": 2005
-        },
         {
           "title": "The Empire Spanks Back",
           "kind": "episode",
@@ -239,16 +229,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Junior Mint",
-          "kind": "episode",
-          "start_ms": 1796281305241,
-          "end_ms": 1796283126677,
-          "start": "2026-12-03T09:01:45+02:00",
-          "end": "2026-12-03T09:32:06+02:00",
-          "show": "Seinfeld",
-          "year": 1993
-        },
         {
           "title": "The Smelly Car",
           "kind": "episode",
