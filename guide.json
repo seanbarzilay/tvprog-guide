@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-03T12:31:15+02:00",
-  "generated_at_ms": 1796293875732,
+  "generated_at": "2026-12-03T12:41:19+02:00",
+  "generated_at_ms": 1796294479982,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796293875678,
-    "end_ms": 1796466675678,
-    "start": "2026-12-03T12:31:15+02:00",
-    "end": "2026-12-05T12:31:15+02:00"
+    "start_ms": 1796294479926,
+    "end_ms": 1796467279926,
+    "start": "2026-12-03T12:41:19+02:00",
+    "end": "2026-12-05T12:41:19+02:00"
   },
   "channels": [
     {
@@ -249,16 +249,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "Male Unbonding",
-          "kind": "episode",
-          "start_ms": 1796292029909,
-          "end_ms": 1796293949745,
-          "start": "2026-12-03T12:00:29+02:00",
-          "end": "2026-12-03T12:32:29+02:00",
-          "show": "Seinfeld",
-          "year": 1990
-        },
         {
           "title": "Seinfeld.S03E03.The.Dog",
           "kind": "episode",
