@@ -1,26 +1,18 @@
 {
-  "generated_at": "2026-12-03T04:17:37+02:00",
-  "generated_at_ms": 1796264257494,
+  "generated_at": "2026-12-03T06:08:26+02:00",
+  "generated_at_ms": 1796270906988,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796264257436,
-    "end_ms": 1796437057436,
-    "start": "2026-12-03T04:17:37+02:00",
-    "end": "2026-12-05T04:17:37+02:00"
+    "start_ms": 1796270906930,
+    "end_ms": 1796443706930,
+    "start": "2026-12-03T06:08:26+02:00",
+    "end": "2026-12-05T06:08:26+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Off air",
-          "kind": "off",
-          "start_ms": 1796263200000,
-          "end_ms": 1796270431045,
-          "start": "2026-12-03T04:00:00+02:00",
-          "end": "2026-12-03T06:00:31+02:00"
-        },
         {
           "title": "Pilot",
           "kind": "episode",
@@ -238,14 +230,6 @@
       "name": "Seinfeld (JP CMs)",
       "programs": [
         {
-          "title": "Off air",
-          "kind": "off",
-          "start_ms": 1796263200000,
-          "end_ms": 1796270532034,
-          "start": "2026-12-03T04:00:00+02:00",
-          "end": "2026-12-03T06:02:12+02:00"
-        },
-        {
           "title": "Male Unbonding",
           "kind": "episode",
           "start_ms": 1796270532034,
@@ -462,14 +446,6 @@
       "name": "Harry Potter",
       "programs": [
         {
-          "title": "Off air",
-          "kind": "off",
-          "start_ms": 1796263200000,
-          "end_ms": 1796270445061,
-          "start": "2026-12-03T04:00:00+02:00",
-          "end": "2026-12-03T06:00:45+02:00"
-        },
-        {
           "title": "Harry Potter and the Philosopher's Stone",
           "kind": "movie",
           "start_ms": 1796270445061,
@@ -511,14 +487,6 @@
       "number": 124,
       "name": "Slapstick Movies",
       "programs": [
-        {
-          "title": "Off air",
-          "kind": "off",
-          "start_ms": 1796263200000,
-          "end_ms": 1796270489538,
-          "start": "2026-12-03T04:00:00+02:00",
-          "end": "2026-12-03T06:01:29+02:00"
-        },
         {
           "title": "The Kid",
           "kind": "movie",
