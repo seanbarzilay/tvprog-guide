@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-03T15:32:35+02:00",
-  "generated_at_ms": 1796304755264,
+  "generated_at": "2026-12-03T15:42:38+02:00",
+  "generated_at_ms": 1796305358357,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796304755205,
-    "end_ms": 1796477555205,
-    "start": "2026-12-03T15:32:35+02:00",
-    "end": "2026-12-05T15:32:35+02:00"
+    "start_ms": 1796305358301,
+    "end_ms": 1796478158301,
+    "start": "2026-12-03T15:42:38+02:00",
+    "end": "2026-12-05T15:42:38+02:00"
   },
   "channels": [
     {
@@ -189,16 +189,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Junior Mint",
-          "kind": "episode",
-          "start_ms": 1796302812885,
-          "end_ms": 1796304765617,
-          "start": "2026-12-03T15:00:12+02:00",
-          "end": "2026-12-03T15:32:45+02:00",
-          "show": "Seinfeld",
-          "year": 1993
-        },
         {
           "title": "The Smelly Car",
           "kind": "episode",
