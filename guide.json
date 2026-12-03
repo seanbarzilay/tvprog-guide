@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-03T16:33:02+02:00",
-  "generated_at_ms": 1796308382231,
+  "generated_at": "2026-12-03T17:03:15+02:00",
+  "generated_at_ms": 1796310195489,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796308382180,
-    "end_ms": 1796481182180,
-    "start": "2026-12-03T16:33:02+02:00",
-    "end": "2026-12-05T16:33:02+02:00"
+    "start_ms": 1796310195435,
+    "end_ms": 1796482995435,
+    "start": "2026-12-03T17:03:15+02:00",
+    "end": "2026-12-05T17:03:15+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Drive Me Crazy",
-          "kind": "episode",
-          "start_ms": 1796308215000,
-          "end_ms": 1796310014912,
-          "start": "2026-12-03T16:30:15+02:00",
-          "end": "2026-12-03T17:00:14+02:00",
-          "show": "The War at Home",
-          "year": 2006
-        },
         {
           "title": "Back to School",
           "kind": "episode",
