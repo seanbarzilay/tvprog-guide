@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-03T18:03:41+02:00",
-  "generated_at_ms": 1796313821992,
+  "generated_at": "2026-12-03T18:33:55+02:00",
+  "generated_at_ms": 1796315635220,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796313821938,
-    "end_ms": 1796486621938,
-    "start": "2026-12-03T18:03:41+02:00",
-    "end": "2026-12-05T18:03:41+02:00"
+    "start_ms": 1796315635175,
+    "end_ms": 1796488435175,
+    "start": "2026-12-03T18:33:55+02:00",
+    "end": "2026-12-05T18:33:55+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Super Dave",
-          "kind": "episode",
-          "start_ms": 1796313615139,
-          "end_ms": 1796315430046,
-          "start": "2026-12-03T18:00:15+02:00",
-          "end": "2026-12-03T18:30:30+02:00",
-          "show": "The War at Home",
-          "year": 2006
-        },
         {
           "title": "Car Wars",
           "kind": "episode",
@@ -187,16 +177,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "Male Unbonding",
-          "kind": "episode",
-          "start_ms": 1796313627953,
-          "end_ms": 1796315569376,
-          "start": "2026-12-03T18:00:27+02:00",
-          "end": "2026-12-03T18:32:49+02:00",
-          "show": "Seinfeld",
-          "year": 1990
-        },
         {
           "title": "Seinfeld.S03E03.The.Dog",
           "kind": "episode",
@@ -402,15 +382,6 @@
       "number": 124,
       "name": "Slapstick Movies",
       "programs": [
-        {
-          "title": "Revenge of the Pink Panther",
-          "kind": "movie",
-          "start_ms": 1796308381529,
-          "end_ms": 1796315534297,
-          "start": "2026-12-03T16:33:01+02:00",
-          "end": "2026-12-03T18:32:14+02:00",
-          "year": 1978
-        },
         {
           "title": "Airplane!",
           "kind": "movie",
