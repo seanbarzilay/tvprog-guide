@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-04T01:06:48+02:00",
-  "generated_at_ms": 1796339208749,
+  "generated_at": "2026-12-04T01:37:01+02:00",
+  "generated_at_ms": 1796341021973,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796339208686,
-    "end_ms": 1796512008686,
-    "start": "2026-12-04T01:06:48+02:00",
-    "end": "2026-12-06T01:06:48+02:00"
+    "start_ms": 1796341021926,
+    "end_ms": 1796513821926,
+    "start": "2026-12-04T01:37:01+02:00",
+    "end": "2026-12-06T01:37:01+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Kenny Doesn't Live Here Anymore",
-          "kind": "episode",
-          "start_ms": 1796339044232,
-          "end_ms": 1796340859287,
-          "start": "2026-12-04T01:04:04+02:00",
-          "end": "2026-12-04T01:34:19+02:00",
-          "show": "The War at Home",
-          "year": 2007
-        },
         {
           "title": "Take This Job and Bleep It",
           "kind": "episode",
@@ -167,16 +157,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Library",
-          "kind": "episode",
-          "start_ms": 1796338870575,
-          "end_ms": 1796340670575,
-          "start": "2026-12-04T01:01:10+02:00",
-          "end": "2026-12-04T01:31:10+02:00",
-          "show": "Seinfeld",
-          "year": 1991
-        },
         {
           "title": "The Good Samaritan",
           "kind": "episode",
