@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-03T22:05:28+02:00",
-  "generated_at_ms": 1796328328490,
+  "generated_at": "2026-12-03T22:35:41+02:00",
+  "generated_at_ms": 1796330141961,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796328328432,
-    "end_ms": 1796501128432,
-    "start": "2026-12-03T22:05:28+02:00",
-    "end": "2026-12-05T22:05:28+02:00"
+    "start_ms": 1796330141919,
+    "end_ms": 1796502941919,
+    "start": "2026-12-03T22:35:41+02:00",
+    "end": "2026-12-05T22:35:41+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Out & In",
-          "kind": "episode",
-          "start_ms": 1796328244019,
-          "end_ms": 1796330044104,
-          "start": "2026-12-03T22:04:04+02:00",
-          "end": "2026-12-03T22:34:04+02:00",
-          "show": "The War at Home",
-          "year": 2007
-        },
         {
           "title": "Put on a Happy Face",
           "kind": "episode",
@@ -147,16 +137,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Non-Fat Yogurt",
-          "kind": "episode",
-          "start_ms": 1796328085688,
-          "end_ms": 1796329871640,
-          "start": "2026-12-03T22:01:25+02:00",
-          "end": "2026-12-03T22:31:11+02:00",
-          "show": "Seinfeld",
-          "year": 1993
-        },
         {
           "title": "The Wife",
           "kind": "episode",
