@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-03T14:32:08+02:00",
-  "generated_at_ms": 1796301128802,
+  "generated_at": "2026-12-03T14:52:17+02:00",
+  "generated_at_ms": 1796302337475,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796301128745,
-    "end_ms": 1796473928745,
-    "start": "2026-12-03T14:32:08+02:00",
-    "end": "2026-12-05T14:32:08+02:00"
+    "start_ms": 1796302337428,
+    "end_ms": 1796475137428,
+    "start": "2026-12-03T14:52:17+02:00",
+    "end": "2026-12-05T14:52:17+02:00"
   },
   "channels": [
     {
@@ -405,15 +405,6 @@
       "number": 123,
       "name": "Harry Potter",
       "programs": [
-        {
-          "title": "Harry Potter and the Prisoner of Azkaban",
-          "kind": "movie",
-          "start_ms": 1796292476220,
-          "end_ms": 1796302283260,
-          "start": "2026-12-03T12:07:56+02:00",
-          "end": "2026-12-03T14:51:23+02:00",
-          "year": 2004
-        },
         {
           "title": "Harry Potter and the Goblet of Fire",
           "kind": "movie",
