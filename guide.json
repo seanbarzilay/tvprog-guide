@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-03T20:24:44+02:00",
-  "generated_at_ms": 1796322284232,
+  "generated_at": "2026-12-03T20:34:48+02:00",
+  "generated_at_ms": 1796322888746,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796322284180,
-    "end_ms": 1796495084180,
-    "start": "2026-12-03T20:24:44+02:00",
-    "end": "2026-12-05T20:24:44+02:00"
+    "start_ms": 1796322888692,
+    "end_ms": 1796495688692,
+    "start": "2026-12-03T20:34:48+02:00",
+    "end": "2026-12-05T20:34:48+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Love This",
-          "kind": "episode",
-          "start_ms": 1796320829930,
-          "end_ms": 1796322615116,
-          "start": "2026-12-03T20:00:29+02:00",
-          "end": "2026-12-03T20:30:15+02:00",
-          "show": "The War at Home",
-          "year": 2006
-        },
         {
           "title": "Gaza Strip",
           "kind": "episode",
@@ -187,16 +177,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Opera",
-          "kind": "episode",
-          "start_ms": 1796320999198,
-          "end_ms": 1796322685758,
-          "start": "2026-12-03T20:03:19+02:00",
-          "end": "2026-12-03T20:31:25+02:00",
-          "show": "Seinfeld",
-          "year": 1992
-        },
         {
           "title": "The Implant",
           "kind": "episode",
