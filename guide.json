@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-04T12:01:38+02:00",
-  "generated_at_ms": 1796378498976,
+  "generated_at": "2026-12-04T12:11:43+02:00",
+  "generated_at_ms": 1796379103481,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796378498927,
-    "end_ms": 1796551298927,
-    "start": "2026-12-04T12:01:38+02:00",
-    "end": "2026-12-06T12:01:38+02:00"
+    "start_ms": 1796379103422,
+    "end_ms": 1796551903422,
+    "start": "2026-12-04T12:11:43+02:00",
+    "end": "2026-12-06T12:11:43+02:00"
   },
   "channels": [
     {
@@ -505,15 +505,6 @@
       "number": 123,
       "name": "Harry Potter",
       "programs": [
-        {
-          "title": "Harry Potter and the Chamber of Secrets",
-          "kind": "movie",
-          "start_ms": 1796378080418,
-          "end_ms": 1796378876220,
-          "start": "2026-12-04T11:54:40+02:00",
-          "end": "2026-12-04T12:07:56+02:00",
-          "year": 2002
-        },
         {
           "title": "Harry Potter and the Prisoner of Azkaban",
           "kind": "movie",
