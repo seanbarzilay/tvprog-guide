@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-04T07:09:30+02:00",
-  "generated_at_ms": 1796360970230,
+  "generated_at": "2026-12-04T07:39:43+02:00",
+  "generated_at_ms": 1796362783727,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796360970176,
-    "end_ms": 1796533770176,
-    "start": "2026-12-04T07:09:30+02:00",
-    "end": "2026-12-06T07:09:30+02:00"
+    "start_ms": 1796362783679,
+    "end_ms": 1796535583679,
+    "start": "2026-12-04T07:39:43+02:00",
+    "end": "2026-12-06T07:39:43+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "High Crimes",
-          "kind": "episode",
-          "start_ms": 1796360430743,
-          "end_ms": 1796362214506,
-          "start": "2026-12-04T07:00:30+02:00",
-          "end": "2026-12-04T07:30:14+02:00",
-          "show": "The War at Home",
-          "year": 2005
-        },
         {
           "title": "Guess Who's Coming to BBQ?",
           "kind": "episode",
@@ -209,16 +199,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Phone Message",
-          "kind": "episode",
-          "start_ms": 1796360499522,
-          "end_ms": 1796362215061,
-          "start": "2026-12-04T07:01:39+02:00",
-          "end": "2026-12-04T07:30:15+02:00",
-          "show": "Seinfeld",
-          "year": 1991
-        },
         {
           "title": "The Statue",
           "kind": "episode",
