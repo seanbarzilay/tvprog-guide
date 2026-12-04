@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-04T12:11:43+02:00",
-  "generated_at_ms": 1796379103481,
+  "generated_at": "2026-12-04T12:21:47+02:00",
+  "generated_at_ms": 1796379707734,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796379103422,
-    "end_ms": 1796551903422,
-    "start": "2026-12-04T12:11:43+02:00",
-    "end": "2026-12-06T12:11:43+02:00"
+    "start_ms": 1796379707676,
+    "end_ms": 1796552507676,
+    "start": "2026-12-04T12:21:47+02:00",
+    "end": "2026-12-06T12:21:47+02:00"
   },
   "channels": [
     {
@@ -556,15 +556,6 @@
       "number": 124,
       "name": "Slapstick Movies",
       "programs": [
-        {
-          "title": "A Shot in the Dark",
-          "kind": "movie",
-          "start_ms": 1796378370257,
-          "end_ms": 1796379236791,
-          "start": "2026-12-04T11:59:30+02:00",
-          "end": "2026-12-04T12:13:56+02:00",
-          "year": 1964
-        },
         {
           "title": "The Return of the Pink Panther",
           "kind": "movie",
