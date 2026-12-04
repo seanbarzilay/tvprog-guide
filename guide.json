@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-04T06:09:03+02:00",
-  "generated_at_ms": 1796357343478,
+  "generated_at": "2026-12-04T06:39:16+02:00",
+  "generated_at_ms": 1796359156978,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796357343425,
-    "end_ms": 1796530143425,
-    "start": "2026-12-04T06:09:03+02:00",
-    "end": "2026-12-06T06:09:03+02:00"
+    "start_ms": 1796359156932,
+    "end_ms": 1796531956932,
+    "start": "2026-12-04T06:39:16+02:00",
+    "end": "2026-12-06T06:39:16+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Pilot",
-          "kind": "episode",
-          "start_ms": 1796356831045,
-          "end_ms": 1796358629953,
-          "start": "2026-12-04T06:00:31+02:00",
-          "end": "2026-12-04T06:30:29+02:00",
-          "show": "The War at Home",
-          "year": 2005
-        },
         {
           "title": "I.M. What I.M.",
           "kind": "episode",
@@ -229,16 +219,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Stock Tip",
-          "kind": "episode",
-          "start_ms": 1796356932034,
-          "end_ms": 1796358632949,
-          "start": "2026-12-04T06:02:12+02:00",
-          "end": "2026-12-04T06:30:32+02:00",
-          "show": "Seinfeld",
-          "year": 1990
-        },
         {
           "title": "Seinfeld.S02E01.The.Ex-Girlfriend",
           "kind": "episode",
