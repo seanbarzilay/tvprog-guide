@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-04T12:31:51+02:00",
-  "generated_at_ms": 1796380311979,
+  "generated_at": "2026-12-04T12:41:56+02:00",
+  "generated_at_ms": 1796380916471,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796380311927,
-    "end_ms": 1796553111927,
-    "start": "2026-12-04T12:31:51+02:00",
-    "end": "2026-12-06T12:31:51+02:00"
+    "start_ms": 1796380916421,
+    "end_ms": 1796553716421,
+    "start": "2026-12-04T12:41:56+02:00",
+    "end": "2026-12-06T12:41:56+02:00"
   },
   "channels": [
     {
@@ -249,16 +249,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Letter",
-          "kind": "episode",
-          "start_ms": 1796378429909,
-          "end_ms": 1796380349745,
-          "start": "2026-12-04T12:00:29+02:00",
-          "end": "2026-12-04T12:32:29+02:00",
-          "show": "Seinfeld",
-          "year": 1992
-        },
         {
           "title": "Seinfeld.S04E05.The.Wallet",
           "kind": "episode",
