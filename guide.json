@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-04T08:40:10+02:00",
-  "generated_at_ms": 1796366410472,
+  "generated_at": "2026-12-04T09:00:20+02:00",
+  "generated_at_ms": 1796367620043,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796366410422,
-    "end_ms": 1796539210422,
-    "start": "2026-12-04T08:40:10+02:00",
-    "end": "2026-12-06T08:40:10+02:00"
+    "start_ms": 1796367619176,
+    "end_ms": 1796540419176,
+    "start": "2026-12-04T09:00:19+02:00",
+    "end": "2026-12-06T09:00:19+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "The Bigger They Come",
-          "kind": "episode",
-          "start_ms": 1796365830185,
-          "end_ms": 1796367614805,
-          "start": "2026-12-04T08:30:30+02:00",
-          "end": "2026-12-04T09:00:14+02:00",
-          "show": "The War at Home",
-          "year": 2005
-        },
         {
           "title": "Cheers",
           "kind": "episode",
@@ -485,15 +475,6 @@
       "number": 123,
       "name": "Harry Potter",
       "programs": [
-        {
-          "title": "Harry Potter and the Philosopher's Stone",
-          "kind": "movie",
-          "start_ms": 1796363912811,
-          "end_ms": 1796367614976,
-          "start": "2026-12-04T07:58:32+02:00",
-          "end": "2026-12-04T09:00:14+02:00",
-          "year": 2001
-        },
         {
           "title": "Harry Potter and the Chamber of Secrets",
           "kind": "movie",
