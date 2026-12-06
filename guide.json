@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-06T13:39:12+02:00",
-  "generated_at_ms": 1796557152621,
+  "generated_at": "2026-12-06T14:09:26+02:00",
+  "generated_at_ms": 1796558966105,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796557152563,
-    "end_ms": 1796729952563,
-    "start": "2026-12-06T13:39:12+02:00",
-    "end": "2026-12-08T13:39:12+02:00"
+    "start_ms": 1796558966036,
+    "end_ms": 1796731766036,
+    "start": "2026-12-06T14:09:26+02:00",
+    "end": "2026-12-08T14:09:26+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Oh, Grow Up",
-          "kind": "episode",
-          "start_ms": 1796556615018,
-          "end_ms": 1796558415069,
-          "start": "2026-12-06T13:30:15+02:00",
-          "end": "2026-12-06T14:00:15+02:00",
-          "show": "The War at Home",
-          "year": 2006
-        },
         {
           "title": "The 17 Year Itch",
           "kind": "episode",
@@ -229,16 +219,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Opposite",
-          "kind": "episode",
-          "start_ms": 1796556627273,
-          "end_ms": 1796558523395,
-          "start": "2026-12-06T13:30:27+02:00",
-          "end": "2026-12-06T14:02:03+02:00",
-          "show": "Seinfeld",
-          "year": 1994
-        },
         {
           "title": "Seinfeld.S06E01.The.Chaperone",
           "kind": "episode",
