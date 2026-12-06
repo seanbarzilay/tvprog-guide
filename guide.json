@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-06T10:37:31+02:00",
-  "generated_at_ms": 1796546251340,
+  "generated_at": "2026-12-06T11:08:05+02:00",
+  "generated_at_ms": 1796548085107,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796546251274,
-    "end_ms": 1796719051274,
-    "start": "2026-12-06T10:37:31+02:00",
-    "end": "2026-12-08T10:37:31+02:00"
+    "start_ms": 1796548085048,
+    "end_ms": 1796720885048,
+    "start": "2026-12-06T11:08:05+02:00",
+    "end": "2026-12-08T11:08:05+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Breaking Up Is Hard to Do",
-          "kind": "episode",
-          "start_ms": 1796545814933,
-          "end_ms": 1796547614976,
-          "start": "2026-12-06T10:30:14+02:00",
-          "end": "2026-12-06T11:00:14+02:00",
-          "show": "The War at Home",
-          "year": 2005
-        },
         {
           "title": "It's a Living",
           "kind": "episode",
@@ -229,16 +219,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "Seinfeld.S02E03.The.Busboy",
-          "kind": "episode",
-          "start_ms": 1796545905228,
-          "end_ms": 1796547726668,
-          "start": "2026-12-06T10:31:45+02:00",
-          "end": "2026-12-06T11:02:06+02:00",
-          "show": "Seinfeld",
-          "year": 2007
-        },
         {
           "title": "The Phone Message",
           "kind": "episode",
