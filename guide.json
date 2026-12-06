@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-06T16:10:19+02:00",
-  "generated_at_ms": 1796566219881,
+  "generated_at": "2026-12-06T16:30:28+02:00",
+  "generated_at_ms": 1796567428876,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796566219815,
-    "end_ms": 1796739019815,
-    "start": "2026-12-06T16:10:19+02:00",
-    "end": "2026-12-08T16:10:19+02:00"
+    "start_ms": 1796567428811,
+    "end_ms": 1796740228811,
+    "start": "2026-12-06T16:30:28+02:00",
+    "end": "2026-12-08T16:30:28+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "The Runaways",
-          "kind": "episode",
-          "start_ms": 1796565614933,
-          "end_ms": 1796567415000,
-          "start": "2026-12-06T16:00:14+02:00",
-          "end": "2026-12-06T16:30:15+02:00",
-          "show": "The War at Home",
-          "year": 2006
-        },
         {
           "title": "Drive Me Crazy",
           "kind": "episode",
@@ -227,16 +217,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Jimmy",
-          "kind": "episode",
-          "start_ms": 1796565777844,
-          "end_ms": 1796567427296,
-          "start": "2026-12-06T16:02:57+02:00",
-          "end": "2026-12-06T16:30:27+02:00",
-          "show": "Seinfeld",
-          "year": 1995
-        },
         {
           "title": "Seinfeld.S07E04.The.Wink",
           "kind": "episode",
