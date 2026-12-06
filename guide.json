@@ -1,78 +1,18 @@
 {
-  "generated_at": "2026-12-06T16:30:28+02:00",
-  "generated_at_ms": 1796567428876,
+  "generated_at": "2026-12-06T19:57:10+02:00",
+  "generated_at_ms": 1796579830524,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796567428811,
-    "end_ms": 1796740228811,
-    "start": "2026-12-06T16:30:28+02:00",
-    "end": "2026-12-08T16:30:28+02:00"
+    "start_ms": 1796579830425,
+    "end_ms": 1796752630425,
+    "start": "2026-12-06T19:57:10+02:00",
+    "end": "2026-12-08T19:57:10+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Drive Me Crazy",
-          "kind": "episode",
-          "start_ms": 1796567415000,
-          "end_ms": 1796569214912,
-          "start": "2026-12-06T16:30:15+02:00",
-          "end": "2026-12-06T17:00:14+02:00",
-          "show": "The War at Home",
-          "year": 2006
-        },
-        {
-          "title": "Back to School",
-          "kind": "episode",
-          "start_ms": 1796569214912,
-          "end_ms": 1796571030000,
-          "start": "2026-12-06T17:00:14+02:00",
-          "end": "2026-12-06T17:30:30+02:00",
-          "show": "The War at Home",
-          "year": 2006
-        },
-        {
-          "title": "Dream Crusher",
-          "kind": "episode",
-          "start_ms": 1796571030000,
-          "end_ms": 1796572815139,
-          "start": "2026-12-06T17:30:30+02:00",
-          "end": "2026-12-06T18:00:15+02:00",
-          "show": "The War at Home",
-          "year": 2006
-        },
-        {
-          "title": "Super Dave",
-          "kind": "episode",
-          "start_ms": 1796572815139,
-          "end_ms": 1796574630046,
-          "start": "2026-12-06T18:00:15+02:00",
-          "end": "2026-12-06T18:30:30+02:00",
-          "show": "The War at Home",
-          "year": 2006
-        },
-        {
-          "title": "Car Wars",
-          "kind": "episode",
-          "start_ms": 1796574630046,
-          "end_ms": 1796576430116,
-          "start": "2026-12-06T18:30:30+02:00",
-          "end": "2026-12-06T19:00:30+02:00",
-          "show": "The War at Home",
-          "year": 2006
-        },
-        {
-          "title": "I Wash My Hands of You",
-          "kind": "episode",
-          "start_ms": 1796576430116,
-          "end_ms": 1796578229952,
-          "start": "2026-12-06T19:00:30+02:00",
-          "end": "2026-12-06T19:30:29+02:00",
-          "show": "The War at Home",
-          "year": 2006
-        },
         {
           "title": "Be Careful What You Wish For",
           "kind": "episode",
@@ -218,66 +158,6 @@
       "name": "Seinfeld (JP CMs)",
       "programs": [
         {
-          "title": "Seinfeld.S07E04.The.Wink",
-          "kind": "episode",
-          "start_ms": 1796567427296,
-          "end_ms": 1796569272204,
-          "start": "2026-12-06T16:30:27+02:00",
-          "end": "2026-12-06T17:01:12+02:00",
-          "show": "Seinfeld",
-          "year": 2007
-        },
-        {
-          "title": "The Hot Tub",
-          "kind": "episode",
-          "start_ms": 1796569272204,
-          "end_ms": 1796571310928,
-          "start": "2026-12-06T17:01:12+02:00",
-          "end": "2026-12-06T17:35:10+02:00",
-          "show": "Seinfeld",
-          "year": 1995
-        },
-        {
-          "title": "The Caddy",
-          "kind": "episode",
-          "start_ms": 1796571310928,
-          "end_ms": 1796573050408,
-          "start": "2026-12-06T17:35:10+02:00",
-          "end": "2026-12-06T18:04:10+02:00",
-          "show": "Seinfeld",
-          "year": 1996
-        },
-        {
-          "title": "The Calzone",
-          "kind": "episode",
-          "start_ms": 1796573050408,
-          "end_ms": 1796574627032,
-          "start": "2026-12-06T18:04:10+02:00",
-          "end": "2026-12-06T18:30:27+02:00",
-          "show": "Seinfeld",
-          "year": 1996
-        },
-        {
-          "title": "The Nap",
-          "kind": "episode",
-          "start_ms": 1796574627032,
-          "end_ms": 1796576568415,
-          "start": "2026-12-06T18:30:27+02:00",
-          "end": "2026-12-06T19:02:48+02:00",
-          "show": "Seinfeld",
-          "year": 1997
-        },
-        {
-          "title": "The Millennium",
-          "kind": "episode",
-          "start_ms": 1796576568415,
-          "end_ms": 1796578220227,
-          "start": "2026-12-06T19:02:48+02:00",
-          "end": "2026-12-06T19:30:20+02:00",
-          "show": "Seinfeld",
-          "year": 1997
-        },
-        {
           "title": "The Boyfriend (1)",
           "kind": "episode",
           "start_ms": 1796578220227,
@@ -411,9 +291,9 @@
           "title": "Off air",
           "kind": "off",
           "start_ms": 1796601299604,
-          "end_ms": 1796610600000,
+          "end_ms": 1796612400000,
           "start": "2026-12-07T01:54:59+02:00",
-          "end": "2026-12-07T04:30:00+02:00"
+          "end": "2026-12-07T05:00:00+02:00"
         }
       ]
     },
@@ -421,15 +301,6 @@
       "number": 123,
       "name": "Harry Potter",
       "programs": [
-        {
-          "title": "Harry Potter and the Deathly Hallows: Part 1",
-          "kind": "movie",
-          "start_ms": 1796565025002,
-          "end_ms": 1796571899475,
-          "start": "2026-12-06T15:50:25+02:00",
-          "end": "2026-12-06T17:44:59+02:00",
-          "year": 2010
-        },
         {
           "title": "Harry Potter and the Deathly Hallows: Part 2",
           "kind": "movie",
@@ -461,9 +332,9 @@
           "title": "Off air",
           "kind": "off",
           "start_ms": 1796600226124,
-          "end_ms": 1796610600000,
+          "end_ms": 1796612400000,
           "start": "2026-12-07T01:37:06+02:00",
-          "end": "2026-12-07T04:30:00+02:00"
+          "end": "2026-12-07T05:00:00+02:00"
         }
       ]
     },
@@ -471,24 +342,6 @@
       "number": 124,
       "name": "Slapstick Movies",
       "programs": [
-        {
-          "title": "Austin Powers: International Man of Mystery",
-          "kind": "movie",
-          "start_ms": 1796565372848,
-          "end_ms": 1796568807819,
-          "start": "2026-12-06T15:56:12+02:00",
-          "end": "2026-12-06T16:53:27+02:00",
-          "year": 1997
-        },
-        {
-          "title": "The Waterboy",
-          "kind": "movie",
-          "start_ms": 1796568807819,
-          "end_ms": 1796575294886,
-          "start": "2026-12-06T16:53:27+02:00",
-          "end": "2026-12-06T18:41:34+02:00",
-          "year": 1998
-        },
         {
           "title": "Wrongfully Accused",
           "kind": "movie",
@@ -529,10 +382,19 @@
           "title": "The Pink Panther Strikes Again",
           "kind": "movie",
           "start_ms": 1796601646741,
-          "end_ms": 1796609009607,
+          "end_ms": 1796609294616,
           "start": "2026-12-07T02:00:46+02:00",
-          "end": "2026-12-07T04:03:29+02:00",
+          "end": "2026-12-07T04:08:14+02:00",
           "year": 1976
+        },
+        {
+          "title": "Revenge of the Pink Panther",
+          "kind": "movie",
+          "start_ms": 1796609294616,
+          "end_ms": 1796612017391,
+          "start": "2026-12-07T04:08:14+02:00",
+          "end": "2026-12-07T04:53:37+02:00",
+          "year": 1978
         }
       ]
     }
