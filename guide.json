@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-06T22:31:14+02:00",
-  "generated_at_ms": 1796589074450,
+  "generated_at": "2026-12-06T22:45:48+02:00",
+  "generated_at_ms": 1796589948547,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796589074343,
-    "end_ms": 1796761874343,
-    "start": "2026-12-06T22:31:14+02:00",
-    "end": "2026-12-08T22:31:14+02:00"
+    "start_ms": 1796589948453,
+    "end_ms": 1796762748453,
+    "start": "2026-12-06T22:45:48+02:00",
+    "end": "2026-12-08T22:45:48+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Out & In",
-          "kind": "episode",
-          "start_ms": 1796587444019,
-          "end_ms": 1796589244104,
-          "start": "2026-12-06T22:04:04+02:00",
-          "end": "2026-12-06T22:34:04+02:00",
-          "show": "The War at Home",
-          "year": 2007
-        },
         {
           "title": "Put on a Happy Face",
           "kind": "episode",
@@ -140,6 +130,66 @@
           "end": "2026-12-07T08:00:29+02:00",
           "show": "The War at Home",
           "year": 2007
+        },
+        {
+          "title": "Dog Friend",
+          "kind": "episode",
+          "start_ms": 1796623229930,
+          "end_ms": 1796625062738,
+          "start": "2026-12-07T08:00:29+02:00",
+          "end": "2026-12-07T08:31:02+02:00",
+          "show": "Traffic Light",
+          "year": 2008
+        },
+        {
+          "title": "Parsley",
+          "kind": "episode",
+          "start_ms": 1796625062738,
+          "end_ms": 1796626862631,
+          "start": "2026-12-07T08:31:02+02:00",
+          "end": "2026-12-07T09:01:02+02:00",
+          "show": "Traffic Light",
+          "year": 2008
+        },
+        {
+          "title": "Pictures of Surfers",
+          "kind": "episode",
+          "start_ms": 1796626862631,
+          "end_ms": 1796628677947,
+          "start": "2026-12-07T09:01:02+02:00",
+          "end": "2026-12-07T09:31:17+02:00",
+          "show": "Traffic Light",
+          "year": 2008
+        },
+        {
+          "title": "Mega Friendly",
+          "kind": "episode",
+          "start_ms": 1796628677947,
+          "end_ms": 1796630482625,
+          "start": "2026-12-07T09:31:17+02:00",
+          "end": "2026-12-07T10:01:22+02:00",
+          "show": "Traffic Light",
+          "year": 2008
+        },
+        {
+          "title": "The Painting",
+          "kind": "episode",
+          "start_ms": 1796630482625,
+          "end_ms": 1796632343175,
+          "start": "2026-12-07T10:01:22+02:00",
+          "end": "2026-12-07T10:32:23+02:00",
+          "show": "Traffic Light",
+          "year": 2008
+        },
+        {
+          "title": "The Gay Friend",
+          "kind": "episode",
+          "start_ms": 1796632343175,
+          "end_ms": 1796632943175,
+          "start": "2026-12-07T10:32:23+02:00",
+          "end": "2026-12-07T10:42:23+02:00",
+          "show": "Traffic Light",
+          "year": 2008
         }
       ]
     },
@@ -259,11 +309,71 @@
           "title": "Seinfeld.S04E02.The.Trip.Part2",
           "kind": "episode",
           "start_ms": 1796621480109,
-          "end_ms": 1796623266093,
+          "end_ms": 1796623281026,
           "start": "2026-12-07T07:31:20+02:00",
-          "end": "2026-12-07T08:01:06+02:00",
+          "end": "2026-12-07T08:01:21+02:00",
           "show": "Seinfeld",
           "year": 2007
+        },
+        {
+          "title": "The Junior Mint",
+          "kind": "episode",
+          "start_ms": 1796623281026,
+          "end_ms": 1796625208601,
+          "start": "2026-12-07T08:01:21+02:00",
+          "end": "2026-12-07T08:33:28+02:00",
+          "show": "Seinfeld",
+          "year": 1993
+        },
+        {
+          "title": "The Bris",
+          "kind": "episode",
+          "start_ms": 1796625208601,
+          "end_ms": 1796626966891,
+          "start": "2026-12-07T08:33:28+02:00",
+          "end": "2026-12-07T09:02:46+02:00",
+          "show": "Seinfeld",
+          "year": 1993
+        },
+        {
+          "title": "The Conversion",
+          "kind": "episode",
+          "start_ms": 1796626966891,
+          "end_ms": 1796628759925,
+          "start": "2026-12-07T09:02:46+02:00",
+          "end": "2026-12-07T09:32:39+02:00",
+          "show": "Seinfeld",
+          "year": 1993
+        },
+        {
+          "title": "Seinfeld.S06E01.The.Chaperone",
+          "kind": "episode",
+          "start_ms": 1796628759925,
+          "end_ms": 1796630496186,
+          "start": "2026-12-07T09:32:39+02:00",
+          "end": "2026-12-07T10:01:36+02:00",
+          "show": "Seinfeld",
+          "year": 2007
+        },
+        {
+          "title": "Seinfeld.S06E02.The.Big.Salad",
+          "kind": "episode",
+          "start_ms": 1796630496186,
+          "end_ms": 1796632281069,
+          "start": "2026-12-07T10:01:36+02:00",
+          "end": "2026-12-07T10:31:21+02:00",
+          "show": "Seinfeld",
+          "year": 2007
+        },
+        {
+          "title": "The Doorman",
+          "kind": "episode",
+          "start_ms": 1796632281069,
+          "end_ms": 1796632881069,
+          "start": "2026-12-07T10:31:21+02:00",
+          "end": "2026-12-07T10:41:21+02:00",
+          "show": "Seinfeld",
+          "year": 1995
         }
       ]
     },
@@ -274,9 +384,9 @@
         {
           "title": "Fantastic Beasts and Where to Find Them",
           "kind": "movie",
-          "start_ms": 1796581304164,
+          "start_ms": 1796586957267,
           "end_ms": 1796590692112,
-          "start": "2026-12-06T20:21:44+02:00",
+          "start": "2026-12-06T21:55:57+02:00",
           "end": "2026-12-06T22:58:12+02:00",
           "year": 2016
         },
@@ -296,6 +406,15 @@
           "end_ms": 1796623245061,
           "start": "2026-12-07T01:37:06+02:00",
           "end": "2026-12-07T08:00:45+02:00"
+        },
+        {
+          "title": "Harry Potter and the Philosopher's Stone",
+          "kind": "movie",
+          "start_ms": 1796623245061,
+          "end_ms": 1796633011683,
+          "start": "2026-12-07T08:00:45+02:00",
+          "end": "2026-12-07T10:43:31+02:00",
+          "year": 2001
         }
       ]
     },
@@ -346,6 +465,24 @@
           "end_ms": 1796623289538,
           "start": "2026-12-07T06:00:00+02:00",
           "end": "2026-12-07T08:01:29+02:00"
+        },
+        {
+          "title": "The Kid",
+          "kind": "movie",
+          "start_ms": 1796623289538,
+          "end_ms": 1796630414933,
+          "start": "2026-12-07T08:01:29+02:00",
+          "end": "2026-12-07T10:00:14+02:00",
+          "year": 1921
+        },
+        {
+          "title": "The Pink Panther",
+          "kind": "movie",
+          "start_ms": 1796630414933,
+          "end_ms": 1796633099522,
+          "start": "2026-12-07T10:00:14+02:00",
+          "end": "2026-12-07T10:44:59+02:00",
+          "year": 1963
         }
       ]
     }
