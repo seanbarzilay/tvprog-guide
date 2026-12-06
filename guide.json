@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-06T14:39:39+02:00",
-  "generated_at_ms": 1796560779367,
+  "generated_at": "2026-12-06T14:59:48+02:00",
+  "generated_at_ms": 1796561988358,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796560779302,
-    "end_ms": 1796733579302,
-    "start": "2026-12-06T14:39:39+02:00",
-    "end": "2026-12-08T14:39:39+02:00"
+    "start_ms": 1796561988294,
+    "end_ms": 1796734788294,
+    "start": "2026-12-06T14:59:48+02:00",
+    "end": "2026-12-08T14:59:48+02:00"
   },
   "channels": [
     {
@@ -405,15 +405,6 @@
       "number": 123,
       "name": "Harry Potter",
       "programs": [
-        {
-          "title": "Harry Potter and the Half-Blood Prince",
-          "kind": "movie",
-          "start_ms": 1796550747915,
-          "end_ms": 1796561662168,
-          "start": "2026-12-06T11:52:27+02:00",
-          "end": "2026-12-06T14:54:22+02:00",
-          "year": 2009
-        },
         {
           "title": "Harry Potter and the Deathly Hallows: Part 1",
           "kind": "movie",
