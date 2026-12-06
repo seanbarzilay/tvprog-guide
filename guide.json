@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-06T22:45:48+02:00",
-  "generated_at_ms": 1796589948547,
+  "generated_at": "2026-12-06T23:06:48+02:00",
+  "generated_at_ms": 1796591208505,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796589948453,
-    "end_ms": 1796762748453,
-    "start": "2026-12-06T22:45:48+02:00",
-    "end": "2026-12-08T22:45:48+02:00"
+    "start_ms": 1796591208447,
+    "end_ms": 1796764008447,
+    "start": "2026-12-06T23:06:48+02:00",
+    "end": "2026-12-08T23:06:48+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Put on a Happy Face",
-          "kind": "episode",
-          "start_ms": 1796589244104,
-          "end_ms": 1796591043955,
-          "start": "2026-12-06T22:34:04+02:00",
-          "end": "2026-12-06T23:04:03+02:00",
-          "show": "The War at Home",
-          "year": 2007
-        },
         {
           "title": "It's Not Easy Being Green",
           "kind": "episode",
@@ -198,16 +188,6 @@
       "name": "Seinfeld (JP CMs)",
       "programs": [
         {
-          "title": "The Bubble Boy",
-          "kind": "episode",
-          "start_ms": 1796589037890,
-          "end_ms": 1796590838018,
-          "start": "2026-12-06T22:30:37+02:00",
-          "end": "2026-12-06T23:00:38+02:00",
-          "show": "Seinfeld",
-          "year": 1992
-        },
-        {
           "title": "The Contest",
           "kind": "episode",
           "start_ms": 1796590838018,
@@ -381,15 +361,6 @@
       "number": 123,
       "name": "Harry Potter",
       "programs": [
-        {
-          "title": "Fantastic Beasts and Where to Find Them",
-          "kind": "movie",
-          "start_ms": 1796586957267,
-          "end_ms": 1796590692112,
-          "start": "2026-12-06T21:55:57+02:00",
-          "end": "2026-12-06T22:58:12+02:00",
-          "year": 2016
-        },
         {
           "title": "Fantastic Beasts: The Crimes of Grindelwald",
           "kind": "movie",
