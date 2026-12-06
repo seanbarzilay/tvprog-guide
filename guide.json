@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-06T23:38:18+02:00",
-  "generated_at_ms": 1796593098498,
+  "generated_at": "2026-12-07T00:08:48+02:00",
+  "generated_at_ms": 1796594928610,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796593098445,
-    "end_ms": 1796765898445,
-    "start": "2026-12-06T23:38:18+02:00",
-    "end": "2026-12-08T23:38:18+02:00"
+    "start_ms": 1796594928533,
+    "end_ms": 1796767728533,
+    "start": "2026-12-07T00:08:48+02:00",
+    "end": "2026-12-09T00:08:48+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "A Lower-Middle-Upper-Middle-Class Problem",
-          "kind": "episode",
-          "start_ms": 1796592859059,
-          "end_ms": 1796594644147,
-          "start": "2026-12-06T23:34:19+02:00",
-          "end": "2026-12-07T00:04:04+02:00",
-          "show": "The War at Home",
-          "year": 2007
-        },
         {
           "title": "Zero Tolerance",
           "kind": "episode",
@@ -175,9 +165,19 @@
           "title": "Mama Nature",
           "kind": "episode",
           "start_ms": 1796634143218,
-          "end_ms": 1796634743218,
+          "end_ms": 1796636010190,
           "start": "2026-12-07T11:02:23+02:00",
-          "end": "2026-12-07T11:12:23+02:00",
+          "end": "2026-12-07T11:33:30+02:00",
+          "show": "Traffic Light",
+          "year": 2008
+        },
+        {
+          "title": "The Parking Officer",
+          "kind": "episode",
+          "start_ms": 1796636010190,
+          "end_ms": 1796637680846,
+          "start": "2026-12-07T11:33:30+02:00",
+          "end": "2026-12-07T12:01:20+02:00",
           "show": "Traffic Light",
           "year": 2008
         }
@@ -187,16 +187,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Outing",
-          "kind": "episode",
-          "start_ms": 1796592639639,
-          "end_ms": 1796594572787,
-          "start": "2026-12-06T23:30:39+02:00",
-          "end": "2026-12-07T00:02:52+02:00",
-          "show": "Seinfeld",
-          "year": 1993
-        },
         {
           "title": "The Implant",
           "kind": "episode",
@@ -349,9 +339,19 @@
           "title": "The Fusilli Jerry",
           "kind": "episode",
           "start_ms": 1796634183407,
-          "end_ms": 1796634783407,
+          "end_ms": 1796635961254,
           "start": "2026-12-07T11:03:03+02:00",
-          "end": "2026-12-07T11:13:03+02:00",
+          "end": "2026-12-07T11:32:41+02:00",
+          "show": "Seinfeld",
+          "year": 1995
+        },
+        {
+          "title": "The Hot Tub",
+          "kind": "episode",
+          "start_ms": 1796635961254,
+          "end_ms": 1796637666093,
+          "start": "2026-12-07T11:32:41+02:00",
+          "end": "2026-12-07T12:01:06+02:00",
           "show": "Seinfeld",
           "year": 1995
         }
@@ -364,9 +364,9 @@
         {
           "title": "Fantastic Beasts: The Crimes of Grindelwald",
           "kind": "movie",
-          "start_ms": 1796590692112,
+          "start_ms": 1796594305187,
           "end_ms": 1796600226124,
-          "start": "2026-12-06T22:58:12+02:00",
+          "start": "2026-12-06T23:58:25+02:00",
           "end": "2026-12-07T01:37:06+02:00",
           "year": 2018
         },
@@ -391,9 +391,9 @@
           "title": "Harry Potter and the Chamber of Secrets",
           "kind": "movie",
           "start_ms": 1796634014976,
-          "end_ms": 1796634731038,
+          "end_ms": 1796638146836,
           "start": "2026-12-07T11:00:14+02:00",
-          "end": "2026-12-07T11:12:11+02:00",
+          "end": "2026-12-07T12:09:06+02:00",
           "year": 2002
         }
       ]
@@ -402,15 +402,6 @@
       "number": 124,
       "name": "Slapstick Movies",
       "programs": [
-        {
-          "title": "Scary Movie",
-          "kind": "movie",
-          "start_ms": 1796590228013,
-          "end_ms": 1796594428905,
-          "start": "2026-12-06T22:50:28+02:00",
-          "end": "2026-12-07T00:00:28+02:00",
-          "year": 2000
-        },
         {
           "title": "Rat Race",
           "kind": "movie",
@@ -459,9 +450,9 @@
           "title": "The Pink Panther",
           "kind": "movie",
           "start_ms": 1796630414933,
-          "end_ms": 1796635282004,
+          "end_ms": 1796638007198,
           "start": "2026-12-07T10:00:14+02:00",
-          "end": "2026-12-07T11:21:22+02:00",
+          "end": "2026-12-07T12:06:47+02:00",
           "year": 1963
         }
       ]
