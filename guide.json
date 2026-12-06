@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-06T21:40:22+02:00",
-  "generated_at_ms": 1796586022387,
+  "generated_at": "2026-12-06T22:11:05+02:00",
+  "generated_at_ms": 1796587865393,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796586022322,
-    "end_ms": 1796758822322,
-    "start": "2026-12-06T21:40:22+02:00",
-    "end": "2026-12-08T21:40:22+02:00"
+    "start_ms": 1796587865339,
+    "end_ms": 1796760665339,
+    "start": "2026-12-06T22:11:05+02:00",
+    "end": "2026-12-08T22:11:05+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Love is Blind",
-          "kind": "episode",
-          "start_ms": 1796585414907,
-          "end_ms": 1796587444019,
-          "start": "2026-12-06T21:30:14+02:00",
-          "end": "2026-12-06T22:04:04+02:00",
-          "show": "The War at Home",
-          "year": 2006
-        },
         {
           "title": "Out & In",
           "kind": "episode",
@@ -157,16 +147,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Limo",
-          "kind": "episode",
-          "start_ms": 1796585623733,
-          "end_ms": 1796587336665,
-          "start": "2026-12-06T21:33:43+02:00",
-          "end": "2026-12-06T22:02:16+02:00",
-          "show": "Seinfeld",
-          "year": 1992
-        },
         {
           "title": "The Parking Space",
           "kind": "episode",
