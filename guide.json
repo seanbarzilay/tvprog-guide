@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-06T22:21:09+02:00",
-  "generated_at_ms": 1796588469944,
+  "generated_at": "2026-12-06T22:31:14+02:00",
+  "generated_at_ms": 1796589074450,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796588469882,
-    "end_ms": 1796761269882,
-    "start": "2026-12-06T22:21:09+02:00",
-    "end": "2026-12-08T22:21:09+02:00"
+    "start_ms": 1796589074343,
+    "end_ms": 1796761874343,
+    "start": "2026-12-06T22:31:14+02:00",
+    "end": "2026-12-08T22:31:14+02:00"
   },
   "channels": [
     {
@@ -147,16 +147,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Parking Space",
-          "kind": "episode",
-          "start_ms": 1796587336665,
-          "end_ms": 1796589037890,
-          "start": "2026-12-06T22:02:16+02:00",
-          "end": "2026-12-06T22:30:37+02:00",
-          "show": "Seinfeld",
-          "year": 1992
-        },
         {
           "title": "The Bubble Boy",
           "kind": "episode",
