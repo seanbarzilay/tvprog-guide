@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-06T13:08:59+02:00",
-  "generated_at_ms": 1796555339112,
+  "generated_at": "2026-12-06T13:19:03+02:00",
+  "generated_at_ms": 1796555943595,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796555339041,
-    "end_ms": 1796728139041,
-    "start": "2026-12-06T13:08:59+02:00",
-    "end": "2026-12-08T13:08:59+02:00"
+    "start_ms": 1796555943542,
+    "end_ms": 1796728743542,
+    "start": "2026-12-06T13:19:03+02:00",
+    "end": "2026-12-08T13:19:03+02:00"
   },
   "channels": [
     {
@@ -516,15 +516,6 @@
       "number": 124,
       "name": "Slapstick Movies",
       "programs": [
-        {
-          "title": "Spy Hard",
-          "kind": "movie",
-          "start_ms": 1796550875524,
-          "end_ms": 1796555816390,
-          "start": "2026-12-06T11:54:35+02:00",
-          "end": "2026-12-06T13:16:56+02:00",
-          "year": 1996
-        },
         {
           "title": "The Nutty Professor",
           "kind": "movie",
