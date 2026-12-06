@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-06T09:24:21+02:00",
-  "generated_at_ms": 1796541861413,
+  "generated_at": "2026-12-06T09:34:31+02:00",
+  "generated_at_ms": 1796542471333,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796541861300,
-    "end_ms": 1796714661300,
-    "start": "2026-12-06T09:24:21+02:00",
-    "end": "2026-12-08T09:24:21+02:00"
+    "start_ms": 1796542471272,
+    "end_ms": 1796715271272,
+    "start": "2026-12-06T09:34:31+02:00",
+    "end": "2026-12-08T09:34:31+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Cheers",
-          "kind": "episode",
-          "start_ms": 1796540414805,
-          "end_ms": 1796542214933,
-          "start": "2026-12-06T09:00:14+02:00",
-          "end": "2026-12-06T09:30:14+02:00",
-          "show": "The War at Home",
-          "year": 2005
-        },
         {
           "title": "The Empire Spanks Back",
           "kind": "episode",
@@ -259,16 +249,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Stock Tip",
-          "kind": "episode",
-          "start_ms": 1796540415061,
-          "end_ms": 1796542285641,
-          "start": "2026-12-06T09:00:15+02:00",
-          "end": "2026-12-06T09:31:25+02:00",
-          "show": "Seinfeld",
-          "year": 1990
-        },
         {
           "title": "Seinfeld.S02E01.The.Ex-Girlfriend",
           "kind": "episode",
@@ -556,15 +536,6 @@
       "number": 124,
       "name": "Slapstick Movies",
       "programs": [
-        {
-          "title": "Happy Gilmore",
-          "kind": "movie",
-          "start_ms": 1796536655164,
-          "end_ms": 1796542203991,
-          "start": "2026-12-06T07:57:35+02:00",
-          "end": "2026-12-06T09:30:03+02:00",
-          "year": 1996
-        },
         {
           "title": "Kingpin",
           "kind": "movie",
