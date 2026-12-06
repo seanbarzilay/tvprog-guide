@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-06T22:11:05+02:00",
-  "generated_at_ms": 1796587865393,
+  "generated_at": "2026-12-06T22:21:09+02:00",
+  "generated_at_ms": 1796588469944,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796587865339,
-    "end_ms": 1796760665339,
-    "start": "2026-12-06T22:11:05+02:00",
-    "end": "2026-12-08T22:11:05+02:00"
+    "start_ms": 1796588469882,
+    "end_ms": 1796761269882,
+    "start": "2026-12-06T22:21:09+02:00",
+    "end": "2026-12-08T22:21:09+02:00"
   },
   "channels": [
     {
@@ -313,15 +313,6 @@
       "number": 124,
       "name": "Slapstick Movies",
       "programs": [
-        {
-          "title": "Austin Powers: The Spy Who Shagged Me",
-          "kind": "movie",
-          "start_ms": 1796581326248,
-          "end_ms": 1796588070220,
-          "start": "2026-12-06T20:22:06+02:00",
-          "end": "2026-12-06T22:14:30+02:00",
-          "year": 1999
-        },
         {
           "title": "Scary Movie",
           "kind": "movie",
