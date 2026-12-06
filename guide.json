@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-06T11:38:18+02:00",
-  "generated_at_ms": 1796549898603,
+  "generated_at": "2026-12-06T11:48:23+02:00",
+  "generated_at_ms": 1796550503195,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796549898546,
-    "end_ms": 1796722698546,
-    "start": "2026-12-06T11:38:18+02:00",
-    "end": "2026-12-08T11:38:18+02:00"
+    "start_ms": 1796550503123,
+    "end_ms": 1796723303123,
+    "start": "2026-12-06T11:48:23+02:00",
+    "end": "2026-12-08T11:48:23+02:00"
   },
   "channels": [
     {
@@ -456,15 +456,6 @@
       "number": 124,
       "name": "Slapstick Movies",
       "programs": [
-        {
-          "title": "Kingpin",
-          "kind": "movie",
-          "start_ms": 1796542203991,
-          "end_ms": 1796550203146,
-          "start": "2026-12-06T09:30:03+02:00",
-          "end": "2026-12-06T11:43:23+02:00",
-          "year": 1996
-        },
         {
           "title": "Spy Hard",
           "kind": "movie",
