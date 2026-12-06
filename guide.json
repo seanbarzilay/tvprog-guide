@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-06T20:37:52+02:00",
-  "generated_at_ms": 1796582272428,
+  "generated_at": "2026-12-06T21:09:12+02:00",
+  "generated_at_ms": 1796584152383,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796582272367,
-    "end_ms": 1796755072367,
-    "start": "2026-12-06T20:37:52+02:00",
-    "end": "2026-12-08T20:37:52+02:00"
+    "start_ms": 1796584152326,
+    "end_ms": 1796756952326,
+    "start": "2026-12-06T21:09:12+02:00",
+    "end": "2026-12-08T21:09:12+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Gaza Strip",
-          "kind": "episode",
-          "start_ms": 1796581815116,
-          "end_ms": 1796583614869,
-          "start": "2026-12-06T20:30:15+02:00",
-          "end": "2026-12-06T21:00:14+02:00",
-          "show": "The War at Home",
-          "year": 2006
-        },
         {
           "title": "Corkscrewed",
           "kind": "episode",
@@ -177,16 +167,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Parking Garage",
-          "kind": "episode",
-          "start_ms": 1796581829888,
-          "end_ms": 1796583615046,
-          "start": "2026-12-06T20:30:29+02:00",
-          "end": "2026-12-06T21:00:15+02:00",
-          "show": "Seinfeld",
-          "year": 1991
-        },
         {
           "title": "The Pez Dispenser",
           "kind": "episode",
