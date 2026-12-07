@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-07T12:34:28+02:00",
-  "generated_at_ms": 1796639668548,
+  "generated_at": "2026-12-07T13:04:41+02:00",
+  "generated_at_ms": 1796641481804,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796639668485,
-    "end_ms": 1796812468485,
-    "start": "2026-12-07T12:34:28+02:00",
-    "end": "2026-12-09T12:34:28+02:00"
+    "start_ms": 1796641481744,
+    "end_ms": 1796814281744,
+    "start": "2026-12-07T13:04:41+02:00",
+    "end": "2026-12-09T13:04:41+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "How Do You Spell Relief?",
-          "kind": "episode",
-          "start_ms": 1796639414933,
-          "end_ms": 1796641206291,
-          "start": "2026-12-07T12:30:14+02:00",
-          "end": "2026-12-07T13:00:06+02:00",
-          "show": "The War at Home",
-          "year": 2006
-        },
         {
           "title": "Looney Tunes",
           "kind": "episode",
@@ -249,16 +239,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Caddy",
-          "kind": "episode",
-          "start_ms": 1796639549745,
-          "end_ms": 1796641215046,
-          "start": "2026-12-07T12:32:29+02:00",
-          "end": "2026-12-07T13:00:15+02:00",
-          "show": "Seinfeld",
-          "year": 1996
-        },
         {
           "title": "The Wait Out",
           "kind": "episode",
