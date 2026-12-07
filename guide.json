@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-07T15:05:35+02:00",
-  "generated_at_ms": 1796648735028,
+  "generated_at": "2026-12-07T15:35:48+02:00",
+  "generated_at_ms": 1796650548305,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796648734971,
-    "end_ms": 1796821534971,
-    "start": "2026-12-07T15:05:34+02:00",
-    "end": "2026-12-09T15:05:34+02:00"
+    "start_ms": 1796650548253,
+    "end_ms": 1796823348253,
+    "start": "2026-12-07T15:35:48+02:00",
+    "end": "2026-12-09T15:35:48+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Snow Job",
-          "kind": "episode",
-          "start_ms": 1796648414016,
-          "end_ms": 1796650230046,
-          "start": "2026-12-07T15:00:14+02:00",
-          "end": "2026-12-07T15:30:30+02:00",
-          "show": "The War at Home",
-          "year": 2006
-        },
         {
           "title": "The West Palm Beach Story",
           "kind": "episode",
@@ -199,16 +189,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Butter Shave",
-          "kind": "episode",
-          "start_ms": 1796648412885,
-          "end_ms": 1796650365617,
-          "start": "2026-12-07T15:00:12+02:00",
-          "end": "2026-12-07T15:32:45+02:00",
-          "show": "Seinfeld",
-          "year": 1997
-        },
         {
           "title": "The Voice",
           "kind": "episode",
