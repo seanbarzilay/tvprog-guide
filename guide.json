@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-07T22:18:47+02:00",
-  "generated_at_ms": 1796674727510,
+  "generated_at": "2026-12-07T22:38:56+02:00",
+  "generated_at_ms": 1796675936510,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796674727467,
-    "end_ms": 1796847527467,
-    "start": "2026-12-07T22:18:47+02:00",
-    "end": "2026-12-09T22:18:47+02:00"
+    "start_ms": 1796675936468,
+    "end_ms": 1796848736468,
+    "start": "2026-12-07T22:38:56+02:00",
+    "end": "2026-12-09T22:38:56+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Out & In",
-          "kind": "episode",
-          "start_ms": 1796673844019,
-          "end_ms": 1796675644104,
-          "start": "2026-12-07T22:04:04+02:00",
-          "end": "2026-12-07T22:34:04+02:00",
-          "show": "The War at Home",
-          "year": 2007
-        },
         {
           "title": "Put on a Happy Face",
           "kind": "episode",
@@ -147,16 +137,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "Seinfeld.S06E02.The.Big.Salad",
-          "kind": "episode",
-          "start_ms": 1796673742040,
-          "end_ms": 1796675527992,
-          "start": "2026-12-07T22:02:22+02:00",
-          "end": "2026-12-07T22:32:07+02:00",
-          "show": "Seinfeld",
-          "year": 2007
-        },
         {
           "title": "The Doorman",
           "kind": "episode",
