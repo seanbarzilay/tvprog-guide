@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-07T20:38:02+02:00",
-  "generated_at_ms": 1796668682514,
+  "generated_at": "2026-12-07T21:08:16+02:00",
+  "generated_at_ms": 1796670496014,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796668682467,
-    "end_ms": 1796841482467,
-    "start": "2026-12-07T20:38:02+02:00",
-    "end": "2026-12-09T20:38:02+02:00"
+    "start_ms": 1796670495965,
+    "end_ms": 1796843295965,
+    "start": "2026-12-07T21:08:15+02:00",
+    "end": "2026-12-09T21:08:15+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Gaza Strip",
-          "kind": "episode",
-          "start_ms": 1796668215116,
-          "end_ms": 1796670014869,
-          "start": "2026-12-07T20:30:15+02:00",
-          "end": "2026-12-07T21:00:14+02:00",
-          "show": "The War at Home",
-          "year": 2006
-        },
         {
           "title": "Corkscrewed",
           "kind": "episode",
@@ -177,16 +167,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Bris",
-          "kind": "episode",
-          "start_ms": 1796668342110,
-          "end_ms": 1796670198059,
-          "start": "2026-12-07T20:32:22+02:00",
-          "end": "2026-12-07T21:03:18+02:00",
-          "show": "Seinfeld",
-          "year": 1993
-        },
         {
           "title": "The Conversion",
           "kind": "episode",
