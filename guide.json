@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-07T22:49:01+02:00",
-  "generated_at_ms": 1796676541009,
+  "generated_at": "2026-12-07T23:09:10+02:00",
+  "generated_at_ms": 1796677750014,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796676540961,
-    "end_ms": 1796849340961,
-    "start": "2026-12-07T22:49:00+02:00",
-    "end": "2026-12-09T22:49:00+02:00"
+    "start_ms": 1796677749968,
+    "end_ms": 1796850549968,
+    "start": "2026-12-07T23:09:09+02:00",
+    "end": "2026-12-09T23:09:09+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Put on a Happy Face",
-          "kind": "episode",
-          "start_ms": 1796675644104,
-          "end_ms": 1796677443955,
-          "start": "2026-12-07T22:34:04+02:00",
-          "end": "2026-12-07T23:04:03+02:00",
-          "show": "The War at Home",
-          "year": 2007
-        },
         {
           "title": "It's Not Easy Being Green",
           "kind": "episode",
@@ -137,16 +127,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Doorman",
-          "kind": "episode",
-          "start_ms": 1796675527992,
-          "end_ms": 1796677341882,
-          "start": "2026-12-07T22:32:07+02:00",
-          "end": "2026-12-07T23:02:21+02:00",
-          "show": "Seinfeld",
-          "year": 1995
-        },
         {
           "title": "The Fusilli Jerry",
           "kind": "episode",
