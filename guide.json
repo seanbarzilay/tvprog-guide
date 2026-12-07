@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-07T23:39:22+02:00",
-  "generated_at_ms": 1796679562535,
+  "generated_at": "2026-12-07T23:59:32+02:00",
+  "generated_at_ms": 1796680772611,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796679562489,
-    "end_ms": 1796852362489,
-    "start": "2026-12-07T23:39:22+02:00",
-    "end": "2026-12-09T23:39:22+02:00"
+    "start_ms": 1796680772472,
+    "end_ms": 1796853572472,
+    "start": "2026-12-07T23:59:32+02:00",
+    "end": "2026-12-09T23:59:32+02:00"
   },
   "channels": [
     {
@@ -253,15 +253,6 @@
       "number": 124,
       "name": "Slapstick Movies",
       "programs": [
-        {
-          "title": "Airplane II: The Sequel",
-          "kind": "movie",
-          "start_ms": 1796674598477,
-          "end_ms": 1796680657590,
-          "start": "2026-12-07T22:16:38+02:00",
-          "end": "2026-12-07T23:57:37+02:00",
-          "year": 1982
-        },
         {
           "title": "National Lampoon's Vacation",
           "kind": "movie",
