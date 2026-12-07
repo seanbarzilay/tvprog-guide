@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-07T20:07:48+02:00",
-  "generated_at_ms": 1796666868491,
+  "generated_at": "2026-12-07T20:38:02+02:00",
+  "generated_at_ms": 1796668682514,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796666868442,
-    "end_ms": 1796839668442,
-    "start": "2026-12-07T20:07:48+02:00",
-    "end": "2026-12-09T20:07:48+02:00"
+    "start_ms": 1796668682467,
+    "end_ms": 1796841482467,
+    "start": "2026-12-07T20:38:02+02:00",
+    "end": "2026-12-09T20:38:02+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Love This",
-          "kind": "episode",
-          "start_ms": 1796666429930,
-          "end_ms": 1796668215116,
-          "start": "2026-12-07T20:00:29+02:00",
-          "end": "2026-12-07T20:30:15+02:00",
-          "show": "The War at Home",
-          "year": 2006
-        },
         {
           "title": "Gaza Strip",
           "kind": "episode",
@@ -187,16 +177,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Junior Mint",
-          "kind": "episode",
-          "start_ms": 1796666698044,
-          "end_ms": 1796668342110,
-          "start": "2026-12-07T20:04:58+02:00",
-          "end": "2026-12-07T20:32:22+02:00",
-          "show": "Seinfeld",
-          "year": 1993
-        },
         {
           "title": "The Bris",
           "kind": "episode",
@@ -402,15 +382,6 @@
       "number": 124,
       "name": "Slapstick Movies",
       "programs": [
-        {
-          "title": "Revenge of the Pink Panther",
-          "kind": "movie",
-          "start_ms": 1796666092267,
-          "end_ms": 1796668334297,
-          "start": "2026-12-07T19:54:52+02:00",
-          "end": "2026-12-07T20:32:14+02:00",
-          "year": 1978
-        },
         {
           "title": "Airplane!",
           "kind": "movie",
