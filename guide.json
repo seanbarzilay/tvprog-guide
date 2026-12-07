@@ -1,14 +1,38 @@
 {
-  "generated_at": "2026-12-08T00:09:37+02:00",
-  "generated_at_ms": 1796681377022,
+  "generated_at": "2026-12-08T00:29:45+02:00",
+  "generated_at_ms": 1796682585770,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796681376967,
-    "end_ms": 1796854176967,
-    "start": "2026-12-08T00:09:36+02:00",
-    "end": "2026-12-10T00:09:36+02:00"
+    "start_ms": 1796682585714,
+    "end_ms": 1796855385714,
+    "start": "2026-12-08T00:29:45+02:00",
+    "end": "2026-12-10T00:29:45+02:00"
   },
   "channels": [
+    {
+      "number": 100,
+      "name": "User request 1 [rq:f7c4]",
+      "programs": [
+        {
+          "title": "Off air",
+          "kind": "off",
+          "start_ms": 1796680800000,
+          "end_ms": 1796682600000,
+          "start": "2026-12-08T00:00:00+02:00",
+          "end": "2026-12-08T00:30:00+02:00"
+        },
+        {
+          "title": "The Calzone",
+          "kind": "episode",
+          "start_ms": 1796682600000,
+          "end_ms": 1796724763200,
+          "start": "2026-12-08T00:30:00+02:00",
+          "end": "2026-12-08T12:12:43+02:00",
+          "show": "Seinfeld",
+          "year": 1996
+        }
+      ]
+    },
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
@@ -175,9 +199,19 @@
           "title": "The Parking Officer",
           "kind": "episode",
           "start_ms": 1796722410190,
-          "end_ms": 1796724080846,
+          "end_ms": 1796724209225,
           "start": "2026-12-08T11:33:30+02:00",
-          "end": "2026-12-08T12:01:20+02:00",
+          "end": "2026-12-08T12:03:29+02:00",
+          "show": "Traffic Light",
+          "year": 2008
+        },
+        {
+          "title": "The Male Maid",
+          "kind": "episode",
+          "start_ms": 1796724209225,
+          "end_ms": 1796725973562,
+          "start": "2026-12-08T12:03:29+02:00",
+          "end": "2026-12-08T12:32:53+02:00",
           "show": "Traffic Light",
           "year": 2008
         }
@@ -339,9 +373,19 @@
           "title": "The Label Maker",
           "kind": "episode",
           "start_ms": 1796722337999,
-          "end_ms": 1796724123018,
+          "end_ms": 1796724192840,
           "start": "2026-12-08T11:32:17+02:00",
-          "end": "2026-12-08T12:02:03+02:00",
+          "end": "2026-12-08T12:03:12+02:00",
+          "show": "Seinfeld",
+          "year": 1995
+        },
+        {
+          "title": "The Highlights of 100 (1) / The Highlights of 100 (2)",
+          "kind": "episode",
+          "start_ms": 1796724192840,
+          "end_ms": 1796726241457,
+          "start": "2026-12-08T12:03:12+02:00",
+          "end": "2026-12-08T12:37:21+02:00",
           "show": "Seinfeld",
           "year": 1995
         }
@@ -390,9 +434,9 @@
           "title": "Fantastic Beasts and Where to Find Them",
           "kind": "movie",
           "start_ms": 1796719106312,
-          "end_ms": 1796724119964,
+          "end_ms": 1796726136208,
           "start": "2026-12-08T10:38:26+02:00",
-          "end": "2026-12-08T12:01:59+02:00",
+          "end": "2026-12-08T12:35:36+02:00",
           "year": 2016
         }
       ]
@@ -459,9 +503,9 @@
           "title": "Ernest Goes to Jail",
           "kind": "movie",
           "start_ms": 1796722935007,
-          "end_ms": 1796724218885,
+          "end_ms": 1796725743594,
           "start": "2026-12-08T11:42:15+02:00",
-          "end": "2026-12-08T12:03:38+02:00",
+          "end": "2026-12-08T12:29:03+02:00",
           "year": 1990
         }
       ]
