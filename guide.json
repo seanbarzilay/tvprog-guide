@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-07T16:06:01+02:00",
-  "generated_at_ms": 1796652361521,
+  "generated_at": "2026-12-07T16:36:15+02:00",
+  "generated_at_ms": 1796654175010,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796652361468,
-    "end_ms": 1796825161468,
-    "start": "2026-12-07T16:06:01+02:00",
-    "end": "2026-12-09T16:06:01+02:00"
+    "start_ms": 1796654174963,
+    "end_ms": 1796826974963,
+    "start": "2026-12-07T16:36:14+02:00",
+    "end": "2026-12-09T16:36:14+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "The Runaways",
-          "kind": "episode",
-          "start_ms": 1796652014933,
-          "end_ms": 1796653815000,
-          "start": "2026-12-07T16:00:14+02:00",
-          "end": "2026-12-07T16:30:15+02:00",
-          "show": "The War at Home",
-          "year": 2006
-        },
         {
           "title": "Drive Me Crazy",
           "kind": "episode",
@@ -227,16 +217,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Merv Griffin Show",
-          "kind": "episode",
-          "start_ms": 1796652015069,
-          "end_ms": 1796653859977,
-          "start": "2026-12-07T16:00:15+02:00",
-          "end": "2026-12-07T16:30:59+02:00",
-          "show": "Seinfeld",
-          "year": 1997
-        },
         {
           "title": "The Strike",
           "kind": "episode",
@@ -492,15 +472,6 @@
       "number": 124,
       "name": "Slapstick Movies",
       "programs": [
-        {
-          "title": "The Return of the Pink Panther",
-          "kind": "movie",
-          "start_ms": 1796652003620,
-          "end_ms": 1796653878109,
-          "start": "2026-12-07T16:00:03+02:00",
-          "end": "2026-12-07T16:31:18+02:00",
-          "year": 1975
-        },
         {
           "title": "The Pink Panther Strikes Again",
           "kind": "movie",
