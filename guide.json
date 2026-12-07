@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-08T00:59:59+02:00",
-  "generated_at_ms": 1796684399290,
+  "generated_at": "2026-12-08T01:10:03+02:00",
+  "generated_at_ms": 1796685003774,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796684399225,
-    "end_ms": 1796857199225,
-    "start": "2026-12-08T00:59:59+02:00",
-    "end": "2026-12-10T00:59:59+02:00"
+    "start_ms": 1796685003713,
+    "end_ms": 1796857803713,
+    "start": "2026-12-08T01:10:03+02:00",
+    "end": "2026-12-10T01:10:03+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "No Weddings and a Funeral",
-          "kind": "episode",
-          "start_ms": 1796682844147,
-          "end_ms": 1796684644232,
-          "start": "2026-12-08T00:34:04+02:00",
-          "end": "2026-12-08T01:04:04+02:00",
-          "show": "The War at Home",
-          "year": 2007
-        },
         {
           "title": "Kenny Doesn't Live Here Anymore",
           "kind": "episode",
@@ -187,16 +177,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Caddy",
-          "kind": "episode",
-          "start_ms": 1796682874232,
-          "end_ms": 1796684526927,
-          "start": "2026-12-08T00:34:34+02:00",
-          "end": "2026-12-08T01:02:06+02:00",
-          "show": "Seinfeld",
-          "year": 1996
-        },
         {
           "title": "The Wait Out",
           "kind": "episode",
