@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-07T08:02:27+02:00",
-  "generated_at_ms": 1796623347603,
+  "generated_at": "2026-12-07T08:32:41+02:00",
+  "generated_at_ms": 1796625161020,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796623347523,
-    "end_ms": 1796796147523,
-    "start": "2026-12-07T08:02:27+02:00",
-    "end": "2026-12-09T08:02:27+02:00"
+    "start_ms": 1796625160965,
+    "end_ms": 1796797960965,
+    "start": "2026-12-07T08:32:40+02:00",
+    "end": "2026-12-09T08:32:40+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Like a Virgin",
-          "kind": "episode",
-          "start_ms": 1796623216207,
-          "end_ms": 1796625030185,
-          "start": "2026-12-07T08:00:16+02:00",
-          "end": "2026-12-07T08:30:30+02:00",
-          "show": "The War at Home",
-          "year": 2005
-        },
         {
           "title": "The Bigger They Come",
           "kind": "episode",
@@ -259,16 +249,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Junior Mint",
-          "kind": "episode",
-          "start_ms": 1796623285641,
-          "end_ms": 1796625126128,
-          "start": "2026-12-07T08:01:25+02:00",
-          "end": "2026-12-07T08:32:06+02:00",
-          "show": "Seinfeld",
-          "year": 1993
-        },
         {
           "title": "The Bris",
           "kind": "episode",
