@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-07T21:08:16+02:00",
-  "generated_at_ms": 1796670496014,
+  "generated_at": "2026-12-07T21:38:29+02:00",
+  "generated_at_ms": 1796672309528,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796670495965,
-    "end_ms": 1796843295965,
-    "start": "2026-12-07T21:08:15+02:00",
-    "end": "2026-12-09T21:08:15+02:00"
+    "start_ms": 1796672309464,
+    "end_ms": 1796845109464,
+    "start": "2026-12-07T21:38:29+02:00",
+    "end": "2026-12-09T21:38:29+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Corkscrewed",
-          "kind": "episode",
-          "start_ms": 1796670014869,
-          "end_ms": 1796671814907,
-          "start": "2026-12-07T21:00:14+02:00",
-          "end": "2026-12-07T21:30:14+02:00",
-          "show": "The War at Home",
-          "year": 2006
-        },
         {
           "title": "Love is Blind",
           "kind": "episode",
@@ -167,16 +157,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Conversion",
-          "kind": "episode",
-          "start_ms": 1796670198059,
-          "end_ms": 1796671926863,
-          "start": "2026-12-07T21:03:18+02:00",
-          "end": "2026-12-07T21:32:06+02:00",
-          "show": "Seinfeld",
-          "year": 1993
-        },
         {
           "title": "Seinfeld.S06E01.The.Chaperone",
           "kind": "episode",
