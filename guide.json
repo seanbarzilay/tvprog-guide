@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-07T11:34:01+02:00",
-  "generated_at_ms": 1796636041540,
+  "generated_at": "2026-12-07T12:04:15+02:00",
+  "generated_at_ms": 1796637855033,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796636041478,
-    "end_ms": 1796808841478,
-    "start": "2026-12-07T11:34:01+02:00",
-    "end": "2026-12-09T11:34:01+02:00"
+    "start_ms": 1796637854970,
+    "end_ms": 1796810654970,
+    "start": "2026-12-07T12:04:14+02:00",
+    "end": "2026-12-09T12:04:14+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Gimme A Break",
-          "kind": "episode",
-          "start_ms": 1796635918421,
-          "end_ms": 1796637614766,
-          "start": "2026-12-07T11:31:58+02:00",
-          "end": "2026-12-07T12:00:14+02:00",
-          "show": "The War at Home",
-          "year": 2006
-        },
         {
           "title": "Three's Company",
           "kind": "episode",
@@ -182,6 +172,86 @@
           "end": "2026-12-07T20:00:29+02:00",
           "show": "The War at Home",
           "year": 2006
+        },
+        {
+          "title": "Love This",
+          "kind": "episode",
+          "start_ms": 1796666429930,
+          "end_ms": 1796668215116,
+          "start": "2026-12-07T20:00:29+02:00",
+          "end": "2026-12-07T20:30:15+02:00",
+          "show": "The War at Home",
+          "year": 2006
+        },
+        {
+          "title": "Gaza Strip",
+          "kind": "episode",
+          "start_ms": 1796668215116,
+          "end_ms": 1796670014869,
+          "start": "2026-12-07T20:30:15+02:00",
+          "end": "2026-12-07T21:00:14+02:00",
+          "show": "The War at Home",
+          "year": 2006
+        },
+        {
+          "title": "Corkscrewed",
+          "kind": "episode",
+          "start_ms": 1796670014869,
+          "end_ms": 1796671814907,
+          "start": "2026-12-07T21:00:14+02:00",
+          "end": "2026-12-07T21:30:14+02:00",
+          "show": "The War at Home",
+          "year": 2006
+        },
+        {
+          "title": "Love is Blind",
+          "kind": "episode",
+          "start_ms": 1796671814907,
+          "end_ms": 1796673844019,
+          "start": "2026-12-07T21:30:14+02:00",
+          "end": "2026-12-07T22:04:04+02:00",
+          "show": "The War at Home",
+          "year": 2006
+        },
+        {
+          "title": "Out & In",
+          "kind": "episode",
+          "start_ms": 1796673844019,
+          "end_ms": 1796675644104,
+          "start": "2026-12-07T22:04:04+02:00",
+          "end": "2026-12-07T22:34:04+02:00",
+          "show": "The War at Home",
+          "year": 2007
+        },
+        {
+          "title": "Put on a Happy Face",
+          "kind": "episode",
+          "start_ms": 1796675644104,
+          "end_ms": 1796677443955,
+          "start": "2026-12-07T22:34:04+02:00",
+          "end": "2026-12-07T23:04:03+02:00",
+          "show": "The War at Home",
+          "year": 2007
+        },
+        {
+          "title": "It's Not Easy Being Green",
+          "kind": "episode",
+          "start_ms": 1796677443955,
+          "end_ms": 1796679259059,
+          "start": "2026-12-07T23:04:03+02:00",
+          "end": "2026-12-07T23:34:19+02:00",
+          "show": "The War at Home",
+          "year": 2007
+        },
+        {
+          "title": "A Lower-Middle-Upper-Middle-Class Problem",
+          "kind": "episode",
+          "start_ms": 1796679259059,
+          "end_ms": 1796681029171,
+          "start": "2026-12-07T23:34:19+02:00",
+          "end": "2026-12-08T00:03:49+02:00",
+          "show": "The War at Home",
+          "year": 2007
         }
       ]
     },
@@ -189,16 +259,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Hot Tub",
-          "kind": "episode",
-          "start_ms": 1796635829973,
-          "end_ms": 1796637629909,
-          "start": "2026-12-07T11:30:29+02:00",
-          "end": "2026-12-07T12:00:29+02:00",
-          "show": "Seinfeld",
-          "year": 1995
-        },
         {
           "title": "The Pool Guy",
           "kind": "episode",
@@ -353,11 +413,91 @@
           "title": "Seinfeld.S04E02.The.Trip.Part2",
           "kind": "episode",
           "start_ms": 1796664726906,
-          "end_ms": 1796666511994,
+          "end_ms": 1796666698044,
           "start": "2026-12-07T19:32:06+02:00",
-          "end": "2026-12-07T20:01:51+02:00",
+          "end": "2026-12-07T20:04:58+02:00",
           "show": "Seinfeld",
           "year": 2007
+        },
+        {
+          "title": "The Junior Mint",
+          "kind": "episode",
+          "start_ms": 1796666698044,
+          "end_ms": 1796668342110,
+          "start": "2026-12-07T20:04:58+02:00",
+          "end": "2026-12-07T20:32:22+02:00",
+          "show": "Seinfeld",
+          "year": 1993
+        },
+        {
+          "title": "The Bris",
+          "kind": "episode",
+          "start_ms": 1796668342110,
+          "end_ms": 1796670198059,
+          "start": "2026-12-07T20:32:22+02:00",
+          "end": "2026-12-07T21:03:18+02:00",
+          "show": "Seinfeld",
+          "year": 1993
+        },
+        {
+          "title": "The Conversion",
+          "kind": "episode",
+          "start_ms": 1796670198059,
+          "end_ms": 1796671926863,
+          "start": "2026-12-07T21:03:18+02:00",
+          "end": "2026-12-07T21:32:06+02:00",
+          "show": "Seinfeld",
+          "year": 1993
+        },
+        {
+          "title": "Seinfeld.S06E01.The.Chaperone",
+          "kind": "episode",
+          "start_ms": 1796671926863,
+          "end_ms": 1796673742040,
+          "start": "2026-12-07T21:32:06+02:00",
+          "end": "2026-12-07T22:02:22+02:00",
+          "show": "Seinfeld",
+          "year": 2007
+        },
+        {
+          "title": "Seinfeld.S06E02.The.Big.Salad",
+          "kind": "episode",
+          "start_ms": 1796673742040,
+          "end_ms": 1796675527992,
+          "start": "2026-12-07T22:02:22+02:00",
+          "end": "2026-12-07T22:32:07+02:00",
+          "show": "Seinfeld",
+          "year": 2007
+        },
+        {
+          "title": "The Doorman",
+          "kind": "episode",
+          "start_ms": 1796675527992,
+          "end_ms": 1796677341882,
+          "start": "2026-12-07T22:32:07+02:00",
+          "end": "2026-12-07T23:02:21+02:00",
+          "show": "Seinfeld",
+          "year": 1995
+        },
+        {
+          "title": "The Fusilli Jerry",
+          "kind": "episode",
+          "start_ms": 1796677341882,
+          "end_ms": 1796679126908,
+          "start": "2026-12-07T23:02:21+02:00",
+          "end": "2026-12-07T23:32:06+02:00",
+          "show": "Seinfeld",
+          "year": 1995
+        },
+        {
+          "title": "The Hot Tub",
+          "kind": "episode",
+          "start_ms": 1796679126908,
+          "end_ms": 1796680911994,
+          "start": "2026-12-07T23:32:06+02:00",
+          "end": "2026-12-08T00:01:51+02:00",
+          "show": "Seinfeld",
+          "year": 1995
         }
       ]
     },
@@ -368,9 +508,9 @@
         {
           "title": "Harry Potter and the Chamber of Secrets",
           "kind": "movie",
-          "start_ms": 1796634014976,
+          "start_ms": 1796637546836,
           "end_ms": 1796645276220,
-          "start": "2026-12-07T11:00:14+02:00",
+          "start": "2026-12-07T11:59:06+02:00",
           "end": "2026-12-07T14:07:56+02:00",
           "year": 2002
         },
@@ -396,10 +536,19 @@
           "title": "Harry Potter and the Order of the Phoenix",
           "kind": "movie",
           "start_ms": 1796666317540,
-          "end_ms": 1796666917540,
+          "end_ms": 1796676130696,
           "start": "2026-12-07T19:58:37+02:00",
-          "end": "2026-12-07T20:08:37+02:00",
+          "end": "2026-12-07T22:42:10+02:00",
           "year": 2007
+        },
+        {
+          "title": "Harry Potter and the Half-Blood Prince",
+          "kind": "movie",
+          "start_ms": 1796676130696,
+          "end_ms": 1796680954429,
+          "start": "2026-12-07T22:42:10+02:00",
+          "end": "2026-12-08T00:02:34+02:00",
+          "year": 2009
         }
       ]
     },
@@ -410,9 +559,9 @@
         {
           "title": "The Pink Panther",
           "kind": "movie",
-          "start_ms": 1796630414933,
+          "start_ms": 1796637407198,
           "end_ms": 1796638452488,
-          "start": "2026-12-07T10:00:14+02:00",
+          "start": "2026-12-07T11:56:47+02:00",
           "end": "2026-12-07T12:14:12+02:00",
           "year": 1963
         },
@@ -447,10 +596,37 @@
           "title": "Revenge of the Pink Panther",
           "kind": "movie",
           "start_ms": 1796661181529,
-          "end_ms": 1796666692267,
+          "end_ms": 1796668334297,
           "start": "2026-12-07T18:33:01+02:00",
-          "end": "2026-12-07T20:04:52+02:00",
+          "end": "2026-12-07T20:32:14+02:00",
           "year": 1978
+        },
+        {
+          "title": "Airplane!",
+          "kind": "movie",
+          "start_ms": 1796668334297,
+          "end_ms": 1796674598477,
+          "start": "2026-12-07T20:32:14+02:00",
+          "end": "2026-12-07T22:16:38+02:00",
+          "year": 1980
+        },
+        {
+          "title": "Airplane II: The Sequel",
+          "kind": "movie",
+          "start_ms": 1796674598477,
+          "end_ms": 1796680657590,
+          "start": "2026-12-07T22:16:38+02:00",
+          "end": "2026-12-07T23:57:37+02:00",
+          "year": 1982
+        },
+        {
+          "title": "National Lampoon's Vacation",
+          "kind": "movie",
+          "start_ms": 1796680657590,
+          "end_ms": 1796681257590,
+          "start": "2026-12-07T23:57:37+02:00",
+          "end": "2026-12-08T00:07:37+02:00",
+          "year": 1983
         }
       ]
     }
