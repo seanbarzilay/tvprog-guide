@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-07T16:56:24+02:00",
-  "generated_at_ms": 1796655384016,
+  "generated_at": "2026-12-07T17:06:28+02:00",
+  "generated_at_ms": 1796655988264,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796655383969,
-    "end_ms": 1796828183969,
-    "start": "2026-12-07T16:56:23+02:00",
-    "end": "2026-12-09T16:56:23+02:00"
+    "start_ms": 1796655988214,
+    "end_ms": 1796828788214,
+    "start": "2026-12-07T17:06:28+02:00",
+    "end": "2026-12-09T17:06:28+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Drive Me Crazy",
-          "kind": "episode",
-          "start_ms": 1796653815000,
-          "end_ms": 1796655614912,
-          "start": "2026-12-07T16:30:15+02:00",
-          "end": "2026-12-07T17:00:14+02:00",
-          "show": "The War at Home",
-          "year": 2006
-        },
         {
           "title": "Back to School",
           "kind": "episode",
@@ -217,16 +207,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Strike",
-          "kind": "episode",
-          "start_ms": 1796653859977,
-          "end_ms": 1796655898701,
-          "start": "2026-12-07T16:30:59+02:00",
-          "end": "2026-12-07T17:04:58+02:00",
-          "show": "Seinfeld",
-          "year": 1997
-        },
         {
           "title": "Seinfeld.S09E11.The.Dealership",
           "kind": "episode",
