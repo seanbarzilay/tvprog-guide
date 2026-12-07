@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-07T14:35:21+02:00",
-  "generated_at_ms": 1796646921828,
+  "generated_at": "2026-12-07T15:05:35+02:00",
+  "generated_at_ms": 1796648735028,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796646921768,
-    "end_ms": 1796819721768,
-    "start": "2026-12-07T14:35:21+02:00",
-    "end": "2026-12-09T14:35:21+02:00"
+    "start_ms": 1796648734971,
+    "end_ms": 1796821534971,
+    "start": "2026-12-07T15:05:34+02:00",
+    "end": "2026-12-09T15:05:34+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "13 Going On $30,000",
-          "kind": "episode",
-          "start_ms": 1796646630116,
-          "end_ms": 1796648414016,
-          "start": "2026-12-07T14:30:30+02:00",
-          "end": "2026-12-07T15:00:14+02:00",
-          "show": "The War at Home",
-          "year": 2006
-        },
         {
           "title": "Snow Job",
           "kind": "episode",
@@ -209,16 +199,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Muffin Tops",
-          "kind": "episode",
-          "start_ms": 1796646630603,
-          "end_ms": 1796648412885,
-          "start": "2026-12-07T14:30:30+02:00",
-          "end": "2026-12-07T15:00:12+02:00",
-          "show": "Seinfeld",
-          "year": 1997
-        },
         {
           "title": "The Butter Shave",
           "kind": "episode",
