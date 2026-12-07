@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-07T12:14:19+02:00",
-  "generated_at_ms": 1796638459595,
+  "generated_at": "2026-12-07T12:34:28+02:00",
+  "generated_at_ms": 1796639668548,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796638459526,
-    "end_ms": 1796811259526,
-    "start": "2026-12-07T12:14:19+02:00",
-    "end": "2026-12-09T12:14:19+02:00"
+    "start_ms": 1796639668485,
+    "end_ms": 1796812468485,
+    "start": "2026-12-07T12:34:28+02:00",
+    "end": "2026-12-09T12:34:28+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Three's Company",
-          "kind": "episode",
-          "start_ms": 1796637614766,
-          "end_ms": 1796639414933,
-          "start": "2026-12-07T12:00:14+02:00",
-          "end": "2026-12-07T12:30:14+02:00",
-          "show": "The War at Home",
-          "year": 2006
-        },
         {
           "title": "How Do You Spell Relief?",
           "kind": "episode",
@@ -259,16 +249,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Pool Guy",
-          "kind": "episode",
-          "start_ms": 1796637629909,
-          "end_ms": 1796639549745,
-          "start": "2026-12-07T12:00:29+02:00",
-          "end": "2026-12-07T12:32:29+02:00",
-          "show": "Seinfeld",
-          "year": 1995
-        },
         {
           "title": "The Caddy",
           "kind": "episode",
