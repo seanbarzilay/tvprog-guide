@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-07T02:09:48+02:00",
-  "generated_at_ms": 1796602188499,
+  "generated_at": "2026-12-07T04:00:53+02:00",
+  "generated_at_ms": 1796608853365,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796602188443,
-    "end_ms": 1796774988443,
-    "start": "2026-12-07T02:09:48+02:00",
-    "end": "2026-12-09T02:09:48+02:00"
+    "start_ms": 1796608839475,
+    "end_ms": 1796781639475,
+    "start": "2026-12-07T04:00:39+02:00",
+    "end": "2026-12-09T04:00:39+02:00"
   },
   "channels": [
     {
@@ -16,9 +16,9 @@
         {
           "title": "Off air",
           "kind": "off",
-          "start_ms": 1796601426336,
+          "start_ms": 1796608800000,
           "end_ms": 1796616014848,
-          "start": "2026-12-07T01:57:06+02:00",
+          "start": "2026-12-07T04:00:00+02:00",
           "end": "2026-12-07T06:00:14+02:00"
         },
         {
@@ -135,11 +135,91 @@
           "title": "The Parking Officer",
           "kind": "episode",
           "start_ms": 1796636010190,
-          "end_ms": 1796637680846,
+          "end_ms": 1796637809225,
           "start": "2026-12-07T11:33:30+02:00",
-          "end": "2026-12-07T12:01:20+02:00",
+          "end": "2026-12-07T12:03:29+02:00",
           "show": "Traffic Light",
           "year": 2008
+        },
+        {
+          "title": "The Male Maid",
+          "kind": "episode",
+          "start_ms": 1796637809225,
+          "end_ms": 1796639610142,
+          "start": "2026-12-07T12:03:29+02:00",
+          "end": "2026-12-07T12:33:30+02:00",
+          "show": "Traffic Light",
+          "year": 2008
+        },
+        {
+          "title": "Dogs Psychologist",
+          "kind": "episode",
+          "start_ms": 1796639610142,
+          "end_ms": 1796641425255,
+          "start": "2026-12-07T12:33:30+02:00",
+          "end": "2026-12-07T13:03:45+02:00",
+          "show": "Traffic Light",
+          "year": 2008
+        },
+        {
+          "title": "Funeral Clown",
+          "kind": "episode",
+          "start_ms": 1796641425255,
+          "end_ms": 1796643225139,
+          "start": "2026-12-07T13:03:45+02:00",
+          "end": "2026-12-07T13:33:45+02:00",
+          "show": "Traffic Light",
+          "year": 2008
+        },
+        {
+          "title": "Substitute Mother",
+          "kind": "episode",
+          "start_ms": 1796643225139,
+          "end_ms": 1796644989055,
+          "start": "2026-12-07T13:33:45+02:00",
+          "end": "2026-12-07T14:03:09+02:00",
+          "show": "Traffic Light",
+          "year": 2008
+        },
+        {
+          "title": "Changing Lights",
+          "kind": "episode",
+          "start_ms": 1796644989055,
+          "end_ms": 1796646783953,
+          "start": "2026-12-07T14:03:09+02:00",
+          "end": "2026-12-07T14:33:03+02:00",
+          "show": "Traffic Light",
+          "year": 2008
+        },
+        {
+          "title": "Careful, My Wife's in the Car!",
+          "kind": "episode",
+          "start_ms": 1796646783953,
+          "end_ms": 1796648657724,
+          "start": "2026-12-07T14:33:03+02:00",
+          "end": "2026-12-07T15:04:17+02:00",
+          "show": "Traffic Light",
+          "year": 2009
+        },
+        {
+          "title": "Kululu",
+          "kind": "episode",
+          "start_ms": 1796648657724,
+          "end_ms": 1796650285697,
+          "start": "2026-12-07T15:04:17+02:00",
+          "end": "2026-12-07T15:31:25+02:00",
+          "show": "Traffic Light",
+          "year": 2009
+        },
+        {
+          "title": "Feeling Old",
+          "kind": "episode",
+          "start_ms": 1796650285697,
+          "end_ms": 1796652057060,
+          "start": "2026-12-07T15:31:25+02:00",
+          "end": "2026-12-07T16:00:57+02:00",
+          "show": "Traffic Light",
+          "year": 2009
         }
       ]
     },
@@ -150,9 +230,9 @@
         {
           "title": "Off air",
           "kind": "off",
-          "start_ms": 1796601299604,
+          "start_ms": 1796608800000,
           "end_ms": 1796616014869,
-          "start": "2026-12-07T01:54:59+02:00",
+          "start": "2026-12-07T04:00:00+02:00",
           "end": "2026-12-07T06:00:14+02:00"
         },
         {
@@ -269,11 +349,91 @@
           "title": "The Hot Tub",
           "kind": "episode",
           "start_ms": 1796635961254,
-          "end_ms": 1796637666093,
+          "end_ms": 1796637681069,
           "start": "2026-12-07T11:32:41+02:00",
-          "end": "2026-12-07T12:01:06+02:00",
+          "end": "2026-12-07T12:01:21+02:00",
           "show": "Seinfeld",
           "year": 1995
+        },
+        {
+          "title": "The Pool Guy",
+          "kind": "episode",
+          "start_ms": 1796637681069,
+          "end_ms": 1796639481093,
+          "start": "2026-12-07T12:01:21+02:00",
+          "end": "2026-12-07T12:31:21+02:00",
+          "show": "Seinfeld",
+          "year": 1995
+        },
+        {
+          "title": "The Caddy",
+          "kind": "episode",
+          "start_ms": 1796639481093,
+          "end_ms": 1796641281278,
+          "start": "2026-12-07T12:31:21+02:00",
+          "end": "2026-12-07T13:01:21+02:00",
+          "show": "Seinfeld",
+          "year": 1996
+        },
+        {
+          "title": "The Wait Out",
+          "kind": "episode",
+          "start_ms": 1796641281278,
+          "end_ms": 1796643081709,
+          "start": "2026-12-07T13:01:21+02:00",
+          "end": "2026-12-07T13:31:21+02:00",
+          "show": "Seinfeld",
+          "year": 1996
+        },
+        {
+          "title": "The Chicken Roaster",
+          "kind": "episode",
+          "start_ms": 1796643081709,
+          "end_ms": 1796644881000,
+          "start": "2026-12-07T13:31:21+02:00",
+          "end": "2026-12-07T14:01:21+02:00",
+          "show": "Seinfeld",
+          "year": 1996
+        },
+        {
+          "title": "The Abstinence",
+          "kind": "episode",
+          "start_ms": 1796644881000,
+          "end_ms": 1796646696047,
+          "start": "2026-12-07T14:01:21+02:00",
+          "end": "2026-12-07T14:31:36+02:00",
+          "show": "Seinfeld",
+          "year": 1996
+        },
+        {
+          "title": "The Muffin Tops",
+          "kind": "episode",
+          "start_ms": 1796646696047,
+          "end_ms": 1796648590999,
+          "start": "2026-12-07T14:31:36+02:00",
+          "end": "2026-12-07T15:03:10+02:00",
+          "show": "Seinfeld",
+          "year": 1997
+        },
+        {
+          "title": "The Butter Shave",
+          "kind": "episode",
+          "start_ms": 1796648590999,
+          "end_ms": 1796650413301,
+          "start": "2026-12-07T15:03:10+02:00",
+          "end": "2026-12-07T15:33:33+02:00",
+          "show": "Seinfeld",
+          "year": 1997
+        },
+        {
+          "title": "The Voice",
+          "kind": "episode",
+          "start_ms": 1796650413301,
+          "end_ms": 1796652066093,
+          "start": "2026-12-07T15:33:33+02:00",
+          "end": "2026-12-07T16:01:06+02:00",
+          "show": "Seinfeld",
+          "year": 1997
         }
       ]
     },
@@ -284,9 +444,9 @@
         {
           "title": "Off air",
           "kind": "off",
-          "start_ms": 1796600226124,
+          "start_ms": 1796608800000,
           "end_ms": 1796623245061,
-          "start": "2026-12-07T01:37:06+02:00",
+          "start": "2026-12-07T04:00:00+02:00",
           "end": "2026-12-07T08:00:45+02:00"
         },
         {
@@ -302,10 +462,19 @@
           "title": "Harry Potter and the Chamber of Secrets",
           "kind": "movie",
           "start_ms": 1796634014976,
-          "end_ms": 1796638146836,
+          "end_ms": 1796645276220,
           "start": "2026-12-07T11:00:14+02:00",
-          "end": "2026-12-07T12:09:06+02:00",
+          "end": "2026-12-07T14:07:56+02:00",
           "year": 2002
+        },
+        {
+          "title": "Harry Potter and the Prisoner of Azkaban",
+          "kind": "movie",
+          "start_ms": 1796645276220,
+          "end_ms": 1796652124217,
+          "start": "2026-12-07T14:07:56+02:00",
+          "end": "2026-12-07T16:02:04+02:00",
+          "year": 2004
         }
       ]
     },
@@ -316,9 +485,9 @@
         {
           "title": "The Pink Panther Strikes Again",
           "kind": "movie",
-          "start_ms": 1796601646741,
+          "start_ms": 1796608804578,
           "end_ms": 1796609294616,
-          "start": "2026-12-07T02:00:46+02:00",
+          "start": "2026-12-07T04:00:04+02:00",
           "end": "2026-12-07T04:08:14+02:00",
           "year": 1976
         },
@@ -352,10 +521,28 @@
           "title": "The Pink Panther",
           "kind": "movie",
           "start_ms": 1796630414933,
-          "end_ms": 1796638007198,
+          "end_ms": 1796638452488,
           "start": "2026-12-07T10:00:14+02:00",
-          "end": "2026-12-07T12:06:47+02:00",
+          "end": "2026-12-07T12:14:12+02:00",
           "year": 1963
+        },
+        {
+          "title": "A Shot in the Dark",
+          "kind": "movie",
+          "start_ms": 1796638452488,
+          "end_ms": 1796645636791,
+          "start": "2026-12-07T12:14:12+02:00",
+          "end": "2026-12-07T14:13:56+02:00",
+          "year": 1964
+        },
+        {
+          "title": "The Return of the Pink Panther",
+          "kind": "movie",
+          "start_ms": 1796645636791,
+          "end_ms": 1796652603620,
+          "start": "2026-12-07T14:13:56+02:00",
+          "end": "2026-12-07T16:10:03+02:00",
+          "year": 1975
         }
       ]
     }
