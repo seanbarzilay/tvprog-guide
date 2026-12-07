@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-07T01:59:45+02:00",
-  "generated_at_ms": 1796601585551,
+  "generated_at": "2026-12-07T02:09:48+02:00",
+  "generated_at_ms": 1796602188499,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796601585503,
-    "end_ms": 1796774385503,
-    "start": "2026-12-07T01:59:45+02:00",
-    "end": "2026-12-09T01:59:45+02:00"
+    "start_ms": 1796602188443,
+    "end_ms": 1796774988443,
+    "start": "2026-12-07T02:09:48+02:00",
+    "end": "2026-12-09T02:09:48+02:00"
   },
   "channels": [
     {
@@ -313,15 +313,6 @@
       "number": 124,
       "name": "Slapstick Movies",
       "programs": [
-        {
-          "title": "Rat Race",
-          "kind": "movie",
-          "start_ms": 1796594428905,
-          "end_ms": 1796601646741,
-          "start": "2026-12-07T00:00:28+02:00",
-          "end": "2026-12-07T02:00:46+02:00",
-          "year": 2001
-        },
         {
           "title": "The Pink Panther Strikes Again",
           "kind": "movie",
