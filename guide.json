@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-07T17:06:28+02:00",
-  "generated_at_ms": 1796655988264,
+  "generated_at": "2026-12-07T17:36:37+02:00",
+  "generated_at_ms": 1796657797578,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796655988214,
-    "end_ms": 1796828788214,
-    "start": "2026-12-07T17:06:28+02:00",
-    "end": "2026-12-09T17:06:28+02:00"
+    "start_ms": 1796657797531,
+    "end_ms": 1796830597531,
+    "start": "2026-12-07T17:36:37+02:00",
+    "end": "2026-12-09T17:36:37+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Back to School",
-          "kind": "episode",
-          "start_ms": 1796655614912,
-          "end_ms": 1796657430000,
-          "start": "2026-12-07T17:00:14+02:00",
-          "end": "2026-12-07T17:30:30+02:00",
-          "show": "The War at Home",
-          "year": 2006
-        },
         {
           "title": "Dream Crusher",
           "kind": "episode",
@@ -207,16 +197,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "Seinfeld.S09E11.The.Dealership",
-          "kind": "episode",
-          "start_ms": 1796655898701,
-          "end_ms": 1796657638181,
-          "start": "2026-12-07T17:04:58+02:00",
-          "end": "2026-12-07T17:33:58+02:00",
-          "show": "Seinfeld",
-          "year": 2007
-        },
         {
           "title": "The Wizard",
           "kind": "episode",
