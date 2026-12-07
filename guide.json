@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-07T11:03:43+02:00",
-  "generated_at_ms": 1796634223926,
+  "generated_at": "2026-12-07T11:34:01+02:00",
+  "generated_at_ms": 1796636041540,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796634223867,
-    "end_ms": 1796807023867,
-    "start": "2026-12-07T11:03:43+02:00",
-    "end": "2026-12-09T11:03:43+02:00"
+    "start_ms": 1796636041478,
+    "end_ms": 1796808841478,
+    "start": "2026-12-07T11:34:01+02:00",
+    "end": "2026-12-09T11:34:01+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "It's a Living",
-          "kind": "episode",
-          "start_ms": 1796634014976,
-          "end_ms": 1796635918421,
-          "start": "2026-12-07T11:00:14+02:00",
-          "end": "2026-12-07T11:31:58+02:00",
-          "show": "The War at Home",
-          "year": 2006
-        },
         {
           "title": "Gimme A Break",
           "kind": "episode",
@@ -199,16 +189,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Fusilli Jerry",
-          "kind": "episode",
-          "start_ms": 1796634089907,
-          "end_ms": 1796635829973,
-          "start": "2026-12-07T11:01:29+02:00",
-          "end": "2026-12-07T11:30:29+02:00",
-          "show": "Seinfeld",
-          "year": 1995
-        },
         {
           "title": "The Hot Tub",
           "kind": "episode",
