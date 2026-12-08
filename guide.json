@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-08T16:57:06+02:00",
-  "generated_at_ms": 1796741826145,
+  "generated_at": "2026-12-08T17:07:10+02:00",
+  "generated_at_ms": 1796742430572,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796741826084,
-    "end_ms": 1796914626084,
-    "start": "2026-12-08T16:57:06+02:00",
-    "end": "2026-12-10T16:57:06+02:00"
+    "start_ms": 1796742430502,
+    "end_ms": 1796915230502,
+    "start": "2026-12-08T17:07:10+02:00",
+    "end": "2026-12-10T17:07:10+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Drive Me Crazy",
-          "kind": "episode",
-          "start_ms": 1796740215000,
-          "end_ms": 1796742014912,
-          "start": "2026-12-08T16:30:15+02:00",
-          "end": "2026-12-08T17:00:14+02:00",
-          "show": "The War at Home",
-          "year": 2006
-        },
         {
           "title": "Back to School",
           "kind": "episode",
@@ -217,16 +207,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Limo",
-          "kind": "episode",
-          "start_ms": 1796740353786,
-          "end_ms": 1796742136068,
-          "start": "2026-12-08T16:32:33+02:00",
-          "end": "2026-12-08T17:02:16+02:00",
-          "show": "Seinfeld",
-          "year": 1992
-        },
         {
           "title": "The Parking Space",
           "kind": "episode",
