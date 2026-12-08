@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-08T16:06:43+02:00",
-  "generated_at_ms": 1796738803600,
+  "generated_at": "2026-12-08T16:36:57+02:00",
+  "generated_at_ms": 1796740617087,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796738803540,
-    "end_ms": 1796911603540,
-    "start": "2026-12-08T16:06:43+02:00",
-    "end": "2026-12-10T16:06:43+02:00"
+    "start_ms": 1796740617037,
+    "end_ms": 1796913417037,
+    "start": "2026-12-08T16:36:57+02:00",
+    "end": "2026-12-10T16:36:57+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "The Runaways",
-          "kind": "episode",
-          "start_ms": 1796738414933,
-          "end_ms": 1796740215000,
-          "start": "2026-12-08T16:00:14+02:00",
-          "end": "2026-12-08T16:30:15+02:00",
-          "show": "The War at Home",
-          "year": 2006
-        },
         {
           "title": "Drive Me Crazy",
           "kind": "episode",
@@ -227,16 +217,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Stranded",
-          "kind": "episode",
-          "start_ms": 1796738538351,
-          "end_ms": 1796740353786,
-          "start": "2026-12-08T16:02:18+02:00",
-          "end": "2026-12-08T16:32:33+02:00",
-          "show": "Seinfeld",
-          "year": 1991
-        },
         {
           "title": "The Limo",
           "kind": "episode",
