@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-08T10:44:19+02:00",
-  "generated_at_ms": 1796719459785,
+  "generated_at": "2026-12-08T11:04:28+02:00",
+  "generated_at_ms": 1796720668765,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796719459728,
-    "end_ms": 1796892259728,
-    "start": "2026-12-08T10:44:19+02:00",
-    "end": "2026-12-10T10:44:19+02:00"
+    "start_ms": 1796720668712,
+    "end_ms": 1796893468712,
+    "start": "2026-12-08T11:04:28+02:00",
+    "end": "2026-12-10T11:04:28+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Breaking Up Is Hard to Do",
-          "kind": "episode",
-          "start_ms": 1796718614933,
-          "end_ms": 1796720414976,
-          "start": "2026-12-08T10:30:14+02:00",
-          "end": "2026-12-08T11:00:14+02:00",
-          "show": "The War at Home",
-          "year": 2005
-        },
         {
           "title": "It's a Living",
           "kind": "episode",
@@ -209,16 +199,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Raincoats (2) / The Fire",
-          "kind": "episode",
-          "start_ms": 1796716816880,
-          "end_ms": 1796720415116,
-          "start": "2026-12-08T10:00:16+02:00",
-          "end": "2026-12-08T11:00:15+02:00",
-          "show": "Seinfeld",
-          "year": 1994
-        },
         {
           "title": "The Secretary",
           "kind": "episode",
