@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-08T13:05:22+02:00",
-  "generated_at_ms": 1796727922524,
+  "generated_at": "2026-12-08T13:25:31+02:00",
+  "generated_at_ms": 1796729131509,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796727922470,
-    "end_ms": 1796900722470,
-    "start": "2026-12-08T13:05:22+02:00",
-    "end": "2026-12-10T13:05:22+02:00"
+    "start_ms": 1796729131462,
+    "end_ms": 1796901931462,
+    "start": "2026-12-08T13:25:31+02:00",
+    "end": "2026-12-10T13:25:31+02:00"
   },
   "channels": [
     {
@@ -416,15 +416,6 @@
       "name": "Harry Potter",
       "programs": [
         {
-          "title": "Fantastic Beasts and Where to Find Them",
-          "kind": "movie",
-          "start_ms": 1796724119964,
-          "end_ms": 1796728601433,
-          "start": "2026-12-08T12:01:59+02:00",
-          "end": "2026-12-08T13:16:41+02:00",
-          "year": 2016
-        },
-        {
           "title": "Fantastic Beasts: The Crimes of Grindelwald",
           "kind": "movie",
           "start_ms": 1796728601433,
@@ -466,15 +457,6 @@
       "number": 124,
       "name": "Slapstick Movies",
       "programs": [
-        {
-          "title": "Ernest Goes to Jail",
-          "kind": "movie",
-          "start_ms": 1796723618885,
-          "end_ms": 1796728647004,
-          "start": "2026-12-08T11:53:38+02:00",
-          "end": "2026-12-08T13:17:27+02:00",
-          "year": 1990
-        },
         {
           "title": "Home Alone",
           "kind": "movie",
