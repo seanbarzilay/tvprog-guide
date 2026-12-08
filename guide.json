@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-08T21:55:38+02:00",
-  "generated_at_ms": 1796759738725,
+  "generated_at": "2026-12-08T22:05:48+02:00",
+  "generated_at_ms": 1796760348637,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796759738509,
-    "end_ms": 1796932538509,
-    "start": "2026-12-08T21:55:38+02:00",
-    "end": "2026-12-10T21:55:38+02:00"
+    "start_ms": 1796760348443,
+    "end_ms": 1796933148443,
+    "start": "2026-12-08T22:05:48+02:00",
+    "end": "2026-12-10T22:05:48+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Love is Blind",
-          "kind": "episode",
-          "start_ms": 1796758214907,
-          "end_ms": 1796760244019,
-          "start": "2026-12-08T21:30:14+02:00",
-          "end": "2026-12-08T22:04:04+02:00",
-          "show": "The War at Home",
-          "year": 2006
-        },
         {
           "title": "Out & In",
           "kind": "episode",
@@ -683,9 +673,9 @@
           "title": "I.M. What I.M.",
           "kind": "episode",
           "start_ms": 1796931427630,
-          "end_ms": 1796932819919,
+          "end_ms": 1796933212697,
           "start": "2026-12-10T21:37:07+02:00",
-          "end": "2026-12-10T22:00:19+02:00",
+          "end": "2026-12-10T22:06:52+02:00",
           "show": "The War at Home",
           "year": 2005
         }
@@ -1465,9 +1455,19 @@
           "title": "The Smelly Car",
           "kind": "episode",
           "start_ms": 1796931015046,
-          "end_ms": 1796932543602,
+          "end_ms": 1796932814912,
           "start": "2026-12-10T21:30:15+02:00",
-          "end": "2026-12-10T21:55:43+02:00",
+          "end": "2026-12-10T22:00:14+02:00",
+          "show": "Seinfeld",
+          "year": 1993
+        },
+        {
+          "title": "The Non-Fat Yogurt",
+          "kind": "episode",
+          "start_ms": 1796932814912,
+          "end_ms": 1796933414912,
+          "start": "2026-12-10T22:00:14+02:00",
+          "end": "2026-12-10T22:10:14+02:00",
           "show": "Seinfeld",
           "year": 1993
         }
@@ -1605,10 +1605,19 @@
           "title": "Harry Potter and the Goblet of Fire",
           "kind": "movie",
           "start_ms": 1796921483260,
-          "end_ms": 1796932672517,
+          "end_ms": 1796932717540,
           "start": "2026-12-10T18:51:23+02:00",
-          "end": "2026-12-10T21:57:52+02:00",
+          "end": "2026-12-10T21:58:37+02:00",
           "year": 2005
+        },
+        {
+          "title": "Harry Potter and the Order of the Phoenix",
+          "kind": "movie",
+          "start_ms": 1796932717540,
+          "end_ms": 1796933317540,
+          "start": "2026-12-10T21:58:37+02:00",
+          "end": "2026-12-10T22:08:37+02:00",
+          "year": 2007
         }
       ]
     },
@@ -1616,15 +1625,6 @@
       "number": 124,
       "name": "Slapstick Movies",
       "programs": [
-        {
-          "title": "Encino Man",
-          "kind": "movie",
-          "start_ms": 1796753855939,
-          "end_ms": 1796760253812,
-          "start": "2026-12-08T20:17:35+02:00",
-          "end": "2026-12-08T22:04:13+02:00",
-          "year": 1992
-        },
         {
           "title": "Home Alone 2: Lost in New York",
           "kind": "movie",
@@ -1844,9 +1844,9 @@
           "title": "Revenge of the Pink Panther",
           "kind": "movie",
           "start_ms": 1796927581529,
-          "end_ms": 1796933092267,
+          "end_ms": 1796933164924,
           "start": "2026-12-10T20:33:01+02:00",
-          "end": "2026-12-10T22:04:52+02:00",
+          "end": "2026-12-10T22:06:04+02:00",
           "year": 1978
         }
       ]
