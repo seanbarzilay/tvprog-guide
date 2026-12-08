@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-08T17:07:10+02:00",
-  "generated_at_ms": 1796742430572,
+  "generated_at": "2026-12-08T17:37:24+02:00",
+  "generated_at_ms": 1796744244018,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796742430502,
-    "end_ms": 1796915230502,
-    "start": "2026-12-08T17:07:10+02:00",
-    "end": "2026-12-10T17:07:10+02:00"
+    "start_ms": 1796744243965,
+    "end_ms": 1796917043965,
+    "start": "2026-12-08T17:37:23+02:00",
+    "end": "2026-12-10T17:37:23+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Back to School",
-          "kind": "episode",
-          "start_ms": 1796742014912,
-          "end_ms": 1796743830000,
-          "start": "2026-12-08T17:00:14+02:00",
-          "end": "2026-12-08T17:30:30+02:00",
-          "show": "The War at Home",
-          "year": 2006
-        },
         {
           "title": "Dream Crusher",
           "kind": "episode",
@@ -207,16 +197,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Parking Space",
-          "kind": "episode",
-          "start_ms": 1796742136068,
-          "end_ms": 1796744088800,
-          "start": "2026-12-08T17:02:16+02:00",
-          "end": "2026-12-08T17:34:48+02:00",
-          "show": "Seinfeld",
-          "year": 1992
-        },
         {
           "title": "The Bubble Boy",
           "kind": "episode",
