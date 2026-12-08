@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-09T00:50:36+02:00",
-  "generated_at_ms": 1796770236772,
+  "generated_at": "2026-12-09T01:00:41+02:00",
+  "generated_at_ms": 1796770841139,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796770236559,
-    "end_ms": 1796943036559,
-    "start": "2026-12-09T00:50:36+02:00",
-    "end": "2026-12-11T00:50:36+02:00"
+    "start_ms": 1796770840974,
+    "end_ms": 1796943640974,
+    "start": "2026-12-09T01:00:40+02:00",
+    "end": "2026-12-11T01:00:40+02:00"
   },
   "channels": [
     {
@@ -1495,11 +1495,21 @@
           "title": "Seinfeld.S03E03.The.Dog",
           "kind": "episode",
           "start_ms": 1796941947228,
-          "end_ms": 1796943307500,
+          "end_ms": 1796943614869,
           "start": "2026-12-11T00:32:27+02:00",
-          "end": "2026-12-11T00:55:07+02:00",
+          "end": "2026-12-11T01:00:14+02:00",
           "show": "Seinfeld",
           "year": 2007
+        },
+        {
+          "title": "The Library",
+          "kind": "episode",
+          "start_ms": 1796943614869,
+          "end_ms": 1796944214869,
+          "start": "2026-12-11T01:00:14+02:00",
+          "end": "2026-12-11T01:10:14+02:00",
+          "show": "Seinfeld",
+          "year": 1991
         }
       ]
     },
@@ -1507,15 +1517,6 @@
       "number": 123,
       "name": "Harry Potter",
       "programs": [
-        {
-          "title": "Harry Potter and the Chamber of Secrets",
-          "kind": "movie",
-          "start_ms": 1796758857980,
-          "end_ms": 1796770244576,
-          "start": "2026-12-08T21:40:57+02:00",
-          "end": "2026-12-09T00:50:44+02:00",
-          "year": 2002
-        },
         {
           "title": "Harry Potter and the Prisoner of Azkaban",
           "kind": "movie",
@@ -1653,9 +1654,9 @@
           "title": "Harry Potter and the Half-Blood Prince",
           "kind": "movie",
           "start_ms": 1796942530696,
-          "end_ms": 1796943130696,
+          "end_ms": 1796943840636,
           "start": "2026-12-11T00:42:10+02:00",
-          "end": "2026-12-11T00:52:10+02:00",
+          "end": "2026-12-11T01:04:00+02:00",
           "year": 2009
         }
       ]
@@ -1892,9 +1893,9 @@
           "title": "Airplane II: The Sequel",
           "kind": "movie",
           "start_ms": 1796940998477,
-          "end_ms": 1796943107292,
+          "end_ms": 1796943707292,
           "start": "2026-12-11T00:16:38+02:00",
-          "end": "2026-12-11T00:51:47+02:00",
+          "end": "2026-12-11T01:01:47+02:00",
           "year": 1982
         }
       ]
