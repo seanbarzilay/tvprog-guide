@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-08T18:37:48+02:00",
-  "generated_at_ms": 1796747868537,
+  "generated_at": "2026-12-08T18:47:55+02:00",
+  "generated_at_ms": 1796748475524,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796747868485,
-    "end_ms": 1796920668485,
-    "start": "2026-12-08T18:37:48+02:00",
-    "end": "2026-12-10T18:37:48+02:00"
+    "start_ms": 1796748475473,
+    "end_ms": 1796921275473,
+    "start": "2026-12-08T18:47:55+02:00",
+    "end": "2026-12-10T18:47:55+02:00"
   },
   "channels": [
     {
@@ -301,15 +301,6 @@
       "number": 123,
       "name": "Harry Potter",
       "programs": [
-        {
-          "title": "Fantastic Beasts: The Secrets of Dumbledore",
-          "kind": "movie",
-          "start_ms": 1796738003663,
-          "end_ms": 1796748013583,
-          "start": "2026-12-08T15:53:23+02:00",
-          "end": "2026-12-08T18:40:13+02:00",
-          "year": 2022
-        },
         {
           "title": "Harry Potter and the Philosopher's Stone",
           "kind": "movie",
