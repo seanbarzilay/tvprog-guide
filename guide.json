@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-08T12:35:09+02:00",
-  "generated_at_ms": 1796726109275,
+  "generated_at": "2026-12-08T13:05:22+02:00",
+  "generated_at_ms": 1796727922524,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796726109219,
-    "end_ms": 1796898909219,
-    "start": "2026-12-08T12:35:09+02:00",
-    "end": "2026-12-10T12:35:09+02:00"
+    "start_ms": 1796727922470,
+    "end_ms": 1796900722470,
+    "start": "2026-12-08T13:05:22+02:00",
+    "end": "2026-12-10T13:05:22+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "How Do You Spell Relief?",
-          "kind": "episode",
-          "start_ms": 1796725814933,
-          "end_ms": 1796727606291,
-          "start": "2026-12-08T12:30:14+02:00",
-          "end": "2026-12-08T13:00:06+02:00",
-          "show": "The War at Home",
-          "year": 2006
-        },
         {
           "title": "Looney Tunes",
           "kind": "episode",
@@ -249,16 +239,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Highlights of 100 (1) / The Highlights of 100 (2)",
-          "kind": "episode",
-          "start_ms": 1796724029973,
-          "end_ms": 1796727629909,
-          "start": "2026-12-08T12:00:29+02:00",
-          "end": "2026-12-08T13:00:29+02:00",
-          "show": "Seinfeld",
-          "year": 1995
-        },
         {
           "title": "The Cadillac (1) / The Cadillac (2)",
           "kind": "episode",
