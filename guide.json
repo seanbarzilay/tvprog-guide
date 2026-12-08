@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-08T02:00:26+02:00",
-  "generated_at_ms": 1796688026258,
+  "generated_at": "2026-12-08T04:01:20+02:00",
+  "generated_at_ms": 1796695280261,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796688026214,
-    "end_ms": 1796860826214,
-    "start": "2026-12-08T02:00:26+02:00",
-    "end": "2026-12-10T02:00:26+02:00"
+    "start_ms": 1796695280216,
+    "end_ms": 1796868080216,
+    "start": "2026-12-08T04:01:20+02:00",
+    "end": "2026-12-10T04:01:20+02:00"
   },
   "channels": [
     {
@@ -16,9 +16,9 @@
         {
           "title": "Off air",
           "kind": "off",
-          "start_ms": 1796687826336,
+          "start_ms": 1796695200000,
           "end_ms": 1796702414848,
-          "start": "2026-12-08T01:57:06+02:00",
+          "start": "2026-12-08T04:00:00+02:00",
           "end": "2026-12-08T06:00:14+02:00"
         },
         {
@@ -145,11 +145,81 @@
           "title": "The Male Maid",
           "kind": "episode",
           "start_ms": 1796724209225,
-          "end_ms": 1796725973562,
+          "end_ms": 1796726010142,
           "start": "2026-12-08T12:03:29+02:00",
-          "end": "2026-12-08T12:32:53+02:00",
+          "end": "2026-12-08T12:33:30+02:00",
           "show": "Traffic Light",
           "year": 2008
+        },
+        {
+          "title": "Dogs Psychologist",
+          "kind": "episode",
+          "start_ms": 1796726010142,
+          "end_ms": 1796727825255,
+          "start": "2026-12-08T12:33:30+02:00",
+          "end": "2026-12-08T13:03:45+02:00",
+          "show": "Traffic Light",
+          "year": 2008
+        },
+        {
+          "title": "Funeral Clown",
+          "kind": "episode",
+          "start_ms": 1796727825255,
+          "end_ms": 1796729625139,
+          "start": "2026-12-08T13:03:45+02:00",
+          "end": "2026-12-08T13:33:45+02:00",
+          "show": "Traffic Light",
+          "year": 2008
+        },
+        {
+          "title": "Substitute Mother",
+          "kind": "episode",
+          "start_ms": 1796729625139,
+          "end_ms": 1796731389055,
+          "start": "2026-12-08T13:33:45+02:00",
+          "end": "2026-12-08T14:03:09+02:00",
+          "show": "Traffic Light",
+          "year": 2008
+        },
+        {
+          "title": "Changing Lights",
+          "kind": "episode",
+          "start_ms": 1796731389055,
+          "end_ms": 1796733183953,
+          "start": "2026-12-08T14:03:09+02:00",
+          "end": "2026-12-08T14:33:03+02:00",
+          "show": "Traffic Light",
+          "year": 2008
+        },
+        {
+          "title": "Careful, My Wife's in the Car!",
+          "kind": "episode",
+          "start_ms": 1796733183953,
+          "end_ms": 1796735057724,
+          "start": "2026-12-08T14:33:03+02:00",
+          "end": "2026-12-08T15:04:17+02:00",
+          "show": "Traffic Light",
+          "year": 2009
+        },
+        {
+          "title": "Kululu",
+          "kind": "episode",
+          "start_ms": 1796735057724,
+          "end_ms": 1796736685697,
+          "start": "2026-12-08T15:04:17+02:00",
+          "end": "2026-12-08T15:31:25+02:00",
+          "show": "Traffic Light",
+          "year": 2009
+        },
+        {
+          "title": "Feeling Old",
+          "kind": "episode",
+          "start_ms": 1796736685697,
+          "end_ms": 1796738457060,
+          "start": "2026-12-08T15:31:25+02:00",
+          "end": "2026-12-08T16:00:57+02:00",
+          "show": "Traffic Light",
+          "year": 2009
         }
       ]
     },
@@ -160,9 +230,9 @@
         {
           "title": "Off air",
           "kind": "off",
-          "start_ms": 1796687791188,
+          "start_ms": 1796695200000,
           "end_ms": 1796702486081,
-          "start": "2026-12-08T01:56:31+02:00",
+          "start": "2026-12-08T04:00:00+02:00",
           "end": "2026-12-08T06:01:26+02:00"
         },
         {
@@ -279,11 +349,51 @@
           "title": "The Highlights of 100 (1) / The Highlights of 100 (2)",
           "kind": "episode",
           "start_ms": 1796724192840,
-          "end_ms": 1796726241457,
+          "end_ms": 1796727817228,
           "start": "2026-12-08T12:03:12+02:00",
-          "end": "2026-12-08T12:37:21+02:00",
+          "end": "2026-12-08T13:03:37+02:00",
           "show": "Seinfeld",
           "year": 1995
+        },
+        {
+          "title": "The Cadillac (1) / The Cadillac (2)",
+          "kind": "episode",
+          "start_ms": 1796727817228,
+          "end_ms": 1796731488146,
+          "start": "2026-12-08T13:03:37+02:00",
+          "end": "2026-12-08T14:04:48+02:00",
+          "show": "Seinfeld",
+          "year": 1996
+        },
+        {
+          "title": "The Doll",
+          "kind": "episode",
+          "start_ms": 1796731488146,
+          "end_ms": 1796733313996,
+          "start": "2026-12-08T14:04:48+02:00",
+          "end": "2026-12-08T14:35:13+02:00",
+          "show": "Seinfeld",
+          "year": 1996
+        },
+        {
+          "title": "The Finale (1) / The Finale (2)",
+          "kind": "episode",
+          "start_ms": 1796733313996,
+          "end_ms": 1796737140869,
+          "start": "2026-12-08T14:35:13+02:00",
+          "end": "2026-12-08T15:39:00+02:00",
+          "show": "Seinfeld",
+          "year": 1998
+        },
+        {
+          "title": "The Phone Message",
+          "kind": "episode",
+          "start_ms": 1796737140869,
+          "end_ms": 1796738591775,
+          "start": "2026-12-08T15:39:00+02:00",
+          "end": "2026-12-08T16:03:11+02:00",
+          "show": "Seinfeld",
+          "year": 1991
         }
       ]
     },
@@ -292,20 +402,11 @@
       "name": "Harry Potter",
       "programs": [
         {
-          "title": "Harry Potter and the Deathly Hallows: Part 1",
-          "kind": "movie",
-          "start_ms": 1796686237452,
-          "end_ms": 1796695002732,
-          "start": "2026-12-08T01:30:37+02:00",
-          "end": "2026-12-08T03:56:42+02:00",
-          "year": 2010
-        },
-        {
           "title": "Off air",
           "kind": "off",
-          "start_ms": 1796695002732,
+          "start_ms": 1796695200000,
           "end_ms": 1796709770869,
-          "start": "2026-12-08T03:56:42+02:00",
+          "start": "2026-12-08T04:00:00+02:00",
           "end": "2026-12-08T08:02:50+02:00"
         },
         {
@@ -321,10 +422,28 @@
           "title": "Fantastic Beasts and Where to Find Them",
           "kind": "movie",
           "start_ms": 1796719106312,
-          "end_ms": 1796726136208,
+          "end_ms": 1796728601433,
           "start": "2026-12-08T10:38:26+02:00",
-          "end": "2026-12-08T12:35:36+02:00",
+          "end": "2026-12-08T13:16:41+02:00",
           "year": 2016
+        },
+        {
+          "title": "Fantastic Beasts: The Crimes of Grindelwald",
+          "kind": "movie",
+          "start_ms": 1796728601433,
+          "end_ms": 1796738003663,
+          "start": "2026-12-08T13:16:41+02:00",
+          "end": "2026-12-08T15:53:23+02:00",
+          "year": 2018
+        },
+        {
+          "title": "Fantastic Beasts: The Secrets of Dumbledore",
+          "kind": "movie",
+          "start_ms": 1796738003663,
+          "end_ms": 1796738603663,
+          "start": "2026-12-08T15:53:23+02:00",
+          "end": "2026-12-08T16:03:23+02:00",
+          "year": 2022
         }
       ]
     },
@@ -333,13 +452,12 @@
       "name": "Slapstick Movies",
       "programs": [
         {
-          "title": "Top Secret!",
-          "kind": "movie",
-          "start_ms": 1796687978453,
+          "title": "Off air",
+          "kind": "off",
+          "start_ms": 1796695200000,
           "end_ms": 1796695329090,
-          "start": "2026-12-08T01:59:38+02:00",
-          "end": "2026-12-08T04:02:09+02:00",
-          "year": 1984
+          "start": "2026-12-08T04:00:00+02:00",
+          "end": "2026-12-08T04:02:09+02:00"
         },
         {
           "title": "The Kid",
@@ -381,9 +499,27 @@
           "title": "Ernest Goes to Jail",
           "kind": "movie",
           "start_ms": 1796722935007,
-          "end_ms": 1796725743594,
+          "end_ms": 1796728647004,
           "start": "2026-12-08T11:42:15+02:00",
-          "end": "2026-12-08T12:29:03+02:00",
+          "end": "2026-12-08T13:17:27+02:00",
+          "year": 1990
+        },
+        {
+          "title": "Home Alone",
+          "kind": "movie",
+          "start_ms": 1796728647004,
+          "end_ms": 1796735908211,
+          "start": "2026-12-08T13:17:27+02:00",
+          "end": "2026-12-08T15:18:28+02:00",
+          "year": 1990
+        },
+        {
+          "title": "Problem Child",
+          "kind": "movie",
+          "start_ms": 1796735908211,
+          "end_ms": 1796738571878,
+          "start": "2026-12-08T15:18:28+02:00",
+          "end": "2026-12-08T16:02:51+02:00",
           "year": 1990
         }
       ]
