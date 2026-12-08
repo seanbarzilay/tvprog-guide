@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-08T06:02:14+02:00",
-  "generated_at_ms": 1796702534270,
+  "generated_at": "2026-12-08T06:32:31+02:00",
+  "generated_at_ms": 1796704351497,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796702534219,
-    "end_ms": 1796875334219,
-    "start": "2026-12-08T06:02:14+02:00",
-    "end": "2026-12-10T06:02:14+02:00"
+    "start_ms": 1796704347719,
+    "end_ms": 1796877147719,
+    "start": "2026-12-08T06:32:27+02:00",
+    "end": "2026-12-10T06:32:27+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Pilot",
-          "kind": "episode",
-          "start_ms": 1796702431045,
-          "end_ms": 1796704229953,
-          "start": "2026-12-08T06:00:31+02:00",
-          "end": "2026-12-08T06:30:29+02:00",
-          "show": "The War at Home",
-          "year": 2005
-        },
         {
           "title": "I.M. What I.M.",
           "kind": "episode",
@@ -229,16 +219,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Phone Message",
-          "kind": "episode",
-          "start_ms": 1796702532034,
-          "end_ms": 1796704232949,
-          "start": "2026-12-08T06:02:12+02:00",
-          "end": "2026-12-08T06:30:32+02:00",
-          "show": "Seinfeld",
-          "year": 1991
-        },
         {
           "title": "The Stranded",
           "kind": "episode",
@@ -504,10 +484,19 @@
           "title": "Problem Child",
           "kind": "movie",
           "start_ms": 1796735908211,
-          "end_ms": 1796739241024,
+          "end_ms": 1796741407604,
           "start": "2026-12-08T15:18:28+02:00",
-          "end": "2026-12-08T16:14:01+02:00",
+          "end": "2026-12-08T16:50:07+02:00",
           "year": 1990
+        },
+        {
+          "title": "Ernest Scared Stupid",
+          "kind": "movie",
+          "start_ms": 1796741407604,
+          "end_ms": 1796747628359,
+          "start": "2026-12-08T16:50:07+02:00",
+          "end": "2026-12-08T18:33:48+02:00",
+          "year": 1991
         }
       ]
     }
