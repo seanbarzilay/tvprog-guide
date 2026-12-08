@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-08T20:08:31+02:00",
-  "generated_at_ms": 1796753311326,
+  "generated_at": "2026-12-08T20:18:35+02:00",
+  "generated_at_ms": 1796753915863,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796753311267,
-    "end_ms": 1796926111267,
-    "start": "2026-12-08T20:08:31+02:00",
-    "end": "2026-12-10T20:08:31+02:00"
+    "start_ms": 1796753915802,
+    "end_ms": 1796926715802,
+    "start": "2026-12-08T20:18:35+02:00",
+    "end": "2026-12-10T20:18:35+02:00"
   },
   "channels": [
     {
@@ -381,15 +381,6 @@
       "number": 124,
       "name": "Slapstick Movies",
       "programs": [
-        {
-          "title": "The Naked Gun 2½: The Smell of Fear",
-          "kind": "movie",
-          "start_ms": 1796752821260,
-          "end_ms": 1796753855939,
-          "start": "2026-12-08T20:00:21+02:00",
-          "end": "2026-12-08T20:17:35+02:00",
-          "year": 1991
-        },
         {
           "title": "Encino Man",
           "kind": "movie",
