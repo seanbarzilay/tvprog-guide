@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-08T09:33:48+02:00",
-  "generated_at_ms": 1796715228497,
+  "generated_at": "2026-12-08T10:04:02+02:00",
+  "generated_at_ms": 1796717042015,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796715228444,
-    "end_ms": 1796888028444,
-    "start": "2026-12-08T09:33:48+02:00",
-    "end": "2026-12-10T09:33:48+02:00"
+    "start_ms": 1796717041967,
+    "end_ms": 1796889841967,
+    "start": "2026-12-08T10:04:01+02:00",
+    "end": "2026-12-10T10:04:01+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "The Empire Spanks Back",
-          "kind": "episode",
-          "start_ms": 1796715014933,
-          "end_ms": 1796716829836,
-          "start": "2026-12-08T09:30:14+02:00",
-          "end": "2026-12-08T10:00:29+02:00",
-          "show": "The War at Home",
-          "year": 2005
-        },
         {
           "title": "Dave Get Your Gun",
           "kind": "episode",
@@ -229,16 +219,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Dinner Party",
-          "kind": "episode",
-          "start_ms": 1796715126677,
-          "end_ms": 1796716816880,
-          "start": "2026-12-08T09:32:06+02:00",
-          "end": "2026-12-08T10:00:16+02:00",
-          "show": "Seinfeld",
-          "year": 1994
-        },
         {
           "title": "The Raincoats (2) / The Fire",
           "kind": "episode",
@@ -456,15 +436,6 @@
       "number": 124,
       "name": "Slapstick Movies",
       "programs": [
-        {
-          "title": "Ernest Goes to Camp",
-          "kind": "movie",
-          "start_ms": 1796709630116,
-          "end_ms": 1796716969828,
-          "start": "2026-12-08T08:00:30+02:00",
-          "end": "2026-12-08T10:02:49+02:00",
-          "year": 1987
-        },
         {
           "title": "The Naked Gun: From the Files of Police Squad!",
           "kind": "movie",
