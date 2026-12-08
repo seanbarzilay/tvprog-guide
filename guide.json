@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-09T00:30:27+02:00",
-  "generated_at_ms": 1796769027629,
+  "generated_at": "2026-12-09T00:40:32+02:00",
+  "generated_at_ms": 1796769632180,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796769027464,
-    "end_ms": 1796941827464,
-    "start": "2026-12-09T00:30:27+02:00",
-    "end": "2026-12-11T00:30:27+02:00"
+    "start_ms": 1796769631972,
+    "end_ms": 1796942431972,
+    "start": "2026-12-09T00:40:31+02:00",
+    "end": "2026-12-11T00:40:31+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Zero Tolerance",
-          "kind": "episode",
-          "start_ms": 1796767444147,
-          "end_ms": 1796769244147,
-          "start": "2026-12-09T00:04:04+02:00",
-          "end": "2026-12-09T00:34:04+02:00",
-          "show": "The War at Home",
-          "year": 2007
-        },
         {
           "title": "No Weddings and a Funeral",
           "kind": "episode",
@@ -683,9 +673,19 @@
           "title": "Cheers",
           "kind": "episode",
           "start_ms": 1796940427413,
-          "end_ms": 1796941869190,
+          "end_ms": 1796942272674,
           "start": "2026-12-11T00:07:07+02:00",
-          "end": "2026-12-11T00:31:09+02:00",
+          "end": "2026-12-11T00:37:52+02:00",
+          "show": "The War at Home",
+          "year": 2005
+        },
+        {
+          "title": "The Empire Spanks Back",
+          "kind": "episode",
+          "start_ms": 1796942272674,
+          "end_ms": 1796942872674,
+          "start": "2026-12-11T00:37:52+02:00",
+          "end": "2026-12-11T00:47:52+02:00",
           "show": "The War at Home",
           "year": 2005
         }
@@ -1490,6 +1490,16 @@
           "end": "2026-12-11T00:32:27+02:00",
           "show": "Seinfeld",
           "year": 1990
+        },
+        {
+          "title": "Seinfeld.S03E03.The.Dog",
+          "kind": "episode",
+          "start_ms": 1796941947228,
+          "end_ms": 1796942547228,
+          "start": "2026-12-11T00:32:27+02:00",
+          "end": "2026-12-11T00:42:27+02:00",
+          "show": "Seinfeld",
+          "year": 2007
         }
       ]
     },
@@ -1634,9 +1644,9 @@
           "title": "Harry Potter and the Order of the Phoenix",
           "kind": "movie",
           "start_ms": 1796932717540,
-          "end_ms": 1796941868395,
+          "end_ms": 1796942500787,
           "start": "2026-12-10T21:58:37+02:00",
-          "end": "2026-12-11T00:31:08+02:00",
+          "end": "2026-12-11T00:41:40+02:00",
           "year": 2007
         }
       ]
@@ -1873,9 +1883,9 @@
           "title": "Airplane II: The Sequel",
           "kind": "movie",
           "start_ms": 1796940998477,
-          "end_ms": 1796942294403,
+          "end_ms": 1796942958609,
           "start": "2026-12-11T00:16:38+02:00",
-          "end": "2026-12-11T00:38:14+02:00",
+          "end": "2026-12-11T00:49:18+02:00",
           "year": 1982
         }
       ]
