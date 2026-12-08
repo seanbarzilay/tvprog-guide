@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-08T22:26:41+02:00",
-  "generated_at_ms": 1796761601494,
+  "generated_at": "2026-12-08T22:36:48+02:00",
+  "generated_at_ms": 1796762208643,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796761600908,
-    "end_ms": 1796934400908,
-    "start": "2026-12-08T22:26:40+02:00",
-    "end": "2026-12-10T22:26:40+02:00"
+    "start_ms": 1796762208448,
+    "end_ms": 1796935008448,
+    "start": "2026-12-08T22:36:48+02:00",
+    "end": "2026-12-10T22:36:48+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Out & In",
-          "kind": "episode",
-          "start_ms": 1796760244019,
-          "end_ms": 1796762044104,
-          "start": "2026-12-08T22:04:04+02:00",
-          "end": "2026-12-08T22:34:04+02:00",
-          "show": "The War at Home",
-          "year": 2007
-        },
         {
           "title": "Put on a Happy Face",
           "kind": "episode",
@@ -683,9 +673,9 @@
           "title": "High Crimes",
           "kind": "episode",
           "start_ms": 1796933227697,
-          "end_ms": 1796934634543,
+          "end_ms": 1796935012697,
           "start": "2026-12-10T22:07:07+02:00",
-          "end": "2026-12-10T22:30:34+02:00",
+          "end": "2026-12-10T22:36:52+02:00",
           "show": "The War at Home",
           "year": 2005
         }
@@ -695,16 +685,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Highlights of 100 (1) / The Highlights of 100 (2)",
-          "kind": "episode",
-          "start_ms": 1796758338159,
-          "end_ms": 1796761938095,
-          "start": "2026-12-08T21:32:18+02:00",
-          "end": "2026-12-08T22:32:18+02:00",
-          "show": "Seinfeld",
-          "year": 1995
-        },
         {
           "title": "The Cadillac (1) / The Cadillac (2)",
           "kind": "episode",
@@ -1475,11 +1455,21 @@
           "title": "The Non-Fat Yogurt",
           "kind": "episode",
           "start_ms": 1796932814912,
-          "end_ms": 1796934600000,
+          "end_ms": 1796934787074,
           "start": "2026-12-10T22:00:14+02:00",
-          "end": "2026-12-10T22:30:00+02:00",
+          "end": "2026-12-10T22:33:07+02:00",
           "show": "Seinfeld",
           "year": 1993
+        },
+        {
+          "title": "The Wife",
+          "kind": "episode",
+          "start_ms": 1796934787074,
+          "end_ms": 1796935387074,
+          "start": "2026-12-10T22:33:07+02:00",
+          "end": "2026-12-10T22:43:07+02:00",
+          "show": "Seinfeld",
+          "year": 1994
         }
       ]
     },
@@ -1624,9 +1614,9 @@
           "title": "Harry Potter and the Order of the Phoenix",
           "kind": "movie",
           "start_ms": 1796932717540,
-          "end_ms": 1796934709425,
+          "end_ms": 1796935373873,
           "start": "2026-12-10T21:58:37+02:00",
-          "end": "2026-12-10T22:31:49+02:00",
+          "end": "2026-12-10T22:42:53+02:00",
           "year": 2007
         }
       ]
@@ -1854,10 +1844,19 @@
           "title": "Revenge of the Pink Panther",
           "kind": "movie",
           "start_ms": 1796927581529,
-          "end_ms": 1796934704183,
+          "end_ms": 1796934734297,
           "start": "2026-12-10T20:33:01+02:00",
-          "end": "2026-12-10T22:31:44+02:00",
+          "end": "2026-12-10T22:32:14+02:00",
           "year": 1978
+        },
+        {
+          "title": "Airplane!",
+          "kind": "movie",
+          "start_ms": 1796934734297,
+          "end_ms": 1796935334297,
+          "start": "2026-12-10T22:32:14+02:00",
+          "end": "2026-12-10T22:42:14+02:00",
+          "year": 1980
         }
       ]
     }
