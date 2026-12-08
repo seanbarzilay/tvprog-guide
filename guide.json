@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-08T22:57:48+02:00",
-  "generated_at_ms": 1796763468661,
+  "generated_at": "2026-12-08T23:08:18+02:00",
+  "generated_at_ms": 1796764098633,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796763468453,
-    "end_ms": 1796936268453,
-    "start": "2026-12-08T22:57:48+02:00",
-    "end": "2026-12-10T22:57:48+02:00"
+    "start_ms": 1796764098443,
+    "end_ms": 1796936898443,
+    "start": "2026-12-08T23:08:18+02:00",
+    "end": "2026-12-10T23:08:18+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Put on a Happy Face",
-          "kind": "episode",
-          "start_ms": 1796762044104,
-          "end_ms": 1796763843955,
-          "start": "2026-12-08T22:34:04+02:00",
-          "end": "2026-12-08T23:04:03+02:00",
-          "show": "The War at Home",
-          "year": 2007
-        },
         {
           "title": "It's Not Easy Being Green",
           "kind": "episode",
@@ -683,9 +673,19 @@
           "title": "Guess Who's Coming to BBQ?",
           "kind": "episode",
           "start_ms": 1796935027566,
-          "end_ms": 1796936477252,
+          "end_ms": 1796936842882,
           "start": "2026-12-10T22:37:07+02:00",
-          "end": "2026-12-10T23:01:17+02:00",
+          "end": "2026-12-10T23:07:22+02:00",
+          "show": "The War at Home",
+          "year": 2005
+        },
+        {
+          "title": "Like a Virgin",
+          "kind": "episode",
+          "start_ms": 1796936842882,
+          "end_ms": 1796937442882,
+          "start": "2026-12-10T23:07:22+02:00",
+          "end": "2026-12-10T23:17:22+02:00",
           "show": "The War at Home",
           "year": 2005
         }
@@ -1475,11 +1475,21 @@
           "title": "The Wife",
           "kind": "episode",
           "start_ms": 1796934787074,
-          "end_ms": 1796936311601,
+          "end_ms": 1796936414805,
           "start": "2026-12-10T22:33:07+02:00",
-          "end": "2026-12-10T22:58:31+02:00",
+          "end": "2026-12-10T23:00:14+02:00",
           "show": "Seinfeld",
           "year": 1994
+        },
+        {
+          "title": "The Shower Head",
+          "kind": "episode",
+          "start_ms": 1796936414805,
+          "end_ms": 1796937014805,
+          "start": "2026-12-10T23:00:14+02:00",
+          "end": "2026-12-10T23:10:14+02:00",
+          "show": "Seinfeld",
+          "year": 1996
         }
       ]
     },
@@ -1624,9 +1634,9 @@
           "title": "Harry Potter and the Order of the Phoenix",
           "kind": "movie",
           "start_ms": 1796932717540,
-          "end_ms": 1796936821271,
+          "end_ms": 1796936926044,
           "start": "2026-12-10T21:58:37+02:00",
-          "end": "2026-12-10T23:07:01+02:00",
+          "end": "2026-12-10T23:08:46+02:00",
           "year": 2007
         }
       ]
@@ -1863,9 +1873,9 @@
           "title": "Airplane!",
           "kind": "movie",
           "start_ms": 1796934734297,
-          "end_ms": 1796936764885,
+          "end_ms": 1796936913805,
           "start": "2026-12-10T22:32:14+02:00",
-          "end": "2026-12-10T23:06:04+02:00",
+          "end": "2026-12-10T23:08:33+02:00",
           "year": 1980
         }
       ]
