@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-08T13:35:36+02:00",
-  "generated_at_ms": 1796729736024,
+  "generated_at": "2026-12-08T14:05:48+02:00",
+  "generated_at_ms": 1796731548510,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796729735975,
-    "end_ms": 1796902535975,
-    "start": "2026-12-08T13:35:35+02:00",
-    "end": "2026-12-10T13:35:35+02:00"
+    "start_ms": 1796731548453,
+    "end_ms": 1796904348453,
+    "start": "2026-12-08T14:05:48+02:00",
+    "end": "2026-12-10T14:05:48+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Oh, Grow Up",
-          "kind": "episode",
-          "start_ms": 1796729415018,
-          "end_ms": 1796731215069,
-          "start": "2026-12-08T13:30:15+02:00",
-          "end": "2026-12-08T14:00:15+02:00",
-          "show": "The War at Home",
-          "year": 2006
-        },
         {
           "title": "The 17 Year Itch",
           "kind": "episode",
@@ -229,16 +219,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Cadillac (1) / The Cadillac (2)",
-          "kind": "episode",
-          "start_ms": 1796727629909,
-          "end_ms": 1796731349745,
-          "start": "2026-12-08T13:00:29+02:00",
-          "end": "2026-12-08T14:02:29+02:00",
-          "show": "Seinfeld",
-          "year": 1996
-        },
         {
           "title": "The Doll",
           "kind": "episode",
