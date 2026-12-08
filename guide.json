@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-08T12:04:55+02:00",
-  "generated_at_ms": 1796724295772,
+  "generated_at": "2026-12-08T12:35:09+02:00",
+  "generated_at_ms": 1796726109275,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796724295720,
-    "end_ms": 1796897095720,
-    "start": "2026-12-08T12:04:55+02:00",
-    "end": "2026-12-10T12:04:55+02:00"
+    "start_ms": 1796726109219,
+    "end_ms": 1796898909219,
+    "start": "2026-12-08T12:35:09+02:00",
+    "end": "2026-12-10T12:35:09+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Three's Company",
-          "kind": "episode",
-          "start_ms": 1796724014766,
-          "end_ms": 1796725814933,
-          "start": "2026-12-08T12:00:14+02:00",
-          "end": "2026-12-08T12:30:14+02:00",
-          "show": "The War at Home",
-          "year": 2006
-        },
         {
           "title": "How Do You Spell Relief?",
           "kind": "episode",
