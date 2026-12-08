@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-08T16:36:57+02:00",
-  "generated_at_ms": 1796740617087,
+  "generated_at": "2026-12-08T16:57:06+02:00",
+  "generated_at_ms": 1796741826145,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796740617037,
-    "end_ms": 1796913417037,
-    "start": "2026-12-08T16:36:57+02:00",
-    "end": "2026-12-10T16:36:57+02:00"
+    "start_ms": 1796741826084,
+    "end_ms": 1796914626084,
+    "start": "2026-12-08T16:57:06+02:00",
+    "end": "2026-12-10T16:57:06+02:00"
   },
   "channels": [
     {
@@ -423,15 +423,6 @@
       "number": 124,
       "name": "Slapstick Movies",
       "programs": [
-        {
-          "title": "Problem Child",
-          "kind": "movie",
-          "start_ms": 1796737971878,
-          "end_ms": 1796741407604,
-          "start": "2026-12-08T15:52:51+02:00",
-          "end": "2026-12-08T16:50:07+02:00",
-          "year": 1990
-        },
         {
           "title": "Ernest Scared Stupid",
           "kind": "movie",
