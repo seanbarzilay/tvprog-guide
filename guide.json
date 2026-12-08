@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-08T11:44:46+02:00",
-  "generated_at_ms": 1796723086409,
+  "generated_at": "2026-12-08T12:04:55+02:00",
+  "generated_at_ms": 1796724295772,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796723086353,
-    "end_ms": 1796895886353,
-    "start": "2026-12-08T11:44:46+02:00",
-    "end": "2026-12-10T11:44:46+02:00"
+    "start_ms": 1796724295720,
+    "end_ms": 1796897095720,
+    "start": "2026-12-08T12:04:55+02:00",
+    "end": "2026-12-10T12:04:55+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Gimme A Break",
-          "kind": "episode",
-          "start_ms": 1796722318421,
-          "end_ms": 1796724014766,
-          "start": "2026-12-08T11:31:58+02:00",
-          "end": "2026-12-08T12:00:14+02:00",
-          "show": "The War at Home",
-          "year": 2006
-        },
         {
           "title": "Three's Company",
           "kind": "episode",
@@ -247,9 +237,19 @@
           "title": "It's Not Easy Being Green",
           "kind": "episode",
           "start_ms": 1796763843955,
-          "end_ms": 1796764443955,
+          "end_ms": 1796765659059,
           "start": "2026-12-08T23:04:03+02:00",
-          "end": "2026-12-08T23:14:03+02:00",
+          "end": "2026-12-08T23:34:19+02:00",
+          "show": "The War at Home",
+          "year": 2007
+        },
+        {
+          "title": "A Lower-Middle-Upper-Middle-Class Problem",
+          "kind": "episode",
+          "start_ms": 1796765659059,
+          "end_ms": 1796767429171,
+          "start": "2026-12-08T23:34:19+02:00",
+          "end": "2026-12-09T00:03:49+02:00",
           "show": "The War at Home",
           "year": 2007
         }
@@ -259,16 +259,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Label Maker",
-          "kind": "episode",
-          "start_ms": 1796722289907,
-          "end_ms": 1796724029973,
-          "start": "2026-12-08T11:31:29+02:00",
-          "end": "2026-12-08T12:00:29+02:00",
-          "show": "Seinfeld",
-          "year": 1995
-        },
         {
           "title": "The Highlights of 100 (1) / The Highlights of 100 (2)",
           "kind": "episode",
@@ -433,9 +423,19 @@
           "title": "The Cadillac (1) / The Cadillac (2)",
           "kind": "episode",
           "start_ms": 1796761938095,
-          "end_ms": 1796764064410,
+          "end_ms": 1796765709233,
           "start": "2026-12-08T22:32:18+02:00",
-          "end": "2026-12-08T23:07:44+02:00",
+          "end": "2026-12-08T23:35:09+02:00",
+          "show": "Seinfeld",
+          "year": 1996
+        },
+        {
+          "title": "The Doll",
+          "kind": "episode",
+          "start_ms": 1796765709233,
+          "end_ms": 1796767323183,
+          "start": "2026-12-08T23:35:09+02:00",
+          "end": "2026-12-09T00:02:03+02:00",
           "show": "Seinfeld",
           "year": 1996
         }
@@ -448,9 +448,9 @@
         {
           "title": "Fantastic Beasts and Where to Find Them",
           "kind": "movie",
-          "start_ms": 1796719817233,
+          "start_ms": 1796724119964,
           "end_ms": 1796728601433,
-          "start": "2026-12-08T10:50:17+02:00",
+          "start": "2026-12-08T12:01:59+02:00",
           "end": "2026-12-08T13:16:41+02:00",
           "year": 2016
         },
@@ -485,9 +485,9 @@
           "title": "Harry Potter and the Chamber of Secrets",
           "kind": "movie",
           "start_ms": 1796758857980,
-          "end_ms": 1796764411745,
+          "end_ms": 1796767289255,
           "start": "2026-12-08T21:40:57+02:00",
-          "end": "2026-12-08T23:13:31+02:00",
+          "end": "2026-12-09T00:01:29+02:00",
           "year": 2002
         }
       ]
@@ -499,9 +499,9 @@
         {
           "title": "Ernest Goes to Jail",
           "kind": "movie",
-          "start_ms": 1796722935007,
+          "start_ms": 1796723618885,
           "end_ms": 1796728647004,
-          "start": "2026-12-08T11:42:15+02:00",
+          "start": "2026-12-08T11:53:38+02:00",
           "end": "2026-12-08T13:17:27+02:00",
           "year": 1990
         },
@@ -554,9 +554,9 @@
           "title": "Home Alone 2: Lost in New York",
           "kind": "movie",
           "start_ms": 1796760253812,
-          "end_ms": 1796764412110,
+          "end_ms": 1796767284598,
           "start": "2026-12-08T22:04:13+02:00",
-          "end": "2026-12-08T23:13:32+02:00",
+          "end": "2026-12-09T00:01:24+02:00",
           "year": 1992
         }
       ]
