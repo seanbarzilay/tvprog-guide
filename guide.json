@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-08T11:34:42+02:00",
-  "generated_at_ms": 1796722482330,
+  "generated_at": "2026-12-08T11:44:46+02:00",
+  "generated_at_ms": 1796723086409,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796722482267,
-    "end_ms": 1796895282267,
-    "start": "2026-12-08T11:34:42+02:00",
-    "end": "2026-12-10T11:34:42+02:00"
+    "start_ms": 1796723086353,
+    "end_ms": 1796895886353,
+    "start": "2026-12-08T11:44:46+02:00",
+    "end": "2026-12-10T11:44:46+02:00"
   },
   "channels": [
     {
@@ -496,15 +496,6 @@
       "number": 124,
       "name": "Slapstick Movies",
       "programs": [
-        {
-          "title": "The Naked Gun: From the Files of Police Squad!",
-          "kind": "movie",
-          "start_ms": 1796719811427,
-          "end_ms": 1796722935007,
-          "start": "2026-12-08T10:50:11+02:00",
-          "end": "2026-12-08T11:42:15+02:00",
-          "year": 1988
-        },
         {
           "title": "Ernest Goes to Jail",
           "kind": "movie",
