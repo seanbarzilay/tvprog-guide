@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-09T01:30:54+02:00",
-  "generated_at_ms": 1796772654225,
+  "generated_at": "2026-12-09T01:40:58+02:00",
+  "generated_at_ms": 1796773258453,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796772654021,
-    "end_ms": 1796945454021,
-    "start": "2026-12-09T01:30:54+02:00",
-    "end": "2026-12-11T01:30:54+02:00"
+    "start_ms": 1796773258259,
+    "end_ms": 1796946058259,
+    "start": "2026-12-09T01:40:58+02:00",
+    "end": "2026-12-11T01:40:58+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Kenny Doesn't Live Here Anymore",
-          "kind": "episode",
-          "start_ms": 1796771044232,
-          "end_ms": 1796772859287,
-          "start": "2026-12-09T01:04:04+02:00",
-          "end": "2026-12-09T01:34:19+02:00",
-          "show": "The War at Home",
-          "year": 2007
-        },
         {
           "title": "Take This Job and Bleep It",
           "kind": "episode",
@@ -683,9 +673,19 @@
           "title": "Dave Get Your Gun",
           "kind": "episode",
           "start_ms": 1796944162442,
-          "end_ms": 1796945527605,
+          "end_ms": 1796945783702,
           "start": "2026-12-11T01:09:22+02:00",
-          "end": "2026-12-11T01:32:07+02:00",
+          "end": "2026-12-11T01:36:23+02:00",
+          "show": "The War at Home",
+          "year": 2005
+        },
+        {
+          "title": "Breaking Up Is Hard to Do",
+          "kind": "episode",
+          "start_ms": 1796945783702,
+          "end_ms": 1796946383702,
+          "start": "2026-12-11T01:36:23+02:00",
+          "end": "2026-12-11T01:46:23+02:00",
           "show": "The War at Home",
           "year": 2005
         }
@@ -695,16 +695,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Phone Message",
-          "kind": "episode",
-          "start_ms": 1796771023947,
-          "end_ms": 1796772752780,
-          "start": "2026-12-09T01:03:43+02:00",
-          "end": "2026-12-09T01:32:32+02:00",
-          "show": "Seinfeld",
-          "year": 1991
-        },
         {
           "title": "The Stranded",
           "kind": "episode",
@@ -1505,9 +1495,9 @@
           "title": "The Good Samaritan",
           "kind": "episode",
           "start_ms": 1796945415139,
-          "end_ms": 1796946015139,
+          "end_ms": 1796946149103,
           "start": "2026-12-11T01:30:15+02:00",
-          "end": "2026-12-11T01:40:15+02:00",
+          "end": "2026-12-11T01:42:29+02:00",
           "show": "Seinfeld",
           "year": 1992
         }
@@ -1654,9 +1644,9 @@
           "title": "Harry Potter and the Half-Blood Prince",
           "kind": "movie",
           "start_ms": 1796942530696,
-          "end_ms": 1796945916659,
+          "end_ms": 1796946635571,
           "start": "2026-12-11T00:42:10+02:00",
-          "end": "2026-12-11T01:38:36+02:00",
+          "end": "2026-12-11T01:50:35+02:00",
           "year": 2009
         }
       ]
@@ -1893,9 +1883,9 @@
           "title": "Airplane II: The Sequel",
           "kind": "movie",
           "start_ms": 1796940998477,
-          "end_ms": 1796945872961,
+          "end_ms": 1796946572726,
           "start": "2026-12-11T00:16:38+02:00",
-          "end": "2026-12-11T01:37:52+02:00",
+          "end": "2026-12-11T01:49:32+02:00",
           "year": 1982
         }
       ]
