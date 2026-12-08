@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-08T19:38:17+02:00",
-  "generated_at_ms": 1796751497765,
+  "generated_at": "2026-12-08T20:08:31+02:00",
+  "generated_at_ms": 1796753311326,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796751497717,
-    "end_ms": 1796924297717,
-    "start": "2026-12-08T19:38:17+02:00",
-    "end": "2026-12-10T19:38:17+02:00"
+    "start_ms": 1796753311267,
+    "end_ms": 1796926111267,
+    "start": "2026-12-08T20:08:31+02:00",
+    "end": "2026-12-10T20:08:31+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Be Careful What You Wish For",
-          "kind": "episode",
-          "start_ms": 1796751029952,
-          "end_ms": 1796752829930,
-          "start": "2026-12-08T19:30:29+02:00",
-          "end": "2026-12-08T20:00:29+02:00",
-          "show": "The War at Home",
-          "year": 2006
-        },
         {
           "title": "Love This",
           "kind": "episode",
@@ -147,9 +137,49 @@
           "title": "Off air",
           "kind": "off",
           "start_ms": 1796774226336,
-          "end_ms": 1796788800000,
+          "end_ms": 1796788814848,
           "start": "2026-12-09T01:57:06+02:00",
-          "end": "2026-12-09T06:00:00+02:00"
+          "end": "2026-12-09T06:00:14+02:00"
+        },
+        {
+          "title": "The White Shadow",
+          "kind": "episode",
+          "start_ms": 1796788814848,
+          "end_ms": 1796790630097,
+          "start": "2026-12-09T06:00:14+02:00",
+          "end": "2026-12-09T06:30:30+02:00",
+          "show": "The War at Home",
+          "year": 2007
+        },
+        {
+          "title": "The War of the Golds",
+          "kind": "episode",
+          "start_ms": 1796790630097,
+          "end_ms": 1796792414912,
+          "start": "2026-12-09T06:30:30+02:00",
+          "end": "2026-12-09T07:00:14+02:00",
+          "show": "The War at Home",
+          "year": 2007
+        },
+        {
+          "title": "A Bitter Pill to Swallow",
+          "kind": "episode",
+          "start_ms": 1796792414912,
+          "end_ms": 1796794215766,
+          "start": "2026-12-09T07:00:14+02:00",
+          "end": "2026-12-09T07:30:15+02:00",
+          "show": "The War at Home",
+          "year": 2007
+        },
+        {
+          "title": "The Graduate",
+          "kind": "episode",
+          "start_ms": 1796794215766,
+          "end_ms": 1796796029930,
+          "start": "2026-12-09T07:30:15+02:00",
+          "end": "2026-12-09T08:00:29+02:00",
+          "show": "The War at Home",
+          "year": 2007
         }
       ]
     },
@@ -160,9 +190,9 @@
         {
           "title": "The Raincoats (2) / The Fire",
           "kind": "episode",
-          "start_ms": 1796751361364,
+          "start_ms": 1796752787612,
           "end_ms": 1796754737988,
-          "start": "2026-12-08T19:36:01+02:00",
+          "start": "2026-12-08T19:59:47+02:00",
           "end": "2026-12-08T20:32:17+02:00",
           "show": "Seinfeld",
           "year": 1994
@@ -251,9 +281,49 @@
           "title": "Off air",
           "kind": "off",
           "start_ms": 1796774185239,
-          "end_ms": 1796783400000,
+          "end_ms": 1796788815040,
           "start": "2026-12-09T01:56:25+02:00",
-          "end": "2026-12-09T04:30:00+02:00"
+          "end": "2026-12-09T06:00:15+02:00"
+        },
+        {
+          "title": "Male Unbonding",
+          "kind": "episode",
+          "start_ms": 1796788815040,
+          "end_ms": 1796790615402,
+          "start": "2026-12-09T06:00:15+02:00",
+          "end": "2026-12-09T06:30:15+02:00",
+          "show": "Seinfeld",
+          "year": 1990
+        },
+        {
+          "title": "The Stock Tip",
+          "kind": "episode",
+          "start_ms": 1796790615402,
+          "end_ms": 1796792429909,
+          "start": "2026-12-09T06:30:15+02:00",
+          "end": "2026-12-09T07:00:29+02:00",
+          "show": "Seinfeld",
+          "year": 1990
+        },
+        {
+          "title": "Seinfeld.S02E01.The.Ex-Girlfriend",
+          "kind": "episode",
+          "start_ms": 1796792429909,
+          "end_ms": 1796794215580,
+          "start": "2026-12-09T07:00:29+02:00",
+          "end": "2026-12-09T07:30:15+02:00",
+          "show": "Seinfeld",
+          "year": 2007
+        },
+        {
+          "title": "The Statue",
+          "kind": "episode",
+          "start_ms": 1796794215580,
+          "end_ms": 1796796072194,
+          "start": "2026-12-09T07:30:15+02:00",
+          "end": "2026-12-09T08:01:12+02:00",
+          "show": "Seinfeld",
+          "year": 1991
         }
       ]
     },
@@ -264,9 +334,9 @@
         {
           "title": "Harry Potter and the Philosopher's Stone",
           "kind": "movie",
-          "start_ms": 1796748013583,
+          "start_ms": 1796752295734,
           "end_ms": 1796758857980,
-          "start": "2026-12-08T18:40:13+02:00",
+          "start": "2026-12-08T19:51:35+02:00",
           "end": "2026-12-08T21:40:57+02:00",
           "year": 2001
         },
@@ -283,10 +353,27 @@
           "title": "Harry Potter and the Prisoner of Azkaban",
           "kind": "movie",
           "start_ms": 1796770244576,
-          "end_ms": 1796781630116,
+          "end_ms": 1796780005716,
           "start": "2026-12-09T00:50:44+02:00",
-          "end": "2026-12-09T04:00:30+02:00",
+          "end": "2026-12-09T03:33:25+02:00",
           "year": 2004
+        },
+        {
+          "title": "Off air",
+          "kind": "off",
+          "start_ms": 1796780005716,
+          "end_ms": 1796796015998,
+          "start": "2026-12-09T03:33:25+02:00",
+          "end": "2026-12-09T08:00:15+02:00"
+        },
+        {
+          "title": "Harry Potter and the Goblet of Fire",
+          "kind": "movie",
+          "start_ms": 1796796015998,
+          "end_ms": 1796796615998,
+          "start": "2026-12-09T08:00:15+02:00",
+          "end": "2026-12-09T08:10:15+02:00",
+          "year": 2005
         }
       ]
     },
@@ -297,9 +384,9 @@
         {
           "title": "The Naked Gun 2½: The Smell of Fear",
           "kind": "movie",
-          "start_ms": 1796747845752,
+          "start_ms": 1796752821260,
           "end_ms": 1796753855939,
-          "start": "2026-12-08T18:37:25+02:00",
+          "start": "2026-12-08T20:00:21+02:00",
           "end": "2026-12-08T20:17:35+02:00",
           "year": 1991
         },
@@ -338,6 +425,33 @@
           "start": "2026-12-09T02:02:49+02:00",
           "end": "2026-12-09T04:02:12+02:00",
           "year": 1994
+        },
+        {
+          "title": "A Shot in the Dark",
+          "kind": "movie",
+          "start_ms": 1796781732241,
+          "end_ms": 1796788910855,
+          "start": "2026-12-09T04:02:12+02:00",
+          "end": "2026-12-09T06:01:50+02:00",
+          "year": 1964
+        },
+        {
+          "title": "The Return of the Pink Panther",
+          "kind": "movie",
+          "start_ms": 1796788910855,
+          "end_ms": 1796796014933,
+          "start": "2026-12-09T06:01:50+02:00",
+          "end": "2026-12-09T08:00:14+02:00",
+          "year": 1975
+        },
+        {
+          "title": "Dracula: Dead and Loving It",
+          "kind": "movie",
+          "start_ms": 1796796014933,
+          "end_ms": 1796796614933,
+          "start": "2026-12-09T08:00:14+02:00",
+          "end": "2026-12-09T08:10:14+02:00",
+          "year": 1995
         }
       ]
     }
