@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-09T00:00:41+02:00",
-  "generated_at_ms": 1796767241563,
+  "generated_at": "2026-12-09T00:10:18+02:00",
+  "generated_at_ms": 1796767818689,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796767214007,
-    "end_ms": 1796940014007,
-    "start": "2026-12-09T00:00:14+02:00",
-    "end": "2026-12-11T00:00:14+02:00"
+    "start_ms": 1796767818487,
+    "end_ms": 1796940618487,
+    "start": "2026-12-09T00:10:18+02:00",
+    "end": "2026-12-11T00:10:18+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "A Lower-Middle-Upper-Middle-Class Problem",
-          "kind": "episode",
-          "start_ms": 1796765659059,
-          "end_ms": 1796767444147,
-          "start": "2026-12-08T23:34:19+02:00",
-          "end": "2026-12-09T00:04:04+02:00",
-          "show": "The War at Home",
-          "year": 2007
-        },
         {
           "title": "Zero Tolerance",
           "kind": "episode",
@@ -683,9 +673,19 @@
           "title": "The Bigger They Come",
           "kind": "episode",
           "start_ms": 1796938642743,
-          "end_ms": 1796940043046,
+          "end_ms": 1796940427413,
           "start": "2026-12-10T23:37:22+02:00",
-          "end": "2026-12-11T00:00:43+02:00",
+          "end": "2026-12-11T00:07:07+02:00",
+          "show": "The War at Home",
+          "year": 2005
+        },
+        {
+          "title": "Cheers",
+          "kind": "episode",
+          "start_ms": 1796940427413,
+          "end_ms": 1796941027413,
+          "start": "2026-12-11T00:07:07+02:00",
+          "end": "2026-12-11T00:17:07+02:00",
           "show": "The War at Home",
           "year": 2005
         }
@@ -695,16 +695,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Doll",
-          "kind": "episode",
-          "start_ms": 1796765709233,
-          "end_ms": 1796767353299,
-          "start": "2026-12-08T23:35:09+02:00",
-          "end": "2026-12-09T00:02:33+02:00",
-          "show": "Seinfeld",
-          "year": 1996
-        },
         {
           "title": "The Finale (1) / The Finale (2)",
           "kind": "episode",
@@ -1490,6 +1480,16 @@
           "end": "2026-12-11T00:00:29+02:00",
           "show": "Seinfeld",
           "year": 1996
+        },
+        {
+          "title": "Male Unbonding",
+          "kind": "episode",
+          "start_ms": 1796940029909,
+          "end_ms": 1796940629909,
+          "start": "2026-12-11T00:00:29+02:00",
+          "end": "2026-12-11T00:10:29+02:00",
+          "show": "Seinfeld",
+          "year": 1990
         }
       ]
     },
@@ -1634,9 +1634,9 @@
           "title": "Harry Potter and the Order of the Phoenix",
           "kind": "movie",
           "start_ms": 1796932717540,
-          "end_ms": 1796940343390,
+          "end_ms": 1796941082462,
           "start": "2026-12-10T21:58:37+02:00",
-          "end": "2026-12-11T00:05:43+02:00",
+          "end": "2026-12-11T00:18:02+02:00",
           "year": 2007
         }
       ]
@@ -1873,9 +1873,9 @@
           "title": "Airplane!",
           "kind": "movie",
           "start_ms": 1796934734297,
-          "end_ms": 1796940361006,
+          "end_ms": 1796940890036,
           "start": "2026-12-10T22:32:14+02:00",
-          "end": "2026-12-11T00:06:01+02:00",
+          "end": "2026-12-11T00:14:50+02:00",
           "year": 1980
         }
       ]
