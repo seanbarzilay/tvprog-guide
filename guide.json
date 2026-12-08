@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-08T15:26:25+02:00",
-  "generated_at_ms": 1796736385541,
+  "generated_at": "2026-12-08T15:36:30+02:00",
+  "generated_at_ms": 1796736990097,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796736385485,
-    "end_ms": 1796909185485,
-    "start": "2026-12-08T15:26:25+02:00",
-    "end": "2026-12-10T15:26:25+02:00"
+    "start_ms": 1796736990034,
+    "end_ms": 1796909790034,
+    "start": "2026-12-08T15:36:30+02:00",
+    "end": "2026-12-10T15:36:30+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Snow Job",
-          "kind": "episode",
-          "start_ms": 1796734814016,
-          "end_ms": 1796736630046,
-          "start": "2026-12-08T15:00:14+02:00",
-          "end": "2026-12-08T15:30:30+02:00",
-          "show": "The War at Home",
-          "year": 2006
-        },
         {
           "title": "The West Palm Beach Story",
           "kind": "episode",
@@ -199,16 +189,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Finale (1) / The Finale (2)",
-          "kind": "episode",
-          "start_ms": 1796733015046,
-          "end_ms": 1796736834351,
-          "start": "2026-12-08T14:30:15+02:00",
-          "end": "2026-12-08T15:33:54+02:00",
-          "show": "Seinfeld",
-          "year": 1998
-        },
         {
           "title": "The Phone Message",
           "kind": "episode",
