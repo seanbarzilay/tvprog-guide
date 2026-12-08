@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-08T11:04:28+02:00",
-  "generated_at_ms": 1796720668765,
+  "generated_at": "2026-12-08T11:14:33+02:00",
+  "generated_at_ms": 1796721273288,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796720668712,
-    "end_ms": 1796893468712,
-    "start": "2026-12-08T11:04:28+02:00",
-    "end": "2026-12-10T11:04:28+02:00"
+    "start_ms": 1796721273229,
+    "end_ms": 1796894073229,
+    "start": "2026-12-08T11:14:33+02:00",
+    "end": "2026-12-10T11:14:33+02:00"
   },
   "channels": [
     {
@@ -192,6 +192,76 @@
           "end": "2026-12-08T20:00:29+02:00",
           "show": "The War at Home",
           "year": 2006
+        },
+        {
+          "title": "Love This",
+          "kind": "episode",
+          "start_ms": 1796752829930,
+          "end_ms": 1796754615116,
+          "start": "2026-12-08T20:00:29+02:00",
+          "end": "2026-12-08T20:30:15+02:00",
+          "show": "The War at Home",
+          "year": 2006
+        },
+        {
+          "title": "Gaza Strip",
+          "kind": "episode",
+          "start_ms": 1796754615116,
+          "end_ms": 1796756414869,
+          "start": "2026-12-08T20:30:15+02:00",
+          "end": "2026-12-08T21:00:14+02:00",
+          "show": "The War at Home",
+          "year": 2006
+        },
+        {
+          "title": "Corkscrewed",
+          "kind": "episode",
+          "start_ms": 1796756414869,
+          "end_ms": 1796758214907,
+          "start": "2026-12-08T21:00:14+02:00",
+          "end": "2026-12-08T21:30:14+02:00",
+          "show": "The War at Home",
+          "year": 2006
+        },
+        {
+          "title": "Love is Blind",
+          "kind": "episode",
+          "start_ms": 1796758214907,
+          "end_ms": 1796760244019,
+          "start": "2026-12-08T21:30:14+02:00",
+          "end": "2026-12-08T22:04:04+02:00",
+          "show": "The War at Home",
+          "year": 2006
+        },
+        {
+          "title": "Out & In",
+          "kind": "episode",
+          "start_ms": 1796760244019,
+          "end_ms": 1796762044104,
+          "start": "2026-12-08T22:04:04+02:00",
+          "end": "2026-12-08T22:34:04+02:00",
+          "show": "The War at Home",
+          "year": 2007
+        },
+        {
+          "title": "Put on a Happy Face",
+          "kind": "episode",
+          "start_ms": 1796762044104,
+          "end_ms": 1796763843955,
+          "start": "2026-12-08T22:34:04+02:00",
+          "end": "2026-12-08T23:04:03+02:00",
+          "show": "The War at Home",
+          "year": 2007
+        },
+        {
+          "title": "It's Not Easy Being Green",
+          "kind": "episode",
+          "start_ms": 1796763843955,
+          "end_ms": 1796764443955,
+          "start": "2026-12-08T23:04:03+02:00",
+          "end": "2026-12-08T23:14:03+02:00",
+          "show": "The War at Home",
+          "year": 2007
         }
       ]
     },
@@ -343,11 +413,51 @@
           "title": "The Raincoats (2) / The Fire",
           "kind": "episode",
           "start_ms": 1796751361364,
-          "end_ms": 1796753387612,
+          "end_ms": 1796754737988,
           "start": "2026-12-08T19:36:01+02:00",
-          "end": "2026-12-08T20:09:47+02:00",
+          "end": "2026-12-08T20:32:17+02:00",
           "show": "Seinfeld",
           "year": 1994
+        },
+        {
+          "title": "The Secretary",
+          "kind": "episode",
+          "start_ms": 1796754737988,
+          "end_ms": 1796756679411,
+          "start": "2026-12-08T20:32:17+02:00",
+          "end": "2026-12-08T21:04:39+02:00",
+          "show": "Seinfeld",
+          "year": 1994
+        },
+        {
+          "title": "The Label Maker",
+          "kind": "episode",
+          "start_ms": 1796756679411,
+          "end_ms": 1796758338159,
+          "start": "2026-12-08T21:04:39+02:00",
+          "end": "2026-12-08T21:32:18+02:00",
+          "show": "Seinfeld",
+          "year": 1995
+        },
+        {
+          "title": "The Highlights of 100 (1) / The Highlights of 100 (2)",
+          "kind": "episode",
+          "start_ms": 1796758338159,
+          "end_ms": 1796761938095,
+          "start": "2026-12-08T21:32:18+02:00",
+          "end": "2026-12-08T22:32:18+02:00",
+          "show": "Seinfeld",
+          "year": 1995
+        },
+        {
+          "title": "The Cadillac (1) / The Cadillac (2)",
+          "kind": "episode",
+          "start_ms": 1796761938095,
+          "end_ms": 1796764064410,
+          "start": "2026-12-08T22:32:18+02:00",
+          "end": "2026-12-08T23:07:44+02:00",
+          "show": "Seinfeld",
+          "year": 1996
         }
       ]
     },
@@ -358,9 +468,9 @@
         {
           "title": "Fantastic Beasts and Where to Find Them",
           "kind": "movie",
-          "start_ms": 1796719106312,
+          "start_ms": 1796719817233,
           "end_ms": 1796728601433,
-          "start": "2026-12-08T10:38:26+02:00",
+          "start": "2026-12-08T10:50:17+02:00",
           "end": "2026-12-08T13:16:41+02:00",
           "year": 2016
         },
@@ -386,10 +496,19 @@
           "title": "Harry Potter and the Philosopher's Stone",
           "kind": "movie",
           "start_ms": 1796748013583,
-          "end_ms": 1796752895734,
+          "end_ms": 1796758857980,
           "start": "2026-12-08T18:40:13+02:00",
-          "end": "2026-12-08T20:01:35+02:00",
+          "end": "2026-12-08T21:40:57+02:00",
           "year": 2001
+        },
+        {
+          "title": "Harry Potter and the Chamber of Secrets",
+          "kind": "movie",
+          "start_ms": 1796758857980,
+          "end_ms": 1796764411745,
+          "start": "2026-12-08T21:40:57+02:00",
+          "end": "2026-12-08T23:13:31+02:00",
+          "year": 2002
         }
       ]
     },
@@ -400,9 +519,9 @@
         {
           "title": "The Naked Gun: From the Files of Police Squad!",
           "kind": "movie",
-          "start_ms": 1796716969828,
+          "start_ms": 1796719811427,
           "end_ms": 1796722935007,
-          "start": "2026-12-08T10:02:49+02:00",
+          "start": "2026-12-08T10:50:11+02:00",
           "end": "2026-12-08T11:42:15+02:00",
           "year": 1988
         },
@@ -446,10 +565,28 @@
           "title": "The Naked Gun 2½: The Smell of Fear",
           "kind": "movie",
           "start_ms": 1796747845752,
-          "end_ms": 1796752821260,
+          "end_ms": 1796753855939,
           "start": "2026-12-08T18:37:25+02:00",
-          "end": "2026-12-08T20:00:21+02:00",
+          "end": "2026-12-08T20:17:35+02:00",
           "year": 1991
+        },
+        {
+          "title": "Encino Man",
+          "kind": "movie",
+          "start_ms": 1796753855939,
+          "end_ms": 1796760253812,
+          "start": "2026-12-08T20:17:35+02:00",
+          "end": "2026-12-08T22:04:13+02:00",
+          "year": 1992
+        },
+        {
+          "title": "Home Alone 2: Lost in New York",
+          "kind": "movie",
+          "start_ms": 1796760253812,
+          "end_ms": 1796764412110,
+          "start": "2026-12-08T22:04:13+02:00",
+          "end": "2026-12-08T23:13:32+02:00",
+          "year": 1992
         }
       ]
     }
