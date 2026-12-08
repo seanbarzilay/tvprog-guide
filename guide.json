@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-08T15:56:39+02:00",
-  "generated_at_ms": 1796738199011,
+  "generated_at": "2026-12-08T16:06:43+02:00",
+  "generated_at_ms": 1796738803600,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796738198963,
-    "end_ms": 1796910998963,
-    "start": "2026-12-08T15:56:38+02:00",
-    "end": "2026-12-10T15:56:38+02:00"
+    "start_ms": 1796738803540,
+    "end_ms": 1796911603540,
+    "start": "2026-12-08T16:06:43+02:00",
+    "end": "2026-12-10T16:06:43+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "The West Palm Beach Story",
-          "kind": "episode",
-          "start_ms": 1796736630046,
-          "end_ms": 1796738414933,
-          "start": "2026-12-08T15:30:30+02:00",
-          "end": "2026-12-08T16:00:14+02:00",
-          "show": "The War at Home",
-          "year": 2006
-        },
         {
           "title": "The Runaways",
           "kind": "episode",
@@ -177,11 +167,59 @@
           "title": "A Lower-Middle-Upper-Middle-Class Problem",
           "kind": "episode",
           "start_ms": 1796765659059,
-          "end_ms": 1796767429171,
+          "end_ms": 1796767444147,
           "start": "2026-12-08T23:34:19+02:00",
-          "end": "2026-12-09T00:03:49+02:00",
+          "end": "2026-12-09T00:04:04+02:00",
           "show": "The War at Home",
           "year": 2007
+        },
+        {
+          "title": "Zero Tolerance",
+          "kind": "episode",
+          "start_ms": 1796767444147,
+          "end_ms": 1796769244147,
+          "start": "2026-12-09T00:04:04+02:00",
+          "end": "2026-12-09T00:34:04+02:00",
+          "show": "The War at Home",
+          "year": 2007
+        },
+        {
+          "title": "No Weddings and a Funeral",
+          "kind": "episode",
+          "start_ms": 1796769244147,
+          "end_ms": 1796771044232,
+          "start": "2026-12-09T00:34:04+02:00",
+          "end": "2026-12-09T01:04:04+02:00",
+          "show": "The War at Home",
+          "year": 2007
+        },
+        {
+          "title": "Kenny Doesn't Live Here Anymore",
+          "kind": "episode",
+          "start_ms": 1796771044232,
+          "end_ms": 1796772859287,
+          "start": "2026-12-09T01:04:04+02:00",
+          "end": "2026-12-09T01:34:19+02:00",
+          "show": "The War at Home",
+          "year": 2007
+        },
+        {
+          "title": "Take This Job and Bleep It",
+          "kind": "episode",
+          "start_ms": 1796772859287,
+          "end_ms": 1796774226336,
+          "start": "2026-12-09T01:34:19+02:00",
+          "end": "2026-12-09T01:57:06+02:00",
+          "show": "The War at Home",
+          "year": 2007
+        },
+        {
+          "title": "Off air",
+          "kind": "off",
+          "start_ms": 1796774226336,
+          "end_ms": 1796788800000,
+          "start": "2026-12-09T01:57:06+02:00",
+          "end": "2026-12-09T06:00:00+02:00"
         }
       ]
     },
@@ -189,16 +227,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Phone Message",
-          "kind": "episode",
-          "start_ms": 1796736834351,
-          "end_ms": 1796738538351,
-          "start": "2026-12-08T15:33:54+02:00",
-          "end": "2026-12-08T16:02:18+02:00",
-          "show": "Seinfeld",
-          "year": 1991
-        },
         {
           "title": "The Stranded",
           "kind": "episode",
@@ -323,11 +351,49 @@
           "title": "The Doll",
           "kind": "episode",
           "start_ms": 1796765709233,
-          "end_ms": 1796767323183,
+          "end_ms": 1796767353299,
           "start": "2026-12-08T23:35:09+02:00",
-          "end": "2026-12-09T00:02:03+02:00",
+          "end": "2026-12-09T00:02:33+02:00",
           "show": "Seinfeld",
           "year": 1996
+        },
+        {
+          "title": "The Finale (1) / The Finale (2)",
+          "kind": "episode",
+          "start_ms": 1796767353299,
+          "end_ms": 1796771023947,
+          "start": "2026-12-09T00:02:33+02:00",
+          "end": "2026-12-09T01:03:43+02:00",
+          "show": "Seinfeld",
+          "year": 1998
+        },
+        {
+          "title": "The Phone Message",
+          "kind": "episode",
+          "start_ms": 1796771023947,
+          "end_ms": 1796772752780,
+          "start": "2026-12-09T01:03:43+02:00",
+          "end": "2026-12-09T01:32:32+02:00",
+          "show": "Seinfeld",
+          "year": 1991
+        },
+        {
+          "title": "The Stranded",
+          "kind": "episode",
+          "start_ms": 1796772752780,
+          "end_ms": 1796774185239,
+          "start": "2026-12-09T01:32:32+02:00",
+          "end": "2026-12-09T01:56:25+02:00",
+          "show": "Seinfeld",
+          "year": 1991
+        },
+        {
+          "title": "Off air",
+          "kind": "off",
+          "start_ms": 1796774185239,
+          "end_ms": 1796783400000,
+          "start": "2026-12-09T01:56:25+02:00",
+          "end": "2026-12-09T04:30:00+02:00"
         }
       ]
     },
@@ -357,10 +423,19 @@
           "title": "Harry Potter and the Chamber of Secrets",
           "kind": "movie",
           "start_ms": 1796758857980,
-          "end_ms": 1796767289255,
+          "end_ms": 1796770244576,
           "start": "2026-12-08T21:40:57+02:00",
-          "end": "2026-12-09T00:01:29+02:00",
+          "end": "2026-12-09T00:50:44+02:00",
           "year": 2002
+        },
+        {
+          "title": "Harry Potter and the Prisoner of Azkaban",
+          "kind": "movie",
+          "start_ms": 1796770244576,
+          "end_ms": 1796781630116,
+          "start": "2026-12-09T00:50:44+02:00",
+          "end": "2026-12-09T04:00:30+02:00",
+          "year": 2004
         }
       ]
     },
@@ -371,9 +446,9 @@
         {
           "title": "Problem Child",
           "kind": "movie",
-          "start_ms": 1796735908211,
+          "start_ms": 1796737971878,
           "end_ms": 1796741407604,
-          "start": "2026-12-08T15:18:28+02:00",
+          "start": "2026-12-08T15:52:51+02:00",
           "end": "2026-12-08T16:50:07+02:00",
           "year": 1990
         },
@@ -408,10 +483,28 @@
           "title": "Home Alone 2: Lost in New York",
           "kind": "movie",
           "start_ms": 1796760253812,
-          "end_ms": 1796767284598,
+          "end_ms": 1796768639347,
           "start": "2026-12-08T22:04:13+02:00",
-          "end": "2026-12-09T00:01:24+02:00",
+          "end": "2026-12-09T00:23:59+02:00",
           "year": 1992
+        },
+        {
+          "title": "Naked Gun 33⅓: The Final Insult",
+          "kind": "movie",
+          "start_ms": 1796768639347,
+          "end_ms": 1796774569755,
+          "start": "2026-12-09T00:23:59+02:00",
+          "end": "2026-12-09T02:02:49+02:00",
+          "year": 1994
+        },
+        {
+          "title": "The Mask",
+          "kind": "movie",
+          "start_ms": 1796774569755,
+          "end_ms": 1796781732241,
+          "start": "2026-12-09T02:02:49+02:00",
+          "end": "2026-12-09T04:02:12+02:00",
+          "year": 1994
         }
       ]
     }
