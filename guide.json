@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-08T01:40:17+02:00",
-  "generated_at_ms": 1796686817285,
+  "generated_at": "2026-12-08T02:00:26+02:00",
+  "generated_at_ms": 1796688026258,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796686817216,
-    "end_ms": 1796859617216,
-    "start": "2026-12-08T01:40:17+02:00",
-    "end": "2026-12-10T01:40:17+02:00"
+    "start_ms": 1796688026214,
+    "end_ms": 1796860826214,
+    "start": "2026-12-08T02:00:26+02:00",
+    "end": "2026-12-10T02:00:26+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Take This Job and Bleep It",
-          "kind": "episode",
-          "start_ms": 1796686459287,
-          "end_ms": 1796687826336,
-          "start": "2026-12-08T01:34:19+02:00",
-          "end": "2026-12-08T01:57:06+02:00",
-          "show": "The War at Home",
-          "year": 2007
-        },
         {
           "title": "Off air",
           "kind": "off",
@@ -167,16 +157,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Chicken Roaster",
-          "kind": "episode",
-          "start_ms": 1796686326927,
-          "end_ms": 1796687791188,
-          "start": "2026-12-08T01:32:06+02:00",
-          "end": "2026-12-08T01:56:31+02:00",
-          "show": "Seinfeld",
-          "year": 1996
-        },
         {
           "title": "Off air",
           "kind": "off",
@@ -352,15 +332,6 @@
       "number": 124,
       "name": "Slapstick Movies",
       "programs": [
-        {
-          "title": "National Lampoon's Vacation",
-          "kind": "movie",
-          "start_ms": 1796680657590,
-          "end_ms": 1796687978453,
-          "start": "2026-12-07T23:57:37+02:00",
-          "end": "2026-12-08T01:59:38+02:00",
-          "year": 1983
-        },
         {
           "title": "Top Secret!",
           "kind": "movie",
