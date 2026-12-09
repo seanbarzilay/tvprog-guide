@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-09T19:59:00+02:00",
-  "generated_at_ms": 1796839140166,
+  "generated_at": "2026-12-09T20:09:04+02:00",
+  "generated_at_ms": 1796839744705,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796839139967,
-    "end_ms": 1797011939967,
-    "start": "2026-12-09T19:58:59+02:00",
-    "end": "2026-12-11T19:58:59+02:00"
+    "start_ms": 1796839744499,
+    "end_ms": 1797012544499,
+    "start": "2026-12-09T20:09:04+02:00",
+    "end": "2026-12-11T20:09:04+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Be Careful What You Wish For",
-          "kind": "episode",
-          "start_ms": 1796837429952,
-          "end_ms": 1796839229930,
-          "start": "2026-12-09T19:30:29+02:00",
-          "end": "2026-12-09T20:00:29+02:00",
-          "show": "The War at Home",
-          "year": 2006
-        },
         {
           "title": "Love This",
           "kind": "episode",
@@ -693,9 +683,19 @@
           "title": "Hefer Gets a Degree",
           "kind": "episode",
           "start_ms": 1797008842798,
-          "end_ms": 1797012412697,
+          "end_ms": 1797012442790,
           "start": "2026-12-11T19:07:22+02:00",
-          "end": "2026-12-11T20:06:52+02:00",
+          "end": "2026-12-11T20:07:22+02:00",
+          "show": "Traffic Light",
+          "year": 2014
+        },
+        {
+          "title": "Yardena's First Birthday",
+          "kind": "episode",
+          "start_ms": 1797012442790,
+          "end_ms": 1797013042790,
+          "start": "2026-12-11T20:07:22+02:00",
+          "end": "2026-12-11T20:17:22+02:00",
           "show": "Traffic Light",
           "year": 2014
         }
@@ -705,16 +705,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Secret Code",
-          "kind": "episode",
-          "start_ms": 1796837429888,
-          "end_ms": 1796839215046,
-          "start": "2026-12-09T19:30:29+02:00",
-          "end": "2026-12-09T20:00:15+02:00",
-          "show": "Seinfeld",
-          "year": 1995
-        },
         {
           "title": "The Shower Head",
           "kind": "episode",
@@ -1515,9 +1505,19 @@
           "title": "Seinfeld.S06E01.The.Chaperone",
           "kind": "episode",
           "start_ms": 1797010214805,
-          "end_ms": 1797012000000,
+          "end_ms": 1797012014976,
           "start": "2026-12-11T19:30:14+02:00",
-          "end": "2026-12-11T20:00:00+02:00",
+          "end": "2026-12-11T20:00:14+02:00",
+          "show": "Seinfeld",
+          "year": 2007
+        },
+        {
+          "title": "Seinfeld.S06E02.The.Big.Salad",
+          "kind": "episode",
+          "start_ms": 1797012014976,
+          "end_ms": 1797012614976,
+          "start": "2026-12-11T20:00:14+02:00",
+          "end": "2026-12-11T20:10:14+02:00",
           "show": "Seinfeld",
           "year": 2007
         }
@@ -1664,9 +1664,9 @@
           "title": "Fantastic Beasts: The Secrets of Dumbledore",
           "kind": "movie",
           "start_ms": 1797004403663,
-          "end_ms": 1797012018074,
+          "end_ms": 1797012763799,
           "start": "2026-12-11T17:53:23+02:00",
-          "end": "2026-12-11T20:00:18+02:00",
+          "end": "2026-12-11T20:12:43+02:00",
           "year": 2022
         }
       ]
@@ -1903,9 +1903,9 @@
           "title": "Ernest Scared Stupid",
           "kind": "movie",
           "start_ms": 1797007807604,
-          "end_ms": 1797011953040,
+          "end_ms": 1797012553040,
           "start": "2026-12-11T18:50:07+02:00",
-          "end": "2026-12-11T19:59:13+02:00",
+          "end": "2026-12-11T20:09:13+02:00",
           "year": 1991
         }
       ]
