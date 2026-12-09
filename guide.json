@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-09T11:25:15+02:00",
-  "generated_at_ms": 1796808315666,
+  "generated_at": "2026-12-09T11:35:20+02:00",
+  "generated_at_ms": 1796808920159,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796808315473,
-    "end_ms": 1796981115473,
-    "start": "2026-12-09T11:25:15+02:00",
-    "end": "2026-12-11T11:25:15+02:00"
+    "start_ms": 1796808919971,
+    "end_ms": 1796981719971,
+    "start": "2026-12-09T11:35:19+02:00",
+    "end": "2026-12-11T11:35:19+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "It's a Living",
-          "kind": "episode",
-          "start_ms": 1796806814976,
-          "end_ms": 1796808718421,
-          "start": "2026-12-09T11:00:14+02:00",
-          "end": "2026-12-09T11:31:58+02:00",
-          "show": "The War at Home",
-          "year": 2006
-        },
         {
           "title": "Gimme A Break",
           "kind": "episode",
@@ -783,9 +773,9 @@
           "title": "Sex Because We Have To",
           "kind": "episode",
           "start_ms": 1796980027766,
-          "end_ms": 1796981358404,
+          "end_ms": 1796982123955,
           "start": "2026-12-11T11:07:07+02:00",
-          "end": "2026-12-11T11:29:18+02:00",
+          "end": "2026-12-11T11:42:03+02:00",
           "show": "Traffic Light",
           "year": 2014
         }
@@ -1595,9 +1585,19 @@
           "title": "The Boyfriend (1)",
           "kind": "episode",
           "start_ms": 1796979637481,
-          "end_ms": 1796981310345,
+          "end_ms": 1796981486036,
           "start": "2026-12-11T11:00:37+02:00",
-          "end": "2026-12-11T11:28:30+02:00",
+          "end": "2026-12-11T11:31:26+02:00",
+          "show": "Seinfeld",
+          "year": 1992
+        },
+        {
+          "title": "The Boyfriend (2)",
+          "kind": "episode",
+          "start_ms": 1796981486036,
+          "end_ms": 1796982086036,
+          "start": "2026-12-11T11:31:26+02:00",
+          "end": "2026-12-11T11:41:26+02:00",
           "show": "Seinfeld",
           "year": 1992
         }
@@ -1744,9 +1744,9 @@
           "title": "Harry Potter and the Deathly Hallows: Part 2",
           "kind": "movie",
           "start_ms": 1796976170869,
-          "end_ms": 1796981586586,
+          "end_ms": 1796982264847,
           "start": "2026-12-11T10:02:50+02:00",
-          "end": "2026-12-11T11:33:06+02:00",
+          "end": "2026-12-11T11:44:24+02:00",
           "year": 2011
         }
       ]
@@ -1755,15 +1755,6 @@
       "number": 124,
       "name": "Slapstick Movies",
       "programs": [
-        {
-          "title": "Happy Gilmore",
-          "kind": "movie",
-          "start_ms": 1796802314917,
-          "end_ms": 1796808603991,
-          "start": "2026-12-09T09:45:14+02:00",
-          "end": "2026-12-09T11:30:03+02:00",
-          "year": 1996
-        },
         {
           "title": "Kingpin",
           "kind": "movie",
@@ -1983,9 +1974,9 @@
           "title": "Ernest Goes to Camp",
           "kind": "movie",
           "start_ms": 1796976030116,
-          "end_ms": 1796981516482,
+          "end_ms": 1796982346673,
           "start": "2026-12-11T10:00:30+02:00",
-          "end": "2026-12-11T11:31:56+02:00",
+          "end": "2026-12-11T11:45:46+02:00",
           "year": 1987
         }
       ]
