@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-10T00:51:08+02:00",
-  "generated_at_ms": 1796856668931,
+  "generated_at": "2026-12-10T01:01:13+02:00",
+  "generated_at_ms": 1796857273427,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796856668732,
-    "end_ms": 1797029468732,
-    "start": "2026-12-10T00:51:08+02:00",
-    "end": "2026-12-12T00:51:08+02:00"
+    "start_ms": 1796857273217,
+    "end_ms": 1797030073217,
+    "start": "2026-12-10T01:01:13+02:00",
+    "end": "2026-12-12T01:01:13+02:00"
   },
   "channels": [
     {
@@ -683,9 +683,9 @@
           "title": "The Empire Spanks Back",
           "kind": "episode",
           "start_ms": 1797028672674,
-          "end_ms": 1797030045012,
+          "end_ms": 1797030412697,
           "start": "2026-12-12T00:37:52+02:00",
-          "end": "2026-12-12T01:00:45+02:00",
+          "end": "2026-12-12T01:06:52+02:00",
           "show": "The War at Home",
           "year": 2005
         }
@@ -1505,9 +1505,19 @@
           "title": "The Highlights of 100 (1) / The Highlights of 100 (2)",
           "kind": "episode",
           "start_ms": 1797026447121,
-          "end_ms": 1797029503477,
+          "end_ms": 1797030046030,
           "start": "2026-12-12T00:00:47+02:00",
-          "end": "2026-12-12T00:51:43+02:00",
+          "end": "2026-12-12T01:00:46+02:00",
+          "show": "Seinfeld",
+          "year": 1995
+        },
+        {
+          "title": "The Beard",
+          "kind": "episode",
+          "start_ms": 1797030046030,
+          "end_ms": 1797030646030,
+          "start": "2026-12-12T01:00:46+02:00",
+          "end": "2026-12-12T01:10:46+02:00",
           "show": "Seinfeld",
           "year": 1995
         }
@@ -1517,15 +1527,6 @@
       "number": 123,
       "name": "Harry Potter",
       "programs": [
-        {
-          "title": "Fantastic Beasts and Where to Find Them",
-          "kind": "movie",
-          "start_ms": 1796847704164,
-          "end_ms": 1796857092112,
-          "start": "2026-12-09T22:21:44+02:00",
-          "end": "2026-12-10T00:58:12+02:00",
-          "year": 2016
-        },
         {
           "title": "Fantastic Beasts: The Crimes of Grindelwald",
           "kind": "movie",
@@ -1663,9 +1664,9 @@
           "title": "Harry Potter and the Chamber of Secrets",
           "kind": "movie",
           "start_ms": 1797025257980,
-          "end_ms": 1797029536929,
+          "end_ms": 1797030136929,
           "start": "2026-12-11T23:40:57+02:00",
-          "end": "2026-12-12T00:52:16+02:00",
+          "end": "2026-12-12T01:02:16+02:00",
           "year": 2002
         }
       ]
@@ -1902,9 +1903,9 @@
           "title": "Home Alone 2: Lost in New York",
           "kind": "movie",
           "start_ms": 1797026653812,
-          "end_ms": 1797029514891,
+          "end_ms": 1797030114891,
           "start": "2026-12-12T00:04:13+02:00",
-          "end": "2026-12-12T00:51:54+02:00",
+          "end": "2026-12-12T01:01:54+02:00",
           "year": 1992
         }
       ]
