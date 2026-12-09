@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-09T14:26:33+02:00",
-  "generated_at_ms": 1796819193746,
+  "generated_at": "2026-12-09T14:36:39+02:00",
+  "generated_at_ms": 1796819799491,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796819193571,
-    "end_ms": 1796991993571,
-    "start": "2026-12-09T14:26:33+02:00",
-    "end": "2026-12-11T14:26:33+02:00"
+    "start_ms": 1796819799305,
+    "end_ms": 1796992599305,
+    "start": "2026-12-09T14:36:39+02:00",
+    "end": "2026-12-11T14:36:39+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "The 17 Year Itch",
-          "kind": "episode",
-          "start_ms": 1796817615069,
-          "end_ms": 1796819430116,
-          "start": "2026-12-09T14:00:15+02:00",
-          "end": "2026-12-09T14:30:30+02:00",
-          "show": "The War at Home",
-          "year": 2006
-        },
         {
           "title": "13 Going On $30,000",
           "kind": "episode",
@@ -753,9 +743,9 @@
           "title": "The Sausage",
           "kind": "episode",
           "start_ms": 1796990828313,
-          "end_ms": 1796992172662,
+          "end_ms": 1796992881580,
           "start": "2026-12-11T14:07:08+02:00",
-          "end": "2026-12-11T14:29:32+02:00",
+          "end": "2026-12-11T14:41:21+02:00",
           "show": "Traffic Light",
           "year": 2014
         }
@@ -765,16 +755,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Shoes",
-          "kind": "episode",
-          "start_ms": 1796817711168,
-          "end_ms": 1796819415168,
-          "start": "2026-12-09T14:01:51+02:00",
-          "end": "2026-12-09T14:30:15+02:00",
-          "show": "Seinfeld",
-          "year": 1993
-        },
         {
           "title": "The Outing",
           "kind": "episode",
@@ -1575,9 +1555,19 @@
           "title": "The Visa",
           "kind": "episode",
           "start_ms": 1796990415000,
-          "end_ms": 1796992200000,
+          "end_ms": 1796992284068,
           "start": "2026-12-11T14:00:15+02:00",
-          "end": "2026-12-11T14:30:00+02:00",
+          "end": "2026-12-11T14:31:24+02:00",
+          "show": "Seinfeld",
+          "year": 1993
+        },
+        {
+          "title": "The Junior Mint",
+          "kind": "episode",
+          "start_ms": 1796992284068,
+          "end_ms": 1796992884068,
+          "start": "2026-12-11T14:31:24+02:00",
+          "end": "2026-12-11T14:41:24+02:00",
           "show": "Seinfeld",
           "year": 1993
         }
@@ -1724,9 +1714,9 @@
           "title": "Fantastic Beasts and Where to Find Them",
           "kind": "movie",
           "start_ms": 1796985506312,
-          "end_ms": 1796992536208,
+          "end_ms": 1796992660155,
           "start": "2026-12-11T12:38:26+02:00",
-          "end": "2026-12-11T14:35:36+02:00",
+          "end": "2026-12-11T14:37:40+02:00",
           "year": 2016
         }
       ]
@@ -1963,9 +1953,9 @@
           "title": "Ernest Goes to Jail",
           "kind": "movie",
           "start_ms": 1796989335007,
-          "end_ms": 1796992011768,
+          "end_ms": 1796992743594,
           "start": "2026-12-11T13:42:15+02:00",
-          "end": "2026-12-11T14:26:51+02:00",
+          "end": "2026-12-11T14:39:03+02:00",
           "year": 1990
         }
       ]
