@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-09T23:30:33+02:00",
-  "generated_at_ms": 1796851833236,
+  "generated_at": "2026-12-09T23:40:37+02:00",
+  "generated_at_ms": 1796852437420,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796851833035,
-    "end_ms": 1797024633035,
-    "start": "2026-12-09T23:30:33+02:00",
-    "end": "2026-12-11T23:30:33+02:00"
+    "start_ms": 1796852437243,
+    "end_ms": 1797025237243,
+    "start": "2026-12-09T23:40:37+02:00",
+    "end": "2026-12-11T23:40:37+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "It's Not Easy Being Green",
-          "kind": "episode",
-          "start_ms": 1796850243955,
-          "end_ms": 1796852059059,
-          "start": "2026-12-09T23:04:03+02:00",
-          "end": "2026-12-09T23:34:19+02:00",
-          "show": "The War at Home",
-          "year": 2007
-        },
         {
           "title": "A Lower-Middle-Upper-Middle-Class Problem",
           "kind": "episode",
@@ -683,9 +673,19 @@
           "title": "Like a Virgin",
           "kind": "episode",
           "start_ms": 1797023242882,
-          "end_ms": 1797024680797,
+          "end_ms": 1797025042743,
           "start": "2026-12-11T23:07:22+02:00",
-          "end": "2026-12-11T23:31:20+02:00",
+          "end": "2026-12-11T23:37:22+02:00",
+          "show": "The War at Home",
+          "year": 2005
+        },
+        {
+          "title": "The Bigger They Come",
+          "kind": "episode",
+          "start_ms": 1797025042743,
+          "end_ms": 1797025642743,
+          "start": "2026-12-11T23:37:22+02:00",
+          "end": "2026-12-11T23:47:22+02:00",
           "show": "The War at Home",
           "year": 2005
         }
@@ -695,16 +695,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Susie",
-          "kind": "episode",
-          "start_ms": 1796850016597,
-          "end_ms": 1796851949745,
-          "start": "2026-12-09T23:00:16+02:00",
-          "end": "2026-12-09T23:32:29+02:00",
-          "show": "Seinfeld",
-          "year": 1997
-        },
         {
           "title": "The English Patient",
           "kind": "episode",
@@ -1520,6 +1510,16 @@
           "end": "2026-12-11T23:30:45+02:00",
           "show": "Seinfeld",
           "year": 1995
+        },
+        {
+          "title": "The Label Maker",
+          "kind": "episode",
+          "start_ms": 1797024645932,
+          "end_ms": 1797025245932,
+          "start": "2026-12-11T23:30:45+02:00",
+          "end": "2026-12-11T23:40:45+02:00",
+          "show": "Seinfeld",
+          "year": 1995
         }
       ]
     },
@@ -1664,9 +1664,9 @@
           "title": "Harry Potter and the Philosopher's Stone",
           "kind": "movie",
           "start_ms": 1797014413583,
-          "end_ms": 1797025080221,
+          "end_ms": 1797025257980,
           "start": "2026-12-11T20:40:13+02:00",
-          "end": "2026-12-11T23:38:00+02:00",
+          "end": "2026-12-11T23:40:57+02:00",
           "year": 2001
         }
       ]
@@ -1903,9 +1903,9 @@
           "title": "Encino Man",
           "kind": "movie",
           "start_ms": 1797020255939,
-          "end_ms": 1797025148544,
+          "end_ms": 1797025244349,
           "start": "2026-12-11T22:17:35+02:00",
-          "end": "2026-12-11T23:39:08+02:00",
+          "end": "2026-12-11T23:40:44+02:00",
           "year": 1992
         }
       ]
