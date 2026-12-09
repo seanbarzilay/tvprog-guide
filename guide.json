@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-09T20:39:17+02:00",
-  "generated_at_ms": 1796841557915,
+  "generated_at": "2026-12-09T20:49:22+02:00",
+  "generated_at_ms": 1796842162146,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796841557728,
-    "end_ms": 1797014357728,
-    "start": "2026-12-09T20:39:17+02:00",
-    "end": "2026-12-11T20:39:17+02:00"
+    "start_ms": 1796842161968,
+    "end_ms": 1797014961968,
+    "start": "2026-12-09T20:49:21+02:00",
+    "end": "2026-12-11T20:49:21+02:00"
   },
   "channels": [
     {
@@ -683,9 +683,9 @@
           "title": "Yardena's First Birthday",
           "kind": "episode",
           "start_ms": 1797012442790,
-          "end_ms": 1797014421656,
+          "end_ms": 1797015091455,
           "start": "2026-12-11T20:07:22+02:00",
-          "end": "2026-12-11T20:40:21+02:00",
+          "end": "2026-12-11T20:51:31+02:00",
           "show": "Traffic Light",
           "year": 2014
         }
@@ -1505,9 +1505,9 @@
           "title": "Seinfeld.S06E04.The.Chinese.Woman",
           "kind": "episode",
           "start_ms": 1797013829909,
-          "end_ms": 1797014429909,
+          "end_ms": 1797015208596,
           "start": "2026-12-11T20:30:29+02:00",
-          "end": "2026-12-11T20:40:29+02:00",
+          "end": "2026-12-11T20:53:28+02:00",
           "show": "Seinfeld",
           "year": 2007
         }
@@ -1654,10 +1654,19 @@
           "title": "Fantastic Beasts: The Secrets of Dumbledore",
           "kind": "movie",
           "start_ms": 1797004403663,
-          "end_ms": 1797014368561,
+          "end_ms": 1797014413583,
           "start": "2026-12-11T17:53:23+02:00",
-          "end": "2026-12-11T20:39:28+02:00",
+          "end": "2026-12-11T20:40:13+02:00",
           "year": 2022
+        },
+        {
+          "title": "Harry Potter and the Philosopher's Stone",
+          "kind": "movie",
+          "start_ms": 1797014413583,
+          "end_ms": 1797015013583,
+          "start": "2026-12-11T20:40:13+02:00",
+          "end": "2026-12-11T20:50:13+02:00",
+          "year": 2001
         }
       ]
     },
@@ -1665,15 +1674,6 @@
       "number": 124,
       "name": "Slapstick Movies",
       "programs": [
-        {
-          "title": "The Waterboy",
-          "kind": "movie",
-          "start_ms": 1796835207819,
-          "end_ms": 1796841694886,
-          "start": "2026-12-09T18:53:27+02:00",
-          "end": "2026-12-09T20:41:34+02:00",
-          "year": 1998
-        },
         {
           "title": "Wrongfully Accused",
           "kind": "movie",
@@ -1902,9 +1902,9 @@
           "title": "The Naked Gun 2½: The Smell of Fear",
           "kind": "movie",
           "start_ms": 1797014245752,
-          "end_ms": 1797014845752,
+          "end_ms": 1797015506765,
           "start": "2026-12-11T20:37:25+02:00",
-          "end": "2026-12-11T20:47:25+02:00",
+          "end": "2026-12-11T20:58:26+02:00",
           "year": 1991
         }
       ]
