@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-09T16:47:36+02:00",
-  "generated_at_ms": 1796827656428,
+  "generated_at": "2026-12-09T16:57:40+02:00",
+  "generated_at_ms": 1796828260674,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796827656239,
-    "end_ms": 1797000456239,
-    "start": "2026-12-09T16:47:36+02:00",
-    "end": "2026-12-11T16:47:36+02:00"
+    "start_ms": 1796828260492,
+    "end_ms": 1797001060492,
+    "start": "2026-12-09T16:57:40+02:00",
+    "end": "2026-12-11T16:57:40+02:00"
   },
   "channels": [
     {
@@ -1545,9 +1545,9 @@
           "title": "The Masseuse",
           "kind": "episode",
           "start_ms": 1796999414766,
-          "end_ms": 1797000855129,
+          "end_ms": 1797001200000,
           "start": "2026-12-11T16:30:14+02:00",
-          "end": "2026-12-11T16:54:15+02:00",
+          "end": "2026-12-11T17:00:00+02:00",
           "show": "Seinfeld",
           "year": 1993
         }
@@ -1557,15 +1557,6 @@
       "number": 123,
       "name": "Harry Potter",
       "programs": [
-        {
-          "title": "Harry Potter and the Half-Blood Prince",
-          "kind": "movie",
-          "start_ms": 1796817147915,
-          "end_ms": 1796828062168,
-          "start": "2026-12-09T13:52:27+02:00",
-          "end": "2026-12-09T16:54:22+02:00",
-          "year": 2009
-        },
         {
           "title": "Harry Potter and the Deathly Hallows: Part 1",
           "kind": "movie",
@@ -1703,9 +1694,9 @@
           "title": "Fantastic Beasts: The Crimes of Grindelwald",
           "kind": "movie",
           "start_ms": 1796995001433,
-          "end_ms": 1797000537300,
+          "end_ms": 1797001238173,
           "start": "2026-12-11T15:16:41+02:00",
-          "end": "2026-12-11T16:48:57+02:00",
+          "end": "2026-12-11T17:00:38+02:00",
           "year": 2018
         }
       ]
@@ -1942,9 +1933,9 @@
           "title": "Home Alone",
           "kind": "movie",
           "start_ms": 1796995047004,
-          "end_ms": 1797000464800,
+          "end_ms": 1797001151146,
           "start": "2026-12-11T15:17:27+02:00",
-          "end": "2026-12-11T16:47:44+02:00",
+          "end": "2026-12-11T16:59:11+02:00",
           "year": 1990
         }
       ]
