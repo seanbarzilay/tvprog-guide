@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-09T06:53:15+02:00",
-  "generated_at_ms": 1796791995922,
+  "generated_at": "2026-12-09T07:03:20+02:00",
+  "generated_at_ms": 1796792600290,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796791995717,
-    "end_ms": 1796964795717,
-    "start": "2026-12-09T06:53:15+02:00",
-    "end": "2026-12-11T06:53:15+02:00"
+    "start_ms": 1796792600083,
+    "end_ms": 1796965400083,
+    "start": "2026-12-09T07:03:20+02:00",
+    "end": "2026-12-11T07:03:20+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "I.M. What I.M.",
-          "kind": "episode",
-          "start_ms": 1796790629953,
-          "end_ms": 1796792430743,
-          "start": "2026-12-09T06:30:29+02:00",
-          "end": "2026-12-09T07:00:30+02:00",
-          "show": "The War at Home",
-          "year": 2005
-        },
         {
           "title": "High Crimes",
           "kind": "episode",
@@ -823,9 +813,9 @@
           "title": "Falafel Friend",
           "kind": "episode",
           "start_ms": 1796963645808,
-          "end_ms": 1796964934606,
+          "end_ms": 1796965582651,
           "start": "2026-12-11T06:34:05+02:00",
-          "end": "2026-12-11T06:55:34+02:00",
+          "end": "2026-12-11T07:06:22+02:00",
           "show": "Traffic Light",
           "year": 2011
         }
@@ -835,16 +825,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Stock Tip",
-          "kind": "episode",
-          "start_ms": 1796790632949,
-          "end_ms": 1796792499522,
-          "start": "2026-12-09T06:30:32+02:00",
-          "end": "2026-12-09T07:01:39+02:00",
-          "show": "Seinfeld",
-          "year": 1990
-        },
         {
           "title": "Seinfeld.S02E01.The.Ex-Girlfriend",
           "kind": "episode",
@@ -1635,11 +1615,21 @@
           "title": "Seinfeld.S02E01.The.Ex-Girlfriend",
           "kind": "episode",
           "start_ms": 1796963414976,
-          "end_ms": 1796964812076,
+          "end_ms": 1796965230185,
           "start": "2026-12-11T06:30:14+02:00",
-          "end": "2026-12-11T06:53:32+02:00",
+          "end": "2026-12-11T07:00:30+02:00",
           "show": "Seinfeld",
           "year": 2007
+        },
+        {
+          "title": "The Phone Message",
+          "kind": "episode",
+          "start_ms": 1796965230185,
+          "end_ms": 1796965830185,
+          "start": "2026-12-11T07:00:30+02:00",
+          "end": "2026-12-11T07:10:30+02:00",
+          "show": "Seinfeld",
+          "year": 1991
         }
       ]
     },
@@ -1650,9 +1640,9 @@
         {
           "title": "Off air",
           "kind": "off",
-          "start_ms": 1796791800000,
+          "start_ms": 1796792400000,
           "end_ms": 1796796015998,
-          "start": "2026-12-09T06:50:00+02:00",
+          "start": "2026-12-09T07:00:00+02:00",
           "end": "2026-12-09T08:00:15+02:00"
         },
         {
@@ -1793,9 +1783,9 @@
           "title": "Off air",
           "kind": "off",
           "start_ms": 1796961402732,
-          "end_ms": 1796965200000,
+          "end_ms": 1796967000000,
           "start": "2026-12-11T05:56:42+02:00",
-          "end": "2026-12-11T07:00:00+02:00"
+          "end": "2026-12-11T07:30:00+02:00"
         }
       ]
     },
@@ -2031,9 +2021,9 @@
           "title": "The Kid",
           "kind": "movie",
           "start_ms": 1796961729090,
-          "end_ms": 1796965130633,
+          "end_ms": 1796965833808,
           "start": "2026-12-11T06:02:09+02:00",
-          "end": "2026-12-11T06:58:50+02:00",
+          "end": "2026-12-11T07:10:33+02:00",
           "year": 1921
         }
       ]
