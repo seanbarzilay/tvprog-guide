@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-09T23:00:20+02:00",
-  "generated_at_ms": 1796850020470,
+  "generated_at": "2026-12-09T23:10:24+02:00",
+  "generated_at_ms": 1796850624335,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796850019474,
-    "end_ms": 1797022819474,
-    "start": "2026-12-09T23:00:19+02:00",
-    "end": "2026-12-11T23:00:19+02:00"
+    "start_ms": 1796850624111,
+    "end_ms": 1797023424111,
+    "start": "2026-12-09T23:10:24+02:00",
+    "end": "2026-12-11T23:10:24+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Put on a Happy Face",
-          "kind": "episode",
-          "start_ms": 1796848444104,
-          "end_ms": 1796850243955,
-          "start": "2026-12-09T22:34:04+02:00",
-          "end": "2026-12-09T23:04:03+02:00",
-          "show": "The War at Home",
-          "year": 2007
-        },
         {
           "title": "It's Not Easy Being Green",
           "kind": "episode",
@@ -683,9 +673,19 @@
           "title": "Guess Who's Coming to BBQ?",
           "kind": "episode",
           "start_ms": 1797021427566,
-          "end_ms": 1797022877252,
+          "end_ms": 1797023242882,
           "start": "2026-12-11T22:37:07+02:00",
-          "end": "2026-12-11T23:01:17+02:00",
+          "end": "2026-12-11T23:07:22+02:00",
+          "show": "The War at Home",
+          "year": 2005
+        },
+        {
+          "title": "Like a Virgin",
+          "kind": "episode",
+          "start_ms": 1797023242882,
+          "end_ms": 1797023842882,
+          "start": "2026-12-11T23:07:22+02:00",
+          "end": "2026-12-11T23:17:22+02:00",
           "show": "The War at Home",
           "year": 2005
         }
@@ -1510,6 +1510,16 @@
           "end": "2026-12-11T23:01:29+02:00",
           "show": "Seinfeld",
           "year": 1994
+        },
+        {
+          "title": "The Switch",
+          "kind": "episode",
+          "start_ms": 1797022889907,
+          "end_ms": 1797023489907,
+          "start": "2026-12-11T23:01:29+02:00",
+          "end": "2026-12-11T23:11:29+02:00",
+          "show": "Seinfeld",
+          "year": 1995
         }
       ]
     },
@@ -1654,9 +1664,9 @@
           "title": "Harry Potter and the Philosopher's Stone",
           "kind": "movie",
           "start_ms": 1797014413583,
-          "end_ms": 1797022870288,
+          "end_ms": 1797023563645,
           "start": "2026-12-11T20:40:13+02:00",
-          "end": "2026-12-11T23:01:10+02:00",
+          "end": "2026-12-11T23:12:43+02:00",
           "year": 2001
         }
       ]
@@ -1893,9 +1903,9 @@
           "title": "Encino Man",
           "kind": "movie",
           "start_ms": 1797020255939,
-          "end_ms": 1797022959001,
+          "end_ms": 1797023649349,
           "start": "2026-12-11T22:17:35+02:00",
-          "end": "2026-12-11T23:02:39+02:00",
+          "end": "2026-12-11T23:14:09+02:00",
           "year": 1992
         }
       ]
