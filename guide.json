@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-09T09:44:31+02:00",
-  "generated_at_ms": 1796802271212,
+  "generated_at": "2026-12-09T09:54:32+02:00",
+  "generated_at_ms": 1796802872628,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796802271006,
-    "end_ms": 1796975071006,
-    "start": "2026-12-09T09:44:31+02:00",
-    "end": "2026-12-11T09:44:31+02:00"
+    "start_ms": 1796802872409,
+    "end_ms": 1796975672409,
+    "start": "2026-12-09T09:54:32+02:00",
+    "end": "2026-12-11T09:54:32+02:00"
   },
   "channels": [
     {
@@ -1605,9 +1605,9 @@
           "title": "The Nose Job",
           "kind": "episode",
           "start_ms": 1796974214976,
-          "end_ms": 1796975611901,
+          "end_ms": 1796975738891,
           "start": "2026-12-11T09:30:14+02:00",
-          "end": "2026-12-11T09:53:31+02:00",
+          "end": "2026-12-11T09:55:38+02:00",
           "show": "Seinfeld",
           "year": 1991
         }
@@ -1765,15 +1765,6 @@
       "number": 124,
       "name": "Slapstick Movies",
       "programs": [
-        {
-          "title": "Dracula: Dead and Loving It",
-          "kind": "movie",
-          "start_ms": 1796796014933,
-          "end_ms": 1796802314917,
-          "start": "2026-12-09T08:00:14+02:00",
-          "end": "2026-12-09T09:45:14+02:00",
-          "year": 1995
-        },
         {
           "title": "Happy Gilmore",
           "kind": "movie",
