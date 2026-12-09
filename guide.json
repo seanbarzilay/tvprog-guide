@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-09T12:35:46+02:00",
-  "generated_at_ms": 1796812546417,
+  "generated_at": "2026-12-09T12:45:48+02:00",
+  "generated_at_ms": 1796813148640,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796812546231,
-    "end_ms": 1796985346231,
-    "start": "2026-12-09T12:35:46+02:00",
-    "end": "2026-12-11T12:35:46+02:00"
+    "start_ms": 1796813148451,
+    "end_ms": 1796985948451,
+    "start": "2026-12-09T12:45:48+02:00",
+    "end": "2026-12-11T12:45:48+02:00"
   },
   "channels": [
     {
@@ -763,9 +763,9 @@
           "title": "Bad Luck Hagit",
           "kind": "episode",
           "start_ms": 1796983628695,
-          "end_ms": 1796985599716,
+          "end_ms": 1796987212697,
           "start": "2026-12-11T12:07:08+02:00",
-          "end": "2026-12-11T12:39:59+02:00",
+          "end": "2026-12-11T13:06:52+02:00",
           "show": "Traffic Light",
           "year": 2014
         }
@@ -1585,9 +1585,9 @@
           "title": "Seinfeld.S04E05.The.Wallet",
           "kind": "episode",
           "start_ms": 1796985014933,
-          "end_ms": 1796985614933,
+          "end_ms": 1796986304579,
           "start": "2026-12-11T12:30:14+02:00",
-          "end": "2026-12-11T12:40:14+02:00",
+          "end": "2026-12-11T12:51:44+02:00",
           "show": "Seinfeld",
           "year": 2007
         }
@@ -1734,10 +1734,19 @@
           "title": "Harry Potter and the Deathly Hallows: Part 2",
           "kind": "movie",
           "start_ms": 1796976170869,
-          "end_ms": 1796985476403,
+          "end_ms": 1796985506312,
           "start": "2026-12-11T10:02:50+02:00",
-          "end": "2026-12-11T12:37:56+02:00",
+          "end": "2026-12-11T12:38:26+02:00",
           "year": 2011
+        },
+        {
+          "title": "Fantastic Beasts and Where to Find Them",
+          "kind": "movie",
+          "start_ms": 1796985506312,
+          "end_ms": 1796986106312,
+          "start": "2026-12-11T12:38:26+02:00",
+          "end": "2026-12-11T12:48:26+02:00",
+          "year": 2016
         }
       ]
     },
@@ -1973,9 +1982,9 @@
           "title": "The Naked Gun: From the Files of Police Squad!",
           "kind": "movie",
           "start_ms": 1796983369828,
-          "end_ms": 1796985348050,
+          "end_ms": 1796986090061,
           "start": "2026-12-11T12:02:49+02:00",
-          "end": "2026-12-11T12:35:48+02:00",
+          "end": "2026-12-11T12:48:10+02:00",
           "year": 1988
         }
       ]
