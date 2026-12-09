@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-09T22:20:02+02:00",
-  "generated_at_ms": 1796847602194,
+  "generated_at": "2026-12-09T22:30:06+02:00",
+  "generated_at_ms": 1796848206798,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796847601996,
-    "end_ms": 1797020401996,
-    "start": "2026-12-09T22:20:01+02:00",
-    "end": "2026-12-11T22:20:01+02:00"
+    "start_ms": 1796848206579,
+    "end_ms": 1797021006579,
+    "start": "2026-12-09T22:30:06+02:00",
+    "end": "2026-12-11T22:30:06+02:00"
   },
   "channels": [
     {
@@ -1515,9 +1515,9 @@
           "title": "The Soup",
           "kind": "episode",
           "start_ms": 1797019215139,
-          "end_ms": 1797020681575,
+          "end_ms": 1797021015069,
           "start": "2026-12-11T22:00:15+02:00",
-          "end": "2026-12-11T22:24:41+02:00",
+          "end": "2026-12-11T22:30:15+02:00",
           "show": "Seinfeld",
           "year": 1994
         }
@@ -1527,15 +1527,6 @@
       "number": 123,
       "name": "Harry Potter",
       "programs": [
-        {
-          "title": "Harry Potter and the Deathly Hallows: Part 2",
-          "kind": "movie",
-          "start_ms": 1796838299475,
-          "end_ms": 1796847704164,
-          "start": "2026-12-09T19:44:59+02:00",
-          "end": "2026-12-09T22:21:44+02:00",
-          "year": 2011
-        },
         {
           "title": "Fantastic Beasts and Where to Find Them",
           "kind": "movie",
@@ -1673,9 +1664,9 @@
           "title": "Harry Potter and the Philosopher's Stone",
           "kind": "movie",
           "start_ms": 1797014413583,
-          "end_ms": 1797020754179,
+          "end_ms": 1797021472813,
           "start": "2026-12-11T20:40:13+02:00",
-          "end": "2026-12-11T22:25:54+02:00",
+          "end": "2026-12-11T22:37:52+02:00",
           "year": 2001
         }
       ]
@@ -1684,15 +1675,6 @@
       "number": 124,
       "name": "Slapstick Movies",
       "programs": [
-        {
-          "title": "Wrongfully Accused",
-          "kind": "movie",
-          "start_ms": 1796841694886,
-          "end_ms": 1796847726248,
-          "start": "2026-12-09T20:41:34+02:00",
-          "end": "2026-12-09T22:22:06+02:00",
-          "year": 1998
-        },
         {
           "title": "Austin Powers: The Spy Who Shagged Me",
           "kind": "movie",
@@ -1921,9 +1903,9 @@
           "title": "Encino Man",
           "kind": "movie",
           "start_ms": 1797020255939,
-          "end_ms": 1797020855939,
+          "end_ms": 1797021537491,
           "start": "2026-12-11T22:17:35+02:00",
-          "end": "2026-12-11T22:27:35+02:00",
+          "end": "2026-12-11T22:38:57+02:00",
           "year": 1992
         }
       ]
