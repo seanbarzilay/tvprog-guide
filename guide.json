@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-09T18:58:33+02:00",
-  "generated_at_ms": 1796835513512,
+  "generated_at": "2026-12-09T19:08:37+02:00",
+  "generated_at_ms": 1796836117949,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796835513287,
-    "end_ms": 1797008313287,
-    "start": "2026-12-09T18:58:33+02:00",
-    "end": "2026-12-11T18:58:33+02:00"
+    "start_ms": 1796836117731,
+    "end_ms": 1797008917731,
+    "start": "2026-12-09T19:08:37+02:00",
+    "end": "2026-12-11T19:08:37+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Car Wars",
-          "kind": "episode",
-          "start_ms": 1796833830046,
-          "end_ms": 1796835630116,
-          "start": "2026-12-09T18:30:30+02:00",
-          "end": "2026-12-09T19:00:30+02:00",
-          "show": "The War at Home",
-          "year": 2006
-        },
         {
           "title": "I Wash My Hands of You",
           "kind": "episode",
@@ -703,9 +693,19 @@
           "title": "Nanny Sima",
           "kind": "episode",
           "start_ms": 1797005242650,
-          "end_ms": 1797008812697,
+          "end_ms": 1797008842798,
           "start": "2026-12-11T18:07:22+02:00",
-          "end": "2026-12-11T19:06:52+02:00",
+          "end": "2026-12-11T19:07:22+02:00",
+          "show": "Traffic Light",
+          "year": 2014
+        },
+        {
+          "title": "Hefer Gets a Degree",
+          "kind": "episode",
+          "start_ms": 1797008842798,
+          "end_ms": 1797009442798,
+          "start": "2026-12-11T19:07:22+02:00",
+          "end": "2026-12-11T19:17:22+02:00",
           "show": "Traffic Light",
           "year": 2014
         }
@@ -715,16 +715,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Cigar Store Indian",
-          "kind": "episode",
-          "start_ms": 1796833814805,
-          "end_ms": 1796835630000,
-          "start": "2026-12-09T18:30:14+02:00",
-          "end": "2026-12-09T19:00:30+02:00",
-          "show": "Seinfeld",
-          "year": 1993
-        },
         {
           "title": "The Understudy",
           "kind": "episode",
@@ -1525,9 +1515,19 @@
           "title": "The Wife",
           "kind": "episode",
           "start_ms": 1797006614914,
-          "end_ms": 1797008400000,
+          "end_ms": 1797008587074,
           "start": "2026-12-11T18:30:14+02:00",
-          "end": "2026-12-11T19:00:00+02:00",
+          "end": "2026-12-11T19:03:07+02:00",
+          "show": "Seinfeld",
+          "year": 1994
+        },
+        {
+          "title": "The Hamptons",
+          "kind": "episode",
+          "start_ms": 1797008587074,
+          "end_ms": 1797009187074,
+          "start": "2026-12-11T19:03:07+02:00",
+          "end": "2026-12-11T19:13:07+02:00",
           "show": "Seinfeld",
           "year": 1994
         }
@@ -1683,9 +1683,9 @@
           "title": "Fantastic Beasts: The Secrets of Dumbledore",
           "kind": "movie",
           "start_ms": 1797004403663,
-          "end_ms": 1797008546558,
+          "end_ms": 1797009219496,
           "start": "2026-12-11T17:53:23+02:00",
-          "end": "2026-12-11T19:02:26+02:00",
+          "end": "2026-12-11T19:13:39+02:00",
           "year": 2022
         }
       ]
@@ -1922,9 +1922,9 @@
           "title": "Ernest Scared Stupid",
           "kind": "movie",
           "start_ms": 1797007807604,
-          "end_ms": 1797008407604,
+          "end_ms": 1797009117114,
           "start": "2026-12-11T18:50:07+02:00",
-          "end": "2026-12-11T19:00:07+02:00",
+          "end": "2026-12-11T19:11:57+02:00",
           "year": 1991
         }
       ]
