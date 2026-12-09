@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-09T20:29:13+02:00",
-  "generated_at_ms": 1796840953666,
+  "generated_at": "2026-12-09T20:39:17+02:00",
+  "generated_at_ms": 1796841557915,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796840953471,
-    "end_ms": 1797013753471,
-    "start": "2026-12-09T20:29:13+02:00",
-    "end": "2026-12-11T20:29:13+02:00"
+    "start_ms": 1796841557728,
+    "end_ms": 1797014357728,
+    "start": "2026-12-09T20:39:17+02:00",
+    "end": "2026-12-11T20:39:17+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Love This",
-          "kind": "episode",
-          "start_ms": 1796839229930,
-          "end_ms": 1796841015116,
-          "start": "2026-12-09T20:00:29+02:00",
-          "end": "2026-12-09T20:30:15+02:00",
-          "show": "The War at Home",
-          "year": 2006
-        },
         {
           "title": "Gaza Strip",
           "kind": "episode",
@@ -693,9 +683,9 @@
           "title": "Yardena's First Birthday",
           "kind": "episode",
           "start_ms": 1797012442790,
-          "end_ms": 1797013821656,
+          "end_ms": 1797014421656,
           "start": "2026-12-11T20:07:22+02:00",
-          "end": "2026-12-11T20:30:21+02:00",
+          "end": "2026-12-11T20:40:21+02:00",
           "show": "Traffic Light",
           "year": 2014
         }
@@ -705,16 +695,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Shower Head",
-          "kind": "episode",
-          "start_ms": 1796839215046,
-          "end_ms": 1796841223733,
-          "start": "2026-12-09T20:00:15+02:00",
-          "end": "2026-12-09T20:33:43+02:00",
-          "show": "Seinfeld",
-          "year": 1996
-        },
         {
           "title": "The Bottle Deposit (1) / The Bottle Deposit (2)",
           "kind": "episode",
@@ -1515,9 +1495,19 @@
           "title": "Seinfeld.S06E02.The.Big.Salad",
           "kind": "episode",
           "start_ms": 1797012014976,
-          "end_ms": 1797013800000,
+          "end_ms": 1797013829909,
           "start": "2026-12-11T20:00:14+02:00",
-          "end": "2026-12-11T20:30:00+02:00",
+          "end": "2026-12-11T20:30:29+02:00",
+          "show": "Seinfeld",
+          "year": 2007
+        },
+        {
+          "title": "Seinfeld.S06E04.The.Chinese.Woman",
+          "kind": "episode",
+          "start_ms": 1797013829909,
+          "end_ms": 1797014429909,
+          "start": "2026-12-11T20:30:29+02:00",
+          "end": "2026-12-11T20:40:29+02:00",
           "show": "Seinfeld",
           "year": 2007
         }
@@ -1664,9 +1654,9 @@
           "title": "Fantastic Beasts: The Secrets of Dumbledore",
           "kind": "movie",
           "start_ms": 1797004403663,
-          "end_ms": 1797014147448,
+          "end_ms": 1797014368561,
           "start": "2026-12-11T17:53:23+02:00",
-          "end": "2026-12-11T20:35:47+02:00",
+          "end": "2026-12-11T20:39:28+02:00",
           "year": 2022
         }
       ]
@@ -1903,9 +1893,18 @@
           "title": "Ernest Scared Stupid",
           "kind": "movie",
           "start_ms": 1797007807604,
-          "end_ms": 1797014028359,
+          "end_ms": 1797014245752,
           "start": "2026-12-11T18:50:07+02:00",
-          "end": "2026-12-11T20:33:48+02:00",
+          "end": "2026-12-11T20:37:25+02:00",
+          "year": 1991
+        },
+        {
+          "title": "The Naked Gun 2½: The Smell of Fear",
+          "kind": "movie",
+          "start_ms": 1797014245752,
+          "end_ms": 1797014845752,
+          "start": "2026-12-11T20:37:25+02:00",
+          "end": "2026-12-11T20:47:25+02:00",
           "year": 1991
         }
       ]
