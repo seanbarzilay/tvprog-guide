@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-09T09:54:32+02:00",
-  "generated_at_ms": 1796802872628,
+  "generated_at": "2026-12-09T10:04:37+02:00",
+  "generated_at_ms": 1796803477265,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796802872409,
-    "end_ms": 1796975672409,
-    "start": "2026-12-09T09:54:32+02:00",
-    "end": "2026-12-11T09:54:32+02:00"
+    "start_ms": 1796803477073,
+    "end_ms": 1796976277073,
+    "start": "2026-12-09T10:04:37+02:00",
+    "end": "2026-12-11T10:04:37+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "The Empire Spanks Back",
-          "kind": "episode",
-          "start_ms": 1796801414933,
-          "end_ms": 1796803229836,
-          "start": "2026-12-09T09:30:14+02:00",
-          "end": "2026-12-09T10:00:29+02:00",
-          "show": "The War at Home",
-          "year": 2005
-        },
         {
           "title": "Dave Get Your Gun",
           "kind": "episode",
@@ -805,16 +795,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "Seinfeld.S03E03.The.Dog",
-          "kind": "episode",
-          "start_ms": 1796801526677,
-          "end_ms": 1796803216880,
-          "start": "2026-12-09T09:32:06+02:00",
-          "end": "2026-12-09T10:00:16+02:00",
-          "show": "Seinfeld",
-          "year": 2007
-        },
         {
           "title": "The Tape",
           "kind": "episode",
@@ -1605,9 +1585,19 @@
           "title": "The Nose Job",
           "kind": "episode",
           "start_ms": 1796974214976,
-          "end_ms": 1796975738891,
+          "end_ms": 1796976183778,
           "start": "2026-12-11T09:30:14+02:00",
-          "end": "2026-12-11T09:55:38+02:00",
+          "end": "2026-12-11T10:03:03+02:00",
+          "show": "Seinfeld",
+          "year": 1991
+        },
+        {
+          "title": "The Alternate Side",
+          "kind": "episode",
+          "start_ms": 1796976183778,
+          "end_ms": 1796976783778,
+          "start": "2026-12-11T10:03:03+02:00",
+          "end": "2026-12-11T10:13:03+02:00",
           "show": "Seinfeld",
           "year": 1991
         }
@@ -1755,9 +1745,18 @@
           "title": "Off air",
           "kind": "off",
           "start_ms": 1796961402732,
-          "end_ms": 1796976006291,
+          "end_ms": 1796976170869,
           "start": "2026-12-11T05:56:42+02:00",
-          "end": "2026-12-11T10:00:06+02:00"
+          "end": "2026-12-11T10:02:50+02:00"
+        },
+        {
+          "title": "Harry Potter and the Deathly Hallows: Part 2",
+          "kind": "movie",
+          "start_ms": 1796976170869,
+          "end_ms": 1796976770869,
+          "start": "2026-12-11T10:02:50+02:00",
+          "end": "2026-12-11T10:12:50+02:00",
+          "year": 2011
         }
       ]
     },
@@ -1984,10 +1983,19 @@
           "title": "The Pink Panther",
           "kind": "movie",
           "start_ms": 1796968857411,
-          "end_ms": 1796975984598,
+          "end_ms": 1796976030116,
           "start": "2026-12-11T08:00:57+02:00",
-          "end": "2026-12-11T09:59:44+02:00",
+          "end": "2026-12-11T10:00:30+02:00",
           "year": 1963
+        },
+        {
+          "title": "Ernest Goes to Camp",
+          "kind": "movie",
+          "start_ms": 1796976030116,
+          "end_ms": 1796976630116,
+          "start": "2026-12-11T10:00:30+02:00",
+          "end": "2026-12-11T10:10:30+02:00",
+          "year": 1987
         }
       ]
     }
