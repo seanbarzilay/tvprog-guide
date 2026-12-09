@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-09T12:25:41+02:00",
-  "generated_at_ms": 1796811941947,
+  "generated_at": "2026-12-09T12:35:46+02:00",
+  "generated_at_ms": 1796812546417,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796811941738,
-    "end_ms": 1796984741738,
-    "start": "2026-12-09T12:25:41+02:00",
-    "end": "2026-12-11T12:25:41+02:00"
+    "start_ms": 1796812546231,
+    "end_ms": 1796985346231,
+    "start": "2026-12-09T12:35:46+02:00",
+    "end": "2026-12-11T12:35:46+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Three's Company",
-          "kind": "episode",
-          "start_ms": 1796810414766,
-          "end_ms": 1796812214933,
-          "start": "2026-12-09T12:00:14+02:00",
-          "end": "2026-12-09T12:30:14+02:00",
-          "show": "The War at Home",
-          "year": 2006
-        },
         {
           "title": "How Do You Spell Relief?",
           "kind": "episode",
@@ -773,9 +763,9 @@
           "title": "Bad Luck Hagit",
           "kind": "episode",
           "start_ms": 1796983628695,
-          "end_ms": 1796984899577,
+          "end_ms": 1796985599716,
           "start": "2026-12-11T12:07:08+02:00",
-          "end": "2026-12-11T12:28:19+02:00",
+          "end": "2026-12-11T12:39:59+02:00",
           "show": "Traffic Light",
           "year": 2014
         }
@@ -785,16 +775,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "Seinfeld.S04E05.The.Wallet",
-          "kind": "episode",
-          "start_ms": 1796810429973,
-          "end_ms": 1796812229909,
-          "start": "2026-12-09T12:00:29+02:00",
-          "end": "2026-12-09T12:30:29+02:00",
-          "show": "Seinfeld",
-          "year": 2007
-        },
         {
           "title": "The Watch",
           "kind": "episode",
@@ -1595,11 +1575,21 @@
           "title": "The Letter",
           "kind": "episode",
           "start_ms": 1796983246324,
-          "end_ms": 1796984820555,
+          "end_ms": 1796985014933,
           "start": "2026-12-11T12:00:46+02:00",
-          "end": "2026-12-11T12:27:00+02:00",
+          "end": "2026-12-11T12:30:14+02:00",
           "show": "Seinfeld",
           "year": 1992
+        },
+        {
+          "title": "Seinfeld.S04E05.The.Wallet",
+          "kind": "episode",
+          "start_ms": 1796985014933,
+          "end_ms": 1796985614933,
+          "start": "2026-12-11T12:30:14+02:00",
+          "end": "2026-12-11T12:40:14+02:00",
+          "show": "Seinfeld",
+          "year": 2007
         }
       ]
     },
@@ -1744,9 +1734,9 @@
           "title": "Harry Potter and the Deathly Hallows: Part 2",
           "kind": "movie",
           "start_ms": 1796976170869,
-          "end_ms": 1796985177702,
+          "end_ms": 1796985476403,
           "start": "2026-12-11T10:02:50+02:00",
-          "end": "2026-12-11T12:32:57+02:00",
+          "end": "2026-12-11T12:37:56+02:00",
           "year": 2011
         }
       ]
@@ -1983,9 +1973,9 @@
           "title": "The Naked Gun: From the Files of Police Squad!",
           "kind": "movie",
           "start_ms": 1796983369828,
-          "end_ms": 1796984748050,
+          "end_ms": 1796985348050,
           "start": "2026-12-11T12:02:49+02:00",
-          "end": "2026-12-11T12:25:48+02:00",
+          "end": "2026-12-11T12:35:48+02:00",
           "year": 1988
         }
       ]
