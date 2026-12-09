@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-10T01:31:26+02:00",
-  "generated_at_ms": 1796859086668,
+  "generated_at": "2026-12-10T01:41:31+02:00",
+  "generated_at_ms": 1796859691163,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796859086466,
-    "end_ms": 1797031886466,
-    "start": "2026-12-10T01:31:26+02:00",
-    "end": "2026-12-12T01:31:26+02:00"
+    "start_ms": 1796859690967,
+    "end_ms": 1797032490967,
+    "start": "2026-12-10T01:41:30+02:00",
+    "end": "2026-12-12T01:41:30+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Kenny Doesn't Live Here Anymore",
-          "kind": "episode",
-          "start_ms": 1796857444232,
-          "end_ms": 1796859259287,
-          "start": "2026-12-10T01:04:04+02:00",
-          "end": "2026-12-10T01:34:19+02:00",
-          "show": "The War at Home",
-          "year": 2007
-        },
         {
           "title": "Take This Job and Bleep It",
           "kind": "episode",
@@ -683,9 +673,19 @@
           "title": "Dave Get Your Gun",
           "kind": "episode",
           "start_ms": 1797030562442,
-          "end_ms": 1797031927605,
+          "end_ms": 1797032183702,
           "start": "2026-12-12T01:09:22+02:00",
-          "end": "2026-12-12T01:32:07+02:00",
+          "end": "2026-12-12T01:36:23+02:00",
+          "show": "The War at Home",
+          "year": 2005
+        },
+        {
+          "title": "Breaking Up Is Hard to Do",
+          "kind": "episode",
+          "start_ms": 1797032183702,
+          "end_ms": 1797032783702,
+          "start": "2026-12-12T01:36:23+02:00",
+          "end": "2026-12-12T01:46:23+02:00",
           "show": "The War at Home",
           "year": 2005
         }
@@ -695,16 +695,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Frogger",
-          "kind": "episode",
-          "start_ms": 1796857298599,
-          "end_ms": 1796859107069,
-          "start": "2026-12-10T01:01:38+02:00",
-          "end": "2026-12-10T01:31:47+02:00",
-          "show": "Seinfeld",
-          "year": 1998
-        },
         {
           "title": "The Understudy",
           "kind": "episode",
@@ -1515,9 +1505,9 @@
           "title": "The Jimmy",
           "kind": "episode",
           "start_ms": 1797031845762,
-          "end_ms": 1797032445762,
+          "end_ms": 1797032578718,
           "start": "2026-12-12T01:30:45+02:00",
-          "end": "2026-12-12T01:40:45+02:00",
+          "end": "2026-12-12T01:42:58+02:00",
           "show": "Seinfeld",
           "year": 1995
         }
@@ -1664,9 +1654,9 @@
           "title": "Harry Potter and the Chamber of Secrets",
           "kind": "movie",
           "start_ms": 1797025257980,
-          "end_ms": 1797032179390,
+          "end_ms": 1797032885279,
           "start": "2026-12-11T23:40:57+02:00",
-          "end": "2026-12-12T01:36:19+02:00",
+          "end": "2026-12-12T01:48:05+02:00",
           "year": 2002
         }
       ]
@@ -1903,9 +1893,9 @@
           "title": "Home Alone 2: Lost in New York",
           "kind": "movie",
           "start_ms": 1797026653812,
-          "end_ms": 1797032243178,
+          "end_ms": 1797032931434,
           "start": "2026-12-12T00:04:13+02:00",
-          "end": "2026-12-12T01:37:23+02:00",
+          "end": "2026-12-12T01:48:51+02:00",
           "year": 1992
         }
       ]
