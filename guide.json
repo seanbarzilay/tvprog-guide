@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-09T17:07:42+02:00",
-  "generated_at_ms": 1796828862830,
+  "generated_at": "2026-12-09T17:17:48+02:00",
+  "generated_at_ms": 1796829468643,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796828862635,
-    "end_ms": 1797001662635,
-    "start": "2026-12-09T17:07:42+02:00",
-    "end": "2026-12-11T17:07:42+02:00"
+    "start_ms": 1796829468447,
+    "end_ms": 1797002268447,
+    "start": "2026-12-09T17:17:48+02:00",
+    "end": "2026-12-11T17:17:48+02:00"
   },
   "channels": [
     {
@@ -723,9 +723,9 @@
           "title": "Living with a Shift Manager",
           "kind": "episode",
           "start_ms": 1797001628099,
-          "end_ms": 1797002228099,
+          "end_ms": 1797002296962,
           "start": "2026-12-11T17:07:08+02:00",
-          "end": "2026-12-11T17:17:08+02:00",
+          "end": "2026-12-11T17:18:16+02:00",
           "show": "Traffic Light",
           "year": 2014
         }
@@ -1545,9 +1545,9 @@
           "title": "The Stall",
           "kind": "episode",
           "start_ms": 1797001215998,
-          "end_ms": 1797001815998,
+          "end_ms": 1797002597219,
           "start": "2026-12-11T17:00:15+02:00",
-          "end": "2026-12-11T17:10:15+02:00",
+          "end": "2026-12-11T17:23:17+02:00",
           "show": "Seinfeld",
           "year": 1994
         }
@@ -1694,9 +1694,9 @@
           "title": "Fantastic Beasts: The Crimes of Grindelwald",
           "kind": "movie",
           "start_ms": 1796995001433,
-          "end_ms": 1797001953339,
+          "end_ms": 1797002641400,
           "start": "2026-12-11T15:16:41+02:00",
-          "end": "2026-12-11T17:12:33+02:00",
+          "end": "2026-12-11T17:24:01+02:00",
           "year": 2018
         }
       ]
@@ -1705,15 +1705,6 @@
       "number": 124,
       "name": "Slapstick Movies",
       "programs": [
-        {
-          "title": "The Nutty Professor",
-          "kind": "movie",
-          "start_ms": 1796822216390,
-          "end_ms": 1796828896053,
-          "start": "2026-12-09T15:16:56+02:00",
-          "end": "2026-12-09T17:08:16+02:00",
-          "year": 1996
-        },
         {
           "title": "Austin Powers: International Man of Mystery",
           "kind": "movie",
@@ -1933,9 +1924,9 @@
           "title": "Home Alone",
           "kind": "movie",
           "start_ms": 1796995047004,
-          "end_ms": 1797001853618,
+          "end_ms": 1797002292631,
           "start": "2026-12-11T15:17:27+02:00",
-          "end": "2026-12-11T17:10:53+02:00",
+          "end": "2026-12-11T17:18:12+02:00",
           "year": 1990
         }
       ]
