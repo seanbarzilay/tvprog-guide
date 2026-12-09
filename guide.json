@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-09T15:06:48+02:00",
-  "generated_at_ms": 1796821608639,
+  "generated_at": "2026-12-09T15:16:56+02:00",
+  "generated_at_ms": 1796822216923,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796821608440,
-    "end_ms": 1796994408440,
-    "start": "2026-12-09T15:06:48+02:00",
-    "end": "2026-12-11T15:06:48+02:00"
+    "start_ms": 1796822216724,
+    "end_ms": 1796995016724,
+    "start": "2026-12-09T15:16:56+02:00",
+    "end": "2026-12-11T15:16:56+02:00"
   },
   "channels": [
     {
@@ -733,9 +733,19 @@
           "title": "The Sausage",
           "kind": "episode",
           "start_ms": 1796990828313,
-          "end_ms": 1796994412697,
+          "end_ms": 1796994428313,
           "start": "2026-12-11T14:07:08+02:00",
-          "end": "2026-12-11T15:06:52+02:00",
+          "end": "2026-12-11T15:07:08+02:00",
+          "show": "Traffic Light",
+          "year": 2014
+        },
+        {
+          "title": "Buying an Appartment",
+          "kind": "episode",
+          "start_ms": 1796994428313,
+          "end_ms": 1796995028313,
+          "start": "2026-12-11T15:07:08+02:00",
+          "end": "2026-12-11T15:17:08+02:00",
           "show": "Traffic Light",
           "year": 2014
         }
@@ -1555,9 +1565,9 @@
           "title": "Seinfeld.S05E01.The.Mango",
           "kind": "episode",
           "start_ms": 1796994015069,
-          "end_ms": 1796994615069,
+          "end_ms": 1796995418938,
           "start": "2026-12-11T15:00:15+02:00",
-          "end": "2026-12-11T15:10:15+02:00",
+          "end": "2026-12-11T15:23:38+02:00",
           "show": "Seinfeld",
           "year": 2007
         }
@@ -1704,10 +1714,19 @@
           "title": "Fantastic Beasts and Where to Find Them",
           "kind": "movie",
           "start_ms": 1796985506312,
-          "end_ms": 1796994641804,
+          "end_ms": 1796995001433,
           "start": "2026-12-11T12:38:26+02:00",
-          "end": "2026-12-11T15:10:41+02:00",
+          "end": "2026-12-11T15:16:41+02:00",
           "year": 2016
+        },
+        {
+          "title": "Fantastic Beasts: The Crimes of Grindelwald",
+          "kind": "movie",
+          "start_ms": 1796995001433,
+          "end_ms": 1796995601433,
+          "start": "2026-12-11T15:16:41+02:00",
+          "end": "2026-12-11T15:26:41+02:00",
+          "year": 2018
         }
       ]
     },
@@ -1715,15 +1734,6 @@
       "number": 124,
       "name": "Slapstick Movies",
       "programs": [
-        {
-          "title": "Spy Hard",
-          "kind": "movie",
-          "start_ms": 1796816603146,
-          "end_ms": 1796822216390,
-          "start": "2026-12-09T13:43:23+02:00",
-          "end": "2026-12-09T15:16:56+02:00",
-          "year": 1996
-        },
         {
           "title": "The Nutty Professor",
           "kind": "movie",
@@ -1943,9 +1953,9 @@
           "title": "Ernest Goes to Jail",
           "kind": "movie",
           "start_ms": 1796989335007,
-          "end_ms": 1796994917237,
+          "end_ms": 1796995032023,
           "start": "2026-12-11T13:42:15+02:00",
-          "end": "2026-12-11T15:15:17+02:00",
+          "end": "2026-12-11T15:17:12+02:00",
           "year": 1990
         }
       ]
