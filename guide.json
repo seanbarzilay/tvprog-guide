@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-09T12:55:55+02:00",
-  "generated_at_ms": 1796813755571,
+  "generated_at": "2026-12-09T13:05:59+02:00",
+  "generated_at_ms": 1796814359942,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796813755351,
-    "end_ms": 1796986555351,
-    "start": "2026-12-09T12:55:55+02:00",
-    "end": "2026-12-11T12:55:55+02:00"
+    "start_ms": 1796814359760,
+    "end_ms": 1796987159760,
+    "start": "2026-12-09T13:05:59+02:00",
+    "end": "2026-12-11T13:05:59+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "How Do You Spell Relief?",
-          "kind": "episode",
-          "start_ms": 1796812214933,
-          "end_ms": 1796814006291,
-          "start": "2026-12-09T12:30:14+02:00",
-          "end": "2026-12-09T13:00:06+02:00",
-          "show": "The War at Home",
-          "year": 2006
-        },
         {
           "title": "Looney Tunes",
           "kind": "episode",
@@ -775,16 +765,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Watch",
-          "kind": "episode",
-          "start_ms": 1796812229909,
-          "end_ms": 1796814149745,
-          "start": "2026-12-09T12:30:29+02:00",
-          "end": "2026-12-09T13:02:29+02:00",
-          "show": "Seinfeld",
-          "year": 1992
-        },
         {
           "title": "The Opera",
           "kind": "episode",
@@ -1585,11 +1565,21 @@
           "title": "Seinfeld.S04E05.The.Wallet",
           "kind": "episode",
           "start_ms": 1796985014933,
-          "end_ms": 1796986561120,
+          "end_ms": 1796986829953,
           "start": "2026-12-11T12:30:14+02:00",
-          "end": "2026-12-11T12:56:01+02:00",
+          "end": "2026-12-11T13:00:29+02:00",
           "show": "Seinfeld",
           "year": 2007
+        },
+        {
+          "title": "The Watch",
+          "kind": "episode",
+          "start_ms": 1796986829953,
+          "end_ms": 1796987429953,
+          "start": "2026-12-11T13:00:29+02:00",
+          "end": "2026-12-11T13:10:29+02:00",
+          "show": "Seinfeld",
+          "year": 1992
         }
       ]
     },
@@ -1743,9 +1733,9 @@
           "title": "Fantastic Beasts and Where to Find Them",
           "kind": "movie",
           "start_ms": 1796985506312,
-          "end_ms": 1796986817233,
+          "end_ms": 1796987534205,
           "start": "2026-12-11T12:38:26+02:00",
-          "end": "2026-12-11T13:00:17+02:00",
+          "end": "2026-12-11T13:12:14+02:00",
           "year": 2016
         }
       ]
@@ -1982,9 +1972,9 @@
           "title": "The Naked Gun: From the Files of Police Squad!",
           "kind": "movie",
           "start_ms": 1796983369828,
-          "end_ms": 1796986811427,
+          "end_ms": 1796987543533,
           "start": "2026-12-11T12:02:49+02:00",
-          "end": "2026-12-11T13:00:11+02:00",
+          "end": "2026-12-11T13:12:23+02:00",
           "year": 1988
         }
       ]
