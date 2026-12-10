@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-10T17:58:39+02:00",
-  "generated_at_ms": 1796918319446,
+  "generated_at": "2026-12-10T18:08:40+02:00",
+  "generated_at_ms": 1796918920904,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796918319254,
-    "end_ms": 1797091119254,
-    "start": "2026-12-10T17:58:39+02:00",
-    "end": "2026-12-12T17:58:39+02:00"
+    "start_ms": 1796918920700,
+    "end_ms": 1797091720700,
+    "start": "2026-12-10T18:08:40+02:00",
+    "end": "2026-12-12T18:08:40+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Dream Crusher",
-          "kind": "episode",
-          "start_ms": 1796916630000,
-          "end_ms": 1796918415139,
-          "start": "2026-12-10T17:30:30+02:00",
-          "end": "2026-12-10T18:00:15+02:00",
-          "show": "The War at Home",
-          "year": 2006
-        },
         {
           "title": "Super Dave",
           "kind": "episode",
@@ -713,9 +703,19 @@
           "title": "Living with a Shift Manager",
           "kind": "episode",
           "start_ms": 1797088028099,
-          "end_ms": 1797091612697,
+          "end_ms": 1797091642650,
           "start": "2026-12-12T17:07:08+02:00",
-          "end": "2026-12-12T18:06:52+02:00",
+          "end": "2026-12-12T18:07:22+02:00",
+          "show": "Traffic Light",
+          "year": 2014
+        },
+        {
+          "title": "Nanny Sima",
+          "kind": "episode",
+          "start_ms": 1797091642650,
+          "end_ms": 1797092242650,
+          "start": "2026-12-12T18:07:22+02:00",
+          "end": "2026-12-12T18:17:22+02:00",
           "show": "Traffic Light",
           "year": 2014
         }
@@ -725,16 +725,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Friars Club",
-          "kind": "episode",
-          "start_ms": 1796916838181,
-          "end_ms": 1796918427953,
-          "start": "2026-12-10T17:33:58+02:00",
-          "end": "2026-12-10T18:00:27+02:00",
-          "show": "Seinfeld",
-          "year": 1996
-        },
         {
           "title": "Male Unbonding",
           "kind": "episode",
@@ -1495,11 +1485,21 @@
           "title": "The Bookstore",
           "kind": "episode",
           "start_ms": 1797089429928,
-          "end_ms": 1797091200000,
+          "end_ms": 1797091214766,
           "start": "2026-12-12T17:30:29+02:00",
-          "end": "2026-12-12T18:00:00+02:00",
+          "end": "2026-12-12T18:00:14+02:00",
           "show": "Seinfeld",
           "year": 1998
+        },
+        {
+          "title": "The Revenge",
+          "kind": "episode",
+          "start_ms": 1797091214766,
+          "end_ms": 1797091814766,
+          "start": "2026-12-12T18:00:14+02:00",
+          "end": "2026-12-12T18:10:14+02:00",
+          "show": "Seinfeld",
+          "year": 1991
         }
       ]
     },
@@ -1653,9 +1653,9 @@
           "title": "Harry Potter and the Half-Blood Prince",
           "kind": "movie",
           "start_ms": 1797083547915,
-          "end_ms": 1797091167182,
+          "end_ms": 1797091846852,
           "start": "2026-12-12T15:52:27+02:00",
-          "end": "2026-12-12T17:59:27+02:00",
+          "end": "2026-12-12T18:10:46+02:00",
           "year": 2009
         }
       ]
@@ -1902,9 +1902,9 @@
           "title": "The Nutty Professor",
           "kind": "movie",
           "start_ms": 1797088616390,
-          "end_ms": 1797091352772,
+          "end_ms": 1797092031480,
           "start": "2026-12-12T17:16:56+02:00",
-          "end": "2026-12-12T18:02:32+02:00",
+          "end": "2026-12-12T18:13:51+02:00",
           "year": 1996
         }
       ]
