@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-10T12:26:13+02:00",
-  "generated_at_ms": 1796898373724,
+  "generated_at": "2026-12-10T12:36:18+02:00",
+  "generated_at_ms": 1796898978142,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796898373524,
-    "end_ms": 1797071173524,
-    "start": "2026-12-10T12:26:13+02:00",
-    "end": "2026-12-12T12:26:13+02:00"
+    "start_ms": 1796898977971,
+    "end_ms": 1797071777971,
+    "start": "2026-12-10T12:36:17+02:00",
+    "end": "2026-12-12T12:36:17+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Three's Company",
-          "kind": "episode",
-          "start_ms": 1796896814766,
-          "end_ms": 1796898614933,
-          "start": "2026-12-10T12:00:14+02:00",
-          "end": "2026-12-10T12:30:14+02:00",
-          "show": "The War at Home",
-          "year": 2006
-        },
         {
           "title": "How Do You Spell Relief?",
           "kind": "episode",
@@ -773,9 +763,9 @@
           "title": "Bad Luck Hagit",
           "kind": "episode",
           "start_ms": 1797070028695,
-          "end_ms": 1797071299577,
+          "end_ms": 1797071999716,
           "start": "2026-12-12T12:07:08+02:00",
-          "end": "2026-12-12T12:28:19+02:00",
+          "end": "2026-12-12T12:39:59+02:00",
           "show": "Traffic Light",
           "year": 2014
         }
@@ -785,16 +775,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "Male Unbonding",
-          "kind": "episode",
-          "start_ms": 1796896829909,
-          "end_ms": 1796898749745,
-          "start": "2026-12-10T12:00:29+02:00",
-          "end": "2026-12-10T12:32:29+02:00",
-          "show": "Seinfeld",
-          "year": 1990
-        },
         {
           "title": "Seinfeld.S03E03.The.Dog",
           "kind": "episode",
@@ -1575,11 +1555,21 @@
           "title": "The Revenge",
           "kind": "episode",
           "start_ms": 1797069686036,
-          "end_ms": 1797071400000,
+          "end_ms": 1797071446324,
           "start": "2026-12-12T12:01:26+02:00",
-          "end": "2026-12-12T12:30:00+02:00",
+          "end": "2026-12-12T12:30:46+02:00",
           "show": "Seinfeld",
           "year": 1991
+        },
+        {
+          "title": "The Boyfriend (2)",
+          "kind": "episode",
+          "start_ms": 1797071446324,
+          "end_ms": 1797072046324,
+          "start": "2026-12-12T12:30:46+02:00",
+          "end": "2026-12-12T12:40:46+02:00",
+          "show": "Seinfeld",
+          "year": 1992
         }
       ]
     },
@@ -1733,9 +1723,9 @@
           "title": "Harry Potter and the Goblet of Fire",
           "kind": "movie",
           "start_ms": 1797062415998,
-          "end_ms": 1797071558718,
+          "end_ms": 1797072302420,
           "start": "2026-12-12T10:00:15+02:00",
-          "end": "2026-12-12T12:32:38+02:00",
+          "end": "2026-12-12T12:45:02+02:00",
           "year": 2005
         }
       ]
@@ -1973,9 +1963,9 @@
           "title": "Happy Gilmore",
           "kind": "movie",
           "start_ms": 1797068714917,
-          "end_ms": 1797071441904,
+          "end_ms": 1797072131420,
           "start": "2026-12-12T11:45:14+02:00",
-          "end": "2026-12-12T12:30:41+02:00",
+          "end": "2026-12-12T12:42:11+02:00",
           "year": 1996
         }
       ]
