@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-10T10:25:20+02:00",
-  "generated_at_ms": 1796891120411,
+  "generated_at": "2026-12-10T10:35:24+02:00",
+  "generated_at_ms": 1796891724931,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796891120223,
-    "end_ms": 1797063920223,
-    "start": "2026-12-10T10:25:20+02:00",
-    "end": "2026-12-12T10:25:20+02:00"
+    "start_ms": 1796891724715,
+    "end_ms": 1797064524715,
+    "start": "2026-12-10T10:35:24+02:00",
+    "end": "2026-12-12T10:35:24+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Dave Get Your Gun",
-          "kind": "episode",
-          "start_ms": 1796889629836,
-          "end_ms": 1796891414933,
-          "start": "2026-12-10T10:00:29+02:00",
-          "end": "2026-12-10T10:30:14+02:00",
-          "show": "The War at Home",
-          "year": 2005
-        },
         {
           "title": "Breaking Up Is Hard to Do",
           "kind": "episode",
@@ -793,9 +783,9 @@
           "title": "Cigarette Break",
           "kind": "episode",
           "start_ms": 1797062827566,
-          "end_ms": 1797064112427,
+          "end_ms": 1797064860142,
           "start": "2026-12-12T10:07:07+02:00",
-          "end": "2026-12-12T10:28:32+02:00",
+          "end": "2026-12-12T10:41:00+02:00",
           "show": "Traffic Light",
           "year": 2014
         }
@@ -805,16 +795,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Non-Fat Yogurt",
-          "kind": "episode",
-          "start_ms": 1796889616880,
-          "end_ms": 1796891415116,
-          "start": "2026-12-10T10:00:16+02:00",
-          "end": "2026-12-10T10:30:15+02:00",
-          "show": "Seinfeld",
-          "year": 1993
-        },
         {
           "title": "The Wife",
           "kind": "episode",
@@ -1595,9 +1575,19 @@
           "title": "The Bottle Deposit (1) / The Bottle Deposit (2)",
           "kind": "episode",
           "start_ms": 1797060614976,
-          "end_ms": 1797064200000,
+          "end_ms": 1797064383778,
           "start": "2026-12-12T09:30:14+02:00",
-          "end": "2026-12-12T10:30:00+02:00",
+          "end": "2026-12-12T10:33:03+02:00",
+          "show": "Seinfeld",
+          "year": 1996
+        },
+        {
+          "title": "The Andrea Doria",
+          "kind": "episode",
+          "start_ms": 1797064383778,
+          "end_ms": 1797064983778,
+          "start": "2026-12-12T10:33:03+02:00",
+          "end": "2026-12-12T10:43:03+02:00",
           "show": "Seinfeld",
           "year": 1996
         }
@@ -1753,9 +1743,9 @@
           "title": "Harry Potter and the Goblet of Fire",
           "kind": "movie",
           "start_ms": 1797062415998,
-          "end_ms": 1797064464817,
+          "end_ms": 1797064572709,
           "start": "2026-12-12T10:00:15+02:00",
-          "end": "2026-12-12T10:34:24+02:00",
+          "end": "2026-12-12T10:36:12+02:00",
           "year": 2005
         }
       ]
@@ -1993,9 +1983,9 @@
           "title": "Dracula: Dead and Loving It",
           "kind": "movie",
           "start_ms": 1797062414933,
-          "end_ms": 1797064419263,
+          "end_ms": 1797065083161,
           "start": "2026-12-12T10:00:14+02:00",
-          "end": "2026-12-12T10:33:39+02:00",
+          "end": "2026-12-12T10:44:43+02:00",
           "year": 1995
         }
       ]
