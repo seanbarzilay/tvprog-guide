@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-11T00:31:30+02:00",
-  "generated_at_ms": 1796941890381,
+  "generated_at": "2026-12-11T00:41:34+02:00",
+  "generated_at_ms": 1796942494969,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796941890222,
-    "end_ms": 1797114690222,
-    "start": "2026-12-11T00:31:30+02:00",
-    "end": "2026-12-13T00:31:30+02:00"
+    "start_ms": 1796942494731,
+    "end_ms": 1797115294731,
+    "start": "2026-12-11T00:41:34+02:00",
+    "end": "2026-12-13T00:41:34+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Zero Tolerance",
-          "kind": "episode",
-          "start_ms": 1796940244147,
-          "end_ms": 1796942044147,
-          "start": "2026-12-11T00:04:04+02:00",
-          "end": "2026-12-11T00:34:04+02:00",
-          "show": "The War at Home",
-          "year": 2007
-        },
         {
           "title": "No Weddings and a Funeral",
           "kind": "episode",
@@ -683,9 +673,19 @@
           "title": "Cheers",
           "kind": "episode",
           "start_ms": 1797113227413,
-          "end_ms": 1797115012697,
+          "end_ms": 1797115072674,
           "start": "2026-12-13T00:07:07+02:00",
-          "end": "2026-12-13T00:36:52+02:00",
+          "end": "2026-12-13T00:37:52+02:00",
+          "show": "The War at Home",
+          "year": 2005
+        },
+        {
+          "title": "The Empire Spanks Back",
+          "kind": "episode",
+          "start_ms": 1797115072674,
+          "end_ms": 1797115672674,
+          "start": "2026-12-13T00:37:52+02:00",
+          "end": "2026-12-13T00:47:52+02:00",
           "show": "The War at Home",
           "year": 2005
         }
@@ -695,16 +695,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "Male Unbonding",
-          "kind": "episode",
-          "start_ms": 1796940115772,
-          "end_ms": 1796942017880,
-          "start": "2026-12-11T00:01:55+02:00",
-          "end": "2026-12-11T00:33:37+02:00",
-          "show": "Seinfeld",
-          "year": 1990
-        },
         {
           "title": "Seinfeld.S03E03.The.Dog",
           "kind": "episode",
@@ -1455,9 +1445,9 @@
           "title": "The Boyfriend (2)",
           "kind": "episode",
           "start_ms": 1797114661351,
-          "end_ms": 1797115261351,
+          "end_ms": 1797115399500,
           "start": "2026-12-13T00:31:01+02:00",
-          "end": "2026-12-13T00:41:01+02:00",
+          "end": "2026-12-13T00:43:19+02:00",
           "show": "Seinfeld",
           "year": 1992
         }
@@ -1622,9 +1612,9 @@
           "title": "Fantastic Beasts and Where to Find Them",
           "kind": "movie",
           "start_ms": 1797114104164,
-          "end_ms": 1797114704164,
+          "end_ms": 1797115437440,
           "start": "2026-12-13T00:21:44+02:00",
-          "end": "2026-12-13T00:31:44+02:00",
+          "end": "2026-12-13T00:43:57+02:00",
           "year": 2016
         }
       ]
@@ -1871,9 +1861,9 @@
           "title": "Austin Powers: The Spy Who Shagged Me",
           "kind": "movie",
           "start_ms": 1797114126248,
-          "end_ms": 1797114726248,
+          "end_ms": 1797115426060,
           "start": "2026-12-13T00:22:06+02:00",
-          "end": "2026-12-13T00:32:06+02:00",
+          "end": "2026-12-13T00:43:46+02:00",
           "year": 1999
         }
       ]
