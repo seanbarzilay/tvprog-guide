@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-10T06:23:34+02:00",
-  "generated_at_ms": 1796876614145,
+  "generated_at": "2026-12-10T06:33:38+02:00",
+  "generated_at_ms": 1796877218671,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796876613967,
-    "end_ms": 1797049413967,
-    "start": "2026-12-10T06:23:33+02:00",
-    "end": "2026-12-12T06:23:33+02:00"
+    "start_ms": 1796877218475,
+    "end_ms": 1797050018475,
+    "start": "2026-12-10T06:33:38+02:00",
+    "end": "2026-12-12T06:33:38+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Pilot",
-          "kind": "episode",
-          "start_ms": 1796875231045,
-          "end_ms": 1796877029953,
-          "start": "2026-12-10T06:00:31+02:00",
-          "end": "2026-12-10T06:30:29+02:00",
-          "show": "The War at Home",
-          "year": 2005
-        },
         {
           "title": "I.M. What I.M.",
           "kind": "episode",
@@ -823,9 +813,9 @@
           "title": "Test at Shlomi",
           "kind": "episode",
           "start_ms": 1797048015040,
-          "end_ms": 1797049455120,
+          "end_ms": 1797050045808,
           "start": "2026-12-12T06:00:15+02:00",
-          "end": "2026-12-12T06:24:15+02:00",
+          "end": "2026-12-12T06:34:05+02:00",
           "show": "Traffic Light",
           "year": 2011
         }
@@ -835,16 +825,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "Male Unbonding",
-          "kind": "episode",
-          "start_ms": 1796875332034,
-          "end_ms": 1796877032949,
-          "start": "2026-12-10T06:02:12+02:00",
-          "end": "2026-12-10T06:30:32+02:00",
-          "show": "Seinfeld",
-          "year": 1990
-        },
         {
           "title": "Seinfeld.S03E03.The.Dog",
           "kind": "episode",
@@ -1645,11 +1625,21 @@
           "title": "The Revenge",
           "kind": "episode",
           "start_ms": 1797048014976,
-          "end_ms": 1797049484051,
+          "end_ms": 1797049830116,
           "start": "2026-12-12T06:00:14+02:00",
-          "end": "2026-12-12T06:24:44+02:00",
+          "end": "2026-12-12T06:30:30+02:00",
           "show": "Seinfeld",
           "year": 1991
+        },
+        {
+          "title": "The Boyfriend (2)",
+          "kind": "episode",
+          "start_ms": 1797049830116,
+          "end_ms": 1797050430116,
+          "start": "2026-12-12T06:30:30+02:00",
+          "end": "2026-12-12T06:40:30+02:00",
+          "show": "Seinfeld",
+          "year": 1992
         }
       ]
     },
@@ -1660,9 +1650,9 @@
         {
           "title": "Off air",
           "kind": "off",
-          "start_ms": 1796876400000,
+          "start_ms": 1796877000000,
           "end_ms": 1796889645061,
-          "start": "2026-12-10T06:20:00+02:00",
+          "start": "2026-12-10T06:30:00+02:00",
           "end": "2026-12-10T10:00:45+02:00"
         },
         {
@@ -1803,9 +1793,9 @@
           "title": "Off air",
           "kind": "off",
           "start_ms": 1797046405716,
-          "end_ms": 1797049800000,
+          "end_ms": 1797051600000,
           "start": "2026-12-12T05:33:25+02:00",
-          "end": "2026-12-12T06:30:00+02:00"
+          "end": "2026-12-12T07:00:00+02:00"
         }
       ]
     },
@@ -2041,9 +2031,9 @@
           "title": "A Shot in the Dark",
           "kind": "movie",
           "start_ms": 1797048132241,
-          "end_ms": 1797049453026,
+          "end_ms": 1797050170710,
           "start": "2026-12-12T06:02:12+02:00",
-          "end": "2026-12-12T06:24:13+02:00",
+          "end": "2026-12-12T06:36:10+02:00",
           "year": 1964
         }
       ]
