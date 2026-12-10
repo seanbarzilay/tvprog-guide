@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-10T16:58:13+02:00",
-  "generated_at_ms": 1796914693711,
+  "generated_at": "2026-12-10T17:08:17+02:00",
+  "generated_at_ms": 1796915297938,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796914693508,
-    "end_ms": 1797087493508,
-    "start": "2026-12-10T16:58:13+02:00",
-    "end": "2026-12-12T16:58:13+02:00"
+    "start_ms": 1796915297724,
+    "end_ms": 1797088097724,
+    "start": "2026-12-10T17:08:17+02:00",
+    "end": "2026-12-12T17:08:17+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Drive Me Crazy",
-          "kind": "episode",
-          "start_ms": 1796913015000,
-          "end_ms": 1796914814912,
-          "start": "2026-12-10T16:30:15+02:00",
-          "end": "2026-12-10T17:00:14+02:00",
-          "show": "The War at Home",
-          "year": 2006
-        },
         {
           "title": "Back to School",
           "kind": "episode",
@@ -723,9 +713,19 @@
           "title": "Stupid Diaper",
           "kind": "episode",
           "start_ms": 1797084427630,
-          "end_ms": 1797088012697,
+          "end_ms": 1797088028099,
           "start": "2026-12-12T16:07:07+02:00",
-          "end": "2026-12-12T17:06:52+02:00",
+          "end": "2026-12-12T17:07:08+02:00",
+          "show": "Traffic Light",
+          "year": 2014
+        },
+        {
+          "title": "Living with a Shift Manager",
+          "kind": "episode",
+          "start_ms": 1797088028099,
+          "end_ms": 1797088628099,
+          "start": "2026-12-12T17:07:08+02:00",
+          "end": "2026-12-12T17:17:08+02:00",
           "show": "Traffic Light",
           "year": 2014
         }
@@ -735,16 +735,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Wife",
-          "kind": "episode",
-          "start_ms": 1796913059977,
-          "end_ms": 1796915098701,
-          "start": "2026-12-10T16:30:59+02:00",
-          "end": "2026-12-10T17:04:58+02:00",
-          "show": "Seinfeld",
-          "year": 1994
-        },
         {
           "title": "The Shower Head",
           "kind": "episode",
@@ -1505,11 +1495,21 @@
           "title": "The Andrea Doria",
           "kind": "episode",
           "start_ms": 1797085815061,
-          "end_ms": 1797087600000,
+          "end_ms": 1797087680802,
           "start": "2026-12-12T16:30:15+02:00",
-          "end": "2026-12-12T17:00:00+02:00",
+          "end": "2026-12-12T17:01:20+02:00",
           "show": "Seinfeld",
           "year": 1996
+        },
+        {
+          "title": "Seinfeld.S09E12.The.Reverse.People",
+          "kind": "episode",
+          "start_ms": 1797087680802,
+          "end_ms": 1797088280802,
+          "start": "2026-12-12T17:01:20+02:00",
+          "end": "2026-12-12T17:11:20+02:00",
+          "show": "Seinfeld",
+          "year": 2007
         }
       ]
     },
@@ -1663,9 +1663,9 @@
           "title": "Harry Potter and the Half-Blood Prince",
           "kind": "movie",
           "start_ms": 1797083547915,
-          "end_ms": 1797087651455,
+          "end_ms": 1797088324171,
           "start": "2026-12-12T15:52:27+02:00",
-          "end": "2026-12-12T17:00:51+02:00",
+          "end": "2026-12-12T17:12:04+02:00",
           "year": 2009
         }
       ]
@@ -1903,9 +1903,9 @@
           "title": "Spy Hard",
           "kind": "movie",
           "start_ms": 1797083003146,
-          "end_ms": 1797087825686,
+          "end_ms": 1797088586524,
           "start": "2026-12-12T15:43:23+02:00",
-          "end": "2026-12-12T17:03:45+02:00",
+          "end": "2026-12-12T17:16:26+02:00",
           "year": 1996
         }
       ]
