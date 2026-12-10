@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-11T01:01:43+02:00",
-  "generated_at_ms": 1796943703724,
+  "generated_at": "2026-12-11T01:11:48+02:00",
+  "generated_at_ms": 1796944308151,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796943703501,
-    "end_ms": 1797116503501,
-    "start": "2026-12-11T01:01:43+02:00",
-    "end": "2026-12-13T01:01:43+02:00"
+    "start_ms": 1796944307967,
+    "end_ms": 1797117107967,
+    "start": "2026-12-11T01:11:47+02:00",
+    "end": "2026-12-13T01:11:47+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "No Weddings and a Funeral",
-          "kind": "episode",
-          "start_ms": 1796942044147,
-          "end_ms": 1796943844232,
-          "start": "2026-12-11T00:34:04+02:00",
-          "end": "2026-12-11T01:04:04+02:00",
-          "show": "The War at Home",
-          "year": 2007
-        },
         {
           "title": "Kenny Doesn't Live Here Anymore",
           "kind": "episode",
@@ -683,9 +673,19 @@
           "title": "The Empire Spanks Back",
           "kind": "episode",
           "start_ms": 1797115072674,
-          "end_ms": 1797116812697,
+          "end_ms": 1797116962442,
           "start": "2026-12-13T00:37:52+02:00",
-          "end": "2026-12-13T01:06:52+02:00",
+          "end": "2026-12-13T01:09:22+02:00",
+          "show": "The War at Home",
+          "year": 2005
+        },
+        {
+          "title": "Dave Get Your Gun",
+          "kind": "episode",
+          "start_ms": 1797116962442,
+          "end_ms": 1797117562442,
+          "start": "2026-12-13T01:09:22+02:00",
+          "end": "2026-12-13T01:19:22+02:00",
           "show": "The War at Home",
           "year": 2005
         }
@@ -1445,9 +1445,9 @@
           "title": "Seinfeld.S04E03-4.The.Pitch.and.The.Ticket",
           "kind": "episode",
           "start_ms": 1797116461281,
-          "end_ms": 1797117061281,
+          "end_ms": 1797117190962,
           "start": "2026-12-13T01:01:01+02:00",
-          "end": "2026-12-13T01:11:01+02:00",
+          "end": "2026-12-13T01:13:10+02:00",
           "show": "Seinfeld",
           "year": 2007
         }
@@ -1603,9 +1603,9 @@
           "title": "Fantastic Beasts and Where to Find Them",
           "kind": "movie",
           "start_ms": 1797114104164,
-          "end_ms": 1797116830862,
+          "end_ms": 1797117556859,
           "start": "2026-12-13T00:21:44+02:00",
-          "end": "2026-12-13T01:07:10+02:00",
+          "end": "2026-12-13T01:19:16+02:00",
           "year": 2016
         }
       ]
@@ -1852,9 +1852,9 @@
           "title": "Austin Powers: The Spy Who Shagged Me",
           "kind": "movie",
           "start_ms": 1797114126248,
-          "end_ms": 1797116822798,
+          "end_ms": 1797117567780,
           "start": "2026-12-13T00:22:06+02:00",
-          "end": "2026-12-13T01:07:02+02:00",
+          "end": "2026-12-13T01:19:27+02:00",
           "year": 1999
         }
       ]
