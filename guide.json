@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-11T00:51:39+02:00",
-  "generated_at_ms": 1796943099542,
+  "generated_at": "2026-12-11T01:01:43+02:00",
+  "generated_at_ms": 1796943703724,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796943099333,
-    "end_ms": 1797115899333,
-    "start": "2026-12-11T00:51:39+02:00",
-    "end": "2026-12-13T00:51:39+02:00"
+    "start_ms": 1796943703501,
+    "end_ms": 1797116503501,
+    "start": "2026-12-11T01:01:43+02:00",
+    "end": "2026-12-13T01:01:43+02:00"
   },
   "channels": [
     {
@@ -683,9 +683,9 @@
           "title": "The Empire Spanks Back",
           "kind": "episode",
           "start_ms": 1797115072674,
-          "end_ms": 1797116445012,
+          "end_ms": 1797116812697,
           "start": "2026-12-13T00:37:52+02:00",
-          "end": "2026-12-13T01:00:45+02:00",
+          "end": "2026-12-13T01:06:52+02:00",
           "show": "The War at Home",
           "year": 2005
         }
@@ -695,16 +695,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "Seinfeld.S03E03.The.Dog",
-          "kind": "episode",
-          "start_ms": 1796942017880,
-          "end_ms": 1796943670575,
-          "start": "2026-12-11T00:33:37+02:00",
-          "end": "2026-12-11T01:01:10+02:00",
-          "show": "Seinfeld",
-          "year": 2007
-        },
         {
           "title": "The Library",
           "kind": "episode",
@@ -1445,11 +1435,21 @@
           "title": "The Boyfriend (2)",
           "kind": "episode",
           "start_ms": 1797114661351,
-          "end_ms": 1797115999500,
+          "end_ms": 1797116461281,
           "start": "2026-12-13T00:31:01+02:00",
-          "end": "2026-12-13T00:53:19+02:00",
+          "end": "2026-12-13T01:01:01+02:00",
           "show": "Seinfeld",
           "year": 1992
+        },
+        {
+          "title": "Seinfeld.S04E03-4.The.Pitch.and.The.Ticket",
+          "kind": "episode",
+          "start_ms": 1797116461281,
+          "end_ms": 1797117061281,
+          "start": "2026-12-13T01:01:01+02:00",
+          "end": "2026-12-13T01:11:01+02:00",
+          "show": "Seinfeld",
+          "year": 2007
         }
       ]
     },
@@ -1603,9 +1603,9 @@
           "title": "Fantastic Beasts and Where to Find Them",
           "kind": "movie",
           "start_ms": 1797114104164,
-          "end_ms": 1797116168636,
+          "end_ms": 1797116830862,
           "start": "2026-12-13T00:21:44+02:00",
-          "end": "2026-12-13T00:56:08+02:00",
+          "end": "2026-12-13T01:07:10+02:00",
           "year": 2016
         }
       ]
@@ -1852,9 +1852,9 @@
           "title": "Austin Powers: The Spy Who Shagged Me",
           "kind": "movie",
           "start_ms": 1797114126248,
-          "end_ms": 1797116129864,
+          "end_ms": 1797116822798,
           "start": "2026-12-13T00:22:06+02:00",
-          "end": "2026-12-13T00:55:29+02:00",
+          "end": "2026-12-13T01:07:02+02:00",
           "year": 1999
         }
       ]
