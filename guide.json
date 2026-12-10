@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-10T16:07:48+02:00",
-  "generated_at_ms": 1796911668669,
+  "generated_at": "2026-12-10T16:17:56+02:00",
+  "generated_at_ms": 1796912276188,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796911668453,
-    "end_ms": 1797084468453,
-    "start": "2026-12-10T16:07:48+02:00",
-    "end": "2026-12-12T16:07:48+02:00"
+    "start_ms": 1796912275974,
+    "end_ms": 1797085075974,
+    "start": "2026-12-10T16:17:55+02:00",
+    "end": "2026-12-12T16:17:55+02:00"
   },
   "channels": [
     {
@@ -733,9 +733,9 @@
           "title": "Stupid Diaper",
           "kind": "episode",
           "start_ms": 1797084427630,
-          "end_ms": 1797085027630,
+          "end_ms": 1797085156870,
           "start": "2026-12-12T16:07:07+02:00",
-          "end": "2026-12-12T16:17:07+02:00",
+          "end": "2026-12-12T16:19:16+02:00",
           "show": "Traffic Light",
           "year": 2014
         }
@@ -1515,9 +1515,9 @@
           "title": "The Bottle Deposit (1) / The Bottle Deposit (2)",
           "kind": "episode",
           "start_ms": 1797082284068,
-          "end_ms": 1797084976112,
+          "end_ms": 1797085800000,
           "start": "2026-12-12T15:31:24+02:00",
-          "end": "2026-12-12T16:16:16+02:00",
+          "end": "2026-12-12T16:30:00+02:00",
           "show": "Seinfeld",
           "year": 1996
         }
@@ -1527,15 +1527,6 @@
       "number": 123,
       "name": "Harry Potter",
       "programs": [
-        {
-          "title": "Harry Potter and the Chamber of Secrets",
-          "kind": "movie",
-          "start_ms": 1796900414976,
-          "end_ms": 1796911676220,
-          "start": "2026-12-10T13:00:14+02:00",
-          "end": "2026-12-10T16:07:56+02:00",
-          "year": 2002
-        },
         {
           "title": "Harry Potter and the Prisoner of Azkaban",
           "kind": "movie",
@@ -1682,9 +1673,9 @@
           "title": "Harry Potter and the Half-Blood Prince",
           "kind": "movie",
           "start_ms": 1797083547915,
-          "end_ms": 1797084851890,
+          "end_ms": 1797085583033,
           "start": "2026-12-12T15:52:27+02:00",
-          "end": "2026-12-12T16:14:11+02:00",
+          "end": "2026-12-12T16:26:23+02:00",
           "year": 2009
         }
       ]
@@ -1693,15 +1684,6 @@
       "number": 124,
       "name": "Slapstick Movies",
       "programs": [
-        {
-          "title": "A Shot in the Dark",
-          "kind": "movie",
-          "start_ms": 1796904852488,
-          "end_ms": 1796912036791,
-          "start": "2026-12-10T14:14:12+02:00",
-          "end": "2026-12-10T16:13:56+02:00",
-          "year": 1964
-        },
         {
           "title": "The Return of the Pink Panther",
           "kind": "movie",
@@ -1931,9 +1913,9 @@
           "title": "Spy Hard",
           "kind": "movie",
           "start_ms": 1797083003146,
-          "end_ms": 1797084970439,
+          "end_ms": 1797085086925,
           "start": "2026-12-12T15:43:23+02:00",
-          "end": "2026-12-12T16:16:10+02:00",
+          "end": "2026-12-12T16:18:06+02:00",
           "year": 1996
         }
       ]
