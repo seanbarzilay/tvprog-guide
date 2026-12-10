@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-10T13:06:31+02:00",
-  "generated_at_ms": 1796900791670,
+  "generated_at": "2026-12-10T13:16:36+02:00",
+  "generated_at_ms": 1796901396179,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796900791471,
-    "end_ms": 1797073591471,
-    "start": "2026-12-10T13:06:31+02:00",
-    "end": "2026-12-12T13:06:31+02:00"
+    "start_ms": 1796901395976,
+    "end_ms": 1797074195976,
+    "start": "2026-12-10T13:16:35+02:00",
+    "end": "2026-12-12T13:16:35+02:00"
   },
   "channels": [
     {
@@ -753,9 +753,19 @@
           "title": "Bad Luck Hagit",
           "kind": "episode",
           "start_ms": 1797070028695,
-          "end_ms": 1797073612697,
+          "end_ms": 1797073627737,
           "start": "2026-12-12T12:07:08+02:00",
-          "end": "2026-12-12T13:06:52+02:00",
+          "end": "2026-12-12T13:07:07+02:00",
+          "show": "Traffic Light",
+          "year": 2014
+        },
+        {
+          "title": "An Operation in Gaza",
+          "kind": "episode",
+          "start_ms": 1797073627737,
+          "end_ms": 1797074227737,
+          "start": "2026-12-12T13:07:07+02:00",
+          "end": "2026-12-12T13:17:07+02:00",
           "show": "Traffic Light",
           "year": 2014
         }
@@ -1555,9 +1565,9 @@
           "title": "Seinfeld.S04E03-4.The.Pitch.and.The.Ticket",
           "kind": "episode",
           "start_ms": 1797073214933,
-          "end_ms": 1797073814933,
+          "end_ms": 1797074532739,
           "start": "2026-12-12T13:00:14+02:00",
-          "end": "2026-12-12T13:10:14+02:00",
+          "end": "2026-12-12T13:22:12+02:00",
           "show": "Seinfeld",
           "year": 2007
         }
@@ -1704,10 +1714,19 @@
           "title": "Harry Potter and the Goblet of Fire",
           "kind": "movie",
           "start_ms": 1797062415998,
-          "end_ms": 1797073624856,
+          "end_ms": 1797073685739,
           "start": "2026-12-12T10:00:15+02:00",
-          "end": "2026-12-12T13:07:04+02:00",
+          "end": "2026-12-12T13:08:05+02:00",
           "year": 2005
+        },
+        {
+          "title": "Harry Potter and the Order of the Phoenix",
+          "kind": "movie",
+          "start_ms": 1797073685739,
+          "end_ms": 1797074285739,
+          "start": "2026-12-12T13:08:05+02:00",
+          "end": "2026-12-12T13:18:05+02:00",
+          "year": 2007
         }
       ]
     },
@@ -1944,9 +1963,9 @@
           "title": "Happy Gilmore",
           "kind": "movie",
           "start_ms": 1797068714917,
-          "end_ms": 1797074180204,
+          "end_ms": 1797074255454,
           "start": "2026-12-12T11:45:14+02:00",
-          "end": "2026-12-12T13:16:20+02:00",
+          "end": "2026-12-12T13:17:35+02:00",
           "year": 1996
         }
       ]
