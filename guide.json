@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-10T18:28:48+02:00",
-  "generated_at_ms": 1796920128634,
+  "generated_at": "2026-12-10T18:38:57+02:00",
+  "generated_at_ms": 1796920737446,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796920128447,
-    "end_ms": 1797092928447,
-    "start": "2026-12-10T18:28:48+02:00",
-    "end": "2026-12-12T18:28:48+02:00"
+    "start_ms": 1796920737225,
+    "end_ms": 1797093537225,
+    "start": "2026-12-10T18:38:57+02:00",
+    "end": "2026-12-12T18:38:57+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Super Dave",
-          "kind": "episode",
-          "start_ms": 1796918415139,
-          "end_ms": 1796920230046,
-          "start": "2026-12-10T18:00:15+02:00",
-          "end": "2026-12-10T18:30:30+02:00",
-          "show": "The War at Home",
-          "year": 2006
-        },
         {
           "title": "Car Wars",
           "kind": "episode",
@@ -713,9 +703,9 @@
           "title": "Nanny Sima",
           "kind": "episode",
           "start_ms": 1797091642650,
-          "end_ms": 1797092954588,
+          "end_ms": 1797093645468,
           "start": "2026-12-12T18:07:22+02:00",
-          "end": "2026-12-12T18:29:14+02:00",
+          "end": "2026-12-12T18:40:45+02:00",
           "show": "Traffic Light",
           "year": 2014
         }
@@ -725,16 +715,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "Male Unbonding",
-          "kind": "episode",
-          "start_ms": 1796918427953,
-          "end_ms": 1796920369376,
-          "start": "2026-12-10T18:00:27+02:00",
-          "end": "2026-12-10T18:32:49+02:00",
-          "show": "Seinfeld",
-          "year": 1990
-        },
         {
           "title": "Seinfeld.S03E03.The.Dog",
           "kind": "episode",
@@ -1495,11 +1475,21 @@
           "title": "The Revenge",
           "kind": "episode",
           "start_ms": 1797091214766,
-          "end_ms": 1797093000000,
+          "end_ms": 1797093015998,
           "start": "2026-12-12T18:00:14+02:00",
-          "end": "2026-12-12T18:30:00+02:00",
+          "end": "2026-12-12T18:30:15+02:00",
           "show": "Seinfeld",
           "year": 1991
+        },
+        {
+          "title": "The Boyfriend (2)",
+          "kind": "episode",
+          "start_ms": 1797093015998,
+          "end_ms": 1797093615998,
+          "start": "2026-12-12T18:30:15+02:00",
+          "end": "2026-12-12T18:40:15+02:00",
+          "show": "Seinfeld",
+          "year": 1992
         }
       ]
     },
@@ -1653,9 +1643,9 @@
           "title": "Harry Potter and the Half-Blood Prince",
           "kind": "movie",
           "start_ms": 1797083547915,
-          "end_ms": 1797093246044,
+          "end_ms": 1797093936298,
           "start": "2026-12-12T15:52:27+02:00",
-          "end": "2026-12-12T18:34:06+02:00",
+          "end": "2026-12-12T18:45:36+02:00",
           "year": 2009
         }
       ]
@@ -1664,15 +1654,6 @@
       "number": 124,
       "name": "Slapstick Movies",
       "programs": [
-        {
-          "title": "The Return of the Pink Panther",
-          "kind": "movie",
-          "start_ms": 1796912036791,
-          "end_ms": 1796920278109,
-          "start": "2026-12-10T16:13:56+02:00",
-          "end": "2026-12-10T18:31:18+02:00",
-          "year": 1975
-        },
         {
           "title": "The Pink Panther Strikes Again",
           "kind": "movie",
@@ -1902,9 +1883,9 @@
           "title": "The Nutty Professor",
           "kind": "movie",
           "start_ms": 1797088616390,
-          "end_ms": 1797093472247,
+          "end_ms": 1797093561522,
           "start": "2026-12-12T17:16:56+02:00",
-          "end": "2026-12-12T18:37:52+02:00",
+          "end": "2026-12-12T18:39:21+02:00",
           "year": 1996
         }
       ]
