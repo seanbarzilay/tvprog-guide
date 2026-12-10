@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-11T01:21:48+02:00",
-  "generated_at_ms": 1796944908633,
+  "generated_at": "2026-12-11T01:31:57+02:00",
+  "generated_at_ms": 1796945517195,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796944908446,
-    "end_ms": 1797117708446,
-    "start": "2026-12-11T01:21:48+02:00",
-    "end": "2026-12-13T01:21:48+02:00"
+    "start_ms": 1796945516995,
+    "end_ms": 1797118316995,
+    "start": "2026-12-11T01:31:56+02:00",
+    "end": "2026-12-13T01:31:56+02:00"
   },
   "channels": [
     {
@@ -695,16 +695,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Library",
-          "kind": "episode",
-          "start_ms": 1796943670575,
-          "end_ms": 1796945470575,
-          "start": "2026-12-11T01:01:10+02:00",
-          "end": "2026-12-11T01:31:10+02:00",
-          "show": "Seinfeld",
-          "year": 1991
-        },
         {
           "title": "The Good Samaritan",
           "kind": "episode",
@@ -1445,9 +1435,9 @@
           "title": "Seinfeld.S04E03-4.The.Pitch.and.The.Ticket",
           "kind": "episode",
           "start_ms": 1797116461281,
-          "end_ms": 1797117790962,
+          "end_ms": 1797118496957,
           "start": "2026-12-13T01:01:01+02:00",
-          "end": "2026-12-13T01:23:10+02:00",
+          "end": "2026-12-13T01:34:56+02:00",
           "show": "Seinfeld",
           "year": 2007
         }
@@ -1603,9 +1593,9 @@
           "title": "Fantastic Beasts and Where to Find Them",
           "kind": "movie",
           "start_ms": 1797114104164,
-          "end_ms": 1797118297804,
+          "end_ms": 1797118399002,
           "start": "2026-12-13T00:21:44+02:00",
-          "end": "2026-12-13T01:31:37+02:00",
+          "end": "2026-12-13T01:33:19+02:00",
           "year": 2016
         }
       ]
@@ -1852,9 +1842,9 @@
           "title": "Austin Powers: The Spy Who Shagged Me",
           "kind": "movie",
           "start_ms": 1797114126248,
-          "end_ms": 1797118255076,
+          "end_ms": 1797118381486,
           "start": "2026-12-13T00:22:06+02:00",
-          "end": "2026-12-13T01:30:55+02:00",
+          "end": "2026-12-13T01:33:01+02:00",
           "year": 1999
         }
       ]
