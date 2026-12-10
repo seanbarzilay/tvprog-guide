@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-10T14:27:07+02:00",
-  "generated_at_ms": 1796905627233,
+  "generated_at": "2026-12-10T14:37:11+02:00",
+  "generated_at_ms": 1796906231671,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796905627036,
-    "end_ms": 1797078427036,
-    "start": "2026-12-10T14:27:07+02:00",
-    "end": "2026-12-12T14:27:07+02:00"
+    "start_ms": 1796906231475,
+    "end_ms": 1797079031475,
+    "start": "2026-12-10T14:37:11+02:00",
+    "end": "2026-12-12T14:37:11+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "The 17 Year Itch",
-          "kind": "episode",
-          "start_ms": 1796904015069,
-          "end_ms": 1796905830116,
-          "start": "2026-12-10T14:00:15+02:00",
-          "end": "2026-12-10T14:30:30+02:00",
-          "show": "The War at Home",
-          "year": 2006
-        },
         {
           "title": "13 Going On $30,000",
           "kind": "episode",
@@ -753,9 +743,9 @@
           "title": "The Sausage",
           "kind": "episode",
           "start_ms": 1797077228313,
-          "end_ms": 1797078572662,
+          "end_ms": 1797079281580,
           "start": "2026-12-12T14:07:08+02:00",
-          "end": "2026-12-12T14:29:32+02:00",
+          "end": "2026-12-12T14:41:21+02:00",
           "show": "Traffic Light",
           "year": 2014
         }
@@ -765,16 +755,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Opera",
-          "kind": "episode",
-          "start_ms": 1796904015168,
-          "end_ms": 1796905830603,
-          "start": "2026-12-10T14:00:15+02:00",
-          "end": "2026-12-10T14:30:30+02:00",
-          "show": "Seinfeld",
-          "year": 1992
-        },
         {
           "title": "The Implant",
           "kind": "episode",
@@ -1545,11 +1525,21 @@
           "title": "Seinfeld.S06E02.The.Big.Salad",
           "kind": "episode",
           "start_ms": 1797076829953,
-          "end_ms": 1797078600000,
+          "end_ms": 1797078615053,
           "start": "2026-12-12T14:00:29+02:00",
-          "end": "2026-12-12T14:30:00+02:00",
+          "end": "2026-12-12T14:30:15+02:00",
           "show": "Seinfeld",
           "year": 2007
+        },
+        {
+          "title": "The Scofflaw",
+          "kind": "episode",
+          "start_ms": 1797078615053,
+          "end_ms": 1797079215053,
+          "start": "2026-12-12T14:30:15+02:00",
+          "end": "2026-12-12T14:40:15+02:00",
+          "show": "Seinfeld",
+          "year": 1995
         }
       ]
     },
@@ -1703,9 +1693,9 @@
           "title": "Harry Potter and the Order of the Phoenix",
           "kind": "movie",
           "start_ms": 1797073685739,
-          "end_ms": 1797078508349,
+          "end_ms": 1797079185220,
           "start": "2026-12-12T13:08:05+02:00",
-          "end": "2026-12-12T14:28:28+02:00",
+          "end": "2026-12-12T14:39:45+02:00",
           "year": 2007
         }
       ]
@@ -1943,9 +1933,9 @@
           "title": "Kingpin",
           "kind": "movie",
           "start_ms": 1797075003991,
-          "end_ms": 1797078442392,
+          "end_ms": 1797079042392,
           "start": "2026-12-12T13:30:03+02:00",
-          "end": "2026-12-12T14:27:22+02:00",
+          "end": "2026-12-12T14:37:22+02:00",
           "year": 1996
         }
       ]
