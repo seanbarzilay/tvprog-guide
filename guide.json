@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-10T16:28:00+02:00",
-  "generated_at_ms": 1796912880685,
+  "generated_at": "2026-12-10T16:38:04+02:00",
+  "generated_at_ms": 1796913484955,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796912880487,
-    "end_ms": 1797085680487,
-    "start": "2026-12-10T16:28:00+02:00",
-    "end": "2026-12-12T16:28:00+02:00"
+    "start_ms": 1796913484751,
+    "end_ms": 1797086284751,
+    "start": "2026-12-10T16:38:04+02:00",
+    "end": "2026-12-12T16:38:04+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "The Runaways",
-          "kind": "episode",
-          "start_ms": 1796911214933,
-          "end_ms": 1796913015000,
-          "start": "2026-12-10T16:00:14+02:00",
-          "end": "2026-12-10T16:30:15+02:00",
-          "show": "The War at Home",
-          "year": 2006
-        },
         {
           "title": "Drive Me Crazy",
           "kind": "episode",
@@ -733,9 +723,9 @@
           "title": "Stupid Diaper",
           "kind": "episode",
           "start_ms": 1797084427630,
-          "end_ms": 1797085756870,
+          "end_ms": 1797086490731,
           "start": "2026-12-12T16:07:07+02:00",
-          "end": "2026-12-12T16:29:16+02:00",
+          "end": "2026-12-12T16:41:30+02:00",
           "show": "Traffic Light",
           "year": 2014
         }
@@ -745,16 +735,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Non-Fat Yogurt",
-          "kind": "episode",
-          "start_ms": 1796911215069,
-          "end_ms": 1796913059977,
-          "start": "2026-12-10T16:00:15+02:00",
-          "end": "2026-12-10T16:30:59+02:00",
-          "show": "Seinfeld",
-          "year": 1993
-        },
         {
           "title": "The Wife",
           "kind": "episode",
@@ -1515,9 +1495,19 @@
           "title": "The Bottle Deposit (1) / The Bottle Deposit (2)",
           "kind": "episode",
           "start_ms": 1797082284068,
-          "end_ms": 1797085800000,
+          "end_ms": 1797085815061,
           "start": "2026-12-12T15:31:24+02:00",
-          "end": "2026-12-12T16:30:00+02:00",
+          "end": "2026-12-12T16:30:15+02:00",
+          "show": "Seinfeld",
+          "year": 1996
+        },
+        {
+          "title": "The Andrea Doria",
+          "kind": "episode",
+          "start_ms": 1797085815061,
+          "end_ms": 1797086415061,
+          "start": "2026-12-12T16:30:15+02:00",
+          "end": "2026-12-12T16:40:15+02:00",
           "show": "Seinfeld",
           "year": 1996
         }
@@ -1673,9 +1663,9 @@
           "title": "Harry Potter and the Half-Blood Prince",
           "kind": "movie",
           "start_ms": 1797083547915,
-          "end_ms": 1797086280138,
+          "end_ms": 1797086340913,
           "start": "2026-12-12T15:52:27+02:00",
-          "end": "2026-12-12T16:38:00+02:00",
+          "end": "2026-12-12T16:39:00+02:00",
           "year": 2009
         }
       ]
@@ -1913,9 +1903,9 @@
           "title": "Spy Hard",
           "kind": "movie",
           "start_ms": 1797083003146,
-          "end_ms": 1797085686925,
+          "end_ms": 1797086389968,
           "start": "2026-12-12T15:43:23+02:00",
-          "end": "2026-12-12T16:28:06+02:00",
+          "end": "2026-12-12T16:39:49+02:00",
           "year": 1996
         }
       ]
