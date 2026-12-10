@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-10T09:24:54+02:00",
-  "generated_at_ms": 1796887494237,
+  "generated_at": "2026-12-10T09:34:58+02:00",
+  "generated_at_ms": 1796888098749,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796887494016,
-    "end_ms": 1797060294016,
-    "start": "2026-12-10T09:24:54+02:00",
-    "end": "2026-12-12T09:24:54+02:00"
+    "start_ms": 1796888098525,
+    "end_ms": 1797060898525,
+    "start": "2026-12-10T09:34:58+02:00",
+    "end": "2026-12-12T09:34:58+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Cheers",
-          "kind": "episode",
-          "start_ms": 1796886014805,
-          "end_ms": 1796887814933,
-          "start": "2026-12-10T09:00:14+02:00",
-          "end": "2026-12-10T09:30:14+02:00",
-          "show": "The War at Home",
-          "year": 2005
-        },
         {
           "title": "The Empire Spanks Back",
           "kind": "episode",
@@ -803,9 +793,9 @@
           "title": "Reducing Arrivals",
           "kind": "episode",
           "start_ms": 1797059227865,
-          "end_ms": 1797060508117,
+          "end_ms": 1797061222972,
           "start": "2026-12-12T09:07:07+02:00",
-          "end": "2026-12-12T09:28:28+02:00",
+          "end": "2026-12-12T09:40:22+02:00",
           "show": "Traffic Light",
           "year": 2014
         }
@@ -815,16 +805,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Junior Mint",
-          "kind": "episode",
-          "start_ms": 1796886105241,
-          "end_ms": 1796887926677,
-          "start": "2026-12-10T09:01:45+02:00",
-          "end": "2026-12-10T09:32:06+02:00",
-          "show": "Seinfeld",
-          "year": 1993
-        },
         {
           "title": "The Smelly Car",
           "kind": "episode",
@@ -1615,11 +1595,21 @@
           "title": "Seinfeld.S07E01.The.Engagement",
           "kind": "episode",
           "start_ms": 1797058829930,
-          "end_ms": 1797060417528,
+          "end_ms": 1797060614976,
           "start": "2026-12-12T09:00:29+02:00",
-          "end": "2026-12-12T09:26:57+02:00",
+          "end": "2026-12-12T09:30:14+02:00",
           "show": "Seinfeld",
           "year": 2007
+        },
+        {
+          "title": "The Bottle Deposit (1) / The Bottle Deposit (2)",
+          "kind": "episode",
+          "start_ms": 1797060614976,
+          "end_ms": 1797061214976,
+          "start": "2026-12-12T09:30:14+02:00",
+          "end": "2026-12-12T09:40:14+02:00",
+          "show": "Seinfeld",
+          "year": 1996
         }
       ]
     },
@@ -1630,9 +1620,9 @@
         {
           "title": "Off air",
           "kind": "off",
-          "start_ms": 1796887200000,
+          "start_ms": 1796887800000,
           "end_ms": 1796889645061,
-          "start": "2026-12-10T09:20:00+02:00",
+          "start": "2026-12-10T09:30:00+02:00",
           "end": "2026-12-10T10:00:45+02:00"
         },
         {
@@ -1773,9 +1763,9 @@
           "title": "Off air",
           "kind": "off",
           "start_ms": 1797046405716,
-          "end_ms": 1797060600000,
+          "end_ms": 1797062400000,
           "start": "2026-12-12T05:33:25+02:00",
-          "end": "2026-12-12T09:30:00+02:00"
+          "end": "2026-12-12T10:00:00+02:00"
         }
       ]
     },
@@ -1786,9 +1776,9 @@
         {
           "title": "Off air",
           "kind": "off",
-          "start_ms": 1796887200000,
+          "start_ms": 1796887800000,
           "end_ms": 1796889689538,
-          "start": "2026-12-10T09:20:00+02:00",
+          "start": "2026-12-10T09:30:00+02:00",
           "end": "2026-12-10T10:01:29+02:00"
         },
         {
