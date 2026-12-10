@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-10T20:59:58+02:00",
-  "generated_at_ms": 1796929198939,
+  "generated_at": "2026-12-10T21:10:03+02:00",
+  "generated_at_ms": 1796929803180,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796929198727,
-    "end_ms": 1797101998727,
-    "start": "2026-12-10T20:59:58+02:00",
-    "end": "2026-12-12T20:59:58+02:00"
+    "start_ms": 1796929802984,
+    "end_ms": 1797102602984,
+    "start": "2026-12-10T21:10:02+02:00",
+    "end": "2026-12-12T21:10:02+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Gaza Strip",
-          "kind": "episode",
-          "start_ms": 1796927415116,
-          "end_ms": 1796929214869,
-          "start": "2026-12-10T20:30:15+02:00",
-          "end": "2026-12-10T21:00:14+02:00",
-          "show": "The War at Home",
-          "year": 2006
-        },
         {
           "title": "Corkscrewed",
           "kind": "episode",
@@ -683,11 +673,21 @@
           "title": "Yardena's First Birthday",
           "kind": "episode",
           "start_ms": 1797098842790,
-          "end_ms": 1797102349215,
+          "end_ms": 1797102428099,
           "start": "2026-12-12T20:07:22+02:00",
-          "end": "2026-12-12T21:05:49+02:00",
+          "end": "2026-12-12T21:07:08+02:00",
           "show": "Traffic Light",
           "year": 2014
+        },
+        {
+          "title": "Pilot",
+          "kind": "episode",
+          "start_ms": 1797102428099,
+          "end_ms": 1797103028099,
+          "start": "2026-12-12T21:07:08+02:00",
+          "end": "2026-12-12T21:17:08+02:00",
+          "show": "The War at Home",
+          "year": 2005
         }
       ]
     },
@@ -695,16 +695,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Implant",
-          "kind": "episode",
-          "start_ms": 1796927485758,
-          "end_ms": 1796929341707,
-          "start": "2026-12-10T20:31:25+02:00",
-          "end": "2026-12-10T21:02:21+02:00",
-          "show": "Seinfeld",
-          "year": 1993
-        },
         {
           "title": "The Junior Mint",
           "kind": "episode",
@@ -1455,11 +1445,21 @@
           "title": "The Scofflaw",
           "kind": "episode",
           "start_ms": 1797100214912,
-          "end_ms": 1797102000000,
+          "end_ms": 1797102187074,
           "start": "2026-12-12T20:30:14+02:00",
-          "end": "2026-12-12T21:00:00+02:00",
+          "end": "2026-12-12T21:03:07+02:00",
           "show": "Seinfeld",
           "year": 1995
+        },
+        {
+          "title": "Seinfeld.S07E01.The.Engagement",
+          "kind": "episode",
+          "start_ms": 1797102187074,
+          "end_ms": 1797102787074,
+          "start": "2026-12-12T21:03:07+02:00",
+          "end": "2026-12-12T21:13:07+02:00",
+          "show": "Seinfeld",
+          "year": 2007
         }
       ]
     },
@@ -1613,9 +1613,9 @@
           "title": "Harry Potter and the Deathly Hallows: Part 1",
           "kind": "movie",
           "start_ms": 1797094462168,
-          "end_ms": 1797102094029,
+          "end_ms": 1797102791617,
           "start": "2026-12-12T18:54:22+02:00",
-          "end": "2026-12-12T21:01:34+02:00",
+          "end": "2026-12-12T21:13:11+02:00",
           "year": 2010
         }
       ]
@@ -1862,9 +1862,9 @@
           "title": "The Waterboy",
           "kind": "movie",
           "start_ms": 1797101607819,
-          "end_ms": 1797102207819,
+          "end_ms": 1797102915062,
           "start": "2026-12-12T20:53:27+02:00",
-          "end": "2026-12-12T21:03:27+02:00",
+          "end": "2026-12-12T21:15:15+02:00",
           "year": 1998
         }
       ]
