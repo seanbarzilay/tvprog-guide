@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-10T18:59:03+02:00",
-  "generated_at_ms": 1796921943058,
+  "generated_at": "2026-12-10T19:09:10+02:00",
+  "generated_at_ms": 1796922550678,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796921942861,
-    "end_ms": 1797094742861,
-    "start": "2026-12-10T18:59:02+02:00",
-    "end": "2026-12-12T18:59:02+02:00"
+    "start_ms": 1796922550473,
+    "end_ms": 1797095350473,
+    "start": "2026-12-10T19:09:10+02:00",
+    "end": "2026-12-12T19:09:10+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Car Wars",
-          "kind": "episode",
-          "start_ms": 1796920230046,
-          "end_ms": 1796922030116,
-          "start": "2026-12-10T18:30:30+02:00",
-          "end": "2026-12-10T19:00:30+02:00",
-          "show": "The War at Home",
-          "year": 2006
-        },
         {
           "title": "I Wash My Hands of You",
           "kind": "episode",
@@ -703,9 +693,19 @@
           "title": "Nanny Sima",
           "kind": "episode",
           "start_ms": 1797091642650,
-          "end_ms": 1797095212697,
+          "end_ms": 1797095242798,
           "start": "2026-12-12T18:07:22+02:00",
-          "end": "2026-12-12T19:06:52+02:00",
+          "end": "2026-12-12T19:07:22+02:00",
+          "show": "Traffic Light",
+          "year": 2014
+        },
+        {
+          "title": "Hefer Gets a Degree",
+          "kind": "episode",
+          "start_ms": 1797095242798,
+          "end_ms": 1797095842798,
+          "start": "2026-12-12T19:07:22+02:00",
+          "end": "2026-12-12T19:17:22+02:00",
           "show": "Traffic Light",
           "year": 2014
         }
@@ -715,16 +715,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "Seinfeld.S03E03.The.Dog",
-          "kind": "episode",
-          "start_ms": 1796920369376,
-          "end_ms": 1796922028124,
-          "start": "2026-12-10T18:32:49+02:00",
-          "end": "2026-12-10T19:00:28+02:00",
-          "show": "Seinfeld",
-          "year": 2007
-        },
         {
           "title": "The Library",
           "kind": "episode",
@@ -1485,11 +1475,21 @@
           "title": "The Boyfriend (2)",
           "kind": "episode",
           "start_ms": 1797093015998,
-          "end_ms": 1797094800000,
+          "end_ms": 1797094829909,
           "start": "2026-12-12T18:30:15+02:00",
-          "end": "2026-12-12T19:00:00+02:00",
+          "end": "2026-12-12T19:00:29+02:00",
           "show": "Seinfeld",
           "year": 1992
+        },
+        {
+          "title": "Seinfeld.S04E03-4.The.Pitch.and.The.Ticket",
+          "kind": "episode",
+          "start_ms": 1797094829909,
+          "end_ms": 1797095429909,
+          "start": "2026-12-12T19:00:29+02:00",
+          "end": "2026-12-12T19:10:29+02:00",
+          "show": "Seinfeld",
+          "year": 2007
         }
       ]
     },
@@ -1643,9 +1643,9 @@
           "title": "Harry Potter and the Deathly Hallows: Part 1",
           "kind": "movie",
           "start_ms": 1797094462168,
-          "end_ms": 1797095062168,
+          "end_ms": 1797095734665,
           "start": "2026-12-12T18:54:22+02:00",
-          "end": "2026-12-12T19:04:22+02:00",
+          "end": "2026-12-12T19:15:34+02:00",
           "year": 2010
         }
       ]
@@ -1883,10 +1883,19 @@
           "title": "The Nutty Professor",
           "kind": "movie",
           "start_ms": 1797088616390,
-          "end_ms": 1797094856539,
+          "end_ms": 1797095296053,
           "start": "2026-12-12T17:16:56+02:00",
-          "end": "2026-12-12T19:00:56+02:00",
+          "end": "2026-12-12T19:08:16+02:00",
           "year": 1996
+        },
+        {
+          "title": "Austin Powers: International Man of Mystery",
+          "kind": "movie",
+          "start_ms": 1797095296053,
+          "end_ms": 1797095896053,
+          "start": "2026-12-12T19:08:16+02:00",
+          "end": "2026-12-12T19:18:16+02:00",
+          "year": 1997
         }
       ]
     }
