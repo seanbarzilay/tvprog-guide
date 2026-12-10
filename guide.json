@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-11T00:41:34+02:00",
-  "generated_at_ms": 1796942494969,
+  "generated_at": "2026-12-11T00:51:39+02:00",
+  "generated_at_ms": 1796943099542,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796942494731,
-    "end_ms": 1797115294731,
-    "start": "2026-12-11T00:41:34+02:00",
-    "end": "2026-12-13T00:41:34+02:00"
+    "start_ms": 1796943099333,
+    "end_ms": 1797115899333,
+    "start": "2026-12-11T00:51:39+02:00",
+    "end": "2026-12-13T00:51:39+02:00"
   },
   "channels": [
     {
@@ -683,9 +683,9 @@
           "title": "The Empire Spanks Back",
           "kind": "episode",
           "start_ms": 1797115072674,
-          "end_ms": 1797115672674,
+          "end_ms": 1797116445012,
           "start": "2026-12-13T00:37:52+02:00",
-          "end": "2026-12-13T00:47:52+02:00",
+          "end": "2026-12-13T01:00:45+02:00",
           "show": "The War at Home",
           "year": 2005
         }
@@ -1445,9 +1445,9 @@
           "title": "The Boyfriend (2)",
           "kind": "episode",
           "start_ms": 1797114661351,
-          "end_ms": 1797115399500,
+          "end_ms": 1797115999500,
           "start": "2026-12-13T00:31:01+02:00",
-          "end": "2026-12-13T00:43:19+02:00",
+          "end": "2026-12-13T00:53:19+02:00",
           "show": "Seinfeld",
           "year": 1992
         }
@@ -1457,15 +1457,6 @@
       "number": 123,
       "name": "Harry Potter",
       "programs": [
-        {
-          "title": "Harry Potter and the Order of the Phoenix",
-          "kind": "movie",
-          "start_ms": 1796932717540,
-          "end_ms": 1796942530696,
-          "start": "2026-12-10T21:58:37+02:00",
-          "end": "2026-12-11T00:42:10+02:00",
-          "year": 2007
-        },
         {
           "title": "Harry Potter and the Half-Blood Prince",
           "kind": "movie",
@@ -1612,9 +1603,9 @@
           "title": "Fantastic Beasts and Where to Find Them",
           "kind": "movie",
           "start_ms": 1797114104164,
-          "end_ms": 1797115437440,
+          "end_ms": 1797116168636,
           "start": "2026-12-13T00:21:44+02:00",
-          "end": "2026-12-13T00:43:57+02:00",
+          "end": "2026-12-13T00:56:08+02:00",
           "year": 2016
         }
       ]
@@ -1861,9 +1852,9 @@
           "title": "Austin Powers: The Spy Who Shagged Me",
           "kind": "movie",
           "start_ms": 1797114126248,
-          "end_ms": 1797115426060,
+          "end_ms": 1797116129864,
           "start": "2026-12-13T00:22:06+02:00",
-          "end": "2026-12-13T00:43:46+02:00",
+          "end": "2026-12-13T00:55:29+02:00",
           "year": 1999
         }
       ]
