@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-11T13:57:26+02:00",
-  "generated_at_ms": 1796990246901,
+  "generated_at": "2026-12-11T14:07:31+02:00",
+  "generated_at_ms": 1796990851431,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796990246724,
-    "end_ms": 1797163046724,
-    "start": "2026-12-11T13:57:26+02:00",
-    "end": "2026-12-13T13:57:26+02:00"
+    "start_ms": 1796990851225,
+    "end_ms": 1797163651225,
+    "start": "2026-12-11T14:07:31+02:00",
+    "end": "2026-12-13T14:07:31+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Oh, Grow Up",
-          "kind": "episode",
-          "start_ms": 1796988615018,
-          "end_ms": 1796990415069,
-          "start": "2026-12-11T13:30:15+02:00",
-          "end": "2026-12-11T14:00:15+02:00",
-          "show": "The War at Home",
-          "year": 2006
-        },
         {
           "title": "The 17 Year Itch",
           "kind": "episode",
@@ -753,9 +743,19 @@
           "title": "An Operation in Gaza",
           "kind": "episode",
           "start_ms": 1797160027737,
-          "end_ms": 1797163612697,
+          "end_ms": 1797163628313,
           "start": "2026-12-13T13:07:07+02:00",
-          "end": "2026-12-13T14:06:52+02:00",
+          "end": "2026-12-13T14:07:08+02:00",
+          "show": "Traffic Light",
+          "year": 2014
+        },
+        {
+          "title": "The Sausage",
+          "kind": "episode",
+          "start_ms": 1797163628313,
+          "end_ms": 1797164228313,
+          "start": "2026-12-13T14:07:08+02:00",
+          "end": "2026-12-13T14:17:08+02:00",
           "show": "Traffic Light",
           "year": 2014
         }
@@ -765,16 +765,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Opera",
-          "kind": "episode",
-          "start_ms": 1796988711168,
-          "end_ms": 1796990415168,
-          "start": "2026-12-11T13:31:51+02:00",
-          "end": "2026-12-11T14:00:15+02:00",
-          "show": "Seinfeld",
-          "year": 1992
-        },
         {
           "title": "The Visa",
           "kind": "episode",
@@ -1475,11 +1465,21 @@
           "title": "The Opposite",
           "kind": "episode",
           "start_ms": 1797161557612,
-          "end_ms": 1797163206291,
+          "end_ms": 1797163236337,
           "start": "2026-12-13T13:32:37+02:00",
-          "end": "2026-12-13T14:00:06+02:00",
+          "end": "2026-12-13T14:00:36+02:00",
           "show": "Seinfeld",
           "year": 1994
+        },
+        {
+          "title": "Seinfeld.S06E01.The.Chaperone",
+          "kind": "episode",
+          "start_ms": 1797163236337,
+          "end_ms": 1797163836337,
+          "start": "2026-12-13T14:00:36+02:00",
+          "end": "2026-12-13T14:10:36+02:00",
+          "show": "Seinfeld",
+          "year": 2007
         }
       ]
     },
@@ -1624,9 +1624,9 @@
           "title": "Harry Potter and the Philosopher's Stone",
           "kind": "movie",
           "start_ms": 1797156045061,
-          "end_ms": 1797163112811,
+          "end_ms": 1797163712811,
           "start": "2026-12-13T12:00:45+02:00",
-          "end": "2026-12-13T13:58:32+02:00",
+          "end": "2026-12-13T14:08:32+02:00",
           "year": 2001
         }
       ]
@@ -1863,10 +1863,19 @@
           "title": "The Kid",
           "kind": "movie",
           "start_ms": 1797156089538,
-          "end_ms": 1797163083459,
+          "end_ms": 1797163214933,
           "start": "2026-12-13T12:01:29+02:00",
-          "end": "2026-12-13T13:58:03+02:00",
+          "end": "2026-12-13T14:00:14+02:00",
           "year": 1921
+        },
+        {
+          "title": "The Pink Panther",
+          "kind": "movie",
+          "start_ms": 1797163214933,
+          "end_ms": 1797163814933,
+          "start": "2026-12-13T14:00:14+02:00",
+          "end": "2026-12-13T14:10:14+02:00",
+          "year": 1963
         }
       ]
     }
