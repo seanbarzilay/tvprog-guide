@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-11T22:31:11+02:00",
-  "generated_at_ms": 1797021071910,
+  "generated_at": "2026-12-11T22:41:16+02:00",
+  "generated_at_ms": 1797021676409,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797021071717,
-    "end_ms": 1797193871717,
-    "start": "2026-12-11T22:31:11+02:00",
-    "end": "2026-12-13T22:31:11+02:00"
+    "start_ms": 1797021676218,
+    "end_ms": 1797194476218,
+    "start": "2026-12-11T22:41:16+02:00",
+    "end": "2026-12-13T22:41:16+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Out & In",
-          "kind": "episode",
-          "start_ms": 1797019444019,
-          "end_ms": 1797021244104,
-          "start": "2026-12-11T22:04:04+02:00",
-          "end": "2026-12-11T22:34:04+02:00",
-          "show": "The War at Home",
-          "year": 2007
-        },
         {
           "title": "Put on a Happy Face",
           "kind": "episode",
@@ -683,9 +673,19 @@
           "title": "High Crimes",
           "kind": "episode",
           "start_ms": 1797192427697,
-          "end_ms": 1797194212697,
+          "end_ms": 1797194227566,
           "start": "2026-12-13T22:07:07+02:00",
-          "end": "2026-12-13T22:36:52+02:00",
+          "end": "2026-12-13T22:37:07+02:00",
+          "show": "The War at Home",
+          "year": 2005
+        },
+        {
+          "title": "Guess Who's Coming to BBQ?",
+          "kind": "episode",
+          "start_ms": 1797194227566,
+          "end_ms": 1797194827566,
+          "start": "2026-12-13T22:37:07+02:00",
+          "end": "2026-12-13T22:47:07+02:00",
           "show": "The War at Home",
           "year": 2005
         }
@@ -1405,9 +1405,9 @@
           "title": "The Bubble Boy",
           "kind": "episode",
           "start_ms": 1797193821160,
-          "end_ms": 1797194421160,
+          "end_ms": 1797194515959,
           "start": "2026-12-13T22:30:21+02:00",
-          "end": "2026-12-13T22:40:21+02:00",
+          "end": "2026-12-13T22:41:55+02:00",
           "show": "Seinfeld",
           "year": 1992
         }
@@ -1554,9 +1554,9 @@
           "title": "Harry Potter and the Goblet of Fire",
           "kind": "movie",
           "start_ms": 1797187883260,
-          "end_ms": 1797194124192,
+          "end_ms": 1797194859098,
           "start": "2026-12-13T20:51:23+02:00",
-          "end": "2026-12-13T22:35:24+02:00",
+          "end": "2026-12-13T22:47:39+02:00",
           "year": 2005
         }
       ]
@@ -1784,10 +1784,19 @@
           "title": "The Pink Panther Strikes Again",
           "kind": "movie",
           "start_ms": 1797186678109,
-          "end_ms": 1797193889101,
+          "end_ms": 1797193981529,
           "start": "2026-12-13T20:31:18+02:00",
-          "end": "2026-12-13T22:31:29+02:00",
+          "end": "2026-12-13T22:33:01+02:00",
           "year": 1976
+        },
+        {
+          "title": "Revenge of the Pink Panther",
+          "kind": "movie",
+          "start_ms": 1797193981529,
+          "end_ms": 1797194581529,
+          "start": "2026-12-13T22:33:01+02:00",
+          "end": "2026-12-13T22:43:01+02:00",
+          "year": 1978
         }
       ]
     }
