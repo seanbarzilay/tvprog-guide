@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-11T18:29:26+02:00",
-  "generated_at_ms": 1797006566151,
+  "generated_at": "2026-12-11T18:39:30+02:00",
+  "generated_at_ms": 1797007170669,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797006565966,
-    "end_ms": 1797179365966,
-    "start": "2026-12-11T18:29:25+02:00",
-    "end": "2026-12-13T18:29:25+02:00"
+    "start_ms": 1797007170465,
+    "end_ms": 1797179970465,
+    "start": "2026-12-11T18:39:30+02:00",
+    "end": "2026-12-13T18:39:30+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Super Dave",
-          "kind": "episode",
-          "start_ms": 1797004815139,
-          "end_ms": 1797006630046,
-          "start": "2026-12-11T18:00:15+02:00",
-          "end": "2026-12-11T18:30:30+02:00",
-          "show": "The War at Home",
-          "year": 2006
-        },
         {
           "title": "Car Wars",
           "kind": "episode",
@@ -713,9 +703,9 @@
           "title": "Nanny Sima",
           "kind": "episode",
           "start_ms": 1797178042650,
-          "end_ms": 1797179445468,
+          "end_ms": 1797180045468,
           "start": "2026-12-13T18:07:22+02:00",
-          "end": "2026-12-13T18:30:45+02:00",
+          "end": "2026-12-13T18:40:45+02:00",
           "show": "Traffic Light",
           "year": 2014
         }
@@ -725,16 +715,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Stand-In",
-          "kind": "episode",
-          "start_ms": 1797004832467,
-          "end_ms": 1797006773890,
-          "start": "2026-12-11T18:00:32+02:00",
-          "end": "2026-12-11T18:32:53+02:00",
-          "show": "Seinfeld",
-          "year": 1994
-        },
         {
           "title": "The Wife",
           "kind": "episode",
@@ -1435,11 +1415,21 @@
           "title": "The Calzone",
           "kind": "episode",
           "start_ms": 1797177697237,
-          "end_ms": 1797179406291,
+          "end_ms": 1797179549819,
           "start": "2026-12-13T18:01:37+02:00",
-          "end": "2026-12-13T18:30:06+02:00",
+          "end": "2026-12-13T18:32:29+02:00",
           "show": "Seinfeld",
           "year": 1996
+        },
+        {
+          "title": "The Nap",
+          "kind": "episode",
+          "start_ms": 1797179549819,
+          "end_ms": 1797180149819,
+          "start": "2026-12-13T18:32:29+02:00",
+          "end": "2026-12-13T18:42:29+02:00",
+          "show": "Seinfeld",
+          "year": 1997
         }
       ]
     },
@@ -1584,9 +1574,9 @@
           "title": "Harry Potter and the Prisoner of Azkaban",
           "kind": "movie",
           "start_ms": 1797178076220,
-          "end_ms": 1797179506365,
+          "end_ms": 1797180106365,
           "start": "2026-12-13T18:07:56+02:00",
-          "end": "2026-12-13T18:31:46+02:00",
+          "end": "2026-12-13T18:41:46+02:00",
           "year": 2004
         }
       ]
@@ -1832,9 +1822,9 @@
           "title": "The Return of the Pink Panther",
           "kind": "movie",
           "start_ms": 1797178436791,
-          "end_ms": 1797179758928,
+          "end_ms": 1797180419225,
           "start": "2026-12-13T18:13:56+02:00",
-          "end": "2026-12-13T18:35:58+02:00",
+          "end": "2026-12-13T18:46:59+02:00",
           "year": 1975
         }
       ]
