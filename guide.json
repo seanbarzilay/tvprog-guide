@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-11T14:27:40+02:00",
-  "generated_at_ms": 1796992060421,
+  "generated_at": "2026-12-11T14:37:44+02:00",
+  "generated_at_ms": 1796992664673,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796992060222,
-    "end_ms": 1797164860222,
-    "start": "2026-12-11T14:27:40+02:00",
-    "end": "2026-12-13T14:27:40+02:00"
+    "start_ms": 1796992664474,
+    "end_ms": 1797165464474,
+    "start": "2026-12-11T14:37:44+02:00",
+    "end": "2026-12-13T14:37:44+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "The 17 Year Itch",
-          "kind": "episode",
-          "start_ms": 1796990415069,
-          "end_ms": 1796992230116,
-          "start": "2026-12-11T14:00:15+02:00",
-          "end": "2026-12-11T14:30:30+02:00",
-          "show": "The War at Home",
-          "year": 2006
-        },
         {
           "title": "13 Going On $30,000",
           "kind": "episode",
@@ -753,9 +743,9 @@
           "title": "The Sausage",
           "kind": "episode",
           "start_ms": 1797163628313,
-          "end_ms": 1797164972662,
+          "end_ms": 1797165681580,
           "start": "2026-12-13T14:07:08+02:00",
-          "end": "2026-12-13T14:29:32+02:00",
+          "end": "2026-12-13T14:41:21+02:00",
           "show": "Traffic Light",
           "year": 2014
         }
@@ -765,16 +755,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Visa",
-          "kind": "episode",
-          "start_ms": 1796990415168,
-          "end_ms": 1796992230603,
-          "start": "2026-12-11T14:00:15+02:00",
-          "end": "2026-12-11T14:30:30+02:00",
-          "show": "Seinfeld",
-          "year": 1993
-        },
         {
           "title": "The Junior Mint",
           "kind": "episode",
@@ -1475,9 +1455,19 @@
           "title": "Seinfeld.S06E01.The.Chaperone",
           "kind": "episode",
           "start_ms": 1797163236337,
-          "end_ms": 1797165006291,
+          "end_ms": 1797165036267,
           "start": "2026-12-13T14:00:36+02:00",
-          "end": "2026-12-13T14:30:06+02:00",
+          "end": "2026-12-13T14:30:36+02:00",
+          "show": "Seinfeld",
+          "year": 2007
+        },
+        {
+          "title": "Seinfeld.S06E03.The.Pledge.Drive",
+          "kind": "episode",
+          "start_ms": 1797165036267,
+          "end_ms": 1797165636267,
+          "start": "2026-12-13T14:30:36+02:00",
+          "end": "2026-12-13T14:40:36+02:00",
           "show": "Seinfeld",
           "year": 2007
         }
@@ -1624,9 +1614,9 @@
           "title": "Harry Potter and the Philosopher's Stone",
           "kind": "movie",
           "start_ms": 1797156045061,
-          "end_ms": 1797165132158,
+          "end_ms": 1797165811683,
           "start": "2026-12-13T12:00:45+02:00",
-          "end": "2026-12-13T14:32:12+02:00",
+          "end": "2026-12-13T14:43:31+02:00",
           "year": 2001
         }
       ]
@@ -1872,9 +1862,9 @@
           "title": "The Pink Panther",
           "kind": "movie",
           "start_ms": 1797163214933,
-          "end_ms": 1797165167838,
+          "end_ms": 1797165899522,
           "start": "2026-12-13T14:00:14+02:00",
-          "end": "2026-12-13T14:32:47+02:00",
+          "end": "2026-12-13T14:44:59+02:00",
           "year": 1963
         }
       ]
