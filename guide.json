@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-11T17:28:59+02:00",
-  "generated_at_ms": 1797002939662,
+  "generated_at": "2026-12-11T17:39:04+02:00",
+  "generated_at_ms": 1797003544174,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797002939474,
-    "end_ms": 1797175739474,
-    "start": "2026-12-11T17:28:59+02:00",
-    "end": "2026-12-13T17:28:59+02:00"
+    "start_ms": 1797003543970,
+    "end_ms": 1797176343970,
+    "start": "2026-12-11T17:39:03+02:00",
+    "end": "2026-12-13T17:39:03+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Back to School",
-          "kind": "episode",
-          "start_ms": 1797001214912,
-          "end_ms": 1797003030000,
-          "start": "2026-12-11T17:00:14+02:00",
-          "end": "2026-12-11T17:30:30+02:00",
-          "show": "The War at Home",
-          "year": 2006
-        },
         {
           "title": "Dream Crusher",
           "kind": "episode",
@@ -723,9 +713,9 @@
           "title": "Living with a Shift Manager",
           "kind": "episode",
           "start_ms": 1797174428099,
-          "end_ms": 1797175807297,
+          "end_ms": 1797176407297,
           "start": "2026-12-13T17:07:08+02:00",
-          "end": "2026-12-13T17:30:07+02:00",
+          "end": "2026-12-13T17:40:07+02:00",
           "show": "Traffic Light",
           "year": 2014
         }
@@ -735,16 +725,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Stall",
-          "kind": "episode",
-          "start_ms": 1797001498701,
-          "end_ms": 1797003238181,
-          "start": "2026-12-11T17:04:58+02:00",
-          "end": "2026-12-11T17:33:58+02:00",
-          "show": "Seinfeld",
-          "year": 1994
-        },
         {
           "title": "The Pie",
           "kind": "episode",
@@ -1445,11 +1425,21 @@
           "title": "The Hot Tub",
           "kind": "episode",
           "start_ms": 1797174021693,
-          "end_ms": 1797175806291,
+          "end_ms": 1797175821224,
           "start": "2026-12-13T17:00:21+02:00",
-          "end": "2026-12-13T17:30:06+02:00",
+          "end": "2026-12-13T17:30:21+02:00",
           "show": "Seinfeld",
           "year": 1995
+        },
+        {
+          "title": "The Caddy",
+          "kind": "episode",
+          "start_ms": 1797175821224,
+          "end_ms": 1797176421224,
+          "start": "2026-12-13T17:30:21+02:00",
+          "end": "2026-12-13T17:40:21+02:00",
+          "show": "Seinfeld",
+          "year": 1996
         }
       ]
     },
@@ -1594,9 +1584,9 @@
           "title": "Harry Potter and the Chamber of Secrets",
           "kind": "movie",
           "start_ms": 1797166814976,
-          "end_ms": 1797175817073,
+          "end_ms": 1797176487583,
           "start": "2026-12-13T15:00:14+02:00",
-          "end": "2026-12-13T17:30:17+02:00",
+          "end": "2026-12-13T17:41:27+02:00",
           "year": 2002
         }
       ]
@@ -1833,9 +1823,9 @@
           "title": "A Shot in the Dark",
           "kind": "movie",
           "start_ms": 1797171252488,
-          "end_ms": 1797176068615,
+          "end_ms": 1797176777559,
           "start": "2026-12-13T16:14:12+02:00",
-          "end": "2026-12-13T17:34:28+02:00",
+          "end": "2026-12-13T17:46:17+02:00",
           "year": 1964
         }
       ]
