@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-11T10:56:08+02:00",
-  "generated_at_ms": 1796979368671,
+  "generated_at": "2026-12-11T11:06:13+02:00",
+  "generated_at_ms": 1796979973158,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796979368478,
-    "end_ms": 1797152168478,
-    "start": "2026-12-11T10:56:08+02:00",
-    "end": "2026-12-13T10:56:08+02:00"
+    "start_ms": 1796979972729,
+    "end_ms": 1797152772729,
+    "start": "2026-12-11T11:06:12+02:00",
+    "end": "2026-12-13T11:06:12+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Breaking Up Is Hard to Do",
-          "kind": "episode",
-          "start_ms": 1796977814933,
-          "end_ms": 1796979614976,
-          "start": "2026-12-11T10:30:14+02:00",
-          "end": "2026-12-11T11:00:14+02:00",
-          "show": "The War at Home",
-          "year": 2005
-        },
         {
           "title": "It's a Living",
           "kind": "episode",
@@ -796,16 +786,6 @@
       "name": "Seinfeld (JP CMs)",
       "programs": [
         {
-          "title": "The Pez Dispenser",
-          "kind": "episode",
-          "start_ms": 1796977815116,
-          "end_ms": 1796979689907,
-          "start": "2026-12-11T10:30:15+02:00",
-          "end": "2026-12-11T11:01:29+02:00",
-          "show": "Seinfeld",
-          "year": 1992
-        },
-        {
           "title": "The Boyfriend (1)",
           "kind": "episode",
           "start_ms": 1796979689907,
@@ -1505,11 +1485,21 @@
           "title": "Seinfeld.S02E03.The.Busboy",
           "kind": "episode",
           "start_ms": 1797150663516,
-          "end_ms": 1797152448647,
+          "end_ms": 1797152672380,
           "start": "2026-12-13T10:31:03+02:00",
-          "end": "2026-12-13T11:00:48+02:00",
+          "end": "2026-12-13T11:04:32+02:00",
           "show": "Seinfeld",
           "year": 2007
+        },
+        {
+          "title": "The Phone Message",
+          "kind": "episode",
+          "start_ms": 1797152672380,
+          "end_ms": 1797153272380,
+          "start": "2026-12-13T11:04:32+02:00",
+          "end": "2026-12-13T11:14:32+02:00",
+          "show": "Seinfeld",
+          "year": 1991
         }
       ]
     },
