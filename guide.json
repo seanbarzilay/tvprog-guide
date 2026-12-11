@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-11T01:52:05+02:00",
-  "generated_at_ms": 1796946725688,
+  "generated_at": "2026-12-11T02:02:09+02:00",
+  "generated_at_ms": 1796947329903,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796946725494,
-    "end_ms": 1797119525494,
-    "start": "2026-12-11T01:52:05+02:00",
-    "end": "2026-12-13T01:52:05+02:00"
+    "start_ms": 1796947329721,
+    "end_ms": 1797120129721,
+    "start": "2026-12-11T02:02:09+02:00",
+    "end": "2026-12-13T02:02:09+02:00"
   },
   "channels": [
     {
@@ -14,21 +14,11 @@
       "name": "Sitcoms (JP CMs)",
       "programs": [
         {
-          "title": "Take This Job and Bleep It",
-          "kind": "episode",
-          "start_ms": 1796945659287,
-          "end_ms": 1796947026336,
-          "start": "2026-12-11T01:34:19+02:00",
-          "end": "2026-12-11T01:57:06+02:00",
-          "show": "The War at Home",
-          "year": 2007
-        },
-        {
           "title": "Off air",
           "kind": "off",
-          "start_ms": 1796947026336,
+          "start_ms": 1796947200000,
           "end_ms": 1796961614848,
-          "start": "2026-12-11T01:57:06+02:00",
+          "start": "2026-12-11T02:00:00+02:00",
           "end": "2026-12-11T06:00:14+02:00"
         },
         {
@@ -683,11 +673,19 @@
           "title": "Breaking Up Is Hard to Do",
           "kind": "episode",
           "start_ms": 1797118583702,
-          "end_ms": 1797120016625,
+          "end_ms": 1797120031694,
           "start": "2026-12-13T01:36:23+02:00",
-          "end": "2026-12-13T02:00:16+02:00",
+          "end": "2026-12-13T02:00:31+02:00",
           "show": "The War at Home",
           "year": 2005
+        },
+        {
+          "title": "Off air",
+          "kind": "off",
+          "start_ms": 1797120031694,
+          "end_ms": 1797134400000,
+          "start": "2026-12-13T02:00:31+02:00",
+          "end": "2026-12-13T06:00:00+02:00"
         }
       ]
     },
@@ -696,21 +694,11 @@
       "name": "Seinfeld (JP CMs)",
       "programs": [
         {
-          "title": "The Good Samaritan",
-          "kind": "episode",
-          "start_ms": 1796945470575,
-          "end_ms": 1796947060730,
-          "start": "2026-12-11T01:31:10+02:00",
-          "end": "2026-12-11T01:57:40+02:00",
-          "show": "Seinfeld",
-          "year": 1992
-        },
-        {
           "title": "Off air",
           "kind": "off",
-          "start_ms": 1796947060730,
+          "start_ms": 1796947200000,
           "end_ms": 1796961659977,
-          "start": "2026-12-11T01:57:40+02:00",
+          "start": "2026-12-11T02:00:00+02:00",
           "end": "2026-12-11T06:00:59+02:00"
         },
         {
@@ -1440,6 +1428,14 @@
           "end": "2026-12-13T01:53:09+02:00",
           "show": "Seinfeld",
           "year": 2007
+        },
+        {
+          "title": "Off air",
+          "kind": "off",
+          "start_ms": 1797119589141,
+          "end_ms": 1797121800000,
+          "start": "2026-12-13T01:53:09+02:00",
+          "end": "2026-12-13T02:30:00+02:00"
         }
       ]
     },
@@ -1593,9 +1589,9 @@
           "title": "Fantastic Beasts and Where to Find Them",
           "kind": "movie",
           "start_ms": 1797114104164,
-          "end_ms": 1797119675465,
+          "end_ms": 1797120357267,
           "start": "2026-12-13T00:21:44+02:00",
-          "end": "2026-12-13T01:54:35+02:00",
+          "end": "2026-12-13T02:05:57+02:00",
           "year": 2016
         }
       ]
@@ -1604,15 +1600,6 @@
       "number": 124,
       "name": "Slapstick Movies",
       "programs": [
-        {
-          "title": "Airplane II: The Sequel",
-          "kind": "movie",
-          "start_ms": 1796940998477,
-          "end_ms": 1796947057590,
-          "start": "2026-12-11T00:16:38+02:00",
-          "end": "2026-12-11T01:57:37+02:00",
-          "year": 1982
-        },
         {
           "title": "National Lampoon's Vacation",
           "kind": "movie",
@@ -1842,9 +1829,9 @@
           "title": "Austin Powers: The Spy Who Shagged Me",
           "kind": "movie",
           "start_ms": 1797114126248,
-          "end_ms": 1797119672750,
+          "end_ms": 1797120401335,
           "start": "2026-12-13T00:22:06+02:00",
-          "end": "2026-12-13T01:54:32+02:00",
+          "end": "2026-12-13T02:06:41+02:00",
           "year": 1999
         }
       ]
