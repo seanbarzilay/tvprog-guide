@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-12T00:01:48+02:00",
-  "generated_at_ms": 1797026508635,
+  "generated_at": "2026-12-12T00:11:56+02:00",
+  "generated_at_ms": 1797027116663,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797026508446,
-    "end_ms": 1797199308446,
-    "start": "2026-12-12T00:01:48+02:00",
-    "end": "2026-12-14T00:01:48+02:00"
+    "start_ms": 1797027116466,
+    "end_ms": 1797199916466,
+    "start": "2026-12-12T00:11:56+02:00",
+    "end": "2026-12-14T00:11:56+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "A Lower-Middle-Upper-Middle-Class Problem",
-          "kind": "episode",
-          "start_ms": 1797024859059,
-          "end_ms": 1797026644147,
-          "start": "2026-12-11T23:34:19+02:00",
-          "end": "2026-12-12T00:04:04+02:00",
-          "show": "The War at Home",
-          "year": 2007
-        },
         {
           "title": "Zero Tolerance",
           "kind": "episode",
@@ -683,9 +673,19 @@
           "title": "The Bigger They Come",
           "kind": "episode",
           "start_ms": 1797197842743,
-          "end_ms": 1797199612697,
+          "end_ms": 1797199627413,
           "start": "2026-12-13T23:37:22+02:00",
-          "end": "2026-12-14T00:06:52+02:00",
+          "end": "2026-12-14T00:07:07+02:00",
+          "show": "The War at Home",
+          "year": 2005
+        },
+        {
+          "title": "Cheers",
+          "kind": "episode",
+          "start_ms": 1797199627413,
+          "end_ms": 1797200227413,
+          "start": "2026-12-14T00:07:07+02:00",
+          "end": "2026-12-14T00:17:07+02:00",
           "show": "The War at Home",
           "year": 2005
         }
@@ -1405,9 +1405,9 @@
           "title": "The Implant",
           "kind": "episode",
           "start_ms": 1797199296198,
-          "end_ms": 1797199896198,
+          "end_ms": 1797199964793,
           "start": "2026-12-14T00:01:36+02:00",
-          "end": "2026-12-14T00:11:36+02:00",
+          "end": "2026-12-14T00:12:44+02:00",
           "show": "Seinfeld",
           "year": 1993
         }
@@ -1554,9 +1554,9 @@
           "title": "Harry Potter and the Order of the Phoenix",
           "kind": "movie",
           "start_ms": 1797199117540,
-          "end_ms": 1797199717540,
+          "end_ms": 1797200423112,
           "start": "2026-12-13T23:58:37+02:00",
-          "end": "2026-12-14T00:08:37+02:00",
+          "end": "2026-12-14T00:20:23+02:00",
           "year": 2007
         }
       ]
@@ -1565,15 +1565,6 @@
       "number": 124,
       "name": "Slapstick Movies",
       "programs": [
-        {
-          "title": "Encino Man",
-          "kind": "movie",
-          "start_ms": 1797020255939,
-          "end_ms": 1797026653812,
-          "start": "2026-12-11T22:17:35+02:00",
-          "end": "2026-12-12T00:04:13+02:00",
-          "year": 1992
-        },
         {
           "title": "Home Alone 2: Lost in New York",
           "kind": "movie",
@@ -1793,9 +1784,9 @@
           "title": "Revenge of the Pink Panther",
           "kind": "movie",
           "start_ms": 1797193981529,
-          "end_ms": 1797199492267,
+          "end_ms": 1797200164924,
           "start": "2026-12-13T22:33:01+02:00",
-          "end": "2026-12-14T00:04:52+02:00",
+          "end": "2026-12-14T00:16:04+02:00",
           "year": 1978
         }
       ]
