@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-11T15:28:07+02:00",
-  "generated_at_ms": 1796995687159,
+  "generated_at": "2026-12-11T15:38:11+02:00",
+  "generated_at_ms": 1796996291398,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796995686977,
-    "end_ms": 1797168486977,
-    "start": "2026-12-11T15:28:06+02:00",
-    "end": "2026-12-13T15:28:06+02:00"
+    "start_ms": 1796996291225,
+    "end_ms": 1797169091225,
+    "start": "2026-12-11T15:38:11+02:00",
+    "end": "2026-12-13T15:38:11+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Snow Job",
-          "kind": "episode",
-          "start_ms": 1796994014016,
-          "end_ms": 1796995830046,
-          "start": "2026-12-11T15:00:14+02:00",
-          "end": "2026-12-11T15:30:30+02:00",
-          "show": "The War at Home",
-          "year": 2006
-        },
         {
           "title": "The West Palm Beach Story",
           "kind": "episode",
@@ -743,9 +733,9 @@
           "title": "Buying an Appartment",
           "kind": "episode",
           "start_ms": 1797167228313,
-          "end_ms": 1797168554913,
+          "end_ms": 1797169292548,
           "start": "2026-12-13T15:07:08+02:00",
-          "end": "2026-12-13T15:29:14+02:00",
+          "end": "2026-12-13T15:41:32+02:00",
           "show": "Traffic Light",
           "year": 2014
         }
@@ -755,16 +745,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "Seinfeld.S05E01.The.Mango",
-          "kind": "episode",
-          "start_ms": 1796994012885,
-          "end_ms": 1796995965617,
-          "start": "2026-12-11T15:00:12+02:00",
-          "end": "2026-12-11T15:32:45+02:00",
-          "show": "Seinfeld",
-          "year": 2007
-        },
         {
           "title": "Seinfeld.S05E02.The.Glasses",
           "kind": "episode",
@@ -1465,9 +1445,19 @@
           "title": "The Secretary",
           "kind": "episode",
           "start_ms": 1797166836243,
-          "end_ms": 1797168606291,
+          "end_ms": 1797168723359,
           "start": "2026-12-13T15:00:36+02:00",
-          "end": "2026-12-13T15:30:06+02:00",
+          "end": "2026-12-13T15:32:03+02:00",
+          "show": "Seinfeld",
+          "year": 1994
+        },
+        {
+          "title": "The Race",
+          "kind": "episode",
+          "start_ms": 1797168723359,
+          "end_ms": 1797169323359,
+          "start": "2026-12-13T15:32:03+02:00",
+          "end": "2026-12-13T15:42:03+02:00",
           "show": "Seinfeld",
           "year": 1994
         }
@@ -1614,9 +1604,9 @@
           "title": "Harry Potter and the Chamber of Secrets",
           "kind": "movie",
           "start_ms": 1797166814976,
-          "end_ms": 1797168794642,
+          "end_ms": 1797169510441,
           "start": "2026-12-13T15:00:14+02:00",
-          "end": "2026-12-13T15:33:14+02:00",
+          "end": "2026-12-13T15:45:10+02:00",
           "year": 2002
         }
       ]
@@ -1853,9 +1843,9 @@
           "title": "The Pink Panther",
           "kind": "movie",
           "start_ms": 1797163214933,
-          "end_ms": 1797168792711,
+          "end_ms": 1797169471763,
           "start": "2026-12-13T14:00:14+02:00",
-          "end": "2026-12-13T15:33:12+02:00",
+          "end": "2026-12-13T15:44:31+02:00",
           "year": 1963
         }
       ]
