@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-11T06:54:22+02:00",
-  "generated_at_ms": 1796964862189,
+  "generated_at": "2026-12-11T07:04:26+02:00",
+  "generated_at_ms": 1796965466652,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796964861987,
-    "end_ms": 1797137661987,
-    "start": "2026-12-11T06:54:21+02:00",
-    "end": "2026-12-13T06:54:21+02:00"
+    "start_ms": 1796965466473,
+    "end_ms": 1797138266473,
+    "start": "2026-12-11T07:04:26+02:00",
+    "end": "2026-12-13T07:04:26+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "I.M. What I.M.",
-          "kind": "episode",
-          "start_ms": 1796963429953,
-          "end_ms": 1796965230743,
-          "start": "2026-12-11T06:30:29+02:00",
-          "end": "2026-12-11T07:00:30+02:00",
-          "show": "The War at Home",
-          "year": 2005
-        },
         {
           "title": "High Crimes",
           "kind": "episode",
@@ -823,9 +813,9 @@
           "title": "Falafel Friend",
           "kind": "episode",
           "start_ms": 1797136445808,
-          "end_ms": 1797137734606,
+          "end_ms": 1797138382651,
           "start": "2026-12-13T06:34:05+02:00",
-          "end": "2026-12-13T06:55:34+02:00",
+          "end": "2026-12-13T07:06:22+02:00",
           "show": "Traffic Light",
           "year": 2011
         }
@@ -835,16 +825,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "Seinfeld.S02E01.The.Ex-Girlfriend",
-          "kind": "episode",
-          "start_ms": 1796963432949,
-          "end_ms": 1796965299522,
-          "start": "2026-12-11T06:30:32+02:00",
-          "end": "2026-12-11T07:01:39+02:00",
-          "show": "Seinfeld",
-          "year": 2007
-        },
         {
           "title": "The Phone Message",
           "kind": "episode",
@@ -1575,9 +1555,9 @@
           "title": "Seinfeld.S01E03.The.Stake.Out",
           "kind": "episode",
           "start_ms": 1797136236179,
-          "end_ms": 1797137714725,
+          "end_ms": 1797138314725,
           "start": "2026-12-13T06:30:36+02:00",
-          "end": "2026-12-13T06:55:14+02:00",
+          "end": "2026-12-13T07:05:14+02:00",
           "show": "Seinfeld",
           "year": 2007
         }
@@ -1590,9 +1570,9 @@
         {
           "title": "Off air",
           "kind": "off",
-          "start_ms": 1796964600000,
+          "start_ms": 1796965200000,
           "end_ms": 1796976170869,
-          "start": "2026-12-11T06:50:00+02:00",
+          "start": "2026-12-11T07:00:00+02:00",
           "end": "2026-12-11T10:02:50+02:00"
         },
         {
@@ -1733,9 +1713,9 @@
           "title": "Off air",
           "kind": "off",
           "start_ms": 1797133026124,
-          "end_ms": 1797138000000,
+          "end_ms": 1797139800000,
           "start": "2026-12-13T05:37:06+02:00",
-          "end": "2026-12-13T07:00:00+02:00"
+          "end": "2026-12-13T07:30:00+02:00"
         }
       ]
     },
@@ -1981,9 +1961,9 @@
           "title": "The Pink Panther Strikes Again",
           "kind": "movie",
           "start_ms": 1797134446741,
-          "end_ms": 1797137940546,
+          "end_ms": 1797138663653,
           "start": "2026-12-13T06:00:46+02:00",
-          "end": "2026-12-13T06:59:00+02:00",
+          "end": "2026-12-13T07:11:03+02:00",
           "year": 1976
         }
       ]
