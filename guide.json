@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-11T18:49:34+02:00",
-  "generated_at_ms": 1797007774910,
+  "generated_at": "2026-12-11T18:59:39+02:00",
+  "generated_at_ms": 1797008379437,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797007774711,
-    "end_ms": 1797180574711,
-    "start": "2026-12-11T18:49:34+02:00",
-    "end": "2026-12-13T18:49:34+02:00"
+    "start_ms": 1797008379244,
+    "end_ms": 1797181179244,
+    "start": "2026-12-11T18:59:39+02:00",
+    "end": "2026-12-13T18:59:39+02:00"
   },
   "channels": [
     {
@@ -1425,9 +1425,9 @@
           "title": "The Nap",
           "kind": "episode",
           "start_ms": 1797179549819,
-          "end_ms": 1797180990088,
+          "end_ms": 1797181206291,
           "start": "2026-12-13T18:32:29+02:00",
-          "end": "2026-12-13T18:56:30+02:00",
+          "end": "2026-12-13T19:00:06+02:00",
           "show": "Seinfeld",
           "year": 1997
         }
@@ -1574,9 +1574,9 @@
           "title": "Harry Potter and the Prisoner of Azkaban",
           "kind": "movie",
           "start_ms": 1797178076220,
-          "end_ms": 1797180830378,
+          "end_ms": 1797181527383,
           "start": "2026-12-13T18:07:56+02:00",
-          "end": "2026-12-13T18:53:50+02:00",
+          "end": "2026-12-13T19:05:27+02:00",
           "year": 2004
         }
       ]
@@ -1585,15 +1585,6 @@
       "number": 124,
       "name": "Slapstick Movies",
       "programs": [
-        {
-          "title": "Problem Child",
-          "kind": "movie",
-          "start_ms": 1797002308211,
-          "end_ms": 1797007807604,
-          "start": "2026-12-11T17:18:28+02:00",
-          "end": "2026-12-11T18:50:07+02:00",
-          "year": 1990
-        },
         {
           "title": "Ernest Scared Stupid",
           "kind": "movie",
@@ -1822,9 +1813,9 @@
           "title": "The Return of the Pink Panther",
           "kind": "movie",
           "start_ms": 1797178436791,
-          "end_ms": 1797181156938,
+          "end_ms": 1797181275438,
           "start": "2026-12-13T18:13:56+02:00",
-          "end": "2026-12-13T18:59:16+02:00",
+          "end": "2026-12-13T19:01:15+02:00",
           "year": 1975
         }
       ]
