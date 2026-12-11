@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-11T20:50:27+02:00",
-  "generated_at_ms": 1797015027924,
+  "generated_at": "2026-12-11T21:00:32+02:00",
+  "generated_at_ms": 1797015632363,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797015027724,
-    "end_ms": 1797187827724,
-    "start": "2026-12-11T20:50:27+02:00",
-    "end": "2026-12-13T20:50:27+02:00"
+    "start_ms": 1797015632221,
+    "end_ms": 1797188432221,
+    "start": "2026-12-11T21:00:32+02:00",
+    "end": "2026-12-13T21:00:32+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Gaza Strip",
-          "kind": "episode",
-          "start_ms": 1797013815116,
-          "end_ms": 1797015614869,
-          "start": "2026-12-11T20:30:15+02:00",
-          "end": "2026-12-11T21:00:14+02:00",
-          "show": "The War at Home",
-          "year": 2006
-        },
         {
           "title": "Corkscrewed",
           "kind": "episode",
@@ -683,9 +673,9 @@
           "title": "Yardena's First Birthday",
           "kind": "episode",
           "start_ms": 1797185242790,
-          "end_ms": 1797187891455,
+          "end_ms": 1797188749215,
           "start": "2026-12-13T20:07:22+02:00",
-          "end": "2026-12-13T20:51:31+02:00",
+          "end": "2026-12-13T21:05:49+02:00",
           "show": "Traffic Light",
           "year": 2014
         }
@@ -1405,11 +1395,21 @@
           "title": "The Parking Garage",
           "kind": "episode",
           "start_ms": 1797186621096,
-          "end_ms": 1797188044301,
+          "end_ms": 1797188421267,
           "start": "2026-12-13T20:30:21+02:00",
-          "end": "2026-12-13T20:54:04+02:00",
+          "end": "2026-12-13T21:00:21+02:00",
           "show": "Seinfeld",
           "year": 1991
+        },
+        {
+          "title": "The Pez Dispenser",
+          "kind": "episode",
+          "start_ms": 1797188421267,
+          "end_ms": 1797189021267,
+          "start": "2026-12-13T21:00:21+02:00",
+          "end": "2026-12-13T21:10:21+02:00",
+          "show": "Seinfeld",
+          "year": 1992
         }
       ]
     },
@@ -1545,10 +1545,19 @@
           "title": "Harry Potter and the Prisoner of Azkaban",
           "kind": "movie",
           "start_ms": 1797178076220,
-          "end_ms": 1797187853484,
+          "end_ms": 1797187883260,
           "start": "2026-12-13T18:07:56+02:00",
-          "end": "2026-12-13T20:50:53+02:00",
+          "end": "2026-12-13T20:51:23+02:00",
           "year": 2004
+        },
+        {
+          "title": "Harry Potter and the Goblet of Fire",
+          "kind": "movie",
+          "start_ms": 1797187883260,
+          "end_ms": 1797188483260,
+          "start": "2026-12-13T20:51:23+02:00",
+          "end": "2026-12-13T21:01:23+02:00",
+          "year": 2005
         }
       ]
     },
@@ -1784,9 +1793,9 @@
           "title": "The Pink Panther Strikes Again",
           "kind": "movie",
           "start_ms": 1797186678109,
-          "end_ms": 1797187953819,
+          "end_ms": 1797188691089,
           "start": "2026-12-13T20:31:18+02:00",
-          "end": "2026-12-13T20:52:33+02:00",
+          "end": "2026-12-13T21:04:51+02:00",
           "year": 1976
         }
       ]
