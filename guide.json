@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-11T20:00:41+02:00",
-  "generated_at_ms": 1797012041554,
+  "generated_at": "2026-12-11T20:10:10+02:00",
+  "generated_at_ms": 1797012610712,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797012005978,
-    "end_ms": 1797184805978,
-    "start": "2026-12-11T20:00:05+02:00",
-    "end": "2026-12-13T20:00:05+02:00"
+    "start_ms": 1797012610463,
+    "end_ms": 1797185410463,
+    "start": "2026-12-11T20:10:10+02:00",
+    "end": "2026-12-13T20:10:10+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Be Careful What You Wish For",
-          "kind": "episode",
-          "start_ms": 1797010229952,
-          "end_ms": 1797012029930,
-          "start": "2026-12-11T19:30:29+02:00",
-          "end": "2026-12-11T20:00:29+02:00",
-          "show": "The War at Home",
-          "year": 2006
-        },
         {
           "title": "Love This",
           "kind": "episode",
@@ -693,9 +683,19 @@
           "title": "Hefer Gets a Degree",
           "kind": "episode",
           "start_ms": 1797181642798,
-          "end_ms": 1797185212697,
+          "end_ms": 1797185242790,
           "start": "2026-12-13T19:07:22+02:00",
-          "end": "2026-12-13T20:06:52+02:00",
+          "end": "2026-12-13T20:07:22+02:00",
+          "show": "Traffic Light",
+          "year": 2014
+        },
+        {
+          "title": "Yardena's First Birthday",
+          "kind": "episode",
+          "start_ms": 1797185242790,
+          "end_ms": 1797185842790,
+          "start": "2026-12-13T20:07:22+02:00",
+          "end": "2026-12-13T20:17:22+02:00",
           "show": "Traffic Light",
           "year": 2014
         }
@@ -705,16 +705,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "Seinfeld.S06E01.The.Chaperone",
-          "kind": "episode",
-          "start_ms": 1797010232574,
-          "end_ms": 1797012203712,
-          "start": "2026-12-11T19:30:32+02:00",
-          "end": "2026-12-11T20:03:23+02:00",
-          "show": "Seinfeld",
-          "year": 2007
-        },
         {
           "title": "Seinfeld.S06E02.The.Big.Salad",
           "kind": "episode",
@@ -1415,11 +1405,21 @@
           "title": "The Boyfriend (1)",
           "kind": "episode",
           "start_ms": 1797183020840,
-          "end_ms": 1797184806291,
+          "end_ms": 1797184993365,
           "start": "2026-12-13T19:30:20+02:00",
-          "end": "2026-12-13T20:00:06+02:00",
+          "end": "2026-12-13T20:03:13+02:00",
           "show": "Seinfeld",
           "year": 1992
+        },
+        {
+          "title": "The Chinese Restaurant",
+          "kind": "episode",
+          "start_ms": 1797184993365,
+          "end_ms": 1797185593365,
+          "start": "2026-12-13T20:03:13+02:00",
+          "end": "2026-12-13T20:13:13+02:00",
+          "show": "Seinfeld",
+          "year": 1991
         }
       ]
     },
@@ -1564,9 +1564,9 @@
           "title": "Harry Potter and the Prisoner of Azkaban",
           "kind": "movie",
           "start_ms": 1797178076220,
-          "end_ms": 1797184924217,
+          "end_ms": 1797185670546,
           "start": "2026-12-13T18:07:56+02:00",
-          "end": "2026-12-13T20:02:04+02:00",
+          "end": "2026-12-13T20:14:30+02:00",
           "year": 2004
         }
       ]
@@ -1803,9 +1803,9 @@
           "title": "The Return of the Pink Panther",
           "kind": "movie",
           "start_ms": 1797178436791,
-          "end_ms": 1797185403620,
+          "end_ms": 1797185485633,
           "start": "2026-12-13T18:13:56+02:00",
-          "end": "2026-12-13T20:10:03+02:00",
+          "end": "2026-12-13T20:11:25+02:00",
           "year": 1975
         }
       ]
