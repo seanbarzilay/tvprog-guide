@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-11T21:00:32+02:00",
-  "generated_at_ms": 1797015632363,
+  "generated_at": "2026-12-11T21:10:36+02:00",
+  "generated_at_ms": 1797016236915,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797015632221,
-    "end_ms": 1797188432221,
-    "start": "2026-12-11T21:00:32+02:00",
-    "end": "2026-12-13T21:00:32+02:00"
+    "start_ms": 1797016236719,
+    "end_ms": 1797189036719,
+    "start": "2026-12-11T21:10:36+02:00",
+    "end": "2026-12-13T21:10:36+02:00"
   },
   "channels": [
     {
@@ -673,11 +673,21 @@
           "title": "Yardena's First Birthday",
           "kind": "episode",
           "start_ms": 1797185242790,
-          "end_ms": 1797188749215,
+          "end_ms": 1797188828099,
           "start": "2026-12-13T20:07:22+02:00",
-          "end": "2026-12-13T21:05:49+02:00",
+          "end": "2026-12-13T21:07:08+02:00",
           "show": "Traffic Light",
           "year": 2014
+        },
+        {
+          "title": "Pilot",
+          "kind": "episode",
+          "start_ms": 1797188828099,
+          "end_ms": 1797189428099,
+          "start": "2026-12-13T21:07:08+02:00",
+          "end": "2026-12-13T21:17:08+02:00",
+          "show": "The War at Home",
+          "year": 2005
         }
       ]
     },
@@ -685,16 +695,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "Seinfeld.S06E04.The.Chinese.Woman",
-          "kind": "episode",
-          "start_ms": 1797013847778,
-          "end_ms": 1797015703727,
-          "start": "2026-12-11T20:30:47+02:00",
-          "end": "2026-12-11T21:01:43+02:00",
-          "show": "Seinfeld",
-          "year": 2007
-        },
         {
           "title": "The Couch",
           "kind": "episode",
@@ -1405,9 +1405,9 @@
           "title": "The Pez Dispenser",
           "kind": "episode",
           "start_ms": 1797188421267,
-          "end_ms": 1797189021267,
+          "end_ms": 1797189147808,
           "start": "2026-12-13T21:00:21+02:00",
-          "end": "2026-12-13T21:10:21+02:00",
+          "end": "2026-12-13T21:12:27+02:00",
           "show": "Seinfeld",
           "year": 1992
         }
@@ -1554,9 +1554,9 @@
           "title": "Harry Potter and the Goblet of Fire",
           "kind": "movie",
           "start_ms": 1797187883260,
-          "end_ms": 1797188483260,
+          "end_ms": 1797189205521,
           "start": "2026-12-13T20:51:23+02:00",
-          "end": "2026-12-13T21:01:23+02:00",
+          "end": "2026-12-13T21:13:25+02:00",
           "year": 2005
         }
       ]
@@ -1793,9 +1793,9 @@
           "title": "The Pink Panther Strikes Again",
           "kind": "movie",
           "start_ms": 1797186678109,
-          "end_ms": 1797188691089,
+          "end_ms": 1797189387100,
           "start": "2026-12-13T20:31:18+02:00",
-          "end": "2026-12-13T21:04:51+02:00",
+          "end": "2026-12-13T21:16:27+02:00",
           "year": 1976
         }
       ]
