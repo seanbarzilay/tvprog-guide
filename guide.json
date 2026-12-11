@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-12T00:32:05+02:00",
-  "generated_at_ms": 1797028325628,
+  "generated_at": "2026-12-12T00:42:10+02:00",
+  "generated_at_ms": 1797028930195,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797028325474,
-    "end_ms": 1797201125474,
-    "start": "2026-12-12T00:32:05+02:00",
-    "end": "2026-12-14T00:32:05+02:00"
+    "start_ms": 1797028929974,
+    "end_ms": 1797201729974,
+    "start": "2026-12-12T00:42:09+02:00",
+    "end": "2026-12-14T00:42:09+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Zero Tolerance",
-          "kind": "episode",
-          "start_ms": 1797026644147,
-          "end_ms": 1797028444147,
-          "start": "2026-12-12T00:04:04+02:00",
-          "end": "2026-12-12T00:34:04+02:00",
-          "show": "The War at Home",
-          "year": 2007
-        },
         {
           "title": "No Weddings and a Funeral",
           "kind": "episode",
@@ -683,9 +673,19 @@
           "title": "Cheers",
           "kind": "episode",
           "start_ms": 1797199627413,
-          "end_ms": 1797201412697,
+          "end_ms": 1797201472674,
           "start": "2026-12-14T00:07:07+02:00",
-          "end": "2026-12-14T00:36:52+02:00",
+          "end": "2026-12-14T00:37:52+02:00",
+          "show": "The War at Home",
+          "year": 2005
+        },
+        {
+          "title": "The Empire Spanks Back",
+          "kind": "episode",
+          "start_ms": 1797201472674,
+          "end_ms": 1797202072674,
+          "start": "2026-12-14T00:37:52+02:00",
+          "end": "2026-12-14T00:47:52+02:00",
           "show": "The War at Home",
           "year": 2005
         }
@@ -1415,9 +1415,9 @@
           "title": "The Junior Mint",
           "kind": "episode",
           "start_ms": 1797201021309,
-          "end_ms": 1797201621309,
+          "end_ms": 1797202415834,
           "start": "2026-12-14T00:30:21+02:00",
-          "end": "2026-12-14T00:40:21+02:00",
+          "end": "2026-12-14T00:53:35+02:00",
           "show": "Seinfeld",
           "year": 1993
         }
@@ -1564,9 +1564,9 @@
           "title": "Harry Potter and the Order of the Phoenix",
           "kind": "movie",
           "start_ms": 1797199117540,
-          "end_ms": 1797201173873,
+          "end_ms": 1797201773873,
           "start": "2026-12-13T23:58:37+02:00",
-          "end": "2026-12-14T00:32:53+02:00",
+          "end": "2026-12-14T00:42:53+02:00",
           "year": 2007
         }
       ]
@@ -1798,6 +1798,15 @@
           "start": "2026-12-13T22:33:01+02:00",
           "end": "2026-12-14T00:32:14+02:00",
           "year": 1978
+        },
+        {
+          "title": "Airplane!",
+          "kind": "movie",
+          "start_ms": 1797201134297,
+          "end_ms": 1797201734297,
+          "start": "2026-12-14T00:32:14+02:00",
+          "end": "2026-12-14T00:42:14+02:00",
+          "year": 1980
         }
       ]
     }
