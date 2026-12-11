@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-11T14:57:53+02:00",
-  "generated_at_ms": 1796993873645,
+  "generated_at": "2026-12-11T15:07:58+02:00",
+  "generated_at_ms": 1796994478183,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796993873468,
-    "end_ms": 1797166673468,
-    "start": "2026-12-11T14:57:53+02:00",
-    "end": "2026-12-13T14:57:53+02:00"
+    "start_ms": 1796994477975,
+    "end_ms": 1797167277975,
+    "start": "2026-12-11T15:07:57+02:00",
+    "end": "2026-12-13T15:07:57+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "13 Going On $30,000",
-          "kind": "episode",
-          "start_ms": 1796992230116,
-          "end_ms": 1796994014016,
-          "start": "2026-12-11T14:30:30+02:00",
-          "end": "2026-12-11T15:00:14+02:00",
-          "show": "The War at Home",
-          "year": 2006
-        },
         {
           "title": "Snow Job",
           "kind": "episode",
@@ -743,9 +733,19 @@
           "title": "The Sausage",
           "kind": "episode",
           "start_ms": 1797163628313,
-          "end_ms": 1797167212697,
+          "end_ms": 1797167228313,
           "start": "2026-12-13T14:07:08+02:00",
-          "end": "2026-12-13T15:06:52+02:00",
+          "end": "2026-12-13T15:07:08+02:00",
+          "show": "Traffic Light",
+          "year": 2014
+        },
+        {
+          "title": "Buying an Appartment",
+          "kind": "episode",
+          "start_ms": 1797167228313,
+          "end_ms": 1797167828313,
+          "start": "2026-12-13T15:07:08+02:00",
+          "end": "2026-12-13T15:17:08+02:00",
           "show": "Traffic Light",
           "year": 2014
         }
@@ -755,16 +755,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Junior Mint",
-          "kind": "episode",
-          "start_ms": 1796992230603,
-          "end_ms": 1796994012885,
-          "start": "2026-12-11T14:30:30+02:00",
-          "end": "2026-12-11T15:00:12+02:00",
-          "show": "Seinfeld",
-          "year": 1993
-        },
         {
           "title": "Seinfeld.S05E01.The.Mango",
           "kind": "episode",
@@ -1465,11 +1455,21 @@
           "title": "Seinfeld.S06E03.The.Pledge.Drive",
           "kind": "episode",
           "start_ms": 1797165036267,
-          "end_ms": 1797166806291,
+          "end_ms": 1797166836243,
           "start": "2026-12-13T14:30:36+02:00",
-          "end": "2026-12-13T15:00:06+02:00",
+          "end": "2026-12-13T15:00:36+02:00",
           "show": "Seinfeld",
           "year": 2007
+        },
+        {
+          "title": "The Secretary",
+          "kind": "episode",
+          "start_ms": 1797166836243,
+          "end_ms": 1797167436243,
+          "start": "2026-12-13T15:00:36+02:00",
+          "end": "2026-12-13T15:10:36+02:00",
+          "show": "Seinfeld",
+          "year": 1994
         }
       ]
     },
@@ -1614,10 +1614,19 @@
           "title": "Harry Potter and the Philosopher's Stone",
           "kind": "movie",
           "start_ms": 1797156045061,
-          "end_ms": 1797166785849,
+          "end_ms": 1797166814976,
           "start": "2026-12-13T12:00:45+02:00",
-          "end": "2026-12-13T14:59:45+02:00",
+          "end": "2026-12-13T15:00:14+02:00",
           "year": 2001
+        },
+        {
+          "title": "Harry Potter and the Chamber of Secrets",
+          "kind": "movie",
+          "start_ms": 1797166814976,
+          "end_ms": 1797167414976,
+          "start": "2026-12-13T15:00:14+02:00",
+          "end": "2026-12-13T15:10:14+02:00",
+          "year": 2002
         }
       ]
     },
@@ -1862,9 +1871,9 @@
           "title": "The Pink Panther",
           "kind": "movie",
           "start_ms": 1797163214933,
-          "end_ms": 1797166751892,
+          "end_ms": 1797167351892,
           "start": "2026-12-13T14:00:14+02:00",
-          "end": "2026-12-13T14:59:11+02:00",
+          "end": "2026-12-13T15:09:11+02:00",
           "year": 1963
         }
       ]
