@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-11T22:11:03+02:00",
-  "generated_at_ms": 1797019863430,
+  "generated_at": "2026-12-11T22:21:07+02:00",
+  "generated_at_ms": 1797020467642,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797019863229,
-    "end_ms": 1797192663229,
-    "start": "2026-12-11T22:11:03+02:00",
-    "end": "2026-12-13T22:11:03+02:00"
+    "start_ms": 1797020467469,
+    "end_ms": 1797193267469,
+    "start": "2026-12-11T22:21:07+02:00",
+    "end": "2026-12-13T22:21:07+02:00"
   },
   "channels": [
     {
@@ -683,9 +683,9 @@
           "title": "High Crimes",
           "kind": "episode",
           "start_ms": 1797192427697,
-          "end_ms": 1797193027697,
+          "end_ms": 1797193834543,
           "start": "2026-12-13T22:07:07+02:00",
-          "end": "2026-12-13T22:17:07+02:00",
+          "end": "2026-12-13T22:30:34+02:00",
           "show": "The War at Home",
           "year": 2005
         }
@@ -1405,9 +1405,9 @@
           "title": "The Parking Space",
           "kind": "episode",
           "start_ms": 1797192153519,
-          "end_ms": 1797192753519,
+          "end_ms": 1797193423475,
           "start": "2026-12-13T22:02:33+02:00",
-          "end": "2026-12-13T22:12:33+02:00",
+          "end": "2026-12-13T22:23:43+02:00",
           "show": "Seinfeld",
           "year": 1992
         }
@@ -1554,9 +1554,9 @@
           "title": "Harry Potter and the Goblet of Fire",
           "kind": "movie",
           "start_ms": 1797187883260,
-          "end_ms": 1797192749400,
+          "end_ms": 1797193431302,
           "start": "2026-12-13T20:51:23+02:00",
-          "end": "2026-12-13T22:12:29+02:00",
+          "end": "2026-12-13T22:23:51+02:00",
           "year": 2005
         }
       ]
@@ -1565,15 +1565,6 @@
       "number": 124,
       "name": "Slapstick Movies",
       "programs": [
-        {
-          "title": "The Naked Gun 2½: The Smell of Fear",
-          "kind": "movie",
-          "start_ms": 1797014245752,
-          "end_ms": 1797020255939,
-          "start": "2026-12-11T20:37:25+02:00",
-          "end": "2026-12-11T22:17:35+02:00",
-          "year": 1991
-        },
         {
           "title": "Encino Man",
           "kind": "movie",
@@ -1793,9 +1784,9 @@
           "title": "The Pink Panther Strikes Again",
           "kind": "movie",
           "start_ms": 1797186678109,
-          "end_ms": 1797192907578,
+          "end_ms": 1797193618570,
           "start": "2026-12-13T20:31:18+02:00",
-          "end": "2026-12-13T22:15:07+02:00",
+          "end": "2026-12-13T22:26:58+02:00",
           "year": 1976
         }
       ]
