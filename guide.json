@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-12T01:02:19+02:00",
-  "generated_at_ms": 1797030139186,
+  "generated_at": "2026-12-12T01:12:23+02:00",
+  "generated_at_ms": 1797030743672,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797030138990,
-    "end_ms": 1797202938990,
-    "start": "2026-12-12T01:02:18+02:00",
-    "end": "2026-12-14T01:02:18+02:00"
+    "start_ms": 1797030743474,
+    "end_ms": 1797203543474,
+    "start": "2026-12-12T01:12:23+02:00",
+    "end": "2026-12-14T01:12:23+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "No Weddings and a Funeral",
-          "kind": "episode",
-          "start_ms": 1797028444147,
-          "end_ms": 1797030244232,
-          "start": "2026-12-12T00:34:04+02:00",
-          "end": "2026-12-12T01:04:04+02:00",
-          "show": "The War at Home",
-          "year": 2007
-        },
         {
           "title": "Kenny Doesn't Live Here Anymore",
           "kind": "episode",
@@ -683,9 +673,19 @@
           "title": "The Empire Spanks Back",
           "kind": "episode",
           "start_ms": 1797201472674,
-          "end_ms": 1797203212697,
+          "end_ms": 1797203362442,
           "start": "2026-12-14T00:37:52+02:00",
-          "end": "2026-12-14T01:06:52+02:00",
+          "end": "2026-12-14T01:09:22+02:00",
+          "show": "The War at Home",
+          "year": 2005
+        },
+        {
+          "title": "Dave Get Your Gun",
+          "kind": "episode",
+          "start_ms": 1797203362442,
+          "end_ms": 1797203962442,
+          "start": "2026-12-14T01:09:22+02:00",
+          "end": "2026-12-14T01:19:22+02:00",
           "show": "The War at Home",
           "year": 2005
         }
@@ -695,16 +695,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Highlights of 100 (1) / The Highlights of 100 (2)",
-          "kind": "episode",
-          "start_ms": 1797026477792,
-          "end_ms": 1797030179863,
-          "start": "2026-12-12T00:01:17+02:00",
-          "end": "2026-12-12T01:02:59+02:00",
-          "show": "Seinfeld",
-          "year": 1995
-        },
         {
           "title": "The Beard",
           "kind": "episode",
@@ -1425,9 +1415,9 @@
           "title": "The Marine Biologist",
           "kind": "episode",
           "start_ms": 1797202822498,
-          "end_ms": 1797203422498,
+          "end_ms": 1797204231070,
           "start": "2026-12-14T01:00:22+02:00",
-          "end": "2026-12-14T01:10:22+02:00",
+          "end": "2026-12-14T01:23:51+02:00",
           "show": "Seinfeld",
           "year": 1994
         }
@@ -1574,9 +1564,9 @@
           "title": "Harry Potter and the Order of the Phoenix",
           "kind": "movie",
           "start_ms": 1797199117540,
-          "end_ms": 1797203221271,
+          "end_ms": 1797203926044,
           "start": "2026-12-13T23:58:37+02:00",
-          "end": "2026-12-14T01:07:01+02:00",
+          "end": "2026-12-14T01:18:46+02:00",
           "year": 2007
         }
       ]
@@ -1813,9 +1803,9 @@
           "title": "Airplane!",
           "kind": "movie",
           "start_ms": 1797201134297,
-          "end_ms": 1797203164885,
+          "end_ms": 1797203913805,
           "start": "2026-12-14T00:32:14+02:00",
-          "end": "2026-12-14T01:06:04+02:00",
+          "end": "2026-12-14T01:18:33+02:00",
           "year": 1980
         }
       ]
