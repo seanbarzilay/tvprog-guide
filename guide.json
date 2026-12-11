@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-11T13:27:13+02:00",
-  "generated_at_ms": 1796988433930,
+  "generated_at": "2026-12-11T13:37:18+02:00",
+  "generated_at_ms": 1796989038141,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796988433731,
-    "end_ms": 1797161233731,
-    "start": "2026-12-11T13:27:13+02:00",
-    "end": "2026-12-13T13:27:13+02:00"
+    "start_ms": 1796989037966,
+    "end_ms": 1797161837966,
+    "start": "2026-12-11T13:37:17+02:00",
+    "end": "2026-12-13T13:37:17+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Looney Tunes",
-          "kind": "episode",
-          "start_ms": 1796986806291,
-          "end_ms": 1796988615018,
-          "start": "2026-12-11T13:00:06+02:00",
-          "end": "2026-12-11T13:30:15+02:00",
-          "show": "The War at Home",
-          "year": 2006
-        },
         {
           "title": "Oh, Grow Up",
           "kind": "episode",
@@ -763,9 +753,9 @@
           "title": "An Operation in Gaza",
           "kind": "episode",
           "start_ms": 1797160027737,
-          "end_ms": 1797161331623,
+          "end_ms": 1797162072565,
           "start": "2026-12-13T13:07:07+02:00",
-          "end": "2026-12-13T13:28:51+02:00",
+          "end": "2026-12-13T13:41:12+02:00",
           "show": "Traffic Light",
           "year": 2014
         }
@@ -775,16 +765,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Watch",
-          "kind": "episode",
-          "start_ms": 1796986815046,
-          "end_ms": 1796988711168,
-          "start": "2026-12-11T13:00:15+02:00",
-          "end": "2026-12-11T13:31:51+02:00",
-          "show": "Seinfeld",
-          "year": 1992
-        },
         {
           "title": "The Opera",
           "kind": "episode",
@@ -1485,11 +1465,21 @@
           "title": "The Letter",
           "kind": "episode",
           "start_ms": 1797159633279,
-          "end_ms": 1797161406291,
+          "end_ms": 1797161557612,
           "start": "2026-12-13T13:00:33+02:00",
-          "end": "2026-12-13T13:30:06+02:00",
+          "end": "2026-12-13T13:32:37+02:00",
           "show": "Seinfeld",
           "year": 1992
+        },
+        {
+          "title": "The Opposite",
+          "kind": "episode",
+          "start_ms": 1797161557612,
+          "end_ms": 1797162157612,
+          "start": "2026-12-13T13:32:37+02:00",
+          "end": "2026-12-13T13:42:37+02:00",
+          "show": "Seinfeld",
+          "year": 1994
         }
       ]
     },
@@ -1634,9 +1624,9 @@
           "title": "Harry Potter and the Philosopher's Stone",
           "kind": "movie",
           "start_ms": 1797156045061,
-          "end_ms": 1797161543627,
+          "end_ms": 1797162280204,
           "start": "2026-12-13T12:00:45+02:00",
-          "end": "2026-12-13T13:32:23+02:00",
+          "end": "2026-12-13T13:44:40+02:00",
           "year": 2001
         }
       ]
@@ -1882,9 +1872,9 @@
           "title": "The Kid",
           "kind": "movie",
           "start_ms": 1797156089538,
-          "end_ms": 1797161630905,
+          "end_ms": 1797162357407,
           "start": "2026-12-13T12:01:29+02:00",
-          "end": "2026-12-13T13:33:50+02:00",
+          "end": "2026-12-13T13:45:57+02:00",
           "year": 1921
         }
       ]
