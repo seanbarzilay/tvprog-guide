@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-11T15:07:58+02:00",
-  "generated_at_ms": 1796994478183,
+  "generated_at": "2026-12-11T15:18:02+02:00",
+  "generated_at_ms": 1796995082647,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796994477975,
-    "end_ms": 1797167277975,
-    "start": "2026-12-11T15:07:57+02:00",
-    "end": "2026-12-13T15:07:57+02:00"
+    "start_ms": 1796995082463,
+    "end_ms": 1797167882463,
+    "start": "2026-12-11T15:18:02+02:00",
+    "end": "2026-12-13T15:18:02+02:00"
   },
   "channels": [
     {
@@ -743,9 +743,9 @@
           "title": "Buying an Appartment",
           "kind": "episode",
           "start_ms": 1797167228313,
-          "end_ms": 1797167828313,
+          "end_ms": 1797167954913,
           "start": "2026-12-13T15:07:08+02:00",
-          "end": "2026-12-13T15:17:08+02:00",
+          "end": "2026-12-13T15:19:14+02:00",
           "show": "Traffic Light",
           "year": 2014
         }
@@ -1465,9 +1465,9 @@
           "title": "The Secretary",
           "kind": "episode",
           "start_ms": 1797166836243,
-          "end_ms": 1797167436243,
+          "end_ms": 1797168292562,
           "start": "2026-12-13T15:00:36+02:00",
-          "end": "2026-12-13T15:10:36+02:00",
+          "end": "2026-12-13T15:24:52+02:00",
           "show": "Seinfeld",
           "year": 1994
         }
@@ -1477,15 +1477,6 @@
       "number": 123,
       "name": "Harry Potter",
       "programs": [
-        {
-          "title": "Fantastic Beasts and Where to Find Them",
-          "kind": "movie",
-          "start_ms": 1796985506312,
-          "end_ms": 1796995001433,
-          "start": "2026-12-11T12:38:26+02:00",
-          "end": "2026-12-11T15:16:41+02:00",
-          "year": 2016
-        },
         {
           "title": "Fantastic Beasts: The Crimes of Grindelwald",
           "kind": "movie",
@@ -1623,9 +1614,9 @@
           "title": "Harry Potter and the Chamber of Secrets",
           "kind": "movie",
           "start_ms": 1797166814976,
-          "end_ms": 1797167414976,
+          "end_ms": 1797168131038,
           "start": "2026-12-13T15:00:14+02:00",
-          "end": "2026-12-13T15:10:14+02:00",
+          "end": "2026-12-13T15:22:11+02:00",
           "year": 2002
         }
       ]
@@ -1634,15 +1625,6 @@
       "number": 124,
       "name": "Slapstick Movies",
       "programs": [
-        {
-          "title": "Ernest Goes to Jail",
-          "kind": "movie",
-          "start_ms": 1796989335007,
-          "end_ms": 1796995047004,
-          "start": "2026-12-11T13:42:15+02:00",
-          "end": "2026-12-11T15:17:27+02:00",
-          "year": 1990
-        },
         {
           "title": "Home Alone",
           "kind": "movie",
@@ -1871,9 +1853,9 @@
           "title": "The Pink Panther",
           "kind": "movie",
           "start_ms": 1797163214933,
-          "end_ms": 1797167351892,
+          "end_ms": 1797168082004,
           "start": "2026-12-13T14:00:14+02:00",
-          "end": "2026-12-13T15:09:11+02:00",
+          "end": "2026-12-13T15:21:22+02:00",
           "year": 1963
         }
       ]
