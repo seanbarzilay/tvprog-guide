@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-11T20:30:19+02:00",
-  "generated_at_ms": 1797013819428,
+  "generated_at": "2026-12-11T20:40:23+02:00",
+  "generated_at_ms": 1797014423669,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797013819226,
-    "end_ms": 1797186619226,
-    "start": "2026-12-11T20:30:19+02:00",
-    "end": "2026-12-13T20:30:19+02:00"
+    "start_ms": 1797014423474,
+    "end_ms": 1797187223474,
+    "start": "2026-12-11T20:40:23+02:00",
+    "end": "2026-12-13T20:40:23+02:00"
   },
   "channels": [
     {
@@ -683,9 +683,9 @@
           "title": "Yardena's First Birthday",
           "kind": "episode",
           "start_ms": 1797185242790,
-          "end_ms": 1797186621656,
+          "end_ms": 1797187291455,
           "start": "2026-12-13T20:07:22+02:00",
-          "end": "2026-12-13T20:30:21+02:00",
+          "end": "2026-12-13T20:41:31+02:00",
           "show": "Traffic Light",
           "year": 2014
         }
@@ -695,16 +695,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "Seinfeld.S06E02.The.Big.Salad",
-          "kind": "episode",
-          "start_ms": 1797012203712,
-          "end_ms": 1797013847778,
-          "start": "2026-12-11T20:03:23+02:00",
-          "end": "2026-12-11T20:30:47+02:00",
-          "show": "Seinfeld",
-          "year": 2007
-        },
         {
           "title": "Seinfeld.S06E04.The.Chinese.Woman",
           "kind": "episode",
@@ -1410,6 +1400,16 @@
           "end": "2026-12-13T20:30:21+02:00",
           "show": "Seinfeld",
           "year": 1991
+        },
+        {
+          "title": "The Parking Garage",
+          "kind": "episode",
+          "start_ms": 1797186621096,
+          "end_ms": 1797187348901,
+          "start": "2026-12-13T20:30:21+02:00",
+          "end": "2026-12-13T20:42:28+02:00",
+          "show": "Seinfeld",
+          "year": 1991
         }
       ]
     },
@@ -1417,15 +1417,6 @@
       "number": 123,
       "name": "Harry Potter",
       "programs": [
-        {
-          "title": "Fantastic Beasts: The Secrets of Dumbledore",
-          "kind": "movie",
-          "start_ms": 1797004403663,
-          "end_ms": 1797014413583,
-          "start": "2026-12-11T17:53:23+02:00",
-          "end": "2026-12-11T20:40:13+02:00",
-          "year": 2022
-        },
         {
           "title": "Harry Potter and the Philosopher's Stone",
           "kind": "movie",
@@ -1554,9 +1545,9 @@
           "title": "Harry Potter and the Prisoner of Azkaban",
           "kind": "movie",
           "start_ms": 1797178076220,
-          "end_ms": 1797187028760,
+          "end_ms": 1797187853484,
           "start": "2026-12-13T18:07:56+02:00",
-          "end": "2026-12-13T20:37:08+02:00",
+          "end": "2026-12-13T20:50:53+02:00",
           "year": 2004
         }
       ]
@@ -1565,15 +1556,6 @@
       "number": 124,
       "name": "Slapstick Movies",
       "programs": [
-        {
-          "title": "Ernest Scared Stupid",
-          "kind": "movie",
-          "start_ms": 1797007807604,
-          "end_ms": 1797014245752,
-          "start": "2026-12-11T18:50:07+02:00",
-          "end": "2026-12-11T20:37:25+02:00",
-          "year": 1991
-        },
         {
           "title": "The Naked Gun 2½: The Smell of Fear",
           "kind": "movie",
@@ -1797,6 +1779,15 @@
           "start": "2026-12-13T18:13:56+02:00",
           "end": "2026-12-13T20:31:18+02:00",
           "year": 1975
+        },
+        {
+          "title": "The Pink Panther Strikes Again",
+          "kind": "movie",
+          "start_ms": 1797186678109,
+          "end_ms": 1797187278109,
+          "start": "2026-12-13T20:31:18+02:00",
+          "end": "2026-12-13T20:41:18+02:00",
+          "year": 1976
         }
       ]
     }
