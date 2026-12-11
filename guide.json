@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-11T11:26:21+02:00",
-  "generated_at_ms": 1796981181881,
+  "generated_at": "2026-12-11T11:36:26+02:00",
+  "generated_at_ms": 1796981786257,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1796981181480,
-    "end_ms": 1797153981480,
-    "start": "2026-12-11T11:26:21+02:00",
-    "end": "2026-12-13T11:26:21+02:00"
+    "start_ms": 1796981785983,
+    "end_ms": 1797154585983,
+    "start": "2026-12-11T11:36:25+02:00",
+    "end": "2026-12-13T11:36:25+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "It's a Living",
-          "kind": "episode",
-          "start_ms": 1796979614976,
-          "end_ms": 1796981518421,
-          "start": "2026-12-11T11:00:14+02:00",
-          "end": "2026-12-11T11:31:58+02:00",
-          "show": "The War at Home",
-          "year": 2006
-        },
         {
           "title": "Gimme A Break",
           "kind": "episode",
@@ -783,9 +773,9 @@
           "title": "Sex Because We Have To",
           "kind": "episode",
           "start_ms": 1797152827766,
-          "end_ms": 1797154158404,
+          "end_ms": 1797154923955,
           "start": "2026-12-13T11:07:07+02:00",
-          "end": "2026-12-13T11:29:18+02:00",
+          "end": "2026-12-13T11:42:03+02:00",
           "show": "Traffic Light",
           "year": 2014
         }
@@ -795,16 +785,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Boyfriend (1)",
-          "kind": "episode",
-          "start_ms": 1796979689907,
-          "end_ms": 1796981429973,
-          "start": "2026-12-11T11:01:29+02:00",
-          "end": "2026-12-11T11:30:29+02:00",
-          "show": "Seinfeld",
-          "year": 1992
-        },
         {
           "title": "The Boyfriend (2)",
           "kind": "episode",
@@ -1505,11 +1485,21 @@
           "title": "The Phone Message",
           "kind": "episode",
           "start_ms": 1797152672380,
-          "end_ms": 1797154078625,
+          "end_ms": 1797154278556,
           "start": "2026-12-13T11:04:32+02:00",
-          "end": "2026-12-13T11:27:58+02:00",
+          "end": "2026-12-13T11:31:18+02:00",
           "show": "Seinfeld",
           "year": 1991
+        },
+        {
+          "title": "Seinfeld.S02E05.The.Jacket",
+          "kind": "episode",
+          "start_ms": 1797154278556,
+          "end_ms": 1797154878556,
+          "start": "2026-12-13T11:31:18+02:00",
+          "end": "2026-12-13T11:41:18+02:00",
+          "show": "Seinfeld",
+          "year": 2007
         }
       ]
     },
