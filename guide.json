@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-11T22:21:07+02:00",
-  "generated_at_ms": 1797020467642,
+  "generated_at": "2026-12-11T22:31:11+02:00",
+  "generated_at_ms": 1797021071910,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797020467469,
-    "end_ms": 1797193267469,
-    "start": "2026-12-11T22:21:07+02:00",
-    "end": "2026-12-13T22:21:07+02:00"
+    "start_ms": 1797021071717,
+    "end_ms": 1797193871717,
+    "start": "2026-12-11T22:31:11+02:00",
+    "end": "2026-12-13T22:31:11+02:00"
   },
   "channels": [
     {
@@ -683,9 +683,9 @@
           "title": "High Crimes",
           "kind": "episode",
           "start_ms": 1797192427697,
-          "end_ms": 1797193834543,
+          "end_ms": 1797194212697,
           "start": "2026-12-13T22:07:07+02:00",
-          "end": "2026-12-13T22:30:34+02:00",
+          "end": "2026-12-13T22:36:52+02:00",
           "show": "The War at Home",
           "year": 2005
         }
@@ -695,16 +695,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Soup",
-          "kind": "episode",
-          "start_ms": 1797019247708,
-          "end_ms": 1797021033660,
-          "start": "2026-12-11T22:00:47+02:00",
-          "end": "2026-12-11T22:30:33+02:00",
-          "show": "Seinfeld",
-          "year": 1994
-        },
         {
           "title": "The Race",
           "kind": "episode",
@@ -1405,9 +1395,19 @@
           "title": "The Parking Space",
           "kind": "episode",
           "start_ms": 1797192153519,
-          "end_ms": 1797193423475,
+          "end_ms": 1797193821160,
           "start": "2026-12-13T22:02:33+02:00",
-          "end": "2026-12-13T22:23:43+02:00",
+          "end": "2026-12-13T22:30:21+02:00",
+          "show": "Seinfeld",
+          "year": 1992
+        },
+        {
+          "title": "The Bubble Boy",
+          "kind": "episode",
+          "start_ms": 1797193821160,
+          "end_ms": 1797194421160,
+          "start": "2026-12-13T22:30:21+02:00",
+          "end": "2026-12-13T22:40:21+02:00",
           "show": "Seinfeld",
           "year": 1992
         }
@@ -1554,9 +1554,9 @@
           "title": "Harry Potter and the Goblet of Fire",
           "kind": "movie",
           "start_ms": 1797187883260,
-          "end_ms": 1797193431302,
+          "end_ms": 1797194124192,
           "start": "2026-12-13T20:51:23+02:00",
-          "end": "2026-12-13T22:23:51+02:00",
+          "end": "2026-12-13T22:35:24+02:00",
           "year": 2005
         }
       ]
@@ -1784,9 +1784,9 @@
           "title": "The Pink Panther Strikes Again",
           "kind": "movie",
           "start_ms": 1797186678109,
-          "end_ms": 1797193618570,
+          "end_ms": 1797193889101,
           "start": "2026-12-13T20:31:18+02:00",
-          "end": "2026-12-13T22:26:58+02:00",
+          "end": "2026-12-13T22:31:29+02:00",
           "year": 1976
         }
       ]
