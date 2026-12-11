@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-11T23:31:38+02:00",
-  "generated_at_ms": 1797024698678,
+  "generated_at": "2026-12-11T23:41:43+02:00",
+  "generated_at_ms": 1797025303178,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797024698473,
-    "end_ms": 1797197498473,
-    "start": "2026-12-11T23:31:38+02:00",
-    "end": "2026-12-13T23:31:38+02:00"
+    "start_ms": 1797025302981,
+    "end_ms": 1797198102981,
+    "start": "2026-12-11T23:41:42+02:00",
+    "end": "2026-12-13T23:41:42+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "It's Not Easy Being Green",
-          "kind": "episode",
-          "start_ms": 1797023043955,
-          "end_ms": 1797024859059,
-          "start": "2026-12-11T23:04:03+02:00",
-          "end": "2026-12-11T23:34:19+02:00",
-          "show": "The War at Home",
-          "year": 2007
-        },
         {
           "title": "A Lower-Middle-Upper-Middle-Class Problem",
           "kind": "episode",
@@ -683,9 +673,19 @@
           "title": "Like a Virgin",
           "kind": "episode",
           "start_ms": 1797196042882,
-          "end_ms": 1797197812697,
+          "end_ms": 1797197842743,
           "start": "2026-12-13T23:07:22+02:00",
-          "end": "2026-12-13T23:36:52+02:00",
+          "end": "2026-12-13T23:37:22+02:00",
+          "show": "The War at Home",
+          "year": 2005
+        },
+        {
+          "title": "The Bigger They Come",
+          "kind": "episode",
+          "start_ms": 1797197842743,
+          "end_ms": 1797198442743,
+          "start": "2026-12-13T23:37:22+02:00",
+          "end": "2026-12-13T23:47:22+02:00",
           "show": "The War at Home",
           "year": 2005
         }
@@ -1405,9 +1405,9 @@
           "title": "The Outing",
           "kind": "episode",
           "start_ms": 1797197421360,
-          "end_ms": 1797198021360,
+          "end_ms": 1797198795913,
           "start": "2026-12-13T23:30:21+02:00",
-          "end": "2026-12-13T23:40:21+02:00",
+          "end": "2026-12-13T23:53:15+02:00",
           "show": "Seinfeld",
           "year": 1993
         }
@@ -1417,15 +1417,6 @@
       "number": 123,
       "name": "Harry Potter",
       "programs": [
-        {
-          "title": "Harry Potter and the Philosopher's Stone",
-          "kind": "movie",
-          "start_ms": 1797014413583,
-          "end_ms": 1797025257980,
-          "start": "2026-12-11T20:40:13+02:00",
-          "end": "2026-12-11T23:40:57+02:00",
-          "year": 2001
-        },
         {
           "title": "Harry Potter and the Chamber of Secrets",
           "kind": "movie",
@@ -1554,9 +1545,9 @@
           "title": "Harry Potter and the Goblet of Fire",
           "kind": "movie",
           "start_ms": 1797187883260,
-          "end_ms": 1797197756471,
+          "end_ms": 1797198496746,
           "start": "2026-12-13T20:51:23+02:00",
-          "end": "2026-12-13T23:35:56+02:00",
+          "end": "2026-12-13T23:48:16+02:00",
           "year": 2005
         }
       ]
@@ -1793,9 +1784,9 @@
           "title": "Revenge of the Pink Panther",
           "kind": "movie",
           "start_ms": 1797193981529,
-          "end_ms": 1797198089150,
+          "end_ms": 1797198188827,
           "start": "2026-12-13T22:33:01+02:00",
-          "end": "2026-12-13T23:41:29+02:00",
+          "end": "2026-12-13T23:43:08+02:00",
           "year": 1978
         }
       ]
