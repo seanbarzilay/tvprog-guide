@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-11T20:20:14+02:00",
-  "generated_at_ms": 1797013214928,
+  "generated_at": "2026-12-11T20:30:19+02:00",
+  "generated_at_ms": 1797013819428,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797013214715,
-    "end_ms": 1797186014715,
-    "start": "2026-12-11T20:20:14+02:00",
-    "end": "2026-12-13T20:20:14+02:00"
+    "start_ms": 1797013819226,
+    "end_ms": 1797186619226,
+    "start": "2026-12-11T20:30:19+02:00",
+    "end": "2026-12-13T20:30:19+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Love This",
-          "kind": "episode",
-          "start_ms": 1797012029930,
-          "end_ms": 1797013815116,
-          "start": "2026-12-11T20:00:29+02:00",
-          "end": "2026-12-11T20:30:15+02:00",
-          "show": "The War at Home",
-          "year": 2006
-        },
         {
           "title": "Gaza Strip",
           "kind": "episode",
@@ -693,9 +683,9 @@
           "title": "Yardena's First Birthday",
           "kind": "episode",
           "start_ms": 1797185242790,
-          "end_ms": 1797186517071,
+          "end_ms": 1797186621656,
           "start": "2026-12-13T20:07:22+02:00",
-          "end": "2026-12-13T20:28:37+02:00",
+          "end": "2026-12-13T20:30:21+02:00",
           "show": "Traffic Light",
           "year": 2014
         }
@@ -1415,9 +1405,9 @@
           "title": "The Chinese Restaurant",
           "kind": "episode",
           "start_ms": 1797184993365,
-          "end_ms": 1797186434737,
+          "end_ms": 1797186621096,
           "start": "2026-12-13T20:03:13+02:00",
-          "end": "2026-12-13T20:27:14+02:00",
+          "end": "2026-12-13T20:30:21+02:00",
           "show": "Seinfeld",
           "year": 1991
         }
@@ -1564,9 +1554,9 @@
           "title": "Harry Potter and the Prisoner of Azkaban",
           "kind": "movie",
           "start_ms": 1797178076220,
-          "end_ms": 1797186346268,
+          "end_ms": 1797187028760,
           "start": "2026-12-13T18:07:56+02:00",
-          "end": "2026-12-13T20:25:46+02:00",
+          "end": "2026-12-13T20:37:08+02:00",
           "year": 2004
         }
       ]
@@ -1803,9 +1793,9 @@
           "title": "The Return of the Pink Panther",
           "kind": "movie",
           "start_ms": 1797178436791,
-          "end_ms": 1797186085633,
+          "end_ms": 1797186678109,
           "start": "2026-12-13T18:13:56+02:00",
-          "end": "2026-12-13T20:21:25+02:00",
+          "end": "2026-12-13T20:31:18+02:00",
           "year": 1975
         }
       ]
