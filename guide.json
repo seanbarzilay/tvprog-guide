@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-12T01:22:27+02:00",
-  "generated_at_ms": 1797031347923,
+  "generated_at": "2026-12-12T01:32:32+02:00",
+  "generated_at_ms": 1797031952426,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797031347735,
-    "end_ms": 1797204147735,
-    "start": "2026-12-12T01:22:27+02:00",
-    "end": "2026-12-14T01:22:27+02:00"
+    "start_ms": 1797031952231,
+    "end_ms": 1797204752231,
+    "start": "2026-12-12T01:32:32+02:00",
+    "end": "2026-12-14T01:32:32+02:00"
   },
   "channels": [
     {
@@ -683,9 +683,9 @@
           "title": "Dave Get Your Gun",
           "kind": "episode",
           "start_ms": 1797203362442,
-          "end_ms": 1797204727605,
+          "end_ms": 1797204968833,
           "start": "2026-12-14T01:09:22+02:00",
-          "end": "2026-12-14T01:32:07+02:00",
+          "end": "2026-12-14T01:36:08+02:00",
           "show": "The War at Home",
           "year": 2005
         }
@@ -695,16 +695,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Beard",
-          "kind": "episode",
-          "start_ms": 1797030179863,
-          "end_ms": 1797031832595,
-          "start": "2026-12-12T01:02:59+02:00",
-          "end": "2026-12-12T01:30:32+02:00",
-          "show": "Seinfeld",
-          "year": 1995
-        },
         {
           "title": "The Jimmy",
           "kind": "episode",
@@ -1415,9 +1405,19 @@
           "title": "The Marine Biologist",
           "kind": "episode",
           "start_ms": 1797202822498,
-          "end_ms": 1797204231070,
+          "end_ms": 1797204621407,
           "start": "2026-12-14T01:00:22+02:00",
-          "end": "2026-12-14T01:23:51+02:00",
+          "end": "2026-12-14T01:30:21+02:00",
+          "show": "Seinfeld",
+          "year": 1994
+        },
+        {
+          "title": "The Hamptons",
+          "kind": "episode",
+          "start_ms": 1797204621407,
+          "end_ms": 1797205221407,
+          "start": "2026-12-14T01:30:21+02:00",
+          "end": "2026-12-14T01:40:21+02:00",
           "show": "Seinfeld",
           "year": 1994
         }
@@ -1564,9 +1564,9 @@
           "title": "Harry Potter and the Order of the Phoenix",
           "kind": "movie",
           "start_ms": 1797199117540,
-          "end_ms": 1797204595692,
+          "end_ms": 1797205309378,
           "start": "2026-12-13T23:58:37+02:00",
-          "end": "2026-12-14T01:29:55+02:00",
+          "end": "2026-12-14T01:41:49+02:00",
           "year": 2007
         }
       ]
@@ -1803,9 +1803,9 @@
           "title": "Airplane!",
           "kind": "movie",
           "start_ms": 1797201134297,
-          "end_ms": 1797204646333,
+          "end_ms": 1797204792596,
           "start": "2026-12-14T00:32:14+02:00",
-          "end": "2026-12-14T01:30:46+02:00",
+          "end": "2026-12-14T01:33:12+02:00",
           "year": 1980
         }
       ]
