@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-12T20:51:07+02:00",
-  "generated_at_ms": 1797101467140,
+  "generated_at": "2026-12-12T21:01:11+02:00",
+  "generated_at_ms": 1797102071668,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797101466971,
-    "end_ms": 1797274266971,
-    "start": "2026-12-12T20:51:06+02:00",
-    "end": "2026-12-14T20:51:06+02:00"
+    "start_ms": 1797102071475,
+    "end_ms": 1797274871475,
+    "start": "2026-12-12T21:01:11+02:00",
+    "end": "2026-12-14T21:01:11+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Gaza Strip",
-          "kind": "episode",
-          "start_ms": 1797100215116,
-          "end_ms": 1797102014869,
-          "start": "2026-12-12T20:30:15+02:00",
-          "end": "2026-12-12T21:00:14+02:00",
-          "show": "The War at Home",
-          "year": 2006
-        },
         {
           "title": "Corkscrewed",
           "kind": "episode",
@@ -683,9 +673,9 @@
           "title": "Yardena's First Birthday",
           "kind": "episode",
           "start_ms": 1797271642790,
-          "end_ms": 1797274291455,
+          "end_ms": 1797275149215,
           "start": "2026-12-14T20:07:22+02:00",
-          "end": "2026-12-14T20:51:31+02:00",
+          "end": "2026-12-14T21:05:49+02:00",
           "show": "Traffic Light",
           "year": 2014
         }
@@ -1465,9 +1455,19 @@
           "title": "The Bris",
           "kind": "episode",
           "start_ms": 1797273149154,
-          "end_ms": 1797274535564,
+          "end_ms": 1797274815018,
           "start": "2026-12-14T20:32:29+02:00",
-          "end": "2026-12-14T20:55:35+02:00",
+          "end": "2026-12-14T21:00:15+02:00",
+          "show": "Seinfeld",
+          "year": 1993
+        },
+        {
+          "title": "The Conversion",
+          "kind": "episode",
+          "start_ms": 1797274815018,
+          "end_ms": 1797275415018,
+          "start": "2026-12-14T21:00:15+02:00",
+          "end": "2026-12-14T21:10:15+02:00",
           "show": "Seinfeld",
           "year": 1993
         }
@@ -1623,9 +1623,9 @@
           "title": "Fantastic Beasts: The Secrets of Dumbledore",
           "kind": "movie",
           "start_ms": 1797270803663,
-          "end_ms": 1797274346558,
+          "end_ms": 1797274946558,
           "start": "2026-12-14T19:53:23+02:00",
-          "end": "2026-12-14T20:52:26+02:00",
+          "end": "2026-12-14T21:02:26+02:00",
           "year": 2022
         }
       ]
@@ -1634,15 +1634,6 @@
       "number": 124,
       "name": "Slapstick Movies",
       "programs": [
-        {
-          "title": "Austin Powers: International Man of Mystery",
-          "kind": "movie",
-          "start_ms": 1797095296053,
-          "end_ms": 1797101607819,
-          "start": "2026-12-12T19:08:16+02:00",
-          "end": "2026-12-12T20:53:27+02:00",
-          "year": 1997
-        },
         {
           "title": "The Waterboy",
           "kind": "movie",
@@ -1871,9 +1862,9 @@
           "title": "Ernest Scared Stupid",
           "kind": "movie",
           "start_ms": 1797274207604,
-          "end_ms": 1797274807604,
+          "end_ms": 1797274917114,
           "start": "2026-12-14T20:50:07+02:00",
-          "end": "2026-12-14T21:00:07+02:00",
+          "end": "2026-12-14T21:01:57+02:00",
           "year": 1991
         }
       ]
