@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-13T00:52:54+02:00",
-  "generated_at_ms": 1797115974701,
+  "generated_at": "2026-12-13T01:02:59+02:00",
+  "generated_at_ms": 1797116579198,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797115974479,
-    "end_ms": 1797288774479,
-    "start": "2026-12-13T00:52:54+02:00",
-    "end": "2026-12-15T00:52:54+02:00"
+    "start_ms": 1797116578976,
+    "end_ms": 1797289378976,
+    "start": "2026-12-13T01:02:58+02:00",
+    "end": "2026-12-15T01:02:58+02:00"
   },
   "channels": [
     {
@@ -683,9 +683,9 @@
           "title": "The Empire Spanks Back",
           "kind": "episode",
           "start_ms": 1797287872674,
-          "end_ms": 1797289245012,
+          "end_ms": 1797289612697,
           "start": "2026-12-15T00:37:52+02:00",
-          "end": "2026-12-15T01:00:45+02:00",
+          "end": "2026-12-15T01:06:52+02:00",
           "show": "The War at Home",
           "year": 2005
         }
@@ -695,16 +695,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Boyfriend (2)",
-          "kind": "episode",
-          "start_ms": 1797114622638,
-          "end_ms": 1797116437815,
-          "start": "2026-12-13T00:30:22+02:00",
-          "end": "2026-12-13T01:00:37+02:00",
-          "show": "Seinfeld",
-          "year": 1992
-        },
         {
           "title": "Seinfeld.S04E03-4.The.Pitch.and.The.Ticket",
           "kind": "episode",
@@ -1475,9 +1465,19 @@
           "title": "The Caddy",
           "kind": "episode",
           "start_ms": 1797287414869,
-          "end_ms": 1797288800064,
+          "end_ms": 1797289229963,
           "start": "2026-12-15T00:30:14+02:00",
-          "end": "2026-12-15T00:53:20+02:00",
+          "end": "2026-12-15T01:00:29+02:00",
+          "show": "Seinfeld",
+          "year": 1996
+        },
+        {
+          "title": "The Wait Out",
+          "kind": "episode",
+          "start_ms": 1797289229963,
+          "end_ms": 1797289829963,
+          "start": "2026-12-15T01:00:29+02:00",
+          "end": "2026-12-15T01:10:29+02:00",
           "show": "Seinfeld",
           "year": 1996
         }
@@ -1624,9 +1624,9 @@
           "title": "Harry Potter and the Philosopher's Stone",
           "kind": "movie",
           "start_ms": 1797280813583,
-          "end_ms": 1797289270288,
+          "end_ms": 1797289963645,
           "start": "2026-12-14T22:40:13+02:00",
-          "end": "2026-12-15T01:01:10+02:00",
+          "end": "2026-12-15T01:12:43+02:00",
           "year": 2001
         }
       ]
@@ -1863,9 +1863,9 @@
           "title": "Encino Man",
           "kind": "movie",
           "start_ms": 1797286655939,
-          "end_ms": 1797289359001,
+          "end_ms": 1797289449349,
           "start": "2026-12-15T00:17:35+02:00",
-          "end": "2026-12-15T01:02:39+02:00",
+          "end": "2026-12-15T01:04:09+02:00",
           "year": 1992
         }
       ]
