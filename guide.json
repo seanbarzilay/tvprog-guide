@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-12T13:58:04+02:00",
-  "generated_at_ms": 1797076684198,
+  "generated_at": "2026-12-12T14:08:08+02:00",
+  "generated_at_ms": 1797077288799,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797076683972,
-    "end_ms": 1797249483972,
-    "start": "2026-12-12T13:58:03+02:00",
-    "end": "2026-12-14T13:58:03+02:00"
+    "start_ms": 1797077288463,
+    "end_ms": 1797250088463,
+    "start": "2026-12-12T14:08:08+02:00",
+    "end": "2026-12-14T14:08:08+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Oh, Grow Up",
-          "kind": "episode",
-          "start_ms": 1797075015018,
-          "end_ms": 1797076815069,
-          "start": "2026-12-12T13:30:15+02:00",
-          "end": "2026-12-12T14:00:15+02:00",
-          "show": "The War at Home",
-          "year": 2006
-        },
         {
           "title": "The 17 Year Itch",
           "kind": "episode",
@@ -753,9 +743,19 @@
           "title": "An Operation in Gaza",
           "kind": "episode",
           "start_ms": 1797246427737,
-          "end_ms": 1797250012697,
+          "end_ms": 1797250028313,
           "start": "2026-12-14T13:07:07+02:00",
-          "end": "2026-12-14T14:06:52+02:00",
+          "end": "2026-12-14T14:07:08+02:00",
+          "show": "Traffic Light",
+          "year": 2014
+        },
+        {
+          "title": "The Sausage",
+          "kind": "episode",
+          "start_ms": 1797250028313,
+          "end_ms": 1797250628313,
+          "start": "2026-12-14T14:07:08+02:00",
+          "end": "2026-12-14T14:17:08+02:00",
           "show": "Traffic Light",
           "year": 2014
         }
@@ -765,16 +765,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "Seinfeld.S04E03-4.The.Pitch.and.The.Ticket",
-          "kind": "episode",
-          "start_ms": 1797073237678,
-          "end_ms": 1797076957514,
-          "start": "2026-12-12T13:00:37+02:00",
-          "end": "2026-12-12T14:02:37+02:00",
-          "show": "Seinfeld",
-          "year": 2007
-        },
         {
           "title": "Seinfeld.S06E02.The.Big.Salad",
           "kind": "episode",
@@ -1515,9 +1505,19 @@
           "title": "The Chicken Roaster",
           "kind": "episode",
           "start_ms": 1797247846786,
-          "end_ms": 1797249600000,
+          "end_ms": 1797249658154,
           "start": "2026-12-14T13:30:46+02:00",
-          "end": "2026-12-14T14:00:00+02:00",
+          "end": "2026-12-14T14:00:58+02:00",
+          "show": "Seinfeld",
+          "year": 1996
+        },
+        {
+          "title": "The Abstinence",
+          "kind": "episode",
+          "start_ms": 1797249658154,
+          "end_ms": 1797250258154,
+          "start": "2026-12-14T14:00:58+02:00",
+          "end": "2026-12-14T14:10:58+02:00",
           "show": "Seinfeld",
           "year": 1996
         }
@@ -1664,9 +1664,9 @@
           "title": "Harry Potter and the Deathly Hallows: Part 2",
           "kind": "movie",
           "start_ms": 1797242570869,
-          "end_ms": 1797249515312,
+          "end_ms": 1797250115312,
           "start": "2026-12-14T12:02:50+02:00",
-          "end": "2026-12-14T13:58:35+02:00",
+          "end": "2026-12-14T14:08:35+02:00",
           "year": 2011
         }
       ]
@@ -1894,10 +1894,19 @@
           "title": "Ernest Goes to Camp",
           "kind": "movie",
           "start_ms": 1797242430116,
-          "end_ms": 1797249600000,
+          "end_ms": 1797249769828,
           "start": "2026-12-14T12:00:30+02:00",
-          "end": "2026-12-14T14:00:00+02:00",
+          "end": "2026-12-14T14:02:49+02:00",
           "year": 1987
+        },
+        {
+          "title": "The Naked Gun: From the Files of Police Squad!",
+          "kind": "movie",
+          "start_ms": 1797249769828,
+          "end_ms": 1797250369828,
+          "start": "2026-12-14T14:02:49+02:00",
+          "end": "2026-12-14T14:12:49+02:00",
+          "year": 1988
         }
       ]
     }
