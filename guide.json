@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-13T01:33:12+02:00",
-  "generated_at_ms": 1797118392704,
+  "generated_at": "2026-12-13T01:43:17+02:00",
+  "generated_at_ms": 1797118997188,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797118392476,
-    "end_ms": 1797291192476,
-    "start": "2026-12-13T01:33:12+02:00",
-    "end": "2026-12-15T01:33:12+02:00"
+    "start_ms": 1797118996973,
+    "end_ms": 1797291796973,
+    "start": "2026-12-13T01:43:16+02:00",
+    "end": "2026-12-15T01:43:16+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Kenny Doesn't Live Here Anymore",
-          "kind": "episode",
-          "start_ms": 1797116644232,
-          "end_ms": 1797118459287,
-          "start": "2026-12-13T01:04:04+02:00",
-          "end": "2026-12-13T01:34:19+02:00",
-          "show": "The War at Home",
-          "year": 2007
-        },
         {
           "title": "Take This Job and Bleep It",
           "kind": "episode",
@@ -683,9 +673,19 @@
           "title": "Dave Get Your Gun",
           "kind": "episode",
           "start_ms": 1797289762442,
-          "end_ms": 1797291368833,
+          "end_ms": 1797291383702,
           "start": "2026-12-15T01:09:22+02:00",
-          "end": "2026-12-15T01:36:08+02:00",
+          "end": "2026-12-15T01:36:23+02:00",
+          "show": "The War at Home",
+          "year": 2005
+        },
+        {
+          "title": "Breaking Up Is Hard to Do",
+          "kind": "episode",
+          "start_ms": 1797291383702,
+          "end_ms": 1797291983702,
+          "start": "2026-12-15T01:36:23+02:00",
+          "end": "2026-12-15T01:46:23+02:00",
           "show": "The War at Home",
           "year": 2005
         }
@@ -1485,9 +1485,9 @@
           "title": "The Chicken Roaster",
           "kind": "episode",
           "start_ms": 1797291014976,
-          "end_ms": 1797291614976,
+          "end_ms": 1797292432828,
           "start": "2026-12-15T01:30:14+02:00",
-          "end": "2026-12-15T01:40:14+02:00",
+          "end": "2026-12-15T01:53:52+02:00",
           "show": "Seinfeld",
           "year": 1996
         }
@@ -1634,10 +1634,19 @@
           "title": "Harry Potter and the Philosopher's Stone",
           "kind": "movie",
           "start_ms": 1797280813583,
-          "end_ms": 1797291480221,
+          "end_ms": 1797291657980,
           "start": "2026-12-14T22:40:13+02:00",
-          "end": "2026-12-15T01:38:00+02:00",
+          "end": "2026-12-15T01:40:57+02:00",
           "year": 2001
+        },
+        {
+          "title": "Harry Potter and the Chamber of Secrets",
+          "kind": "movie",
+          "start_ms": 1797291657980,
+          "end_ms": 1797292257980,
+          "start": "2026-12-15T01:40:57+02:00",
+          "end": "2026-12-15T01:50:57+02:00",
+          "year": 2002
         }
       ]
     },
@@ -1873,9 +1882,9 @@
           "title": "Encino Man",
           "kind": "movie",
           "start_ms": 1797286655939,
-          "end_ms": 1797291548544,
+          "end_ms": 1797292244349,
           "start": "2026-12-15T00:17:35+02:00",
-          "end": "2026-12-15T01:39:08+02:00",
+          "end": "2026-12-15T01:50:44+02:00",
           "year": 1992
         }
       ]
