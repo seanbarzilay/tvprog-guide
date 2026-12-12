@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-12T14:58:30+02:00",
-  "generated_at_ms": 1797080310178,
+  "generated_at": "2026-12-12T15:08:34+02:00",
+  "generated_at_ms": 1797080914750,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797080309971,
-    "end_ms": 1797253109971,
-    "start": "2026-12-12T14:58:29+02:00",
-    "end": "2026-12-14T14:58:29+02:00"
+    "start_ms": 1797080914467,
+    "end_ms": 1797253714467,
+    "start": "2026-12-12T15:08:34+02:00",
+    "end": "2026-12-14T15:08:34+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "13 Going On $30,000",
-          "kind": "episode",
-          "start_ms": 1797078630116,
-          "end_ms": 1797080414016,
-          "start": "2026-12-12T14:30:30+02:00",
-          "end": "2026-12-12T15:00:14+02:00",
-          "show": "The War at Home",
-          "year": 2006
-        },
         {
           "title": "Snow Job",
           "kind": "episode",
@@ -743,9 +733,19 @@
           "title": "The Sausage",
           "kind": "episode",
           "start_ms": 1797250028313,
-          "end_ms": 1797253612697,
+          "end_ms": 1797253628313,
           "start": "2026-12-14T14:07:08+02:00",
-          "end": "2026-12-14T15:06:52+02:00",
+          "end": "2026-12-14T15:07:08+02:00",
+          "show": "Traffic Light",
+          "year": 2014
+        },
+        {
+          "title": "Buying an Appartment",
+          "kind": "episode",
+          "start_ms": 1797253628313,
+          "end_ms": 1797254228313,
+          "start": "2026-12-14T15:07:08+02:00",
+          "end": "2026-12-14T15:17:08+02:00",
           "show": "Traffic Light",
           "year": 2014
         }
@@ -755,16 +755,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Scofflaw",
-          "kind": "episode",
-          "start_ms": 1797078622815,
-          "end_ms": 1797080518937,
-          "start": "2026-12-12T14:30:22+02:00",
-          "end": "2026-12-12T15:01:58+02:00",
-          "show": "Seinfeld",
-          "year": 1995
-        },
         {
           "title": "Seinfeld.S07E01.The.Engagement",
           "kind": "episode",
@@ -1505,9 +1495,19 @@
           "title": "The Muffin Tops",
           "kind": "episode",
           "start_ms": 1797251430082,
-          "end_ms": 1797253200000,
+          "end_ms": 1797253215116,
           "start": "2026-12-14T14:30:30+02:00",
-          "end": "2026-12-14T15:00:00+02:00",
+          "end": "2026-12-14T15:00:15+02:00",
+          "show": "Seinfeld",
+          "year": 1997
+        },
+        {
+          "title": "The Butter Shave",
+          "kind": "episode",
+          "start_ms": 1797253215116,
+          "end_ms": 1797253815116,
+          "start": "2026-12-14T15:00:15+02:00",
+          "end": "2026-12-14T15:10:15+02:00",
           "show": "Seinfeld",
           "year": 1997
         }
@@ -1663,9 +1663,9 @@
           "title": "Fantastic Beasts and Where to Find Them",
           "kind": "movie",
           "start_ms": 1797251906312,
-          "end_ms": 1797253217233,
+          "end_ms": 1797253934205,
           "start": "2026-12-14T14:38:26+02:00",
-          "end": "2026-12-14T15:00:17+02:00",
+          "end": "2026-12-14T15:12:14+02:00",
           "year": 2016
         }
       ]
@@ -1902,9 +1902,9 @@
           "title": "The Naked Gun: From the Files of Police Squad!",
           "kind": "movie",
           "start_ms": 1797249769828,
-          "end_ms": 1797253211427,
+          "end_ms": 1797253943533,
           "start": "2026-12-14T14:02:49+02:00",
-          "end": "2026-12-14T15:00:11+02:00",
+          "end": "2026-12-14T15:12:23+02:00",
           "year": 1988
         }
       ]
