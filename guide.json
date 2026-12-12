@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-12T20:00:49+02:00",
-  "generated_at_ms": 1797098449578,
+  "generated_at": "2026-12-12T20:10:48+02:00",
+  "generated_at_ms": 1797099048682,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797098444715,
-    "end_ms": 1797271244715,
-    "start": "2026-12-12T20:00:44+02:00",
-    "end": "2026-12-14T20:00:44+02:00"
+    "start_ms": 1797099048442,
+    "end_ms": 1797271848442,
+    "start": "2026-12-12T20:10:48+02:00",
+    "end": "2026-12-14T20:10:48+02:00"
   },
   "channels": [
     {
@@ -683,9 +683,19 @@
           "title": "Hefer Gets a Degree",
           "kind": "episode",
           "start_ms": 1797268042798,
-          "end_ms": 1797271612697,
+          "end_ms": 1797271642790,
           "start": "2026-12-14T19:07:22+02:00",
-          "end": "2026-12-14T20:06:52+02:00",
+          "end": "2026-12-14T20:07:22+02:00",
+          "show": "Traffic Light",
+          "year": 2014
+        },
+        {
+          "title": "Yardena's First Birthday",
+          "kind": "episode",
+          "start_ms": 1797271642790,
+          "end_ms": 1797272242790,
+          "start": "2026-12-14T20:07:22+02:00",
+          "end": "2026-12-14T20:17:22+02:00",
           "show": "Traffic Light",
           "year": 2014
         }
@@ -695,16 +705,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "Seinfeld.S04E03-4.The.Pitch.and.The.Ticket",
-          "kind": "episode",
-          "start_ms": 1797095106470,
-          "end_ms": 1797098645950,
-          "start": "2026-12-12T19:05:06+02:00",
-          "end": "2026-12-12T20:04:05+02:00",
-          "show": "Seinfeld",
-          "year": 2007
-        },
         {
           "title": "Seinfeld.S06E02.The.Big.Salad",
           "kind": "episode",
@@ -1475,9 +1475,9 @@
           "title": "The Junior Mint",
           "kind": "episode",
           "start_ms": 1797271230116,
-          "end_ms": 1797271830116,
+          "end_ms": 1797271941283,
           "start": "2026-12-14T20:00:30+02:00",
-          "end": "2026-12-14T20:10:30+02:00",
+          "end": "2026-12-14T20:12:21+02:00",
           "show": "Seinfeld",
           "year": 1993
         }
@@ -1633,9 +1633,9 @@
           "title": "Fantastic Beasts: The Secrets of Dumbledore",
           "kind": "movie",
           "start_ms": 1797270803663,
-          "end_ms": 1797271403663,
+          "end_ms": 1797272093213,
           "start": "2026-12-14T19:53:23+02:00",
-          "end": "2026-12-14T20:03:23+02:00",
+          "end": "2026-12-14T20:14:53+02:00",
           "year": 2022
         }
       ]
@@ -1872,9 +1872,9 @@
           "title": "Problem Child",
           "kind": "movie",
           "start_ms": 1797268708211,
-          "end_ms": 1797271371878,
+          "end_ms": 1797272041024,
           "start": "2026-12-14T19:18:28+02:00",
-          "end": "2026-12-14T20:02:51+02:00",
+          "end": "2026-12-14T20:14:01+02:00",
           "year": 1990
         }
       ]
