@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-12T10:56:43+02:00",
-  "generated_at_ms": 1797065803665,
+  "generated_at": "2026-12-12T11:06:48+02:00",
+  "generated_at_ms": 1797066408176,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797065803474,
-    "end_ms": 1797238603474,
-    "start": "2026-12-12T10:56:43+02:00",
-    "end": "2026-12-14T10:56:43+02:00"
+    "start_ms": 1797066407982,
+    "end_ms": 1797239207982,
+    "start": "2026-12-12T11:06:47+02:00",
+    "end": "2026-12-14T11:06:47+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Breaking Up Is Hard to Do",
-          "kind": "episode",
-          "start_ms": 1797064214933,
-          "end_ms": 1797066014976,
-          "start": "2026-12-12T10:30:14+02:00",
-          "end": "2026-12-12T11:00:14+02:00",
-          "show": "The War at Home",
-          "year": 2005
-        },
         {
           "title": "It's a Living",
           "kind": "episode",
@@ -796,16 +786,6 @@
       "name": "Seinfeld (JP CMs)",
       "programs": [
         {
-          "title": "The Andrea Doria",
-          "kind": "episode",
-          "start_ms": 1797064334446,
-          "end_ms": 1797066024649,
-          "start": "2026-12-12T10:32:14+02:00",
-          "end": "2026-12-12T11:00:24+02:00",
-          "show": "Seinfeld",
-          "year": 1996
-        },
-        {
           "title": "Seinfeld.S09E12.The.Reverse.People",
           "kind": "episode",
           "start_ms": 1797066024649,
@@ -1535,9 +1515,19 @@
           "title": "The Doorman",
           "kind": "episode",
           "start_ms": 1797237014976,
-          "end_ms": 1797238800000,
+          "end_ms": 1797238815139,
           "start": "2026-12-14T10:30:14+02:00",
-          "end": "2026-12-14T11:00:00+02:00",
+          "end": "2026-12-14T11:00:15+02:00",
+          "show": "Seinfeld",
+          "year": 1995
+        },
+        {
+          "title": "The Fusilli Jerry",
+          "kind": "episode",
+          "start_ms": 1797238815139,
+          "end_ms": 1797239415139,
+          "start": "2026-12-14T11:00:15+02:00",
+          "end": "2026-12-14T11:10:15+02:00",
           "show": "Seinfeld",
           "year": 1995
         }
@@ -1685,9 +1675,9 @@
           "title": "Off air",
           "kind": "off",
           "start_ms": 1797227802732,
-          "end_ms": 1797238806291,
+          "end_ms": 1797240606291,
           "start": "2026-12-14T07:56:42+02:00",
-          "end": "2026-12-14T11:00:06+02:00"
+          "end": "2026-12-14T11:30:06+02:00"
         }
       ]
     },
