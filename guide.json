@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-12T13:07:41+02:00",
-  "generated_at_ms": 1797073661934,
+  "generated_at": "2026-12-12T13:17:46+02:00",
+  "generated_at_ms": 1797074266181,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797073661719,
-    "end_ms": 1797246461719,
-    "start": "2026-12-12T13:07:41+02:00",
-    "end": "2026-12-14T13:07:41+02:00"
+    "start_ms": 1797074265968,
+    "end_ms": 1797247065968,
+    "start": "2026-12-12T13:17:45+02:00",
+    "end": "2026-12-14T13:17:45+02:00"
   },
   "channels": [
     {
@@ -763,9 +763,9 @@
           "title": "An Operation in Gaza",
           "kind": "episode",
           "start_ms": 1797246427737,
-          "end_ms": 1797247027737,
+          "end_ms": 1797247131623,
           "start": "2026-12-14T13:07:07+02:00",
-          "end": "2026-12-14T13:17:07+02:00",
+          "end": "2026-12-14T13:18:51+02:00",
           "show": "Traffic Light",
           "year": 2014
         }
@@ -1515,9 +1515,9 @@
           "title": "The Wait Out",
           "kind": "episode",
           "start_ms": 1797246121666,
-          "end_ms": 1797246721666,
+          "end_ms": 1797247526515,
           "start": "2026-12-14T13:02:01+02:00",
-          "end": "2026-12-14T13:12:01+02:00",
+          "end": "2026-12-14T13:25:26+02:00",
           "show": "Seinfeld",
           "year": 1996
         }
@@ -1527,15 +1527,6 @@
       "number": 123,
       "name": "Harry Potter",
       "programs": [
-        {
-          "title": "Harry Potter and the Goblet of Fire",
-          "kind": "movie",
-          "start_ms": 1797062415998,
-          "end_ms": 1797073685739,
-          "start": "2026-12-12T10:00:15+02:00",
-          "end": "2026-12-12T13:08:05+02:00",
-          "year": 2005
-        },
         {
           "title": "Harry Potter and the Order of the Phoenix",
           "kind": "movie",
@@ -1673,9 +1664,9 @@
           "title": "Harry Potter and the Deathly Hallows: Part 2",
           "kind": "movie",
           "start_ms": 1797242570869,
-          "end_ms": 1797246646887,
+          "end_ms": 1797247311587,
           "start": "2026-12-14T12:02:50+02:00",
-          "end": "2026-12-14T13:10:46+02:00",
+          "end": "2026-12-14T13:21:51+02:00",
           "year": 2011
         }
       ]
@@ -1912,9 +1903,9 @@
           "title": "Ernest Goes to Camp",
           "kind": "movie",
           "start_ms": 1797242430116,
-          "end_ms": 1797246566297,
+          "end_ms": 1797247244049,
           "start": "2026-12-14T12:00:30+02:00",
-          "end": "2026-12-14T13:09:26+02:00",
+          "end": "2026-12-14T13:20:44+02:00",
           "year": 1987
         }
       ]
