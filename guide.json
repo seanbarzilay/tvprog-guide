@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-13T01:43:17+02:00",
-  "generated_at_ms": 1797118997188,
+  "generated_at": "2026-12-13T01:53:21+02:00",
+  "generated_at_ms": 1797119601666,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797118996973,
-    "end_ms": 1797291796973,
-    "start": "2026-12-13T01:43:16+02:00",
-    "end": "2026-12-15T01:43:16+02:00"
+    "start_ms": 1797119601477,
+    "end_ms": 1797292401477,
+    "start": "2026-12-13T01:53:21+02:00",
+    "end": "2026-12-15T01:53:21+02:00"
   },
   "channels": [
     {
@@ -683,9 +683,9 @@
           "title": "Breaking Up Is Hard to Do",
           "kind": "episode",
           "start_ms": 1797291383702,
-          "end_ms": 1797291983702,
+          "end_ms": 1797292816625,
           "start": "2026-12-15T01:36:23+02:00",
-          "end": "2026-12-15T01:46:23+02:00",
+          "end": "2026-12-15T02:00:16+02:00",
           "show": "The War at Home",
           "year": 2005
         }
@@ -695,16 +695,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "Seinfeld.S04E03-4.The.Pitch.and.The.Ticket",
-          "kind": "episode",
-          "start_ms": 1797116437815,
-          "end_ms": 1797119524150,
-          "start": "2026-12-13T01:00:37+02:00",
-          "end": "2026-12-13T01:52:04+02:00",
-          "show": "Seinfeld",
-          "year": 2007
-        },
         {
           "title": "Off air",
           "kind": "off",
@@ -1643,9 +1633,9 @@
           "title": "Harry Potter and the Chamber of Secrets",
           "kind": "movie",
           "start_ms": 1797291657980,
-          "end_ms": 1797292257980,
+          "end_ms": 1797292952712,
           "start": "2026-12-15T01:40:57+02:00",
-          "end": "2026-12-15T01:50:57+02:00",
+          "end": "2026-12-15T02:02:32+02:00",
           "year": 2002
         }
       ]
@@ -1882,9 +1872,9 @@
           "title": "Encino Man",
           "kind": "movie",
           "start_ms": 1797286655939,
-          "end_ms": 1797292244349,
+          "end_ms": 1797292813633,
           "start": "2026-12-15T00:17:35+02:00",
-          "end": "2026-12-15T01:50:44+02:00",
+          "end": "2026-12-15T02:00:13+02:00",
           "year": 1992
         }
       ]
