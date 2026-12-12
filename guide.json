@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-13T01:02:59+02:00",
-  "generated_at_ms": 1797116579198,
+  "generated_at": "2026-12-13T01:13:03+02:00",
+  "generated_at_ms": 1797117183677,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797116578976,
-    "end_ms": 1797289378976,
-    "start": "2026-12-13T01:02:58+02:00",
-    "end": "2026-12-15T01:02:58+02:00"
+    "start_ms": 1797117183471,
+    "end_ms": 1797289983471,
+    "start": "2026-12-13T01:13:03+02:00",
+    "end": "2026-12-15T01:13:03+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "No Weddings and a Funeral",
-          "kind": "episode",
-          "start_ms": 1797114844147,
-          "end_ms": 1797116644232,
-          "start": "2026-12-13T00:34:04+02:00",
-          "end": "2026-12-13T01:04:04+02:00",
-          "show": "The War at Home",
-          "year": 2007
-        },
         {
           "title": "Kenny Doesn't Live Here Anymore",
           "kind": "episode",
@@ -683,9 +673,19 @@
           "title": "The Empire Spanks Back",
           "kind": "episode",
           "start_ms": 1797287872674,
-          "end_ms": 1797289612697,
+          "end_ms": 1797289762442,
           "start": "2026-12-15T00:37:52+02:00",
-          "end": "2026-12-15T01:06:52+02:00",
+          "end": "2026-12-15T01:09:22+02:00",
+          "show": "The War at Home",
+          "year": 2005
+        },
+        {
+          "title": "Dave Get Your Gun",
+          "kind": "episode",
+          "start_ms": 1797289762442,
+          "end_ms": 1797290362442,
+          "start": "2026-12-15T01:09:22+02:00",
+          "end": "2026-12-15T01:19:22+02:00",
           "show": "The War at Home",
           "year": 2005
         }
@@ -1475,9 +1475,9 @@
           "title": "The Wait Out",
           "kind": "episode",
           "start_ms": 1797289229963,
-          "end_ms": 1797289829963,
+          "end_ms": 1797290649088,
           "start": "2026-12-15T01:00:29+02:00",
-          "end": "2026-12-15T01:10:29+02:00",
+          "end": "2026-12-15T01:24:09+02:00",
           "show": "Seinfeld",
           "year": 1996
         }
@@ -1624,9 +1624,9 @@
           "title": "Harry Potter and the Philosopher's Stone",
           "kind": "movie",
           "start_ms": 1797280813583,
-          "end_ms": 1797289963645,
+          "end_ms": 1797290073547,
           "start": "2026-12-14T22:40:13+02:00",
-          "end": "2026-12-15T01:12:43+02:00",
+          "end": "2026-12-15T01:14:33+02:00",
           "year": 2001
         }
       ]
@@ -1863,9 +1863,9 @@
           "title": "Encino Man",
           "kind": "movie",
           "start_ms": 1797286655939,
-          "end_ms": 1797289449349,
+          "end_ms": 1797290049349,
           "start": "2026-12-15T00:17:35+02:00",
-          "end": "2026-12-15T01:04:09+02:00",
+          "end": "2026-12-15T01:14:09+02:00",
           "year": 1992
         }
       ]
