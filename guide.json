@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-12T13:27:48+02:00",
-  "generated_at_ms": 1797074868692,
+  "generated_at": "2026-12-12T13:37:55+02:00",
+  "generated_at_ms": 1797075475173,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797074868444,
-    "end_ms": 1797247668444,
-    "start": "2026-12-12T13:27:48+02:00",
-    "end": "2026-12-14T13:27:48+02:00"
+    "start_ms": 1797075474970,
+    "end_ms": 1797248274970,
+    "start": "2026-12-12T13:37:54+02:00",
+    "end": "2026-12-14T13:37:54+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Looney Tunes",
-          "kind": "episode",
-          "start_ms": 1797073206291,
-          "end_ms": 1797075015018,
-          "start": "2026-12-12T13:00:06+02:00",
-          "end": "2026-12-12T13:30:15+02:00",
-          "show": "The War at Home",
-          "year": 2006
-        },
         {
           "title": "Oh, Grow Up",
           "kind": "episode",
@@ -763,9 +753,9 @@
           "title": "An Operation in Gaza",
           "kind": "episode",
           "start_ms": 1797246427737,
-          "end_ms": 1797247731623,
+          "end_ms": 1797248472565,
           "start": "2026-12-14T13:07:07+02:00",
-          "end": "2026-12-14T13:28:51+02:00",
+          "end": "2026-12-14T13:41:12+02:00",
           "show": "Traffic Light",
           "year": 2014
         }
@@ -1515,9 +1505,19 @@
           "title": "The Wait Out",
           "kind": "episode",
           "start_ms": 1797246121666,
-          "end_ms": 1797247800000,
+          "end_ms": 1797247846786,
           "start": "2026-12-14T13:02:01+02:00",
-          "end": "2026-12-14T13:30:00+02:00",
+          "end": "2026-12-14T13:30:46+02:00",
+          "show": "Seinfeld",
+          "year": 1996
+        },
+        {
+          "title": "The Chicken Roaster",
+          "kind": "episode",
+          "start_ms": 1797247846786,
+          "end_ms": 1797248446786,
+          "start": "2026-12-14T13:30:46+02:00",
+          "end": "2026-12-14T13:40:46+02:00",
           "show": "Seinfeld",
           "year": 1996
         }
@@ -1664,9 +1664,9 @@
           "title": "Harry Potter and the Deathly Hallows: Part 2",
           "kind": "movie",
           "start_ms": 1797242570869,
-          "end_ms": 1797247986586,
+          "end_ms": 1797248664847,
           "start": "2026-12-14T12:02:50+02:00",
-          "end": "2026-12-14T13:33:06+02:00",
+          "end": "2026-12-14T13:44:24+02:00",
           "year": 2011
         }
       ]
@@ -1675,15 +1675,6 @@
       "number": 124,
       "name": "Slapstick Movies",
       "programs": [
-        {
-          "title": "Happy Gilmore",
-          "kind": "movie",
-          "start_ms": 1797068714917,
-          "end_ms": 1797075003991,
-          "start": "2026-12-12T11:45:14+02:00",
-          "end": "2026-12-12T13:30:03+02:00",
-          "year": 1996
-        },
         {
           "title": "Kingpin",
           "kind": "movie",
@@ -1903,9 +1894,9 @@
           "title": "Ernest Goes to Camp",
           "kind": "movie",
           "start_ms": 1797242430116,
-          "end_ms": 1797247916482,
+          "end_ms": 1797248746673,
           "start": "2026-12-14T12:00:30+02:00",
-          "end": "2026-12-14T13:31:56+02:00",
+          "end": "2026-12-14T13:45:46+02:00",
           "year": 1987
         }
       ]
