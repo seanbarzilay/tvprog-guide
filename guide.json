@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-12T11:57:10+02:00",
-  "generated_at_ms": 1797069430650,
+  "generated_at": "2026-12-12T12:07:15+02:00",
+  "generated_at_ms": 1797070035168,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797069430464,
-    "end_ms": 1797242230464,
-    "start": "2026-12-12T11:57:10+02:00",
-    "end": "2026-12-14T11:57:10+02:00"
+    "start_ms": 1797070034970,
+    "end_ms": 1797242834970,
+    "start": "2026-12-12T12:07:14+02:00",
+    "end": "2026-12-14T12:07:14+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Gimme A Break",
-          "kind": "episode",
-          "start_ms": 1797067918421,
-          "end_ms": 1797069614766,
-          "start": "2026-12-12T11:31:58+02:00",
-          "end": "2026-12-12T12:00:14+02:00",
-          "show": "The War at Home",
-          "year": 2006
-        },
         {
           "title": "Three's Company",
           "kind": "episode",
@@ -773,9 +763,19 @@
           "title": "Sex Because We Have To",
           "kind": "episode",
           "start_ms": 1797239227766,
-          "end_ms": 1797242812697,
+          "end_ms": 1797242828695,
           "start": "2026-12-14T11:07:07+02:00",
-          "end": "2026-12-14T12:06:52+02:00",
+          "end": "2026-12-14T12:07:08+02:00",
+          "show": "Traffic Light",
+          "year": 2014
+        },
+        {
+          "title": "Bad Luck Hagit",
+          "kind": "episode",
+          "start_ms": 1797242828695,
+          "end_ms": 1797243428695,
+          "start": "2026-12-14T12:07:08+02:00",
+          "end": "2026-12-14T12:17:08+02:00",
           "show": "Traffic Light",
           "year": 2014
         }
@@ -785,16 +785,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Bookstore",
-          "kind": "episode",
-          "start_ms": 1797067822885,
-          "end_ms": 1797069697676,
-          "start": "2026-12-12T11:30:22+02:00",
-          "end": "2026-12-12T12:01:37+02:00",
-          "show": "Seinfeld",
-          "year": 1998
-        },
         {
           "title": "The Revenge",
           "kind": "episode",
@@ -1525,9 +1515,19 @@
           "title": "The Hot Tub",
           "kind": "episode",
           "start_ms": 1797240675650,
-          "end_ms": 1797242400000,
+          "end_ms": 1797242414997,
           "start": "2026-12-14T11:31:15+02:00",
-          "end": "2026-12-14T12:00:00+02:00",
+          "end": "2026-12-14T12:00:14+02:00",
+          "show": "Seinfeld",
+          "year": 1995
+        },
+        {
+          "title": "The Pool Guy",
+          "kind": "episode",
+          "start_ms": 1797242414997,
+          "end_ms": 1797243014997,
+          "start": "2026-12-14T12:00:14+02:00",
+          "end": "2026-12-14T12:10:14+02:00",
           "show": "Seinfeld",
           "year": 1995
         }
@@ -1675,9 +1675,18 @@
           "title": "Off air",
           "kind": "off",
           "start_ms": 1797227802732,
-          "end_ms": 1797242406291,
+          "end_ms": 1797242570869,
           "start": "2026-12-14T07:56:42+02:00",
-          "end": "2026-12-14T12:00:06+02:00"
+          "end": "2026-12-14T12:02:50+02:00"
+        },
+        {
+          "title": "Harry Potter and the Deathly Hallows: Part 2",
+          "kind": "movie",
+          "start_ms": 1797242570869,
+          "end_ms": 1797243170869,
+          "start": "2026-12-14T12:02:50+02:00",
+          "end": "2026-12-14T12:12:50+02:00",
+          "year": 2011
         }
       ]
     },
@@ -1904,10 +1913,19 @@
           "title": "The Pink Panther",
           "kind": "movie",
           "start_ms": 1797235257411,
-          "end_ms": 1797242384598,
+          "end_ms": 1797242430116,
           "start": "2026-12-14T10:00:57+02:00",
-          "end": "2026-12-14T11:59:44+02:00",
+          "end": "2026-12-14T12:00:30+02:00",
           "year": 1963
+        },
+        {
+          "title": "Ernest Goes to Camp",
+          "kind": "movie",
+          "start_ms": 1797242430116,
+          "end_ms": 1797243030116,
+          "start": "2026-12-14T12:00:30+02:00",
+          "end": "2026-12-14T12:10:30+02:00",
+          "year": 1987
         }
       ]
     }
