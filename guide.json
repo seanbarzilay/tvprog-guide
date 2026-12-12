@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-12T23:22:14+02:00",
-  "generated_at_ms": 1797110534155,
+  "generated_at": "2026-12-12T23:32:18+02:00",
+  "generated_at_ms": 1797111138668,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797110533975,
-    "end_ms": 1797283333975,
-    "start": "2026-12-12T23:22:13+02:00",
-    "end": "2026-12-14T23:22:13+02:00"
+    "start_ms": 1797111138472,
+    "end_ms": 1797283938472,
+    "start": "2026-12-12T23:32:18+02:00",
+    "end": "2026-12-14T23:32:18+02:00"
   },
   "channels": [
     {
@@ -683,9 +683,9 @@
           "title": "Like a Virgin",
           "kind": "episode",
           "start_ms": 1797282442882,
-          "end_ms": 1797283880797,
+          "end_ms": 1797284212697,
           "start": "2026-12-14T23:07:22+02:00",
-          "end": "2026-12-14T23:31:20+02:00",
+          "end": "2026-12-14T23:36:52+02:00",
           "show": "The War at Home",
           "year": 2005
         }
@@ -695,16 +695,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "Seinfeld.S09E12.The.Reverse.People",
-          "kind": "episode",
-          "start_ms": 1797109393819,
-          "end_ms": 1797111037885,
-          "start": "2026-12-12T23:03:13+02:00",
-          "end": "2026-12-12T23:30:37+02:00",
-          "show": "Seinfeld",
-          "year": 2007
-        },
         {
           "title": "The Bookstore",
           "kind": "episode",
@@ -1475,9 +1465,19 @@
           "title": "The Fusilli Jerry",
           "kind": "episode",
           "start_ms": 1797282139326,
-          "end_ms": 1797283550512,
+          "end_ms": 1797283829953,
           "start": "2026-12-14T23:02:19+02:00",
-          "end": "2026-12-14T23:25:50+02:00",
+          "end": "2026-12-14T23:30:29+02:00",
+          "show": "Seinfeld",
+          "year": 1995
+        },
+        {
+          "title": "The Hot Tub",
+          "kind": "episode",
+          "start_ms": 1797283829953,
+          "end_ms": 1797284429953,
+          "start": "2026-12-14T23:30:29+02:00",
+          "end": "2026-12-14T23:40:29+02:00",
           "show": "Seinfeld",
           "year": 1995
         }
@@ -1633,9 +1633,9 @@
           "title": "Harry Potter and the Philosopher's Stone",
           "kind": "movie",
           "start_ms": 1797280813583,
-          "end_ms": 1797283532340,
+          "end_ms": 1797284252299,
           "start": "2026-12-14T22:40:13+02:00",
-          "end": "2026-12-14T23:25:32+02:00",
+          "end": "2026-12-14T23:37:32+02:00",
           "year": 2001
         }
       ]
@@ -1872,9 +1872,9 @@
           "title": "The Naked Gun 2½: The Smell of Fear",
           "kind": "movie",
           "start_ms": 1797280645752,
-          "end_ms": 1797283367299,
+          "end_ms": 1797284102951,
           "start": "2026-12-14T22:37:25+02:00",
-          "end": "2026-12-14T23:22:47+02:00",
+          "end": "2026-12-14T23:35:02+02:00",
           "year": 1991
         }
       ]
