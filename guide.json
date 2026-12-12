@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-12T10:26:30+02:00",
-  "generated_at_ms": 1797063990165,
+  "generated_at": "2026-12-12T10:36:34+02:00",
+  "generated_at_ms": 1797064594650,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797063989963,
-    "end_ms": 1797236789963,
-    "start": "2026-12-12T10:26:29+02:00",
-    "end": "2026-12-14T10:26:29+02:00"
+    "start_ms": 1797064594470,
+    "end_ms": 1797237394470,
+    "start": "2026-12-12T10:36:34+02:00",
+    "end": "2026-12-14T10:36:34+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Dave Get Your Gun",
-          "kind": "episode",
-          "start_ms": 1797062429836,
-          "end_ms": 1797064214933,
-          "start": "2026-12-12T10:00:29+02:00",
-          "end": "2026-12-12T10:30:14+02:00",
-          "show": "The War at Home",
-          "year": 2005
-        },
         {
           "title": "Breaking Up Is Hard to Do",
           "kind": "episode",
@@ -793,9 +783,9 @@
           "title": "Cigarette Break",
           "kind": "episode",
           "start_ms": 1797235627566,
-          "end_ms": 1797236912427,
+          "end_ms": 1797237660142,
           "start": "2026-12-14T10:07:07+02:00",
-          "end": "2026-12-14T10:28:32+02:00",
+          "end": "2026-12-14T10:41:00+02:00",
           "show": "Traffic Light",
           "year": 2014
         }
@@ -805,16 +795,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Bottle Deposit (1) / The Bottle Deposit (2)",
-          "kind": "episode",
-          "start_ms": 1797060713010,
-          "end_ms": 1797064334446,
-          "start": "2026-12-12T09:31:53+02:00",
-          "end": "2026-12-12T10:32:14+02:00",
-          "show": "Seinfeld",
-          "year": 1996
-        },
         {
           "title": "The Andrea Doria",
           "kind": "episode",
@@ -1545,11 +1525,21 @@
           "title": "Seinfeld.S06E02.The.Big.Salad",
           "kind": "episode",
           "start_ms": 1797235230116,
-          "end_ms": 1797237000000,
+          "end_ms": 1797237014976,
           "start": "2026-12-14T10:00:30+02:00",
-          "end": "2026-12-14T10:30:00+02:00",
+          "end": "2026-12-14T10:30:14+02:00",
           "show": "Seinfeld",
           "year": 2007
+        },
+        {
+          "title": "The Doorman",
+          "kind": "episode",
+          "start_ms": 1797237014976,
+          "end_ms": 1797237614976,
+          "start": "2026-12-14T10:30:14+02:00",
+          "end": "2026-12-14T10:40:14+02:00",
+          "show": "Seinfeld",
+          "year": 1995
         }
       ]
     },
@@ -1695,9 +1685,9 @@
           "title": "Off air",
           "kind": "off",
           "start_ms": 1797227802732,
-          "end_ms": 1797237006291,
+          "end_ms": 1797238806291,
           "start": "2026-12-14T07:56:42+02:00",
-          "end": "2026-12-14T10:30:06+02:00"
+          "end": "2026-12-14T11:00:06+02:00"
         }
       ]
     },
