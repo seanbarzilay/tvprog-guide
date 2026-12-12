@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-13T00:02:32+02:00",
-  "generated_at_ms": 1797112952160,
+  "generated_at": "2026-12-13T00:12:36+02:00",
+  "generated_at_ms": 1797113556658,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797112951973,
-    "end_ms": 1797285751973,
-    "start": "2026-12-13T00:02:31+02:00",
-    "end": "2026-12-15T00:02:31+02:00"
+    "start_ms": 1797113556470,
+    "end_ms": 1797286356470,
+    "start": "2026-12-13T00:12:36+02:00",
+    "end": "2026-12-15T00:12:36+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "A Lower-Middle-Upper-Middle-Class Problem",
-          "kind": "episode",
-          "start_ms": 1797111259059,
-          "end_ms": 1797113044147,
-          "start": "2026-12-12T23:34:19+02:00",
-          "end": "2026-12-13T00:04:04+02:00",
-          "show": "The War at Home",
-          "year": 2007
-        },
         {
           "title": "Zero Tolerance",
           "kind": "episode",
@@ -683,9 +673,19 @@
           "title": "The Bigger They Come",
           "kind": "episode",
           "start_ms": 1797284242743,
-          "end_ms": 1797286012697,
+          "end_ms": 1797286027413,
           "start": "2026-12-14T23:37:22+02:00",
-          "end": "2026-12-15T00:06:52+02:00",
+          "end": "2026-12-15T00:07:07+02:00",
+          "show": "The War at Home",
+          "year": 2005
+        },
+        {
+          "title": "Cheers",
+          "kind": "episode",
+          "start_ms": 1797286027413,
+          "end_ms": 1797286627413,
+          "start": "2026-12-15T00:07:07+02:00",
+          "end": "2026-12-15T00:17:07+02:00",
           "show": "The War at Home",
           "year": 2005
         }
@@ -1475,9 +1475,9 @@
           "title": "The Pool Guy",
           "kind": "episode",
           "start_ms": 1797285616880,
-          "end_ms": 1797286216880,
+          "end_ms": 1797287015167,
           "start": "2026-12-15T00:00:16+02:00",
-          "end": "2026-12-15T00:10:16+02:00",
+          "end": "2026-12-15T00:23:35+02:00",
           "show": "Seinfeld",
           "year": 1995
         }
@@ -1633,9 +1633,9 @@
           "title": "Harry Potter and the Philosopher's Stone",
           "kind": "movie",
           "start_ms": 1797280813583,
-          "end_ms": 1797285835983,
+          "end_ms": 1797286435983,
           "start": "2026-12-14T22:40:13+02:00",
-          "end": "2026-12-15T00:03:55+02:00",
+          "end": "2026-12-15T00:13:55+02:00",
           "year": 2001
         }
       ]
@@ -1872,9 +1872,9 @@
           "title": "The Naked Gun 2½: The Smell of Fear",
           "kind": "movie",
           "start_ms": 1797280645752,
-          "end_ms": 1797286221260,
+          "end_ms": 1797286625824,
           "start": "2026-12-14T22:37:25+02:00",
-          "end": "2026-12-15T00:10:21+02:00",
+          "end": "2026-12-15T00:17:05+02:00",
           "year": 1991
         }
       ]
