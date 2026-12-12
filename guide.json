@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-12T15:48:48+02:00",
-  "generated_at_ms": 1797083328636,
+  "generated_at": "2026-12-12T15:58:56+02:00",
+  "generated_at_ms": 1797083936909,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797083328450,
-    "end_ms": 1797256128450,
-    "start": "2026-12-12T15:48:48+02:00",
-    "end": "2026-12-14T15:48:48+02:00"
+    "start_ms": 1797083936709,
+    "end_ms": 1797256736709,
+    "start": "2026-12-12T15:58:56+02:00",
+    "end": "2026-12-14T15:58:56+02:00"
   },
   "channels": [
     {
@@ -733,9 +733,9 @@
           "title": "Buying an Appartment",
           "kind": "episode",
           "start_ms": 1797253628313,
-          "end_ms": 1797256324862,
+          "end_ms": 1797257212697,
           "start": "2026-12-14T15:07:08+02:00",
-          "end": "2026-12-14T15:52:04+02:00",
+          "end": "2026-12-14T16:06:52+02:00",
           "show": "Traffic Light",
           "year": 2014
         }
@@ -1495,9 +1495,9 @@
           "title": "The Voice",
           "kind": "episode",
           "start_ms": 1797255058154,
-          "end_ms": 1797256471102,
+          "end_ms": 1797256800000,
           "start": "2026-12-14T15:30:58+02:00",
-          "end": "2026-12-14T15:54:31+02:00",
+          "end": "2026-12-14T16:00:00+02:00",
           "show": "Seinfeld",
           "year": 1997
         }
@@ -1507,15 +1507,6 @@
       "number": 123,
       "name": "Harry Potter",
       "programs": [
-        {
-          "title": "Harry Potter and the Order of the Phoenix",
-          "kind": "movie",
-          "start_ms": 1797073685739,
-          "end_ms": 1797083547915,
-          "start": "2026-12-12T13:08:05+02:00",
-          "end": "2026-12-12T15:52:27+02:00",
-          "year": 2007
-        },
         {
           "title": "Harry Potter and the Half-Blood Prince",
           "kind": "movie",
@@ -1653,9 +1644,9 @@
           "title": "Fantastic Beasts and Where to Find Them",
           "kind": "movie",
           "start_ms": 1797251906312,
-          "end_ms": 1797256179171,
+          "end_ms": 1797256779171,
           "start": "2026-12-14T14:38:26+02:00",
-          "end": "2026-12-14T15:49:39+02:00",
+          "end": "2026-12-14T15:59:39+02:00",
           "year": 2016
         }
       ]
@@ -1892,9 +1883,9 @@
           "title": "Ernest Goes to Jail",
           "kind": "movie",
           "start_ms": 1797255735007,
-          "end_ms": 1797256335007,
+          "end_ms": 1797257018885,
           "start": "2026-12-14T15:42:15+02:00",
-          "end": "2026-12-14T15:52:15+02:00",
+          "end": "2026-12-14T16:03:38+02:00",
           "year": 1990
         }
       ]
