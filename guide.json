@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-12T21:01:11+02:00",
-  "generated_at_ms": 1797102071668,
+  "generated_at": "2026-12-12T21:11:16+02:00",
+  "generated_at_ms": 1797102676178,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797102071475,
-    "end_ms": 1797274871475,
-    "start": "2026-12-12T21:01:11+02:00",
-    "end": "2026-12-14T21:01:11+02:00"
+    "start_ms": 1797102675975,
+    "end_ms": 1797275475975,
+    "start": "2026-12-12T21:11:15+02:00",
+    "end": "2026-12-14T21:11:15+02:00"
   },
   "channels": [
     {
@@ -673,11 +673,21 @@
           "title": "Yardena's First Birthday",
           "kind": "episode",
           "start_ms": 1797271642790,
-          "end_ms": 1797275149215,
+          "end_ms": 1797275228099,
           "start": "2026-12-14T20:07:22+02:00",
-          "end": "2026-12-14T21:05:49+02:00",
+          "end": "2026-12-14T21:07:08+02:00",
           "show": "Traffic Light",
           "year": 2014
+        },
+        {
+          "title": "Pilot",
+          "kind": "episode",
+          "start_ms": 1797275228099,
+          "end_ms": 1797275828099,
+          "start": "2026-12-14T21:07:08+02:00",
+          "end": "2026-12-14T21:17:08+02:00",
+          "show": "The War at Home",
+          "year": 2005
         }
       ]
     },
@@ -685,16 +695,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Scofflaw",
-          "kind": "episode",
-          "start_ms": 1797100222574,
-          "end_ms": 1797102163997,
-          "start": "2026-12-12T20:30:22+02:00",
-          "end": "2026-12-12T21:02:43+02:00",
-          "show": "Seinfeld",
-          "year": 1995
-        },
         {
           "title": "Seinfeld.S07E01.The.Engagement",
           "kind": "episode",
@@ -1465,9 +1465,9 @@
           "title": "The Conversion",
           "kind": "episode",
           "start_ms": 1797274815018,
-          "end_ms": 1797275415018,
+          "end_ms": 1797275528496,
           "start": "2026-12-14T21:00:15+02:00",
-          "end": "2026-12-14T21:10:15+02:00",
+          "end": "2026-12-14T21:12:08+02:00",
           "show": "Seinfeld",
           "year": 1993
         }
@@ -1623,9 +1623,9 @@
           "title": "Fantastic Beasts: The Secrets of Dumbledore",
           "kind": "movie",
           "start_ms": 1797270803663,
-          "end_ms": 1797274946558,
+          "end_ms": 1797275619496,
           "start": "2026-12-14T19:53:23+02:00",
-          "end": "2026-12-14T21:02:26+02:00",
+          "end": "2026-12-14T21:13:39+02:00",
           "year": 2022
         }
       ]
@@ -1862,9 +1862,9 @@
           "title": "Ernest Scared Stupid",
           "kind": "movie",
           "start_ms": 1797274207604,
-          "end_ms": 1797274917114,
+          "end_ms": 1797275517114,
           "start": "2026-12-14T20:50:07+02:00",
-          "end": "2026-12-14T21:01:57+02:00",
+          "end": "2026-12-14T21:11:57+02:00",
           "year": 1991
         }
       ]
