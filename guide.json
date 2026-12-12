@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-12T09:26:03+02:00",
-  "generated_at_ms": 1797060363162,
+  "generated_at": "2026-12-12T09:36:07+02:00",
+  "generated_at_ms": 1797060967635,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797060362973,
-    "end_ms": 1797233162973,
-    "start": "2026-12-12T09:26:02+02:00",
-    "end": "2026-12-14T09:26:02+02:00"
+    "start_ms": 1797060967472,
+    "end_ms": 1797233767472,
+    "start": "2026-12-12T09:36:07+02:00",
+    "end": "2026-12-14T09:36:07+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Cheers",
-          "kind": "episode",
-          "start_ms": 1797058814805,
-          "end_ms": 1797060614933,
-          "start": "2026-12-12T09:00:14+02:00",
-          "end": "2026-12-12T09:30:14+02:00",
-          "show": "The War at Home",
-          "year": 2005
-        },
         {
           "title": "The Empire Spanks Back",
           "kind": "episode",
@@ -803,9 +793,9 @@
           "title": "Reducing Arrivals",
           "kind": "episode",
           "start_ms": 1797232027865,
-          "end_ms": 1797233308117,
+          "end_ms": 1797234022972,
           "start": "2026-12-14T09:07:07+02:00",
-          "end": "2026-12-14T09:28:28+02:00",
+          "end": "2026-12-14T09:40:22+02:00",
           "show": "Traffic Light",
           "year": 2014
         }
@@ -815,16 +805,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "Seinfeld.S07E01.The.Engagement",
-          "kind": "episode",
-          "start_ms": 1797058926128,
-          "end_ms": 1797060713010,
-          "start": "2026-12-12T09:02:06+02:00",
-          "end": "2026-12-12T09:31:53+02:00",
-          "show": "Seinfeld",
-          "year": 2007
-        },
         {
           "title": "The Bottle Deposit (1) / The Bottle Deposit (2)",
           "kind": "episode",
@@ -1545,11 +1525,21 @@
           "title": "The Conversion",
           "kind": "episode",
           "start_ms": 1797231629952,
-          "end_ms": 1797233400000,
+          "end_ms": 1797233430116,
           "start": "2026-12-14T09:00:29+02:00",
-          "end": "2026-12-14T09:30:00+02:00",
+          "end": "2026-12-14T09:30:30+02:00",
           "show": "Seinfeld",
           "year": 1993
+        },
+        {
+          "title": "Seinfeld.S06E01.The.Chaperone",
+          "kind": "episode",
+          "start_ms": 1797233430116,
+          "end_ms": 1797234030116,
+          "start": "2026-12-14T09:30:30+02:00",
+          "end": "2026-12-14T09:40:30+02:00",
+          "show": "Seinfeld",
+          "year": 2007
         }
       ]
     },
@@ -1560,9 +1550,9 @@
         {
           "title": "Off air",
           "kind": "off",
-          "start_ms": 1797060300000,
+          "start_ms": 1797060900000,
           "end_ms": 1797062415998,
-          "start": "2026-12-12T09:25:00+02:00",
+          "start": "2026-12-12T09:35:00+02:00",
           "end": "2026-12-12T10:00:15+02:00"
         },
         {
@@ -1703,9 +1693,9 @@
           "title": "Off air",
           "kind": "off",
           "start_ms": 1797227802732,
-          "end_ms": 1797233400000,
+          "end_ms": 1797235206291,
           "start": "2026-12-14T07:56:42+02:00",
-          "end": "2026-12-14T09:30:00+02:00"
+          "end": "2026-12-14T10:00:06+02:00"
         }
       ]
     },
@@ -1941,9 +1931,9 @@
           "title": "The Kid",
           "kind": "movie",
           "start_ms": 1797228129090,
-          "end_ms": 1797233691695,
+          "end_ms": 1797233838170,
           "start": "2026-12-14T08:02:09+02:00",
-          "end": "2026-12-14T09:34:51+02:00",
+          "end": "2026-12-14T09:37:18+02:00",
           "year": 1921
         }
       ]
