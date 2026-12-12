@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-12T14:28:17+02:00",
-  "generated_at_ms": 1797078497313,
+  "generated_at": "2026-12-12T14:38:21+02:00",
+  "generated_at_ms": 1797079101508,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797078496972,
-    "end_ms": 1797251296972,
-    "start": "2026-12-12T14:28:16+02:00",
-    "end": "2026-12-14T14:28:16+02:00"
+    "start_ms": 1797079101216,
+    "end_ms": 1797251901216,
+    "start": "2026-12-12T14:38:21+02:00",
+    "end": "2026-12-14T14:38:21+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "The 17 Year Itch",
-          "kind": "episode",
-          "start_ms": 1797076815069,
-          "end_ms": 1797078630116,
-          "start": "2026-12-12T14:00:15+02:00",
-          "end": "2026-12-12T14:30:30+02:00",
-          "show": "The War at Home",
-          "year": 2006
-        },
         {
           "title": "13 Going On $30,000",
           "kind": "episode",
@@ -753,9 +743,9 @@
           "title": "The Sausage",
           "kind": "episode",
           "start_ms": 1797250028313,
-          "end_ms": 1797251372662,
+          "end_ms": 1797252081580,
           "start": "2026-12-14T14:07:08+02:00",
-          "end": "2026-12-14T14:29:32+02:00",
+          "end": "2026-12-14T14:41:21+02:00",
           "show": "Traffic Light",
           "year": 2014
         }
@@ -765,16 +755,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "Seinfeld.S06E02.The.Big.Salad",
-          "kind": "episode",
-          "start_ms": 1797076957514,
-          "end_ms": 1797078622815,
-          "start": "2026-12-12T14:02:37+02:00",
-          "end": "2026-12-12T14:30:22+02:00",
-          "show": "Seinfeld",
-          "year": 2007
-        },
         {
           "title": "The Scofflaw",
           "kind": "episode",
@@ -1515,11 +1495,21 @@
           "title": "The Abstinence",
           "kind": "episode",
           "start_ms": 1797249658154,
-          "end_ms": 1797251400000,
+          "end_ms": 1797251430082,
           "start": "2026-12-14T14:00:58+02:00",
-          "end": "2026-12-14T14:30:00+02:00",
+          "end": "2026-12-14T14:30:30+02:00",
           "show": "Seinfeld",
           "year": 1996
+        },
+        {
+          "title": "The Muffin Tops",
+          "kind": "episode",
+          "start_ms": 1797251430082,
+          "end_ms": 1797252030082,
+          "start": "2026-12-14T14:30:30+02:00",
+          "end": "2026-12-14T14:40:30+02:00",
+          "show": "Seinfeld",
+          "year": 1997
         }
       ]
     },
@@ -1664,9 +1654,9 @@
           "title": "Harry Potter and the Deathly Hallows: Part 2",
           "kind": "movie",
           "start_ms": 1797242570869,
-          "end_ms": 1797251577702,
+          "end_ms": 1797251906312,
           "start": "2026-12-14T12:02:50+02:00",
-          "end": "2026-12-14T14:32:57+02:00",
+          "end": "2026-12-14T14:38:26+02:00",
           "year": 2011
         }
       ]
@@ -1903,9 +1893,9 @@
           "title": "The Naked Gun: From the Files of Police Squad!",
           "kind": "movie",
           "start_ms": 1797249769828,
-          "end_ms": 1797251748050,
+          "end_ms": 1797252490061,
           "start": "2026-12-14T14:02:49+02:00",
-          "end": "2026-12-14T14:35:48+02:00",
+          "end": "2026-12-14T14:48:10+02:00",
           "year": 1988
         }
       ]
