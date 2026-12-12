@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-12T09:56:16+02:00",
-  "generated_at_ms": 1797062176662,
+  "generated_at": "2026-12-12T10:06:21+02:00",
+  "generated_at_ms": 1797062781182,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797062176474,
-    "end_ms": 1797234976474,
-    "start": "2026-12-12T09:56:16+02:00",
-    "end": "2026-12-14T09:56:16+02:00"
+    "start_ms": 1797062780970,
+    "end_ms": 1797235580970,
+    "start": "2026-12-12T10:06:20+02:00",
+    "end": "2026-12-14T10:06:20+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "The Empire Spanks Back",
-          "kind": "episode",
-          "start_ms": 1797060614933,
-          "end_ms": 1797062429836,
-          "start": "2026-12-12T09:30:14+02:00",
-          "end": "2026-12-12T10:00:29+02:00",
-          "show": "The War at Home",
-          "year": 2005
-        },
         {
           "title": "Dave Get Your Gun",
           "kind": "episode",
@@ -1535,9 +1525,19 @@
           "title": "Seinfeld.S06E01.The.Chaperone",
           "kind": "episode",
           "start_ms": 1797233430116,
-          "end_ms": 1797235200000,
+          "end_ms": 1797235230116,
           "start": "2026-12-14T09:30:30+02:00",
-          "end": "2026-12-14T10:00:00+02:00",
+          "end": "2026-12-14T10:00:30+02:00",
+          "show": "Seinfeld",
+          "year": 2007
+        },
+        {
+          "title": "Seinfeld.S06E02.The.Big.Salad",
+          "kind": "episode",
+          "start_ms": 1797235230116,
+          "end_ms": 1797235830116,
+          "start": "2026-12-14T10:00:30+02:00",
+          "end": "2026-12-14T10:10:30+02:00",
           "show": "Seinfeld",
           "year": 2007
         }
@@ -1547,14 +1547,6 @@
       "number": 123,
       "name": "Harry Potter",
       "programs": [
-        {
-          "title": "Off air",
-          "kind": "off",
-          "start_ms": 1797062100000,
-          "end_ms": 1797062415998,
-          "start": "2026-12-12T09:55:00+02:00",
-          "end": "2026-12-12T10:00:15+02:00"
-        },
         {
           "title": "Harry Potter and the Goblet of Fire",
           "kind": "movie",
@@ -1693,9 +1685,9 @@
           "title": "Off air",
           "kind": "off",
           "start_ms": 1797227802732,
-          "end_ms": 1797235206291,
+          "end_ms": 1797237006291,
           "start": "2026-12-14T07:56:42+02:00",
-          "end": "2026-12-14T10:00:06+02:00"
+          "end": "2026-12-14T10:30:06+02:00"
         }
       ]
     },
@@ -1703,15 +1695,6 @@
       "number": 124,
       "name": "Slapstick Movies",
       "programs": [
-        {
-          "title": "The Return of the Pink Panther",
-          "kind": "movie",
-          "start_ms": 1797055310855,
-          "end_ms": 1797062414933,
-          "start": "2026-12-12T08:01:50+02:00",
-          "end": "2026-12-12T10:00:14+02:00",
-          "year": 1975
-        },
         {
           "title": "Dracula: Dead and Loving It",
           "kind": "movie",
@@ -1931,10 +1914,19 @@
           "title": "The Kid",
           "kind": "movie",
           "start_ms": 1797228129090,
-          "end_ms": 1797235138676,
+          "end_ms": 1797235257411,
           "start": "2026-12-14T08:02:09+02:00",
-          "end": "2026-12-14T09:58:58+02:00",
+          "end": "2026-12-14T10:00:57+02:00",
           "year": 1921
+        },
+        {
+          "title": "The Pink Panther",
+          "kind": "movie",
+          "start_ms": 1797235257411,
+          "end_ms": 1797235857411,
+          "start": "2026-12-14T10:00:57+02:00",
+          "end": "2026-12-14T10:10:57+02:00",
+          "year": 1963
         }
       ]
     }
