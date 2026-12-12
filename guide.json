@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-12T22:21:47+02:00",
-  "generated_at_ms": 1797106907682,
+  "generated_at": "2026-12-12T22:31:48+02:00",
+  "generated_at_ms": 1797107508652,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797106907472,
-    "end_ms": 1797279707472,
-    "start": "2026-12-12T22:21:47+02:00",
-    "end": "2026-12-14T22:21:47+02:00"
+    "start_ms": 1797107508446,
+    "end_ms": 1797280308446,
+    "start": "2026-12-12T22:31:48+02:00",
+    "end": "2026-12-14T22:31:48+02:00"
   },
   "channels": [
     {
@@ -683,9 +683,9 @@
           "title": "High Crimes",
           "kind": "episode",
           "start_ms": 1797278827697,
-          "end_ms": 1797280234543,
+          "end_ms": 1797280612697,
           "start": "2026-12-14T22:07:07+02:00",
-          "end": "2026-12-14T22:30:34+02:00",
+          "end": "2026-12-14T22:36:52+02:00",
           "show": "The War at Home",
           "year": 2005
         }
@@ -695,16 +695,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Bottle Deposit (1) / The Bottle Deposit (2)",
-          "kind": "episode",
-          "start_ms": 1797103822745,
-          "end_ms": 1797107422681,
-          "start": "2026-12-12T21:30:22+02:00",
-          "end": "2026-12-12T22:30:22+02:00",
-          "show": "Seinfeld",
-          "year": 1996
-        },
         {
           "title": "The Andrea Doria",
           "kind": "episode",
@@ -1475,9 +1465,9 @@
           "title": "Seinfeld.S06E02.The.Big.Salad",
           "kind": "episode",
           "start_ms": 1797278517788,
-          "end_ms": 1797279912288,
+          "end_ms": 1797280349745,
           "start": "2026-12-14T22:01:57+02:00",
-          "end": "2026-12-14T22:25:12+02:00",
+          "end": "2026-12-14T22:32:29+02:00",
           "show": "Seinfeld",
           "year": 2007
         }
@@ -1624,9 +1614,9 @@
           "title": "Fantastic Beasts: The Secrets of Dumbledore",
           "kind": "movie",
           "start_ms": 1797270803663,
-          "end_ms": 1797279833103,
+          "end_ms": 1797280547448,
           "start": "2026-12-14T19:53:23+02:00",
-          "end": "2026-12-14T22:23:53+02:00",
+          "end": "2026-12-14T22:35:47+02:00",
           "year": 2022
         }
       ]
