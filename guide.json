@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-12T21:21:20+02:00",
-  "generated_at_ms": 1797103280675,
+  "generated_at": "2026-12-12T21:31:25+02:00",
+  "generated_at_ms": 1797103885174,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797103280475,
-    "end_ms": 1797276080475,
-    "start": "2026-12-12T21:21:20+02:00",
-    "end": "2026-12-14T21:21:20+02:00"
+    "start_ms": 1797103884973,
+    "end_ms": 1797276684973,
+    "start": "2026-12-12T21:31:24+02:00",
+    "end": "2026-12-14T21:31:24+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Corkscrewed",
-          "kind": "episode",
-          "start_ms": 1797102014869,
-          "end_ms": 1797103814907,
-          "start": "2026-12-12T21:00:14+02:00",
-          "end": "2026-12-12T21:30:14+02:00",
-          "show": "The War at Home",
-          "year": 2006
-        },
         {
           "title": "Love is Blind",
           "kind": "episode",
@@ -683,9 +673,9 @@
           "title": "Pilot",
           "kind": "episode",
           "start_ms": 1797275228099,
-          "end_ms": 1797276610054,
+          "end_ms": 1797277012697,
           "start": "2026-12-14T21:07:08+02:00",
-          "end": "2026-12-14T21:30:10+02:00",
+          "end": "2026-12-14T21:36:52+02:00",
           "show": "The War at Home",
           "year": 2005
         }
@@ -695,16 +685,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "Seinfeld.S07E01.The.Engagement",
-          "kind": "episode",
-          "start_ms": 1797102163997,
-          "end_ms": 1797103822745,
-          "start": "2026-12-12T21:02:43+02:00",
-          "end": "2026-12-12T21:30:22+02:00",
-          "show": "Seinfeld",
-          "year": 2007
-        },
         {
           "title": "The Bottle Deposit (1) / The Bottle Deposit (2)",
           "kind": "episode",
@@ -1465,11 +1445,21 @@
           "title": "The Conversion",
           "kind": "episode",
           "start_ms": 1797274815018,
-          "end_ms": 1797276242432,
+          "end_ms": 1797276630046,
           "start": "2026-12-14T21:00:15+02:00",
-          "end": "2026-12-14T21:24:02+02:00",
+          "end": "2026-12-14T21:30:30+02:00",
           "show": "Seinfeld",
           "year": 1993
+        },
+        {
+          "title": "Seinfeld.S06E01.The.Chaperone",
+          "kind": "episode",
+          "start_ms": 1797276630046,
+          "end_ms": 1797277230046,
+          "start": "2026-12-14T21:30:30+02:00",
+          "end": "2026-12-14T21:40:30+02:00",
+          "show": "Seinfeld",
+          "year": 2007
         }
       ]
     },
@@ -1623,9 +1613,9 @@
           "title": "Fantastic Beasts: The Secrets of Dumbledore",
           "kind": "movie",
           "start_ms": 1797270803663,
-          "end_ms": 1797276339519,
+          "end_ms": 1797277003639,
           "start": "2026-12-14T19:53:23+02:00",
-          "end": "2026-12-14T21:25:39+02:00",
+          "end": "2026-12-14T21:36:43+02:00",
           "year": 2022
         }
       ]
@@ -1862,9 +1852,9 @@
           "title": "Ernest Scared Stupid",
           "kind": "movie",
           "start_ms": 1797274207604,
-          "end_ms": 1797276197610,
+          "end_ms": 1797276873131,
           "start": "2026-12-14T20:50:07+02:00",
-          "end": "2026-12-14T21:23:17+02:00",
+          "end": "2026-12-14T21:34:33+02:00",
           "year": 1991
         }
       ]
