@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-12T07:25:09+02:00",
-  "generated_at_ms": 1797053109416,
+  "generated_at": "2026-12-12T07:35:13+02:00",
+  "generated_at_ms": 1797053713894,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797053109226,
-    "end_ms": 1797225909226,
-    "start": "2026-12-12T07:25:09+02:00",
-    "end": "2026-12-14T07:25:09+02:00"
+    "start_ms": 1797053713716,
+    "end_ms": 1797226513716,
+    "start": "2026-12-12T07:35:13+02:00",
+    "end": "2026-12-14T07:35:13+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "High Crimes",
-          "kind": "episode",
-          "start_ms": 1797051630743,
-          "end_ms": 1797053414506,
-          "start": "2026-12-12T07:00:30+02:00",
-          "end": "2026-12-12T07:30:14+02:00",
-          "show": "The War at Home",
-          "year": 2005
-        },
         {
           "title": "Guess Who's Coming to BBQ?",
           "kind": "episode",
@@ -823,9 +813,9 @@
           "title": "Episode #3.12",
           "kind": "episode",
           "start_ms": 1797224827766,
-          "end_ms": 1797226158321,
+          "end_ms": 1797226883619,
           "start": "2026-12-14T07:07:07+02:00",
-          "end": "2026-12-14T07:29:18+02:00",
+          "end": "2026-12-14T07:41:23+02:00",
           "show": "Traffic Light",
           "year": 2011
         }
@@ -1555,9 +1545,19 @@
           "title": "Seinfeld.S04E01.The.Trip.Part1",
           "kind": "episode",
           "start_ms": 1797224430116,
-          "end_ms": 1797225984692,
+          "end_ms": 1797226349496,
           "start": "2026-12-14T07:00:30+02:00",
-          "end": "2026-12-14T07:26:24+02:00",
+          "end": "2026-12-14T07:32:29+02:00",
+          "show": "Seinfeld",
+          "year": 2007
+        },
+        {
+          "title": "Seinfeld.S04E02.The.Trip.Part2",
+          "kind": "episode",
+          "start_ms": 1797226349496,
+          "end_ms": 1797226949496,
+          "start": "2026-12-14T07:32:29+02:00",
+          "end": "2026-12-14T07:42:29+02:00",
           "show": "Seinfeld",
           "year": 2007
         }
@@ -1570,9 +1570,9 @@
         {
           "title": "Off air",
           "kind": "off",
-          "start_ms": 1797053100000,
+          "start_ms": 1797053700000,
           "end_ms": 1797062415998,
-          "start": "2026-12-12T07:25:00+02:00",
+          "start": "2026-12-12T07:35:00+02:00",
           "end": "2026-12-12T10:00:15+02:00"
         },
         {
@@ -1943,9 +1943,9 @@
           "title": "Top Secret!",
           "kind": "movie",
           "start_ms": 1797220778453,
-          "end_ms": 1797226347713,
+          "end_ms": 1797227036589,
           "start": "2026-12-14T05:59:38+02:00",
-          "end": "2026-12-14T07:32:27+02:00",
+          "end": "2026-12-14T07:43:56+02:00",
           "year": 1984
         }
       ]
