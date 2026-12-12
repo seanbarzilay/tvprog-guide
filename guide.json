@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-12T11:37:01+02:00",
-  "generated_at_ms": 1797068221651,
+  "generated_at": "2026-12-12T11:47:06+02:00",
+  "generated_at_ms": 1797068826137,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797068221483,
-    "end_ms": 1797241021483,
-    "start": "2026-12-12T11:37:01+02:00",
-    "end": "2026-12-14T11:37:01+02:00"
+    "start_ms": 1797068825971,
+    "end_ms": 1797241625971,
+    "start": "2026-12-12T11:47:05+02:00",
+    "end": "2026-12-14T11:47:05+02:00"
   },
   "channels": [
     {
@@ -773,9 +773,9 @@
           "title": "Sex Because We Have To",
           "kind": "episode",
           "start_ms": 1797239227766,
-          "end_ms": 1797241323955,
+          "end_ms": 1797242812697,
           "start": "2026-12-14T11:07:07+02:00",
-          "end": "2026-12-14T11:42:03+02:00",
+          "end": "2026-12-14T12:06:52+02:00",
           "show": "Traffic Light",
           "year": 2014
         }
@@ -1525,9 +1525,9 @@
           "title": "The Hot Tub",
           "kind": "episode",
           "start_ms": 1797240675650,
-          "end_ms": 1797241275650,
+          "end_ms": 1797242068851,
           "start": "2026-12-14T11:31:15+02:00",
-          "end": "2026-12-14T11:41:15+02:00",
+          "end": "2026-12-14T11:54:28+02:00",
           "show": "Seinfeld",
           "year": 1995
         }
@@ -1685,15 +1685,6 @@
       "number": 124,
       "name": "Slapstick Movies",
       "programs": [
-        {
-          "title": "Dracula: Dead and Loving It",
-          "kind": "movie",
-          "start_ms": 1797062414933,
-          "end_ms": 1797068714917,
-          "start": "2026-12-12T10:00:14+02:00",
-          "end": "2026-12-12T11:45:14+02:00",
-          "year": 1995
-        },
         {
           "title": "Happy Gilmore",
           "kind": "movie",
