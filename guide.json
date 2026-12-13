@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-13T19:21:08+02:00",
-  "generated_at_ms": 1797182468162,
+  "generated_at": "2026-12-13T19:31:12+02:00",
+  "generated_at_ms": 1797183072645,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797182467965,
-    "end_ms": 1797355267965,
-    "start": "2026-12-13T19:21:07+02:00",
-    "end": "2026-12-15T19:21:07+02:00"
+    "start_ms": 1797183072473,
+    "end_ms": 1797355872473,
+    "start": "2026-12-13T19:31:12+02:00",
+    "end": "2026-12-15T19:31:12+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "I Wash My Hands of You",
-          "kind": "episode",
-          "start_ms": 1797181230116,
-          "end_ms": 1797183029952,
-          "start": "2026-12-13T19:00:30+02:00",
-          "end": "2026-12-13T19:30:29+02:00",
-          "show": "The War at Home",
-          "year": 2006
-        },
         {
           "title": "Be Careful What You Wish For",
           "kind": "episode",
@@ -703,9 +693,9 @@
           "title": "Hefer Gets a Degree",
           "kind": "episode",
           "start_ms": 1797354442798,
-          "end_ms": 1797355717015,
+          "end_ms": 1797356380770,
           "start": "2026-12-15T19:07:22+02:00",
-          "end": "2026-12-15T19:28:37+02:00",
+          "end": "2026-12-15T19:39:40+02:00",
           "show": "Traffic Light",
           "year": 2014
         }
@@ -715,16 +705,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Millennium",
-          "kind": "episode",
-          "start_ms": 1797181368415,
-          "end_ms": 1797183020227,
-          "start": "2026-12-13T19:02:48+02:00",
-          "end": "2026-12-13T19:30:20+02:00",
-          "show": "Seinfeld",
-          "year": 1997
-        },
         {
           "title": "The Boyfriend (1)",
           "kind": "episode",
@@ -1495,9 +1475,9 @@
           "title": "The Dinner Party",
           "kind": "episode",
           "start_ms": 1797354114606,
-          "end_ms": 1797355494751,
+          "end_ms": 1797355884560,
           "start": "2026-12-15T19:01:54+02:00",
-          "end": "2026-12-15T19:24:54+02:00",
+          "end": "2026-12-15T19:31:24+02:00",
           "show": "Seinfeld",
           "year": 1994
         }
@@ -1653,9 +1633,9 @@
           "title": "Harry Potter and the Half-Blood Prince",
           "kind": "movie",
           "start_ms": 1797349947915,
-          "end_ms": 1797355406271,
+          "end_ms": 1797356111338,
           "start": "2026-12-15T17:52:27+02:00",
-          "end": "2026-12-15T19:23:26+02:00",
+          "end": "2026-12-15T19:35:11+02:00",
           "year": 2009
         }
       ]
@@ -1902,9 +1882,9 @@
           "title": "The Nutty Professor",
           "kind": "movie",
           "start_ms": 1797355016390,
-          "end_ms": 1797355616390,
+          "end_ms": 1797356323854,
           "start": "2026-12-15T19:16:56+02:00",
-          "end": "2026-12-15T19:26:56+02:00",
+          "end": "2026-12-15T19:38:43+02:00",
           "year": 1996
         }
       ]
