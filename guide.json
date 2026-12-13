@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-13T21:22:02+02:00",
-  "generated_at_ms": 1797189722145,
+  "generated_at": "2026-12-13T21:32:06+02:00",
+  "generated_at_ms": 1797190326656,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797189721968,
-    "end_ms": 1797362521968,
-    "start": "2026-12-13T21:22:01+02:00",
-    "end": "2026-12-15T21:22:01+02:00"
+    "start_ms": 1797190326471,
+    "end_ms": 1797363126471,
+    "start": "2026-12-13T21:32:06+02:00",
+    "end": "2026-12-15T21:32:06+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Corkscrewed",
-          "kind": "episode",
-          "start_ms": 1797188414869,
-          "end_ms": 1797190214907,
-          "start": "2026-12-13T21:00:14+02:00",
-          "end": "2026-12-13T21:30:14+02:00",
-          "show": "The War at Home",
-          "year": 2006
-        },
         {
           "title": "Love is Blind",
           "kind": "episode",
@@ -683,9 +673,9 @@
           "title": "Pilot",
           "kind": "episode",
           "start_ms": 1797361628099,
-          "end_ms": 1797363010054,
+          "end_ms": 1797363412697,
           "start": "2026-12-15T21:07:08+02:00",
-          "end": "2026-12-15T21:30:10+02:00",
+          "end": "2026-12-15T21:36:52+02:00",
           "show": "The War at Home",
           "year": 2005
         }
@@ -1465,9 +1455,19 @@
           "title": "The Label Maker",
           "kind": "episode",
           "start_ms": 1797361299578,
-          "end_ms": 1797362693185,
+          "end_ms": 1797363114606,
           "start": "2026-12-15T21:01:39+02:00",
-          "end": "2026-12-15T21:24:53+02:00",
+          "end": "2026-12-15T21:31:54+02:00",
+          "show": "Seinfeld",
+          "year": 1995
+        },
+        {
+          "title": "The Highlights of 100 (1) / The Highlights of 100 (2)",
+          "kind": "episode",
+          "start_ms": 1797363114606,
+          "end_ms": 1797363714606,
+          "start": "2026-12-15T21:31:54+02:00",
+          "end": "2026-12-15T21:41:54+02:00",
           "show": "Seinfeld",
           "year": 1995
         }
@@ -1623,9 +1623,9 @@
           "title": "Harry Potter and the Deathly Hallows: Part 1",
           "kind": "movie",
           "start_ms": 1797360862168,
-          "end_ms": 1797362805411,
+          "end_ms": 1797363484581,
           "start": "2026-12-15T20:54:22+02:00",
-          "end": "2026-12-15T21:26:45+02:00",
+          "end": "2026-12-15T21:38:04+02:00",
           "year": 2010
         }
       ]
@@ -1872,9 +1872,9 @@
           "title": "Austin Powers: International Man of Mystery",
           "kind": "movie",
           "start_ms": 1797361696053,
-          "end_ms": 1797362993707,
+          "end_ms": 1797363140967,
           "start": "2026-12-15T21:08:16+02:00",
-          "end": "2026-12-15T21:29:53+02:00",
+          "end": "2026-12-15T21:32:20+02:00",
           "year": 1997
         }
       ]
