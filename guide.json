@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-13T17:30:18+02:00",
-  "generated_at_ms": 1797175818896,
+  "generated_at": "2026-12-13T17:40:23+02:00",
+  "generated_at_ms": 1797176423409,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797175818714,
-    "end_ms": 1797348618714,
-    "start": "2026-12-13T17:30:18+02:00",
-    "end": "2026-12-15T17:30:18+02:00"
+    "start_ms": 1797176423227,
+    "end_ms": 1797349223227,
+    "start": "2026-12-13T17:40:23+02:00",
+    "end": "2026-12-15T17:40:23+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Back to School",
-          "kind": "episode",
-          "start_ms": 1797174014912,
-          "end_ms": 1797175830000,
-          "start": "2026-12-13T17:00:14+02:00",
-          "end": "2026-12-13T17:30:30+02:00",
-          "show": "The War at Home",
-          "year": 2006
-        },
         {
           "title": "Dream Crusher",
           "kind": "episode",
@@ -723,9 +713,9 @@
           "title": "Living with a Shift Manager",
           "kind": "episode",
           "start_ms": 1797347228099,
-          "end_ms": 1797349207297,
+          "end_ms": 1797349323642,
           "start": "2026-12-15T17:07:08+02:00",
-          "end": "2026-12-15T17:40:07+02:00",
+          "end": "2026-12-15T17:42:03+02:00",
           "show": "Traffic Light",
           "year": 2014
         }
@@ -735,16 +725,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Hot Tub",
-          "kind": "episode",
-          "start_ms": 1797174072204,
-          "end_ms": 1797176110928,
-          "start": "2026-12-13T17:01:12+02:00",
-          "end": "2026-12-13T17:35:10+02:00",
-          "show": "Seinfeld",
-          "year": 1995
-        },
         {
           "title": "The Caddy",
           "kind": "episode",
@@ -1515,9 +1495,19 @@
           "title": "The Parking Space",
           "kind": "episode",
           "start_ms": 1797346914448,
-          "end_ms": 1797348684560,
+          "end_ms": 1797348744537,
           "start": "2026-12-15T17:01:54+02:00",
-          "end": "2026-12-15T17:31:24+02:00",
+          "end": "2026-12-15T17:32:24+02:00",
+          "show": "Seinfeld",
+          "year": 1992
+        },
+        {
+          "title": "The Bubble Boy",
+          "kind": "episode",
+          "start_ms": 1797348744537,
+          "end_ms": 1797349344537,
+          "start": "2026-12-15T17:32:24+02:00",
+          "end": "2026-12-15T17:42:24+02:00",
           "show": "Seinfeld",
           "year": 1992
         }
@@ -1673,9 +1663,9 @@
           "title": "Harry Potter and the Order of the Phoenix",
           "kind": "movie",
           "start_ms": 1797340085739,
-          "end_ms": 1797349087071,
+          "end_ms": 1797349236150,
           "start": "2026-12-15T15:08:05+02:00",
-          "end": "2026-12-15T17:38:07+02:00",
+          "end": "2026-12-15T17:40:36+02:00",
           "year": 2007
         }
       ]
@@ -1913,9 +1903,9 @@
           "title": "Kingpin",
           "kind": "movie",
           "start_ms": 1797341403991,
-          "end_ms": 1797349038156,
+          "end_ms": 1797349372590,
           "start": "2026-12-15T15:30:03+02:00",
-          "end": "2026-12-15T17:37:18+02:00",
+          "end": "2026-12-15T17:42:52+02:00",
           "year": 1996
         }
       ]
