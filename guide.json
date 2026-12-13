@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-13T09:56:57+02:00",
-  "generated_at_ms": 1797148617418,
+  "generated_at": "2026-12-13T10:07:01+02:00",
+  "generated_at_ms": 1797149221922,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797148617219,
-    "end_ms": 1797321417219,
-    "start": "2026-12-13T09:56:57+02:00",
-    "end": "2026-12-15T09:56:57+02:00"
+    "start_ms": 1797149221719,
+    "end_ms": 1797322021719,
+    "start": "2026-12-13T10:07:01+02:00",
+    "end": "2026-12-15T10:07:01+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "The Empire Spanks Back",
-          "kind": "episode",
-          "start_ms": 1797147014933,
-          "end_ms": 1797148829836,
-          "start": "2026-12-13T09:30:14+02:00",
-          "end": "2026-12-13T10:00:29+02:00",
-          "show": "The War at Home",
-          "year": 2005
-        },
         {
           "title": "Dave Get Your Gun",
           "kind": "episode",
@@ -793,9 +783,9 @@
           "title": "Reducing Arrivals",
           "kind": "episode",
           "start_ms": 1797318427865,
-          "end_ms": 1797322012697,
+          "end_ms": 1797322027566,
           "start": "2026-12-15T09:07:07+02:00",
-          "end": "2026-12-15T10:06:52+02:00",
+          "end": "2026-12-15T10:07:07+02:00",
           "show": "Traffic Light",
           "year": 2014
         }
@@ -805,16 +795,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "Seinfeld.S02E01.The.Ex-Girlfriend",
-          "kind": "episode",
-          "start_ms": 1797147085641,
-          "end_ms": 1797148926128,
-          "start": "2026-12-13T09:31:25+02:00",
-          "end": "2026-12-13T10:02:06+02:00",
-          "show": "Seinfeld",
-          "year": 2007
-        },
         {
           "title": "Seinfeld.S02E02.The.Pony.Remark",
           "kind": "episode",
@@ -1625,9 +1605,19 @@
           "title": "The Dinner Party",
           "kind": "episode",
           "start_ms": 1797319814997,
-          "end_ms": 1797321600000,
+          "end_ms": 1797321743308,
           "start": "2026-12-15T09:30:14+02:00",
-          "end": "2026-12-15T10:00:00+02:00",
+          "end": "2026-12-15T10:02:23+02:00",
+          "show": "Seinfeld",
+          "year": 1994
+        },
+        {
+          "title": "The Raincoats (2) / The Fire",
+          "kind": "episode",
+          "start_ms": 1797321743308,
+          "end_ms": 1797322343308,
+          "start": "2026-12-15T10:02:23+02:00",
+          "end": "2026-12-15T10:12:23+02:00",
           "show": "Seinfeld",
           "year": 1994
         }
@@ -1640,9 +1630,9 @@
         {
           "title": "Off air",
           "kind": "off",
-          "start_ms": 1797148500000,
+          "start_ms": 1797149100000,
           "end_ms": 1797156045061,
-          "start": "2026-12-13T09:55:00+02:00",
+          "start": "2026-12-13T10:05:00+02:00",
           "end": "2026-12-13T12:00:45+02:00"
         },
         {
@@ -1783,9 +1773,9 @@
           "title": "Off air",
           "kind": "off",
           "start_ms": 1797312805716,
-          "end_ms": 1797321600000,
+          "end_ms": 1797323400000,
           "start": "2026-12-15T07:33:25+02:00",
-          "end": "2026-12-15T10:00:00+02:00"
+          "end": "2026-12-15T10:30:00+02:00"
         }
       ]
     },
@@ -1794,20 +1784,11 @@
       "name": "Slapstick Movies",
       "programs": [
         {
-          "title": "Revenge of the Pink Panther",
-          "kind": "movie",
-          "start_ms": 1797142094616,
-          "end_ms": 1797148800000,
-          "start": "2026-12-13T08:08:14+02:00",
-          "end": "2026-12-13T10:00:00+02:00",
-          "year": 1978
-        },
-        {
           "title": "Off air",
           "kind": "off",
-          "start_ms": 1797148800000,
+          "start_ms": 1797149100000,
           "end_ms": 1797156089538,
-          "start": "2026-12-13T10:00:00+02:00",
+          "start": "2026-12-13T10:05:00+02:00",
           "end": "2026-12-13T12:01:29+02:00"
         },
         {
@@ -2021,10 +2002,19 @@
           "title": "A Shot in the Dark",
           "kind": "movie",
           "start_ms": 1797314532241,
-          "end_ms": 1797321680786,
+          "end_ms": 1797321710855,
           "start": "2026-12-15T08:02:12+02:00",
-          "end": "2026-12-15T10:01:20+02:00",
+          "end": "2026-12-15T10:01:50+02:00",
           "year": 1964
+        },
+        {
+          "title": "The Return of the Pink Panther",
+          "kind": "movie",
+          "start_ms": 1797321710855,
+          "end_ms": 1797322310855,
+          "start": "2026-12-15T10:01:50+02:00",
+          "end": "2026-12-15T10:11:50+02:00",
+          "year": 1975
         }
       ]
     }
