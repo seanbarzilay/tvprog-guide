@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-13T10:57:24+02:00",
-  "generated_at_ms": 1797152244184,
+  "generated_at": "2026-12-13T11:07:28+02:00",
+  "generated_at_ms": 1797152848440,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797152243985,
-    "end_ms": 1797325043985,
-    "start": "2026-12-13T10:57:23+02:00",
-    "end": "2026-12-15T10:57:23+02:00"
+    "start_ms": 1797152848223,
+    "end_ms": 1797325648223,
+    "start": "2026-12-13T11:07:28+02:00",
+    "end": "2026-12-15T11:07:28+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Breaking Up Is Hard to Do",
-          "kind": "episode",
-          "start_ms": 1797150614933,
-          "end_ms": 1797152414976,
-          "start": "2026-12-13T10:30:14+02:00",
-          "end": "2026-12-13T11:00:14+02:00",
-          "show": "The War at Home",
-          "year": 2005
-        },
         {
           "title": "It's a Living",
           "kind": "episode",
@@ -783,9 +773,19 @@
           "title": "Cigarette Break",
           "kind": "episode",
           "start_ms": 1797322027566,
-          "end_ms": 1797325612697,
+          "end_ms": 1797325627766,
           "start": "2026-12-15T10:07:07+02:00",
-          "end": "2026-12-15T11:06:52+02:00",
+          "end": "2026-12-15T11:07:07+02:00",
+          "show": "Traffic Light",
+          "year": 2014
+        },
+        {
+          "title": "Sex Because We Have To",
+          "kind": "episode",
+          "start_ms": 1797325627766,
+          "end_ms": 1797326227766,
+          "start": "2026-12-15T11:07:07+02:00",
+          "end": "2026-12-15T11:17:07+02:00",
           "show": "Traffic Light",
           "year": 2014
         }
@@ -795,16 +795,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "Seinfeld.S02E03.The.Busboy",
-          "kind": "episode",
-          "start_ms": 1797150705228,
-          "end_ms": 1797152526668,
-          "start": "2026-12-13T10:31:45+02:00",
-          "end": "2026-12-13T11:02:06+02:00",
-          "show": "Seinfeld",
-          "year": 2007
-        },
         {
           "title": "The Phone Message",
           "kind": "episode",
@@ -1605,9 +1595,19 @@
           "title": "The Raincoats (2) / The Fire",
           "kind": "episode",
           "start_ms": 1797321743308,
-          "end_ms": 1797325200000,
+          "end_ms": 1797325321666,
           "start": "2026-12-15T10:02:23+02:00",
-          "end": "2026-12-15T11:00:00+02:00",
+          "end": "2026-12-15T11:02:01+02:00",
+          "show": "Seinfeld",
+          "year": 1994
+        },
+        {
+          "title": "The Secretary",
+          "kind": "episode",
+          "start_ms": 1797325321666,
+          "end_ms": 1797325921666,
+          "start": "2026-12-15T11:02:01+02:00",
+          "end": "2026-12-15T11:12:01+02:00",
           "show": "Seinfeld",
           "year": 1994
         }
@@ -1620,9 +1620,9 @@
         {
           "title": "Off air",
           "kind": "off",
-          "start_ms": 1797152100000,
+          "start_ms": 1797152700000,
           "end_ms": 1797156045061,
-          "start": "2026-12-13T10:55:00+02:00",
+          "start": "2026-12-13T11:05:00+02:00",
           "end": "2026-12-13T12:00:45+02:00"
         },
         {
@@ -1763,9 +1763,9 @@
           "title": "Off air",
           "kind": "off",
           "start_ms": 1797312805716,
-          "end_ms": 1797325200000,
+          "end_ms": 1797327000000,
           "start": "2026-12-15T07:33:25+02:00",
-          "end": "2026-12-15T11:00:00+02:00"
+          "end": "2026-12-15T11:30:00+02:00"
         }
       ]
     },
@@ -1776,9 +1776,9 @@
         {
           "title": "Off air",
           "kind": "off",
-          "start_ms": 1797152100000,
+          "start_ms": 1797152700000,
           "end_ms": 1797156089538,
-          "start": "2026-12-13T10:55:00+02:00",
+          "start": "2026-12-13T11:05:00+02:00",
           "end": "2026-12-13T12:01:29+02:00"
         },
         {
