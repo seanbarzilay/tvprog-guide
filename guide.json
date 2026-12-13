@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-13T11:57:48+02:00",
-  "generated_at_ms": 1797155868635,
+  "generated_at": "2026-12-13T12:07:55+02:00",
+  "generated_at_ms": 1797156475441,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797155868445,
-    "end_ms": 1797328668445,
-    "start": "2026-12-13T11:57:48+02:00",
-    "end": "2026-12-15T11:57:48+02:00"
+    "start_ms": 1797156475227,
+    "end_ms": 1797329275227,
+    "start": "2026-12-13T12:07:55+02:00",
+    "end": "2026-12-15T12:07:55+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Gimme A Break",
-          "kind": "episode",
-          "start_ms": 1797154318421,
-          "end_ms": 1797156014766,
-          "start": "2026-12-13T11:31:58+02:00",
-          "end": "2026-12-13T12:00:14+02:00",
-          "show": "The War at Home",
-          "year": 2006
-        },
         {
           "title": "Three's Company",
           "kind": "episode",
@@ -773,9 +763,19 @@
           "title": "Sex Because We Have To",
           "kind": "episode",
           "start_ms": 1797325627766,
-          "end_ms": 1797329212697,
+          "end_ms": 1797329228695,
           "start": "2026-12-15T11:07:07+02:00",
-          "end": "2026-12-15T12:06:52+02:00",
+          "end": "2026-12-15T12:07:08+02:00",
+          "show": "Traffic Light",
+          "year": 2014
+        },
+        {
+          "title": "Bad Luck Hagit",
+          "kind": "episode",
+          "start_ms": 1797329228695,
+          "end_ms": 1797329828695,
+          "start": "2026-12-15T12:07:08+02:00",
+          "end": "2026-12-15T12:17:08+02:00",
           "show": "Traffic Light",
           "year": 2014
         }
@@ -785,16 +785,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "Seinfeld.S02E05.The.Jacket",
-          "kind": "episode",
-          "start_ms": 1797154216880,
-          "end_ms": 1797156029973,
-          "start": "2026-12-13T11:30:16+02:00",
-          "end": "2026-12-13T12:00:29+02:00",
-          "show": "Seinfeld",
-          "year": 2007
-        },
         {
           "title": "The Boyfriend (1)",
           "kind": "episode",
@@ -1595,9 +1585,19 @@
           "title": "The Label Maker",
           "kind": "episode",
           "start_ms": 1797327046786,
-          "end_ms": 1797328800000,
+          "end_ms": 1797328858154,
           "start": "2026-12-15T11:30:46+02:00",
-          "end": "2026-12-15T12:00:00+02:00",
+          "end": "2026-12-15T12:00:58+02:00",
+          "show": "Seinfeld",
+          "year": 1995
+        },
+        {
+          "title": "The Highlights of 100 (1) / The Highlights of 100 (2)",
+          "kind": "episode",
+          "start_ms": 1797328858154,
+          "end_ms": 1797329458154,
+          "start": "2026-12-15T12:00:58+02:00",
+          "end": "2026-12-15T12:10:58+02:00",
           "show": "Seinfeld",
           "year": 1995
         }
@@ -1607,14 +1607,6 @@
       "number": 123,
       "name": "Harry Potter",
       "programs": [
-        {
-          "title": "Off air",
-          "kind": "off",
-          "start_ms": 1797155700000,
-          "end_ms": 1797156045061,
-          "start": "2026-12-13T11:55:00+02:00",
-          "end": "2026-12-13T12:00:45+02:00"
-        },
         {
           "title": "Harry Potter and the Philosopher's Stone",
           "kind": "movie",
@@ -1753,9 +1745,18 @@
           "title": "Off air",
           "kind": "off",
           "start_ms": 1797312805716,
-          "end_ms": 1797328800000,
+          "end_ms": 1797328815998,
           "start": "2026-12-15T07:33:25+02:00",
-          "end": "2026-12-15T12:00:00+02:00"
+          "end": "2026-12-15T12:00:15+02:00"
+        },
+        {
+          "title": "Harry Potter and the Goblet of Fire",
+          "kind": "movie",
+          "start_ms": 1797328815998,
+          "end_ms": 1797329415998,
+          "start": "2026-12-15T12:00:15+02:00",
+          "end": "2026-12-15T12:10:15+02:00",
+          "year": 2005
         }
       ]
     },
@@ -1763,14 +1764,6 @@
       "number": 124,
       "name": "Slapstick Movies",
       "programs": [
-        {
-          "title": "Off air",
-          "kind": "off",
-          "start_ms": 1797155700000,
-          "end_ms": 1797156089538,
-          "start": "2026-12-13T11:55:00+02:00",
-          "end": "2026-12-13T12:01:29+02:00"
-        },
         {
           "title": "The Kid",
           "kind": "movie",
@@ -1991,10 +1984,19 @@
           "title": "The Return of the Pink Panther",
           "kind": "movie",
           "start_ms": 1797321710855,
-          "end_ms": 1797328730770,
+          "end_ms": 1797328814933,
           "start": "2026-12-15T10:01:50+02:00",
-          "end": "2026-12-15T11:58:50+02:00",
+          "end": "2026-12-15T12:00:14+02:00",
           "year": 1975
+        },
+        {
+          "title": "Dracula: Dead and Loving It",
+          "kind": "movie",
+          "start_ms": 1797328814933,
+          "end_ms": 1797329414933,
+          "start": "2026-12-15T12:00:14+02:00",
+          "end": "2026-12-15T12:10:14+02:00",
+          "year": 1995
         }
       ]
     }
