@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-13T12:28:04+02:00",
-  "generated_at_ms": 1797157684406,
+  "generated_at": "2026-12-13T12:38:08+02:00",
+  "generated_at_ms": 1797158288910,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797157684223,
-    "end_ms": 1797330484223,
-    "start": "2026-12-13T12:28:04+02:00",
-    "end": "2026-12-15T12:28:04+02:00"
+    "start_ms": 1797158288715,
+    "end_ms": 1797331088715,
+    "start": "2026-12-13T12:38:08+02:00",
+    "end": "2026-12-15T12:38:08+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Three's Company",
-          "kind": "episode",
-          "start_ms": 1797156014766,
-          "end_ms": 1797157814933,
-          "start": "2026-12-13T12:00:14+02:00",
-          "end": "2026-12-13T12:30:14+02:00",
-          "show": "The War at Home",
-          "year": 2006
-        },
         {
           "title": "How Do You Spell Relief?",
           "kind": "episode",
@@ -773,9 +763,9 @@
           "title": "Bad Luck Hagit",
           "kind": "episode",
           "start_ms": 1797329228695,
-          "end_ms": 1797330499577,
+          "end_ms": 1797331199716,
           "start": "2026-12-15T12:07:08+02:00",
-          "end": "2026-12-15T12:28:19+02:00",
+          "end": "2026-12-15T12:39:59+02:00",
           "show": "Traffic Light",
           "year": 2014
         }
@@ -785,16 +775,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Boyfriend (1)",
-          "kind": "episode",
-          "start_ms": 1797156029973,
-          "end_ms": 1797157829909,
-          "start": "2026-12-13T12:00:29+02:00",
-          "end": "2026-12-13T12:30:29+02:00",
-          "show": "Seinfeld",
-          "year": 1992
-        },
         {
           "title": "The Boyfriend (2)",
           "kind": "episode",
@@ -1595,9 +1575,9 @@
           "title": "The Highlights of 100 (1) / The Highlights of 100 (2)",
           "kind": "episode",
           "start_ms": 1797328858154,
-          "end_ms": 1797330873918,
+          "end_ms": 1797331549828,
           "start": "2026-12-15T12:00:58+02:00",
-          "end": "2026-12-15T12:34:33+02:00",
+          "end": "2026-12-15T12:45:49+02:00",
           "show": "Seinfeld",
           "year": 1995
         }
@@ -1753,9 +1733,9 @@
           "title": "Harry Potter and the Goblet of Fire",
           "kind": "movie",
           "start_ms": 1797328815998,
-          "end_ms": 1797330864817,
+          "end_ms": 1797331572709,
           "start": "2026-12-15T12:00:15+02:00",
-          "end": "2026-12-15T12:34:24+02:00",
+          "end": "2026-12-15T12:46:12+02:00",
           "year": 2005
         }
       ]
@@ -1993,9 +1973,9 @@
           "title": "Dracula: Dead and Loving It",
           "kind": "movie",
           "start_ms": 1797328814933,
-          "end_ms": 1797330819263,
+          "end_ms": 1797331483161,
           "start": "2026-12-15T12:00:14+02:00",
-          "end": "2026-12-15T12:33:39+02:00",
+          "end": "2026-12-15T12:44:43+02:00",
           "year": 1995
         }
       ]
