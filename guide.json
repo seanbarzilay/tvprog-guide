@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-13T20:41:44+02:00",
-  "generated_at_ms": 1797187304151,
+  "generated_at": "2026-12-13T20:51:48+02:00",
+  "generated_at_ms": 1797187908661,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797187303967,
-    "end_ms": 1797360103967,
-    "start": "2026-12-13T20:41:43+02:00",
-    "end": "2026-12-15T20:41:43+02:00"
+    "start_ms": 1797187908450,
+    "end_ms": 1797360708450,
+    "start": "2026-12-13T20:51:48+02:00",
+    "end": "2026-12-15T20:51:48+02:00"
   },
   "channels": [
     {
@@ -683,9 +683,9 @@
           "title": "Yardena's First Birthday",
           "kind": "episode",
           "start_ms": 1797358042790,
-          "end_ms": 1797360691455,
+          "end_ms": 1797360804735,
           "start": "2026-12-15T20:07:22+02:00",
-          "end": "2026-12-15T20:51:31+02:00",
+          "end": "2026-12-15T20:53:24+02:00",
           "show": "Traffic Light",
           "year": 2014
         }
@@ -1465,9 +1465,9 @@
           "title": "The Secretary",
           "kind": "episode",
           "start_ms": 1797359633737,
-          "end_ms": 1797360233737,
+          "end_ms": 1797361046445,
           "start": "2026-12-15T20:33:53+02:00",
-          "end": "2026-12-15T20:43:53+02:00",
+          "end": "2026-12-15T20:57:26+02:00",
           "show": "Seinfeld",
           "year": 1994
         }
@@ -1477,15 +1477,6 @@
       "number": 123,
       "name": "Harry Potter",
       "programs": [
-        {
-          "title": "Harry Potter and the Prisoner of Azkaban",
-          "kind": "movie",
-          "start_ms": 1797178076220,
-          "end_ms": 1797187883260,
-          "start": "2026-12-13T18:07:56+02:00",
-          "end": "2026-12-13T20:51:23+02:00",
-          "year": 2004
-        },
         {
           "title": "Harry Potter and the Goblet of Fire",
           "kind": "movie",
@@ -1623,9 +1614,9 @@
           "title": "Harry Potter and the Half-Blood Prince",
           "kind": "movie",
           "start_ms": 1797349947915,
-          "end_ms": 1797360336298,
+          "end_ms": 1797360767020,
           "start": "2026-12-15T17:52:27+02:00",
-          "end": "2026-12-15T20:45:36+02:00",
+          "end": "2026-12-15T20:52:47+02:00",
           "year": 2009
         }
       ]
@@ -1863,9 +1854,9 @@
           "title": "The Nutty Professor",
           "kind": "movie",
           "start_ms": 1797355016390,
-          "end_ms": 1797360561522,
+          "end_ms": 1797361256539,
           "start": "2026-12-15T19:16:56+02:00",
-          "end": "2026-12-15T20:49:21+02:00",
+          "end": "2026-12-15T21:00:56+02:00",
           "year": 1996
         }
       ]
