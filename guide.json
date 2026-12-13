@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-13T08:26:16+02:00",
-  "generated_at_ms": 1797143176923,
+  "generated_at": "2026-12-13T08:36:21+02:00",
+  "generated_at_ms": 1797143781383,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797143176716,
-    "end_ms": 1797315976716,
-    "start": "2026-12-13T08:26:16+02:00",
-    "end": "2026-12-15T08:26:16+02:00"
+    "start_ms": 1797143781214,
+    "end_ms": 1797316581214,
+    "start": "2026-12-13T08:36:21+02:00",
+    "end": "2026-12-15T08:36:21+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Like a Virgin",
-          "kind": "episode",
-          "start_ms": 1797141616207,
-          "end_ms": 1797143430185,
-          "start": "2026-12-13T08:00:16+02:00",
-          "end": "2026-12-13T08:30:30+02:00",
-          "show": "The War at Home",
-          "year": 2005
-        },
         {
           "title": "The Bigger They Come",
           "kind": "episode",
@@ -813,9 +803,9 @@
           "title": "The Ferret",
           "kind": "episode",
           "start_ms": 1797314828904,
-          "end_ms": 1797316167741,
+          "end_ms": 1797316854203,
           "start": "2026-12-15T08:07:08+02:00",
-          "end": "2026-12-15T08:29:27+02:00",
+          "end": "2026-12-15T08:40:54+02:00",
           "show": "Traffic Light",
           "year": 2014
         }
@@ -825,16 +815,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "Seinfeld.S01E03.The.Stake.Out",
-          "kind": "episode",
-          "start_ms": 1797136232949,
-          "end_ms": 1797143499522,
-          "start": "2026-12-13T06:30:32+02:00",
-          "end": "2026-12-13T08:31:39+02:00",
-          "show": "Seinfeld",
-          "year": 2007
-        },
         {
           "title": "Male Unbonding",
           "kind": "episode",
@@ -1645,11 +1625,21 @@
           "title": "The Bubble Boy",
           "kind": "episode",
           "start_ms": 1797314414976,
-          "end_ms": 1797316200000,
+          "end_ms": 1797316215139,
           "start": "2026-12-15T08:00:14+02:00",
-          "end": "2026-12-15T08:30:00+02:00",
+          "end": "2026-12-15T08:30:15+02:00",
           "show": "Seinfeld",
           "year": 1992
+        },
+        {
+          "title": "The Lip Reader",
+          "kind": "episode",
+          "start_ms": 1797316215139,
+          "end_ms": 1797316815139,
+          "start": "2026-12-15T08:30:15+02:00",
+          "end": "2026-12-15T08:40:15+02:00",
+          "show": "Seinfeld",
+          "year": 1993
         }
       ]
     },
@@ -1660,9 +1650,9 @@
         {
           "title": "Off air",
           "kind": "off",
-          "start_ms": 1797143100000,
+          "start_ms": 1797143700000,
           "end_ms": 1797156045061,
-          "start": "2026-12-13T08:25:00+02:00",
+          "start": "2026-12-13T08:35:00+02:00",
           "end": "2026-12-13T12:00:45+02:00"
         },
         {
@@ -1803,9 +1793,9 @@
           "title": "Off air",
           "kind": "off",
           "start_ms": 1797312805716,
-          "end_ms": 1797316200000,
+          "end_ms": 1797318000000,
           "start": "2026-12-15T07:33:25+02:00",
-          "end": "2026-12-15T08:30:00+02:00"
+          "end": "2026-12-15T09:00:00+02:00"
         }
       ]
     },
@@ -2041,9 +2031,9 @@
           "title": "A Shot in the Dark",
           "kind": "movie",
           "start_ms": 1797314532241,
-          "end_ms": 1797316570710,
+          "end_ms": 1797316699055,
           "start": "2026-12-15T08:02:12+02:00",
-          "end": "2026-12-15T08:36:10+02:00",
+          "end": "2026-12-15T08:38:19+02:00",
           "year": 1964
         }
       ]
