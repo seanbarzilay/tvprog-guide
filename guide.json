@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-13T20:51:48+02:00",
-  "generated_at_ms": 1797187908661,
+  "generated_at": "2026-12-13T21:01:53+02:00",
+  "generated_at_ms": 1797188513155,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797187908450,
-    "end_ms": 1797360708450,
-    "start": "2026-12-13T20:51:48+02:00",
-    "end": "2026-12-15T20:51:48+02:00"
+    "start_ms": 1797188512969,
+    "end_ms": 1797361312969,
+    "start": "2026-12-13T21:01:52+02:00",
+    "end": "2026-12-15T21:01:52+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Gaza Strip",
-          "kind": "episode",
-          "start_ms": 1797186615116,
-          "end_ms": 1797188414869,
-          "start": "2026-12-13T20:30:15+02:00",
-          "end": "2026-12-13T21:00:14+02:00",
-          "show": "The War at Home",
-          "year": 2006
-        },
         {
           "title": "Corkscrewed",
           "kind": "episode",
@@ -683,9 +673,9 @@
           "title": "Yardena's First Birthday",
           "kind": "episode",
           "start_ms": 1797358042790,
-          "end_ms": 1797360804735,
+          "end_ms": 1797361549215,
           "start": "2026-12-15T20:07:22+02:00",
-          "end": "2026-12-15T20:53:24+02:00",
+          "end": "2026-12-15T21:05:49+02:00",
           "show": "Traffic Light",
           "year": 2014
         }
@@ -695,16 +685,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Parking Garage",
-          "kind": "episode",
-          "start_ms": 1797186629888,
-          "end_ms": 1797188415046,
-          "start": "2026-12-13T20:30:29+02:00",
-          "end": "2026-12-13T21:00:15+02:00",
-          "show": "Seinfeld",
-          "year": 1991
-        },
         {
           "title": "The Pez Dispenser",
           "kind": "episode",
@@ -1465,11 +1445,21 @@
           "title": "The Secretary",
           "kind": "episode",
           "start_ms": 1797359633737,
-          "end_ms": 1797361046445,
+          "end_ms": 1797361299578,
           "start": "2026-12-15T20:33:53+02:00",
-          "end": "2026-12-15T20:57:26+02:00",
+          "end": "2026-12-15T21:01:39+02:00",
           "show": "Seinfeld",
           "year": 1994
+        },
+        {
+          "title": "The Label Maker",
+          "kind": "episode",
+          "start_ms": 1797361299578,
+          "end_ms": 1797361899578,
+          "start": "2026-12-15T21:01:39+02:00",
+          "end": "2026-12-15T21:11:39+02:00",
+          "show": "Seinfeld",
+          "year": 1995
         }
       ]
     },
@@ -1614,10 +1604,19 @@
           "title": "Harry Potter and the Half-Blood Prince",
           "kind": "movie",
           "start_ms": 1797349947915,
-          "end_ms": 1797360767020,
+          "end_ms": 1797360862168,
           "start": "2026-12-15T17:52:27+02:00",
-          "end": "2026-12-15T20:52:47+02:00",
+          "end": "2026-12-15T20:54:22+02:00",
           "year": 2009
+        },
+        {
+          "title": "Harry Potter and the Deathly Hallows: Part 1",
+          "kind": "movie",
+          "start_ms": 1797360862168,
+          "end_ms": 1797361462168,
+          "start": "2026-12-15T20:54:22+02:00",
+          "end": "2026-12-15T21:04:22+02:00",
+          "year": 2010
         }
       ]
     },
@@ -1854,9 +1853,9 @@
           "title": "The Nutty Professor",
           "kind": "movie",
           "start_ms": 1797355016390,
-          "end_ms": 1797361256539,
+          "end_ms": 1797361345262,
           "start": "2026-12-15T19:16:56+02:00",
-          "end": "2026-12-15T21:00:56+02:00",
+          "end": "2026-12-15T21:02:25+02:00",
           "year": 1996
         }
       ]
