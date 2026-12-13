@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-13T23:22:55+02:00",
-  "generated_at_ms": 1797196975937,
+  "generated_at": "2026-12-13T23:33:00+02:00",
+  "generated_at_ms": 1797197580577,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797196975719,
-    "end_ms": 1797369775719,
-    "start": "2026-12-13T23:22:55+02:00",
-    "end": "2026-12-15T23:22:55+02:00"
+    "start_ms": 1797197580234,
+    "end_ms": 1797370380234,
+    "start": "2026-12-13T23:33:00+02:00",
+    "end": "2026-12-15T23:33:00+02:00"
   },
   "channels": [
     {
@@ -683,9 +683,9 @@
           "title": "Like a Virgin",
           "kind": "episode",
           "start_ms": 1797368842882,
-          "end_ms": 1797370280797,
+          "end_ms": 1797370612697,
           "start": "2026-12-15T23:07:22+02:00",
-          "end": "2026-12-15T23:31:20+02:00",
+          "end": "2026-12-15T23:36:52+02:00",
           "show": "The War at Home",
           "year": 2005
         }
@@ -695,16 +695,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Contest",
-          "kind": "episode",
-          "start_ms": 1797195638018,
-          "end_ms": 1797197439639,
-          "start": "2026-12-13T23:00:38+02:00",
-          "end": "2026-12-13T23:30:39+02:00",
-          "show": "Seinfeld",
-          "year": 1992
-        },
         {
           "title": "The Outing",
           "kind": "episode",
@@ -1445,9 +1435,9 @@
           "title": "The Cadillac (1) / The Cadillac (2)",
           "kind": "episode",
           "start_ms": 1797366802348,
-          "end_ms": 1797370284560,
+          "end_ms": 1797370402981,
           "start": "2026-12-15T22:33:22+02:00",
-          "end": "2026-12-15T23:31:24+02:00",
+          "end": "2026-12-15T23:33:22+02:00",
           "show": "Seinfeld",
           "year": 1996
         }
@@ -1603,9 +1593,9 @@
           "title": "Harry Potter and the Deathly Hallows: Part 1",
           "kind": "movie",
           "start_ms": 1797360862168,
-          "end_ms": 1797369881124,
+          "end_ms": 1797370581832,
           "start": "2026-12-15T20:54:22+02:00",
-          "end": "2026-12-15T23:24:41+02:00",
+          "end": "2026-12-15T23:36:21+02:00",
           "year": 2010
         }
       ]
@@ -1852,9 +1842,9 @@
           "title": "The Waterboy",
           "kind": "movie",
           "start_ms": 1797368007819,
-          "end_ms": 1797369995755,
+          "end_ms": 1797370739547,
           "start": "2026-12-15T22:53:27+02:00",
-          "end": "2026-12-15T23:26:35+02:00",
+          "end": "2026-12-15T23:38:59+02:00",
           "year": 1998
         }
       ]
