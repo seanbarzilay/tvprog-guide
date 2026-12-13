@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-13T21:32:06+02:00",
-  "generated_at_ms": 1797190326656,
+  "generated_at": "2026-12-13T21:42:11+02:00",
+  "generated_at_ms": 1797190931157,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797190326471,
-    "end_ms": 1797363126471,
-    "start": "2026-12-13T21:32:06+02:00",
-    "end": "2026-12-15T21:32:06+02:00"
+    "start_ms": 1797190930965,
+    "end_ms": 1797363730965,
+    "start": "2026-12-13T21:42:10+02:00",
+    "end": "2026-12-15T21:42:10+02:00"
   },
   "channels": [
     {
@@ -673,9 +673,19 @@
           "title": "Pilot",
           "kind": "episode",
           "start_ms": 1797361628099,
-          "end_ms": 1797363412697,
+          "end_ms": 1797363427630,
           "start": "2026-12-15T21:07:08+02:00",
-          "end": "2026-12-15T21:36:52+02:00",
+          "end": "2026-12-15T21:37:07+02:00",
+          "show": "The War at Home",
+          "year": 2005
+        },
+        {
+          "title": "I.M. What I.M.",
+          "kind": "episode",
+          "start_ms": 1797363427630,
+          "end_ms": 1797364027630,
+          "start": "2026-12-15T21:37:07+02:00",
+          "end": "2026-12-15T21:47:07+02:00",
           "show": "The War at Home",
           "year": 2005
         }
@@ -685,16 +695,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Pez Dispenser",
-          "kind": "episode",
-          "start_ms": 1797188415046,
-          "end_ms": 1797190423733,
-          "start": "2026-12-13T21:00:15+02:00",
-          "end": "2026-12-13T21:33:43+02:00",
-          "show": "Seinfeld",
-          "year": 1992
-        },
         {
           "title": "The Limo",
           "kind": "episode",
@@ -1465,9 +1465,9 @@
           "title": "The Highlights of 100 (1) / The Highlights of 100 (2)",
           "kind": "episode",
           "start_ms": 1797363114606,
-          "end_ms": 1797363714606,
+          "end_ms": 1797363778976,
           "start": "2026-12-15T21:31:54+02:00",
-          "end": "2026-12-15T21:41:54+02:00",
+          "end": "2026-12-15T21:42:58+02:00",
           "show": "Seinfeld",
           "year": 1995
         }
@@ -1623,9 +1623,9 @@
           "title": "Harry Potter and the Deathly Hallows: Part 1",
           "kind": "movie",
           "start_ms": 1797360862168,
-          "end_ms": 1797363484581,
+          "end_ms": 1797364159552,
           "start": "2026-12-15T20:54:22+02:00",
-          "end": "2026-12-15T21:38:04+02:00",
+          "end": "2026-12-15T21:49:19+02:00",
           "year": 2010
         }
       ]
@@ -1872,9 +1872,9 @@
           "title": "Austin Powers: International Man of Mystery",
           "kind": "movie",
           "start_ms": 1797361696053,
-          "end_ms": 1797363140967,
+          "end_ms": 1797363740967,
           "start": "2026-12-15T21:08:16+02:00",
-          "end": "2026-12-15T21:32:20+02:00",
+          "end": "2026-12-15T21:42:20+02:00",
           "year": 1997
         }
       ]
