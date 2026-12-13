@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-14T00:03:13+02:00",
-  "generated_at_ms": 1797199393901,
+  "generated_at": "2026-12-14T00:13:18+02:00",
+  "generated_at_ms": 1797199998046,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797199393483,
-    "end_ms": 1797372193483,
-    "start": "2026-12-14T00:03:13+02:00",
-    "end": "2026-12-16T00:03:13+02:00"
+    "start_ms": 1797199997723,
+    "end_ms": 1797372797723,
+    "start": "2026-12-14T00:13:17+02:00",
+    "end": "2026-12-16T00:13:17+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "A Lower-Middle-Upper-Middle-Class Problem",
-          "kind": "episode",
-          "start_ms": 1797197659059,
-          "end_ms": 1797199444147,
-          "start": "2026-12-13T23:34:19+02:00",
-          "end": "2026-12-14T00:04:04+02:00",
-          "show": "The War at Home",
-          "year": 2007
-        },
         {
           "title": "Zero Tolerance",
           "kind": "episode",
@@ -683,9 +673,19 @@
           "title": "The Bigger They Come",
           "kind": "episode",
           "start_ms": 1797370642743,
-          "end_ms": 1797372412697,
+          "end_ms": 1797372427413,
           "start": "2026-12-15T23:37:22+02:00",
-          "end": "2026-12-16T00:06:52+02:00",
+          "end": "2026-12-16T00:07:07+02:00",
+          "show": "The War at Home",
+          "year": 2005
+        },
+        {
+          "title": "Cheers",
+          "kind": "episode",
+          "start_ms": 1797372427413,
+          "end_ms": 1797373027413,
+          "start": "2026-12-16T00:07:07+02:00",
+          "end": "2026-12-16T00:17:07+02:00",
           "show": "The War at Home",
           "year": 2005
         }
@@ -1440,6 +1440,16 @@
           "end": "2026-12-16T00:03:43+02:00",
           "show": "Seinfeld",
           "year": 1996
+        },
+        {
+          "title": "The Finale (1) / The Finale (2)",
+          "kind": "episode",
+          "start_ms": 1797372223886,
+          "end_ms": 1797372823886,
+          "start": "2026-12-16T00:03:43+02:00",
+          "end": "2026-12-16T00:13:43+02:00",
+          "show": "Seinfeld",
+          "year": 1998
         }
       ]
     },
@@ -1593,9 +1603,9 @@
           "title": "Harry Potter and the Deathly Hallows: Part 2",
           "kind": "movie",
           "start_ms": 1797371099475,
-          "end_ms": 1797372447586,
+          "end_ms": 1797373164814,
           "start": "2026-12-15T23:44:59+02:00",
-          "end": "2026-12-16T00:07:27+02:00",
+          "end": "2026-12-16T00:19:24+02:00",
           "year": 2011
         }
       ]
@@ -1842,9 +1852,9 @@
           "title": "The Waterboy",
           "kind": "movie",
           "start_ms": 1797368007819,
-          "end_ms": 1797372278241,
+          "end_ms": 1797372878241,
           "start": "2026-12-15T22:53:27+02:00",
-          "end": "2026-12-16T00:04:38+02:00",
+          "end": "2026-12-16T00:14:38+02:00",
           "year": 1998
         }
       ]
