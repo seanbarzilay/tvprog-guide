@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-13T23:02:46+02:00",
-  "generated_at_ms": 1797195766971,
+  "generated_at": "2026-12-13T23:12:48+02:00",
+  "generated_at_ms": 1797196368712,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797195766719,
-    "end_ms": 1797368566719,
-    "start": "2026-12-13T23:02:46+02:00",
-    "end": "2026-12-15T23:02:46+02:00"
+    "start_ms": 1797196368448,
+    "end_ms": 1797369168448,
+    "start": "2026-12-13T23:12:48+02:00",
+    "end": "2026-12-15T23:12:48+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Put on a Happy Face",
-          "kind": "episode",
-          "start_ms": 1797194044104,
-          "end_ms": 1797195843955,
-          "start": "2026-12-13T22:34:04+02:00",
-          "end": "2026-12-13T23:04:03+02:00",
-          "show": "The War at Home",
-          "year": 2007
-        },
         {
           "title": "It's Not Easy Being Green",
           "kind": "episode",
@@ -683,9 +673,19 @@
           "title": "Guess Who's Coming to BBQ?",
           "kind": "episode",
           "start_ms": 1797367027566,
-          "end_ms": 1797368812697,
+          "end_ms": 1797368842882,
           "start": "2026-12-15T22:37:07+02:00",
-          "end": "2026-12-15T23:06:52+02:00",
+          "end": "2026-12-15T23:07:22+02:00",
+          "show": "The War at Home",
+          "year": 2005
+        },
+        {
+          "title": "Like a Virgin",
+          "kind": "episode",
+          "start_ms": 1797368842882,
+          "end_ms": 1797369442882,
+          "start": "2026-12-15T23:07:22+02:00",
+          "end": "2026-12-15T23:17:22+02:00",
           "show": "The War at Home",
           "year": 2005
         }
@@ -1445,9 +1445,9 @@
           "title": "The Cadillac (1) / The Cadillac (2)",
           "kind": "episode",
           "start_ms": 1797366802348,
-          "end_ms": 1797368837864,
+          "end_ms": 1797369691740,
           "start": "2026-12-15T22:33:22+02:00",
-          "end": "2026-12-15T23:07:17+02:00",
+          "end": "2026-12-15T23:21:31+02:00",
           "show": "Seinfeld",
           "year": 1996
         }
@@ -1603,9 +1603,9 @@
           "title": "Harry Potter and the Deathly Hallows: Part 1",
           "kind": "movie",
           "start_ms": 1797360862168,
-          "end_ms": 1797368591617,
+          "end_ms": 1797369191617,
           "start": "2026-12-15T20:54:22+02:00",
-          "end": "2026-12-15T23:03:11+02:00",
+          "end": "2026-12-15T23:13:11+02:00",
           "year": 2010
         }
       ]
@@ -1852,9 +1852,9 @@
           "title": "The Waterboy",
           "kind": "movie",
           "start_ms": 1797368007819,
-          "end_ms": 1797368607819,
+          "end_ms": 1797369315062,
           "start": "2026-12-15T22:53:27+02:00",
-          "end": "2026-12-15T23:03:27+02:00",
+          "end": "2026-12-15T23:15:15+02:00",
           "year": 1998
         }
       ]
