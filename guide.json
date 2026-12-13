@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-13T20:21:35+02:00",
-  "generated_at_ms": 1797186095165,
+  "generated_at": "2026-12-13T20:31:39+02:00",
+  "generated_at_ms": 1797186699668,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797186094970,
-    "end_ms": 1797358894970,
-    "start": "2026-12-13T20:21:34+02:00",
-    "end": "2026-12-15T20:21:34+02:00"
+    "start_ms": 1797186699477,
+    "end_ms": 1797359499477,
+    "start": "2026-12-13T20:31:39+02:00",
+    "end": "2026-12-15T20:31:39+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Love This",
-          "kind": "episode",
-          "start_ms": 1797184829930,
-          "end_ms": 1797186615116,
-          "start": "2026-12-13T20:00:29+02:00",
-          "end": "2026-12-13T20:30:15+02:00",
-          "show": "The War at Home",
-          "year": 2006
-        },
         {
           "title": "Gaza Strip",
           "kind": "episode",
@@ -693,9 +683,9 @@
           "title": "Yardena's First Birthday",
           "kind": "episode",
           "start_ms": 1797358042790,
-          "end_ms": 1797359317071,
+          "end_ms": 1797360021656,
           "start": "2026-12-15T20:07:22+02:00",
-          "end": "2026-12-15T20:28:37+02:00",
+          "end": "2026-12-15T20:40:21+02:00",
           "show": "Traffic Light",
           "year": 2014
         }
@@ -705,16 +695,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Chinese Restaurant",
-          "kind": "episode",
-          "start_ms": 1797184830000,
-          "end_ms": 1797186629888,
-          "start": "2026-12-13T20:00:30+02:00",
-          "end": "2026-12-13T20:30:29+02:00",
-          "show": "Seinfeld",
-          "year": 1991
-        },
         {
           "title": "The Parking Garage",
           "kind": "episode",
@@ -1475,9 +1455,9 @@
           "title": "The Raincoats (2) / The Fire",
           "kind": "episode",
           "start_ms": 1797355914676,
-          "end_ms": 1797359484560,
+          "end_ms": 1797359633737,
           "start": "2026-12-15T19:31:54+02:00",
-          "end": "2026-12-15T20:31:24+02:00",
+          "end": "2026-12-15T20:33:53+02:00",
           "show": "Seinfeld",
           "year": 1994
         }
@@ -1633,9 +1613,9 @@
           "title": "Harry Potter and the Half-Blood Prince",
           "kind": "movie",
           "start_ms": 1797349947915,
-          "end_ms": 1797358920030,
+          "end_ms": 1797359646044,
           "start": "2026-12-15T17:52:27+02:00",
-          "end": "2026-12-15T20:22:00+02:00",
+          "end": "2026-12-15T20:34:06+02:00",
           "year": 2009
         }
       ]
@@ -1644,15 +1624,6 @@
       "number": 124,
       "name": "Slapstick Movies",
       "programs": [
-        {
-          "title": "The Return of the Pink Panther",
-          "kind": "movie",
-          "start_ms": 1797178436791,
-          "end_ms": 1797186678109,
-          "start": "2026-12-13T18:13:56+02:00",
-          "end": "2026-12-13T20:31:18+02:00",
-          "year": 1975
-        },
         {
           "title": "The Pink Panther Strikes Again",
           "kind": "movie",
@@ -1882,9 +1853,9 @@
           "title": "The Nutty Professor",
           "kind": "movie",
           "start_ms": 1797355016390,
-          "end_ms": 1797359151653,
+          "end_ms": 1797359872247,
           "start": "2026-12-15T19:16:56+02:00",
-          "end": "2026-12-15T20:25:51+02:00",
+          "end": "2026-12-15T20:37:52+02:00",
           "year": 1996
         }
       ]
