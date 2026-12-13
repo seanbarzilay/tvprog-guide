@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-13T11:27:37+02:00",
-  "generated_at_ms": 1797154057451,
+  "generated_at": "2026-12-13T11:37:41+02:00",
+  "generated_at_ms": 1797154661916,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797154057231,
-    "end_ms": 1797326857231,
-    "start": "2026-12-13T11:27:37+02:00",
-    "end": "2026-12-15T11:27:37+02:00"
+    "start_ms": 1797154661718,
+    "end_ms": 1797327461718,
+    "start": "2026-12-13T11:37:41+02:00",
+    "end": "2026-12-15T11:37:41+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "It's a Living",
-          "kind": "episode",
-          "start_ms": 1797152414976,
-          "end_ms": 1797154318421,
-          "start": "2026-12-13T11:00:14+02:00",
-          "end": "2026-12-13T11:31:58+02:00",
-          "show": "The War at Home",
-          "year": 2006
-        },
         {
           "title": "Gimme A Break",
           "kind": "episode",
@@ -783,9 +773,9 @@
           "title": "Sex Because We Have To",
           "kind": "episode",
           "start_ms": 1797325627766,
-          "end_ms": 1797326958404,
+          "end_ms": 1797327723955,
           "start": "2026-12-15T11:07:07+02:00",
-          "end": "2026-12-15T11:29:18+02:00",
+          "end": "2026-12-15T11:42:03+02:00",
           "show": "Traffic Light",
           "year": 2014
         }
@@ -795,16 +785,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Phone Message",
-          "kind": "episode",
-          "start_ms": 1797152526668,
-          "end_ms": 1797154216880,
-          "start": "2026-12-13T11:02:06+02:00",
-          "end": "2026-12-13T11:30:16+02:00",
-          "show": "Seinfeld",
-          "year": 1991
-        },
         {
           "title": "Seinfeld.S02E05.The.Jacket",
           "kind": "episode",
@@ -1605,11 +1585,21 @@
           "title": "The Secretary",
           "kind": "episode",
           "start_ms": 1797325321666,
-          "end_ms": 1797327000000,
+          "end_ms": 1797327046786,
           "start": "2026-12-15T11:02:01+02:00",
-          "end": "2026-12-15T11:30:00+02:00",
+          "end": "2026-12-15T11:30:46+02:00",
           "show": "Seinfeld",
           "year": 1994
+        },
+        {
+          "title": "The Label Maker",
+          "kind": "episode",
+          "start_ms": 1797327046786,
+          "end_ms": 1797327646786,
+          "start": "2026-12-15T11:30:46+02:00",
+          "end": "2026-12-15T11:40:46+02:00",
+          "show": "Seinfeld",
+          "year": 1995
         }
       ]
     },
@@ -1620,9 +1610,9 @@
         {
           "title": "Off air",
           "kind": "off",
-          "start_ms": 1797153900000,
+          "start_ms": 1797154500000,
           "end_ms": 1797156045061,
-          "start": "2026-12-13T11:25:00+02:00",
+          "start": "2026-12-13T11:35:00+02:00",
           "end": "2026-12-13T12:00:45+02:00"
         },
         {
@@ -1763,9 +1753,9 @@
           "title": "Off air",
           "kind": "off",
           "start_ms": 1797312805716,
-          "end_ms": 1797327000000,
+          "end_ms": 1797328800000,
           "start": "2026-12-15T07:33:25+02:00",
-          "end": "2026-12-15T11:30:00+02:00"
+          "end": "2026-12-15T12:00:00+02:00"
         }
       ]
     },
@@ -1776,9 +1766,9 @@
         {
           "title": "Off air",
           "kind": "off",
-          "start_ms": 1797153900000,
+          "start_ms": 1797154500000,
           "end_ms": 1797156089538,
-          "start": "2026-12-13T11:25:00+02:00",
+          "start": "2026-12-13T11:35:00+02:00",
           "end": "2026-12-13T12:01:29+02:00"
         },
         {
