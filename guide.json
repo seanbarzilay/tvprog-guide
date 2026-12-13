@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-13T09:26:43+02:00",
-  "generated_at_ms": 1797146803940,
+  "generated_at": "2026-12-13T09:36:48+02:00",
+  "generated_at_ms": 1797147408414,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797146803728,
-    "end_ms": 1797319603728,
-    "start": "2026-12-13T09:26:43+02:00",
-    "end": "2026-12-15T09:26:43+02:00"
+    "start_ms": 1797147408221,
+    "end_ms": 1797320208221,
+    "start": "2026-12-13T09:36:48+02:00",
+    "end": "2026-12-15T09:36:48+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Cheers",
-          "kind": "episode",
-          "start_ms": 1797145214805,
-          "end_ms": 1797147014933,
-          "start": "2026-12-13T09:00:14+02:00",
-          "end": "2026-12-13T09:30:14+02:00",
-          "show": "The War at Home",
-          "year": 2005
-        },
         {
           "title": "The Empire Spanks Back",
           "kind": "episode",
@@ -803,9 +793,9 @@
           "title": "Reducing Arrivals",
           "kind": "episode",
           "start_ms": 1797318427865,
-          "end_ms": 1797319708117,
+          "end_ms": 1797320422972,
           "start": "2026-12-15T09:07:07+02:00",
-          "end": "2026-12-15T09:28:28+02:00",
+          "end": "2026-12-15T09:40:22+02:00",
           "show": "Traffic Light",
           "year": 2014
         }
@@ -815,16 +805,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Stock Tip",
-          "kind": "episode",
-          "start_ms": 1797145215061,
-          "end_ms": 1797147085641,
-          "start": "2026-12-13T09:00:15+02:00",
-          "end": "2026-12-13T09:31:25+02:00",
-          "show": "Seinfeld",
-          "year": 1990
-        },
         {
           "title": "Seinfeld.S02E01.The.Ex-Girlfriend",
           "kind": "episode",
@@ -1635,11 +1615,21 @@
           "title": "The Barber",
           "kind": "episode",
           "start_ms": 1797318075650,
-          "end_ms": 1797319800000,
+          "end_ms": 1797319814997,
           "start": "2026-12-15T09:01:15+02:00",
-          "end": "2026-12-15T09:30:00+02:00",
+          "end": "2026-12-15T09:30:14+02:00",
           "show": "Seinfeld",
           "year": 1993
+        },
+        {
+          "title": "The Dinner Party",
+          "kind": "episode",
+          "start_ms": 1797319814997,
+          "end_ms": 1797320414997,
+          "start": "2026-12-15T09:30:14+02:00",
+          "end": "2026-12-15T09:40:14+02:00",
+          "show": "Seinfeld",
+          "year": 1994
         }
       ]
     },
@@ -1650,9 +1640,9 @@
         {
           "title": "Off air",
           "kind": "off",
-          "start_ms": 1797146700000,
+          "start_ms": 1797147300000,
           "end_ms": 1797156045061,
-          "start": "2026-12-13T09:25:00+02:00",
+          "start": "2026-12-13T09:35:00+02:00",
           "end": "2026-12-13T12:00:45+02:00"
         },
         {
@@ -1793,9 +1783,9 @@
           "title": "Off air",
           "kind": "off",
           "start_ms": 1797312805716,
-          "end_ms": 1797319800000,
+          "end_ms": 1797321600000,
           "start": "2026-12-15T07:33:25+02:00",
-          "end": "2026-12-15T09:30:00+02:00"
+          "end": "2026-12-15T10:00:00+02:00"
         }
       ]
     },
@@ -2031,9 +2021,9 @@
           "title": "A Shot in the Dark",
           "kind": "movie",
           "start_ms": 1797314532241,
-          "end_ms": 1797320053664,
+          "end_ms": 1797320800247,
           "start": "2026-12-15T08:02:12+02:00",
-          "end": "2026-12-15T09:34:13+02:00",
+          "end": "2026-12-15T09:46:40+02:00",
           "year": 1964
         }
       ]
