@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-13T14:59:11+02:00",
-  "generated_at_ms": 1797166751664,
+  "generated_at": "2026-12-13T15:09:16+02:00",
+  "generated_at_ms": 1797167356180,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797166751473,
-    "end_ms": 1797339551473,
-    "start": "2026-12-13T14:59:11+02:00",
-    "end": "2026-12-15T14:59:11+02:00"
+    "start_ms": 1797167355973,
+    "end_ms": 1797340155973,
+    "start": "2026-12-13T15:09:15+02:00",
+    "end": "2026-12-15T15:09:15+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "13 Going On $30,000",
-          "kind": "episode",
-          "start_ms": 1797165030116,
-          "end_ms": 1797166814016,
-          "start": "2026-12-13T14:30:30+02:00",
-          "end": "2026-12-13T15:00:14+02:00",
-          "show": "The War at Home",
-          "year": 2006
-        },
         {
           "title": "Snow Job",
           "kind": "episode",
@@ -743,9 +733,19 @@
           "title": "The Sausage",
           "kind": "episode",
           "start_ms": 1797336428313,
-          "end_ms": 1797340012697,
+          "end_ms": 1797340028313,
           "start": "2026-12-15T14:07:08+02:00",
-          "end": "2026-12-15T15:06:52+02:00",
+          "end": "2026-12-15T15:07:08+02:00",
+          "show": "Traffic Light",
+          "year": 2014
+        },
+        {
+          "title": "Buying an Appartment",
+          "kind": "episode",
+          "start_ms": 1797340028313,
+          "end_ms": 1797340628313,
+          "start": "2026-12-15T15:07:08+02:00",
+          "end": "2026-12-15T15:17:08+02:00",
           "show": "Traffic Light",
           "year": 2014
         }
@@ -755,16 +755,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "Seinfeld.S06E03.The.Pledge.Drive",
-          "kind": "episode",
-          "start_ms": 1797165027395,
-          "end_ms": 1797166842830,
-          "start": "2026-12-13T14:30:27+02:00",
-          "end": "2026-12-13T15:00:42+02:00",
-          "show": "Seinfeld",
-          "year": 2007
-        },
         {
           "title": "The Secretary",
           "kind": "episode",
@@ -1545,9 +1535,9 @@
           "title": "The Finale (1) / The Finale (2)",
           "kind": "episode",
           "start_ms": 1797337858154,
-          "end_ms": 1797339810293,
+          "end_ms": 1797340556168,
           "start": "2026-12-15T14:30:58+02:00",
-          "end": "2026-12-15T15:03:30+02:00",
+          "end": "2026-12-15T15:15:56+02:00",
           "show": "Seinfeld",
           "year": 1998
         }
@@ -1557,15 +1547,6 @@
       "number": 123,
       "name": "Harry Potter",
       "programs": [
-        {
-          "title": "Harry Potter and the Philosopher's Stone",
-          "kind": "movie",
-          "start_ms": 1797156045061,
-          "end_ms": 1797166814976,
-          "start": "2026-12-13T12:00:45+02:00",
-          "end": "2026-12-13T15:00:14+02:00",
-          "year": 2001
-        },
         {
           "title": "Harry Potter and the Chamber of Secrets",
           "kind": "movie",
@@ -1703,10 +1684,19 @@
           "title": "Harry Potter and the Goblet of Fire",
           "kind": "movie",
           "start_ms": 1797328815998,
-          "end_ms": 1797339855248,
+          "end_ms": 1797340085739,
           "start": "2026-12-15T12:00:15+02:00",
-          "end": "2026-12-15T15:04:15+02:00",
+          "end": "2026-12-15T15:08:05+02:00",
           "year": 2005
+        },
+        {
+          "title": "Harry Potter and the Order of the Phoenix",
+          "kind": "movie",
+          "start_ms": 1797340085739,
+          "end_ms": 1797340685739,
+          "start": "2026-12-15T15:08:05+02:00",
+          "end": "2026-12-15T15:18:05+02:00",
+          "year": 2007
         }
       ]
     },
@@ -1943,9 +1933,9 @@
           "title": "Happy Gilmore",
           "kind": "movie",
           "start_ms": 1797335114917,
-          "end_ms": 1797339909405,
+          "end_ms": 1797340580204,
           "start": "2026-12-15T13:45:14+02:00",
-          "end": "2026-12-15T15:05:09+02:00",
+          "end": "2026-12-15T15:16:20+02:00",
           "year": 1996
         }
       ]
