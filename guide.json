@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-15T00:34:05+02:00",
-  "generated_at_ms": 1797287645416,
+  "generated_at": "2026-12-15T00:44:09+02:00",
+  "generated_at_ms": 1797288249979,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797287645234,
-    "end_ms": 1797460445234,
-    "start": "2026-12-15T00:34:05+02:00",
-    "end": "2026-12-17T00:34:05+02:00"
+    "start_ms": 1797288249779,
+    "end_ms": 1797461049779,
+    "start": "2026-12-15T00:44:09+02:00",
+    "end": "2026-12-17T00:44:09+02:00"
   },
   "channels": [
     {
@@ -673,9 +673,19 @@
           "title": "Cheers",
           "kind": "episode",
           "start_ms": 1797458827413,
-          "end_ms": 1797460612697,
+          "end_ms": 1797460672674,
           "start": "2026-12-17T00:07:07+02:00",
-          "end": "2026-12-17T00:36:52+02:00",
+          "end": "2026-12-17T00:37:52+02:00",
+          "show": "The War at Home",
+          "year": 2005
+        },
+        {
+          "title": "The Empire Spanks Back",
+          "kind": "episode",
+          "start_ms": 1797460672674,
+          "end_ms": 1797461272674,
+          "start": "2026-12-17T00:37:52+02:00",
+          "end": "2026-12-17T00:47:52+02:00",
           "show": "The War at Home",
           "year": 2005
         }
@@ -685,16 +695,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Pool Guy",
-          "kind": "episode",
-          "start_ms": 1797285772124,
-          "end_ms": 1797287674232,
-          "start": "2026-12-15T00:02:52+02:00",
-          "end": "2026-12-15T00:34:34+02:00",
-          "show": "Seinfeld",
-          "year": 1995
-        },
         {
           "title": "The Caddy",
           "kind": "episode",
@@ -1415,9 +1415,9 @@
           "title": "The Bookstore",
           "kind": "episode",
           "start_ms": 1797460214976,
-          "end_ms": 1797460814976,
+          "end_ms": 1797461644622,
           "start": "2026-12-17T00:30:14+02:00",
-          "end": "2026-12-17T00:40:14+02:00",
+          "end": "2026-12-17T00:54:04+02:00",
           "show": "Seinfeld",
           "year": 1998
         }
@@ -1564,9 +1564,9 @@
           "title": "Harry Potter and the Goblet of Fire",
           "kind": "movie",
           "start_ms": 1797454283260,
-          "end_ms": 1797460524192,
+          "end_ms": 1797461259098,
           "start": "2026-12-16T22:51:23+02:00",
-          "end": "2026-12-17T00:35:24+02:00",
+          "end": "2026-12-17T00:47:39+02:00",
           "year": 2005
         }
       ]
@@ -1803,9 +1803,9 @@
           "title": "Revenge of the Pink Panther",
           "kind": "movie",
           "start_ms": 1797460381529,
-          "end_ms": 1797460981529,
+          "end_ms": 1797461068086,
           "start": "2026-12-17T00:33:01+02:00",
-          "end": "2026-12-17T00:43:01+02:00",
+          "end": "2026-12-17T00:44:28+02:00",
           "year": 1978
         }
       ]
