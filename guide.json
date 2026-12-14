@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-14T23:53:47+02:00",
-  "generated_at_ms": 1797285227427,
+  "generated_at": "2026-12-15T00:03:48+02:00",
+  "generated_at_ms": 1797285828631,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797285227236,
-    "end_ms": 1797458027236,
-    "start": "2026-12-14T23:53:47+02:00",
-    "end": "2026-12-16T23:53:47+02:00"
+    "start_ms": 1797285828450,
+    "end_ms": 1797458628450,
+    "start": "2026-12-15T00:03:48+02:00",
+    "end": "2026-12-17T00:03:48+02:00"
   },
   "channels": [
     {
@@ -683,9 +683,9 @@
           "title": "The Bigger They Come",
           "kind": "episode",
           "start_ms": 1797457042743,
-          "end_ms": 1797458443046,
+          "end_ms": 1797458812697,
           "start": "2026-12-16T23:37:22+02:00",
-          "end": "2026-12-17T00:00:43+02:00",
+          "end": "2026-12-17T00:06:52+02:00",
           "show": "The War at Home",
           "year": 2005
         }
@@ -695,16 +695,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Hot Tub",
-          "kind": "episode",
-          "start_ms": 1797283926908,
-          "end_ms": 1797285772124,
-          "start": "2026-12-14T23:32:06+02:00",
-          "end": "2026-12-15T00:02:52+02:00",
-          "show": "Seinfeld",
-          "year": 1995
-        },
         {
           "title": "The Pool Guy",
           "kind": "episode",
@@ -1415,9 +1405,19 @@
           "title": "The English Patient",
           "kind": "episode",
           "start_ms": 1797456614869,
-          "end_ms": 1797458041316,
+          "end_ms": 1797458429973,
           "start": "2026-12-16T23:30:14+02:00",
-          "end": "2026-12-16T23:54:01+02:00",
+          "end": "2026-12-17T00:00:29+02:00",
+          "show": "Seinfeld",
+          "year": 1997
+        },
+        {
+          "title": "The Muffin Tops",
+          "kind": "episode",
+          "start_ms": 1797458429973,
+          "end_ms": 1797459029973,
+          "start": "2026-12-17T00:00:29+02:00",
+          "end": "2026-12-17T00:10:29+02:00",
           "show": "Seinfeld",
           "year": 1997
         }
@@ -1564,9 +1564,9 @@
           "title": "Harry Potter and the Goblet of Fire",
           "kind": "movie",
           "start_ms": 1797454283260,
-          "end_ms": 1797458424027,
+          "end_ms": 1797459149400,
           "start": "2026-12-16T22:51:23+02:00",
-          "end": "2026-12-17T00:00:24+02:00",
+          "end": "2026-12-17T00:12:29+02:00",
           "year": 2005
         }
       ]
@@ -1803,9 +1803,9 @@
           "title": "The Pink Panther Strikes Again",
           "kind": "movie",
           "start_ms": 1797453078109,
-          "end_ms": 1797458038549,
+          "end_ms": 1797458638549,
           "start": "2026-12-16T22:31:18+02:00",
-          "end": "2026-12-16T23:53:58+02:00",
+          "end": "2026-12-17T00:03:58+02:00",
           "year": 1976
         }
       ]
