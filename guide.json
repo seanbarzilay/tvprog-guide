@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-14T19:31:53+02:00",
-  "generated_at_ms": 1797269513163,
+  "generated_at": "2026-12-14T19:41:57+02:00",
+  "generated_at_ms": 1797270117414,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797269512976,
-    "end_ms": 1797442312976,
-    "start": "2026-12-14T19:31:52+02:00",
-    "end": "2026-12-16T19:31:52+02:00"
+    "start_ms": 1797270117230,
+    "end_ms": 1797442917230,
+    "start": "2026-12-14T19:41:57+02:00",
+    "end": "2026-12-16T19:41:57+02:00"
   },
   "channels": [
     {
@@ -693,9 +693,9 @@
           "title": "Hefer Gets a Degree",
           "kind": "episode",
           "start_ms": 1797440842798,
-          "end_ms": 1797442780770,
+          "end_ms": 1797443236391,
           "start": "2026-12-16T19:07:22+02:00",
-          "end": "2026-12-16T19:39:40+02:00",
+          "end": "2026-12-16T19:47:16+02:00",
           "show": "Traffic Light",
           "year": 2014
         }
@@ -705,16 +705,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "Seinfeld.S04E01.The.Trip.Part1",
-          "kind": "episode",
-          "start_ms": 1797267638845,
-          "end_ms": 1797269526906,
-          "start": "2026-12-14T19:00:38+02:00",
-          "end": "2026-12-14T19:32:06+02:00",
-          "show": "Seinfeld",
-          "year": 2007
-        },
         {
           "title": "Seinfeld.S04E02.The.Trip.Part2",
           "kind": "episode",
@@ -1445,9 +1435,9 @@
           "title": "The Secret Code",
           "kind": "episode",
           "start_ms": 1797442215040,
-          "end_ms": 1797442815040,
+          "end_ms": 1797443491847,
           "start": "2026-12-16T19:30:15+02:00",
-          "end": "2026-12-16T19:40:15+02:00",
+          "end": "2026-12-16T19:51:31+02:00",
           "show": "Seinfeld",
           "year": 1995
         }
@@ -1594,9 +1584,9 @@
           "title": "Harry Potter and the Chamber of Secrets",
           "kind": "movie",
           "start_ms": 1797433214976,
-          "end_ms": 1797442887583,
+          "end_ms": 1797442990449,
           "start": "2026-12-16T17:00:14+02:00",
-          "end": "2026-12-16T19:41:27+02:00",
+          "end": "2026-12-16T19:43:10+02:00",
           "year": 2002
         }
       ]
@@ -1833,9 +1823,9 @@
           "title": "A Shot in the Dark",
           "kind": "movie",
           "start_ms": 1797437652488,
-          "end_ms": 1797442468615,
+          "end_ms": 1797443177559,
           "start": "2026-12-16T18:14:12+02:00",
-          "end": "2026-12-16T19:34:28+02:00",
+          "end": "2026-12-16T19:46:17+02:00",
           "year": 1964
         }
       ]
