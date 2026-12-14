@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-14T09:57:37+02:00",
-  "generated_at_ms": 1797235057637,
+  "generated_at": "2026-12-14T10:07:42+02:00",
+  "generated_at_ms": 1797235662171,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797235057467,
-    "end_ms": 1797407857467,
-    "start": "2026-12-14T09:57:37+02:00",
-    "end": "2026-12-16T09:57:37+02:00"
+    "start_ms": 1797235661970,
+    "end_ms": 1797408461970,
+    "start": "2026-12-14T10:07:41+02:00",
+    "end": "2026-12-16T10:07:41+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "The Empire Spanks Back",
-          "kind": "episode",
-          "start_ms": 1797233414933,
-          "end_ms": 1797235229836,
-          "start": "2026-12-14T09:30:14+02:00",
-          "end": "2026-12-14T10:00:29+02:00",
-          "show": "The War at Home",
-          "year": 2005
-        },
         {
           "title": "Dave Get Your Gun",
           "kind": "episode",
@@ -793,9 +783,19 @@
           "title": "Reducing Arrivals",
           "kind": "episode",
           "start_ms": 1797404827865,
-          "end_ms": 1797408412697,
+          "end_ms": 1797408427566,
           "start": "2026-12-16T09:07:07+02:00",
-          "end": "2026-12-16T10:06:52+02:00",
+          "end": "2026-12-16T10:07:07+02:00",
+          "show": "Traffic Light",
+          "year": 2014
+        },
+        {
+          "title": "Cigarette Break",
+          "kind": "episode",
+          "start_ms": 1797408427566,
+          "end_ms": 1797409027566,
+          "start": "2026-12-16T10:07:07+02:00",
+          "end": "2026-12-16T10:17:07+02:00",
           "show": "Traffic Light",
           "year": 2014
         }
@@ -805,16 +805,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "Seinfeld.S06E01.The.Chaperone",
-          "kind": "episode",
-          "start_ms": 1797233526677,
-          "end_ms": 1797235216880,
-          "start": "2026-12-14T09:32:06+02:00",
-          "end": "2026-12-14T10:00:16+02:00",
-          "show": "Seinfeld",
-          "year": 2007
-        },
         {
           "title": "Seinfeld.S06E02.The.Big.Salad",
           "kind": "episode",
@@ -1545,11 +1535,21 @@
           "title": "Seinfeld.S03E03.The.Dog",
           "kind": "episode",
           "start_ms": 1797406230116,
-          "end_ms": 1797408000000,
+          "end_ms": 1797408015000,
           "start": "2026-12-16T09:30:30+02:00",
-          "end": "2026-12-16T10:00:00+02:00",
+          "end": "2026-12-16T10:00:15+02:00",
           "show": "Seinfeld",
           "year": 2007
+        },
+        {
+          "title": "The Tape",
+          "kind": "episode",
+          "start_ms": 1797408015000,
+          "end_ms": 1797408615000,
+          "start": "2026-12-16T10:00:15+02:00",
+          "end": "2026-12-16T10:10:15+02:00",
+          "show": "Seinfeld",
+          "year": 1991
         }
       ]
     },
@@ -1560,9 +1560,9 @@
         {
           "title": "Off air",
           "kind": "off",
-          "start_ms": 1797234900000,
+          "start_ms": 1797235500000,
           "end_ms": 1797242570869,
-          "start": "2026-12-14T09:55:00+02:00",
+          "start": "2026-12-14T10:05:00+02:00",
           "end": "2026-12-14T12:02:50+02:00"
         },
         {
@@ -1703,9 +1703,9 @@
           "title": "Off air",
           "kind": "off",
           "start_ms": 1797399426124,
-          "end_ms": 1797408000000,
+          "end_ms": 1797409800000,
           "start": "2026-12-16T07:37:06+02:00",
-          "end": "2026-12-16T10:00:00+02:00"
+          "end": "2026-12-16T10:30:00+02:00"
         }
       ]
     },
@@ -1713,15 +1713,6 @@
       "number": 124,
       "name": "Slapstick Movies",
       "programs": [
-        {
-          "title": "The Kid",
-          "kind": "movie",
-          "start_ms": 1797228129090,
-          "end_ms": 1797235257411,
-          "start": "2026-12-14T08:02:09+02:00",
-          "end": "2026-12-14T10:00:57+02:00",
-          "year": 1921
-        },
         {
           "title": "The Pink Panther",
           "kind": "movie",
@@ -1951,9 +1942,9 @@
           "title": "The Pink Panther Strikes Again",
           "kind": "movie",
           "start_ms": 1797400846741,
-          "end_ms": 1797407883660,
+          "end_ms": 1797408494616,
           "start": "2026-12-16T08:00:46+02:00",
-          "end": "2026-12-16T09:58:03+02:00",
+          "end": "2026-12-16T10:08:14+02:00",
           "year": 1976
         }
       ]
