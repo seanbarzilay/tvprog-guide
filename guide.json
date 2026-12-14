@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-14T07:56:44+02:00",
-  "generated_at_ms": 1797227804151,
+  "generated_at": "2026-12-14T08:06:48+02:00",
+  "generated_at_ms": 1797228408644,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797227803967,
-    "end_ms": 1797400603967,
-    "start": "2026-12-14T07:56:43+02:00",
-    "end": "2026-12-16T07:56:43+02:00"
+    "start_ms": 1797228408446,
+    "end_ms": 1797401208446,
+    "start": "2026-12-14T08:06:48+02:00",
+    "end": "2026-12-16T08:06:48+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Guess Who's Coming to BBQ?",
-          "kind": "episode",
-          "start_ms": 1797226214506,
-          "end_ms": 1797228016207,
-          "start": "2026-12-14T07:30:14+02:00",
-          "end": "2026-12-14T08:00:16+02:00",
-          "show": "The War at Home",
-          "year": 2005
-        },
         {
           "title": "Like a Virgin",
           "kind": "episode",
@@ -826,16 +816,6 @@
       "name": "Seinfeld (JP CMs)",
       "programs": [
         {
-          "title": "Seinfeld.S04E02.The.Trip.Part2",
-          "kind": "episode",
-          "start_ms": 1797226215061,
-          "end_ms": 1797228085641,
-          "start": "2026-12-14T07:30:15+02:00",
-          "end": "2026-12-14T08:01:25+02:00",
-          "show": "Seinfeld",
-          "year": 2007
-        },
-        {
           "title": "The Junior Mint",
           "kind": "episode",
           "start_ms": 1797228085641,
@@ -1565,9 +1545,19 @@
           "title": "The Statue",
           "kind": "episode",
           "start_ms": 1797399029953,
-          "end_ms": 1797400800000,
+          "end_ms": 1797400830603,
           "start": "2026-12-16T07:30:29+02:00",
-          "end": "2026-12-16T08:00:00+02:00",
+          "end": "2026-12-16T08:00:30+02:00",
+          "show": "Seinfeld",
+          "year": 1991
+        },
+        {
+          "title": "The Deal",
+          "kind": "episode",
+          "start_ms": 1797400830603,
+          "end_ms": 1797401430603,
+          "start": "2026-12-16T08:00:30+02:00",
+          "end": "2026-12-16T08:10:30+02:00",
           "show": "Seinfeld",
           "year": 1991
         }
@@ -1580,9 +1570,9 @@
         {
           "title": "Off air",
           "kind": "off",
-          "start_ms": 1797227802732,
+          "start_ms": 1797228300000,
           "end_ms": 1797242570869,
-          "start": "2026-12-14T07:56:42+02:00",
+          "start": "2026-12-14T08:05:00+02:00",
           "end": "2026-12-14T12:02:50+02:00"
         },
         {
@@ -1714,10 +1704,18 @@
           "title": "Fantastic Beasts: The Crimes of Grindelwald",
           "kind": "movie",
           "start_ms": 1797389892112,
-          "end_ms": 1797400800000,
+          "end_ms": 1797399426124,
           "start": "2026-12-16T04:58:12+02:00",
-          "end": "2026-12-16T08:00:00+02:00",
+          "end": "2026-12-16T07:37:06+02:00",
           "year": 2018
+        },
+        {
+          "title": "Off air",
+          "kind": "off",
+          "start_ms": 1797399426124,
+          "end_ms": 1797402600000,
+          "start": "2026-12-16T07:37:06+02:00",
+          "end": "2026-12-16T08:30:00+02:00"
         }
       ]
     },
@@ -1725,15 +1723,6 @@
       "number": 124,
       "name": "Slapstick Movies",
       "programs": [
-        {
-          "title": "Top Secret!",
-          "kind": "movie",
-          "start_ms": 1797220778453,
-          "end_ms": 1797228129090,
-          "start": "2026-12-14T05:59:38+02:00",
-          "end": "2026-12-14T08:02:09+02:00",
-          "year": 1984
-        },
         {
           "title": "The Kid",
           "kind": "movie",
@@ -1963,10 +1952,19 @@
           "title": "Rat Race",
           "kind": "movie",
           "start_ms": 1797393628905,
-          "end_ms": 1797400787115,
+          "end_ms": 1797400846741,
           "start": "2026-12-16T06:00:28+02:00",
-          "end": "2026-12-16T07:59:47+02:00",
+          "end": "2026-12-16T08:00:46+02:00",
           "year": 2001
+        },
+        {
+          "title": "The Pink Panther Strikes Again",
+          "kind": "movie",
+          "start_ms": 1797400846741,
+          "end_ms": 1797401446741,
+          "start": "2026-12-16T08:00:46+02:00",
+          "end": "2026-12-16T08:10:46+02:00",
+          "year": 1976
         }
       ]
     }
