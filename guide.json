@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-14T06:26:03+02:00",
-  "generated_at_ms": 1797222363899,
+  "generated_at": "2026-12-14T06:36:08+02:00",
+  "generated_at_ms": 1797222968409,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797222363715,
-    "end_ms": 1797395163715,
-    "start": "2026-12-14T06:26:03+02:00",
-    "end": "2026-12-16T06:26:03+02:00"
+    "start_ms": 1797222968222,
+    "end_ms": 1797395768222,
+    "start": "2026-12-14T06:36:08+02:00",
+    "end": "2026-12-16T06:36:08+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Pilot",
-          "kind": "episode",
-          "start_ms": 1797220831045,
-          "end_ms": 1797222629953,
-          "start": "2026-12-14T06:00:31+02:00",
-          "end": "2026-12-14T06:30:29+02:00",
-          "show": "The War at Home",
-          "year": 2005
-        },
         {
           "title": "I.M. What I.M.",
           "kind": "episode",
@@ -823,9 +813,19 @@
           "title": "Test at Shlomi",
           "kind": "episode",
           "start_ms": 1797393615040,
-          "end_ms": 1797395555920,
+          "end_ms": 1797395645808,
           "start": "2026-12-16T06:00:15+02:00",
-          "end": "2026-12-16T06:32:35+02:00",
+          "end": "2026-12-16T06:34:05+02:00",
+          "show": "Traffic Light",
+          "year": 2011
+        },
+        {
+          "title": "Falafel Friend",
+          "kind": "episode",
+          "start_ms": 1797395645808,
+          "end_ms": 1797396245808,
+          "start": "2026-12-16T06:34:05+02:00",
+          "end": "2026-12-16T06:44:05+02:00",
           "show": "Traffic Light",
           "year": 2011
         }
@@ -835,16 +835,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Alternate Side",
-          "kind": "episode",
-          "start_ms": 1797220932034,
-          "end_ms": 1797222632949,
-          "start": "2026-12-14T06:02:12+02:00",
-          "end": "2026-12-14T06:30:32+02:00",
-          "show": "Seinfeld",
-          "year": 1991
-        },
         {
           "title": "The Letter",
           "kind": "episode",
@@ -1575,9 +1565,19 @@
           "title": "Male Unbonding",
           "kind": "episode",
           "start_ms": 1797393752405,
-          "end_ms": 1797395228672,
+          "end_ms": 1797395460302,
           "start": "2026-12-16T06:02:32+02:00",
-          "end": "2026-12-16T06:27:08+02:00",
+          "end": "2026-12-16T06:31:00+02:00",
+          "show": "Seinfeld",
+          "year": 1990
+        },
+        {
+          "title": "The Stock Tip",
+          "kind": "episode",
+          "start_ms": 1797395460302,
+          "end_ms": 1797396060302,
+          "start": "2026-12-16T06:31:00+02:00",
+          "end": "2026-12-16T06:41:00+02:00",
           "show": "Seinfeld",
           "year": 1990
         }
@@ -1733,9 +1733,9 @@
           "title": "Fantastic Beasts: The Crimes of Grindelwald",
           "kind": "movie",
           "start_ms": 1797389892112,
-          "end_ms": 1797395538689,
+          "end_ms": 1797396246016,
           "start": "2026-12-16T04:58:12+02:00",
-          "end": "2026-12-16T06:32:18+02:00",
+          "end": "2026-12-16T06:44:06+02:00",
           "year": 2018
         }
       ]
@@ -1982,9 +1982,9 @@
           "title": "Rat Race",
           "kind": "movie",
           "start_ms": 1797393628905,
-          "end_ms": 1797395637152,
+          "end_ms": 1797396299482,
           "start": "2026-12-16T06:00:28+02:00",
-          "end": "2026-12-16T06:33:57+02:00",
+          "end": "2026-12-16T06:44:59+02:00",
           "year": 2001
         }
       ]
