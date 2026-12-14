@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-14T07:46:39+02:00",
-  "generated_at_ms": 1797227199894,
+  "generated_at": "2026-12-14T07:56:44+02:00",
+  "generated_at_ms": 1797227804151,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797227199722,
-    "end_ms": 1797399999722,
-    "start": "2026-12-14T07:46:39+02:00",
-    "end": "2026-12-16T07:46:39+02:00"
+    "start_ms": 1797227803967,
+    "end_ms": 1797400603967,
+    "start": "2026-12-14T07:56:43+02:00",
+    "end": "2026-12-16T07:56:43+02:00"
   },
   "channels": [
     {
@@ -813,9 +813,9 @@
           "title": "Episode #3.12",
           "kind": "episode",
           "start_ms": 1797397627766,
-          "end_ms": 1797400473308,
+          "end_ms": 1797401212697,
           "start": "2026-12-16T07:07:07+02:00",
-          "end": "2026-12-16T07:54:33+02:00",
+          "end": "2026-12-16T08:06:52+02:00",
           "show": "Traffic Light",
           "year": 2011
         }
@@ -1565,9 +1565,9 @@
           "title": "The Statue",
           "kind": "episode",
           "start_ms": 1797399029953,
-          "end_ms": 1797400497936,
+          "end_ms": 1797400800000,
           "start": "2026-12-16T07:30:29+02:00",
-          "end": "2026-12-16T07:54:57+02:00",
+          "end": "2026-12-16T08:00:00+02:00",
           "show": "Seinfeld",
           "year": 1991
         }
@@ -1577,15 +1577,6 @@
       "number": 123,
       "name": "Harry Potter",
       "programs": [
-        {
-          "title": "Harry Potter and the Deathly Hallows: Part 1",
-          "kind": "movie",
-          "start_ms": 1797219037452,
-          "end_ms": 1797227802732,
-          "start": "2026-12-14T05:30:37+02:00",
-          "end": "2026-12-14T07:56:42+02:00",
-          "year": 2010
-        },
         {
           "title": "Off air",
           "kind": "off",
