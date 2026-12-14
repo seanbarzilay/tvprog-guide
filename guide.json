@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-14T09:27:24+02:00",
-  "generated_at_ms": 1797233244158,
+  "generated_at": "2026-12-14T09:37:28+02:00",
+  "generated_at_ms": 1797233848645,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797233243975,
-    "end_ms": 1797406043975,
-    "start": "2026-12-14T09:27:23+02:00",
-    "end": "2026-12-16T09:27:23+02:00"
+    "start_ms": 1797233848468,
+    "end_ms": 1797406648468,
+    "start": "2026-12-14T09:37:28+02:00",
+    "end": "2026-12-16T09:37:28+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Cheers",
-          "kind": "episode",
-          "start_ms": 1797231614805,
-          "end_ms": 1797233414933,
-          "start": "2026-12-14T09:00:14+02:00",
-          "end": "2026-12-14T09:30:14+02:00",
-          "show": "The War at Home",
-          "year": 2005
-        },
         {
           "title": "The Empire Spanks Back",
           "kind": "episode",
@@ -803,9 +793,9 @@
           "title": "Reducing Arrivals",
           "kind": "episode",
           "start_ms": 1797404827865,
-          "end_ms": 1797406108117,
+          "end_ms": 1797406822972,
           "start": "2026-12-16T09:07:07+02:00",
-          "end": "2026-12-16T09:28:28+02:00",
+          "end": "2026-12-16T09:40:22+02:00",
           "show": "Traffic Light",
           "year": 2014
         }
@@ -815,16 +805,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Conversion",
-          "kind": "episode",
-          "start_ms": 1797231705241,
-          "end_ms": 1797233526677,
-          "start": "2026-12-14T09:01:45+02:00",
-          "end": "2026-12-14T09:32:06+02:00",
-          "show": "Seinfeld",
-          "year": 1993
-        },
         {
           "title": "Seinfeld.S06E01.The.Chaperone",
           "kind": "episode",
@@ -1555,9 +1535,19 @@
           "title": "Seinfeld.S03E01.The.Note",
           "kind": "episode",
           "start_ms": 1797404415061,
-          "end_ms": 1797406200000,
+          "end_ms": 1797406230116,
           "start": "2026-12-16T09:00:15+02:00",
-          "end": "2026-12-16T09:30:00+02:00",
+          "end": "2026-12-16T09:30:30+02:00",
+          "show": "Seinfeld",
+          "year": 2007
+        },
+        {
+          "title": "Seinfeld.S03E03.The.Dog",
+          "kind": "episode",
+          "start_ms": 1797406230116,
+          "end_ms": 1797406830116,
+          "start": "2026-12-16T09:30:30+02:00",
+          "end": "2026-12-16T09:40:30+02:00",
           "show": "Seinfeld",
           "year": 2007
         }
@@ -1570,9 +1560,9 @@
         {
           "title": "Off air",
           "kind": "off",
-          "start_ms": 1797233100000,
+          "start_ms": 1797233700000,
           "end_ms": 1797242570869,
-          "start": "2026-12-14T09:25:00+02:00",
+          "start": "2026-12-14T09:35:00+02:00",
           "end": "2026-12-14T12:02:50+02:00"
         },
         {
@@ -1713,9 +1703,9 @@
           "title": "Off air",
           "kind": "off",
           "start_ms": 1797399426124,
-          "end_ms": 1797406200000,
+          "end_ms": 1797408000000,
           "start": "2026-12-16T07:37:06+02:00",
-          "end": "2026-12-16T09:30:00+02:00"
+          "end": "2026-12-16T10:00:00+02:00"
         }
       ]
     },
@@ -1961,9 +1951,9 @@
           "title": "The Pink Panther Strikes Again",
           "kind": "movie",
           "start_ms": 1797400846741,
-          "end_ms": 1797406468756,
+          "end_ms": 1797407171783,
           "start": "2026-12-16T08:00:46+02:00",
-          "end": "2026-12-16T09:34:28+02:00",
+          "end": "2026-12-16T09:46:11+02:00",
           "year": 1976
         }
       ]
