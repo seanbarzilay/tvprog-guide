@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-14T11:28:17+02:00",
-  "generated_at_ms": 1797240497976,
+  "generated_at": "2026-12-14T11:38:18+02:00",
+  "generated_at_ms": 1797241098440,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797240497779,
-    "end_ms": 1797413297779,
-    "start": "2026-12-14T11:28:17+02:00",
-    "end": "2026-12-16T11:28:17+02:00"
+    "start_ms": 1797241098235,
+    "end_ms": 1797413898235,
+    "start": "2026-12-14T11:38:18+02:00",
+    "end": "2026-12-16T11:38:18+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "It's a Living",
-          "kind": "episode",
-          "start_ms": 1797238814976,
-          "end_ms": 1797240718421,
-          "start": "2026-12-14T11:00:14+02:00",
-          "end": "2026-12-14T11:31:58+02:00",
-          "show": "The War at Home",
-          "year": 2006
-        },
         {
           "title": "Gimme A Break",
           "kind": "episode",
@@ -783,9 +773,9 @@
           "title": "Sex Because We Have To",
           "kind": "episode",
           "start_ms": 1797412027766,
-          "end_ms": 1797413358404,
+          "end_ms": 1797414123955,
           "start": "2026-12-16T11:07:07+02:00",
-          "end": "2026-12-16T11:29:18+02:00",
+          "end": "2026-12-16T11:42:03+02:00",
           "show": "Traffic Light",
           "year": 2014
         }
@@ -795,16 +785,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Fusilli Jerry",
-          "kind": "episode",
-          "start_ms": 1797238889907,
-          "end_ms": 1797240629973,
-          "start": "2026-12-14T11:01:29+02:00",
-          "end": "2026-12-14T11:30:29+02:00",
-          "show": "Seinfeld",
-          "year": 1995
-        },
         {
           "title": "The Hot Tub",
           "kind": "episode",
@@ -1535,9 +1515,9 @@
           "title": "The Suicide / The Fix-Up",
           "kind": "episode",
           "start_ms": 1797411615580,
-          "end_ms": 1797413653350,
+          "end_ms": 1797414316162,
           "start": "2026-12-16T11:00:15+02:00",
-          "end": "2026-12-16T11:34:13+02:00",
+          "end": "2026-12-16T11:45:16+02:00",
           "show": "Seinfeld",
           "year": 1992
         }
@@ -1550,9 +1530,9 @@
         {
           "title": "Off air",
           "kind": "off",
-          "start_ms": 1797240300000,
+          "start_ms": 1797240900000,
           "end_ms": 1797242570869,
-          "start": "2026-12-14T11:25:00+02:00",
+          "start": "2026-12-14T11:35:00+02:00",
           "end": "2026-12-14T12:02:50+02:00"
         },
         {
@@ -1693,9 +1673,9 @@
           "title": "Off air",
           "kind": "off",
           "start_ms": 1797399426124,
-          "end_ms": 1797413400000,
+          "end_ms": 1797415200000,
           "start": "2026-12-16T07:37:06+02:00",
-          "end": "2026-12-16T11:30:00+02:00"
+          "end": "2026-12-16T12:00:00+02:00"
         }
       ]
     },
