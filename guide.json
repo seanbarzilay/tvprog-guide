@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-14T15:40:09+02:00",
-  "generated_at_ms": 1797255609135,
+  "generated_at": "2026-12-14T15:50:13+02:00",
+  "generated_at_ms": 1797256213630,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797255608967,
-    "end_ms": 1797428408967,
-    "start": "2026-12-14T15:40:08+02:00",
-    "end": "2026-12-16T15:40:08+02:00"
+    "start_ms": 1797256213475,
+    "end_ms": 1797429013475,
+    "start": "2026-12-14T15:50:13+02:00",
+    "end": "2026-12-16T15:50:13+02:00"
   },
   "channels": [
     {
@@ -733,9 +733,9 @@
           "title": "Buying an Appartment",
           "kind": "episode",
           "start_ms": 1797426428313,
-          "end_ms": 1797428492548,
+          "end_ms": 1797429124862,
           "start": "2026-12-16T15:07:08+02:00",
-          "end": "2026-12-16T15:41:32+02:00",
+          "end": "2026-12-16T15:52:04+02:00",
           "show": "Traffic Light",
           "year": 2014
         }
@@ -1475,9 +1475,9 @@
           "title": "The Implant",
           "kind": "episode",
           "start_ms": 1797427921666,
-          "end_ms": 1797428521666,
+          "end_ms": 1797429307679,
           "start": "2026-12-16T15:32:01+02:00",
-          "end": "2026-12-16T15:42:01+02:00",
+          "end": "2026-12-16T15:55:07+02:00",
           "show": "Seinfeld",
           "year": 1993
         }
@@ -1624,9 +1624,9 @@
           "title": "Harry Potter and the Philosopher's Stone",
           "kind": "movie",
           "start_ms": 1797422445061,
-          "end_ms": 1797428680204,
+          "end_ms": 1797429414999,
           "start": "2026-12-16T14:00:45+02:00",
-          "end": "2026-12-16T15:44:40+02:00",
+          "end": "2026-12-16T15:56:54+02:00",
           "year": 2001
         }
       ]
@@ -1635,15 +1635,6 @@
       "number": 124,
       "name": "Slapstick Movies",
       "programs": [
-        {
-          "title": "The Naked Gun: From the Files of Police Squad!",
-          "kind": "movie",
-          "start_ms": 1797249769828,
-          "end_ms": 1797255735007,
-          "start": "2026-12-14T14:02:49+02:00",
-          "end": "2026-12-14T15:42:15+02:00",
-          "year": 1988
-        },
         {
           "title": "Ernest Goes to Jail",
           "kind": "movie",
@@ -1872,9 +1863,9 @@
           "title": "The Kid",
           "kind": "movie",
           "start_ms": 1797422489538,
-          "end_ms": 1797428757407,
+          "end_ms": 1797429483459,
           "start": "2026-12-16T14:01:29+02:00",
-          "end": "2026-12-16T15:45:57+02:00",
+          "end": "2026-12-16T15:58:03+02:00",
           "year": 1921
         }
       ]
