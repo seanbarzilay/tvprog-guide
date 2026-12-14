@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-14T20:02:05+02:00",
-  "generated_at_ms": 1797271325934,
+  "generated_at": "2026-12-14T20:12:10+02:00",
+  "generated_at_ms": 1797271930400,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797271325724,
-    "end_ms": 1797444125724,
-    "start": "2026-12-14T20:02:05+02:00",
-    "end": "2026-12-16T20:02:05+02:00"
+    "start_ms": 1797271930216,
+    "end_ms": 1797444730216,
+    "start": "2026-12-14T20:12:10+02:00",
+    "end": "2026-12-16T20:12:10+02:00"
   },
   "channels": [
     {
@@ -683,9 +683,19 @@
           "title": "Hefer Gets a Degree",
           "kind": "episode",
           "start_ms": 1797440842798,
-          "end_ms": 1797444412697,
+          "end_ms": 1797444442790,
           "start": "2026-12-16T19:07:22+02:00",
-          "end": "2026-12-16T20:06:52+02:00",
+          "end": "2026-12-16T20:07:22+02:00",
+          "show": "Traffic Light",
+          "year": 2014
+        },
+        {
+          "title": "Yardena's First Birthday",
+          "kind": "episode",
+          "start_ms": 1797444442790,
+          "end_ms": 1797445042790,
+          "start": "2026-12-16T20:07:22+02:00",
+          "end": "2026-12-16T20:17:22+02:00",
           "show": "Traffic Light",
           "year": 2014
         }
@@ -695,16 +705,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "Seinfeld.S04E02.The.Trip.Part2",
-          "kind": "episode",
-          "start_ms": 1797269526906,
-          "end_ms": 1797271498044,
-          "start": "2026-12-14T19:32:06+02:00",
-          "end": "2026-12-14T20:04:58+02:00",
-          "show": "Seinfeld",
-          "year": 2007
-        },
         {
           "title": "The Junior Mint",
           "kind": "episode",
@@ -1435,9 +1435,9 @@
           "title": "The Shower Head",
           "kind": "episode",
           "start_ms": 1797444030046,
-          "end_ms": 1797444630046,
+          "end_ms": 1797444765190,
           "start": "2026-12-16T20:00:30+02:00",
-          "end": "2026-12-16T20:10:30+02:00",
+          "end": "2026-12-16T20:12:45+02:00",
           "show": "Seinfeld",
           "year": 1996
         }
@@ -1575,10 +1575,19 @@
           "title": "Harry Potter and the Chamber of Secrets",
           "kind": "movie",
           "start_ms": 1797433214976,
-          "end_ms": 1797444339108,
+          "end_ms": 1797444476220,
           "start": "2026-12-16T17:00:14+02:00",
-          "end": "2026-12-16T20:05:39+02:00",
+          "end": "2026-12-16T20:07:56+02:00",
           "year": 2002
+        },
+        {
+          "title": "Harry Potter and the Prisoner of Azkaban",
+          "kind": "movie",
+          "start_ms": 1797444476220,
+          "end_ms": 1797445076220,
+          "start": "2026-12-16T20:07:56+02:00",
+          "end": "2026-12-16T20:17:56+02:00",
+          "year": 2004
         }
       ]
     },
@@ -1814,9 +1823,9 @@
           "title": "A Shot in the Dark",
           "kind": "movie",
           "start_ms": 1797437652488,
-          "end_ms": 1797444711305,
+          "end_ms": 1797444821745,
           "start": "2026-12-16T18:14:12+02:00",
-          "end": "2026-12-16T20:11:51+02:00",
+          "end": "2026-12-16T20:13:41+02:00",
           "year": 1964
         }
       ]
