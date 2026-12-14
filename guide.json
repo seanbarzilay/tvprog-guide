@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-14T14:29:37+02:00",
-  "generated_at_ms": 1797251377918,
+  "generated_at": "2026-12-14T14:39:42+02:00",
+  "generated_at_ms": 1797251982409,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797251377720,
-    "end_ms": 1797424177720,
-    "start": "2026-12-14T14:29:37+02:00",
-    "end": "2026-12-16T14:29:37+02:00"
+    "start_ms": 1797251982231,
+    "end_ms": 1797424782231,
+    "start": "2026-12-14T14:39:42+02:00",
+    "end": "2026-12-16T14:39:42+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "The 17 Year Itch",
-          "kind": "episode",
-          "start_ms": 1797249615069,
-          "end_ms": 1797251430116,
-          "start": "2026-12-14T14:00:15+02:00",
-          "end": "2026-12-14T14:30:30+02:00",
-          "show": "The War at Home",
-          "year": 2006
-        },
         {
           "title": "13 Going On $30,000",
           "kind": "episode",
@@ -753,9 +743,9 @@
           "title": "The Sausage",
           "kind": "episode",
           "start_ms": 1797422828313,
-          "end_ms": 1797424281580,
+          "end_ms": 1797424881580,
           "start": "2026-12-16T14:07:08+02:00",
-          "end": "2026-12-16T14:31:21+02:00",
+          "end": "2026-12-16T14:41:21+02:00",
           "show": "Traffic Light",
           "year": 2014
         }
@@ -765,16 +755,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Abstinence",
-          "kind": "episode",
-          "start_ms": 1797249615168,
-          "end_ms": 1797251430603,
-          "start": "2026-12-14T14:00:15+02:00",
-          "end": "2026-12-14T14:30:30+02:00",
-          "show": "Seinfeld",
-          "year": 1996
-        },
         {
           "title": "The Muffin Tops",
           "kind": "episode",
@@ -1495,9 +1475,19 @@
           "title": "The Shoes",
           "kind": "episode",
           "start_ms": 1797422414933,
-          "end_ms": 1797424200000,
+          "end_ms": 1797424326990,
           "start": "2026-12-16T14:00:14+02:00",
-          "end": "2026-12-16T14:30:00+02:00",
+          "end": "2026-12-16T14:32:06+02:00",
+          "show": "Seinfeld",
+          "year": 1993
+        },
+        {
+          "title": "The Outing",
+          "kind": "episode",
+          "start_ms": 1797424326990,
+          "end_ms": 1797424926990,
+          "start": "2026-12-16T14:32:06+02:00",
+          "end": "2026-12-16T14:42:06+02:00",
           "show": "Seinfeld",
           "year": 1993
         }
@@ -1507,15 +1497,6 @@
       "number": 123,
       "name": "Harry Potter",
       "programs": [
-        {
-          "title": "Harry Potter and the Deathly Hallows: Part 2",
-          "kind": "movie",
-          "start_ms": 1797242570869,
-          "end_ms": 1797251906312,
-          "start": "2026-12-14T12:02:50+02:00",
-          "end": "2026-12-14T14:38:26+02:00",
-          "year": 2011
-        },
         {
           "title": "Fantastic Beasts and Where to Find Them",
           "kind": "movie",
@@ -1653,9 +1634,9 @@
           "title": "Harry Potter and the Philosopher's Stone",
           "kind": "movie",
           "start_ms": 1797422445061,
-          "end_ms": 1797424412598,
+          "end_ms": 1797425157338,
           "start": "2026-12-16T14:00:45+02:00",
-          "end": "2026-12-16T14:33:32+02:00",
+          "end": "2026-12-16T14:45:57+02:00",
           "year": 2001
         }
       ]
@@ -1901,9 +1882,9 @@
           "title": "The Kid",
           "kind": "movie",
           "start_ms": 1797422489538,
-          "end_ms": 1797424517576,
+          "end_ms": 1797425230244,
           "start": "2026-12-16T14:01:29+02:00",
-          "end": "2026-12-16T14:35:17+02:00",
+          "end": "2026-12-16T14:47:10+02:00",
           "year": 1921
         }
       ]
