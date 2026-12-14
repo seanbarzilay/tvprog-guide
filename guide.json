@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-14T17:30:57+02:00",
-  "generated_at_ms": 1797262257166,
+  "generated_at": "2026-12-14T17:41:01+02:00",
+  "generated_at_ms": 1797262861411,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797262256961,
-    "end_ms": 1797435056961,
-    "start": "2026-12-14T17:30:56+02:00",
-    "end": "2026-12-16T17:30:56+02:00"
+    "start_ms": 1797262861216,
+    "end_ms": 1797435661216,
+    "start": "2026-12-14T17:41:01+02:00",
+    "end": "2026-12-16T17:41:01+02:00"
   },
   "channels": [
     {
@@ -713,9 +713,9 @@
           "title": "Living with a Shift Manager",
           "kind": "episode",
           "start_ms": 1797433628099,
-          "end_ms": 1797435607297,
+          "end_ms": 1797435723642,
           "start": "2026-12-16T17:07:08+02:00",
-          "end": "2026-12-16T17:40:07+02:00",
+          "end": "2026-12-16T17:42:03+02:00",
           "show": "Traffic Light",
           "year": 2014
         }
@@ -725,16 +725,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "Seinfeld.S09E11.The.Dealership",
-          "kind": "episode",
-          "start_ms": 1797260698701,
-          "end_ms": 1797262438181,
-          "start": "2026-12-14T17:04:58+02:00",
-          "end": "2026-12-14T17:33:58+02:00",
-          "show": "Seinfeld",
-          "year": 2007
-        },
         {
           "title": "The Wizard",
           "kind": "episode",
@@ -1465,9 +1455,9 @@
           "title": "The Non-Fat Yogurt",
           "kind": "episode",
           "start_ms": 1797435014848,
-          "end_ms": 1797435614848,
+          "end_ms": 1797435759874,
           "start": "2026-12-16T17:30:14+02:00",
-          "end": "2026-12-16T17:40:14+02:00",
+          "end": "2026-12-16T17:42:39+02:00",
           "show": "Seinfeld",
           "year": 1993
         }
@@ -1614,9 +1604,9 @@
           "title": "Harry Potter and the Chamber of Secrets",
           "kind": "movie",
           "start_ms": 1797433214976,
-          "end_ms": 1797435194642,
+          "end_ms": 1797435910441,
           "start": "2026-12-16T17:00:14+02:00",
-          "end": "2026-12-16T17:33:14+02:00",
+          "end": "2026-12-16T17:45:10+02:00",
           "year": 2002
         }
       ]
@@ -1853,9 +1843,9 @@
           "title": "The Pink Panther",
           "kind": "movie",
           "start_ms": 1797429614933,
-          "end_ms": 1797435192711,
+          "end_ms": 1797435871763,
           "start": "2026-12-16T16:00:14+02:00",
-          "end": "2026-12-16T17:33:12+02:00",
+          "end": "2026-12-16T17:44:31+02:00",
           "year": 1963
         }
       ]
