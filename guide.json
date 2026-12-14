@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-15T00:54:14+02:00",
-  "generated_at_ms": 1797288854154,
+  "generated_at": "2026-12-15T01:04:18+02:00",
+  "generated_at_ms": 1797289458668,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797288853973,
-    "end_ms": 1797461653973,
-    "start": "2026-12-15T00:54:13+02:00",
-    "end": "2026-12-17T00:54:13+02:00"
+    "start_ms": 1797289458487,
+    "end_ms": 1797462258487,
+    "start": "2026-12-15T01:04:18+02:00",
+    "end": "2026-12-17T01:04:18+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "No Weddings and a Funeral",
-          "kind": "episode",
-          "start_ms": 1797287644147,
-          "end_ms": 1797289444232,
-          "start": "2026-12-15T00:34:04+02:00",
-          "end": "2026-12-15T01:04:04+02:00",
-          "show": "The War at Home",
-          "year": 2007
-        },
         {
           "title": "Kenny Doesn't Live Here Anymore",
           "kind": "episode",
@@ -683,9 +673,9 @@
           "title": "The Empire Spanks Back",
           "kind": "episode",
           "start_ms": 1797460672674,
-          "end_ms": 1797462045012,
+          "end_ms": 1797462412697,
           "start": "2026-12-17T00:37:52+02:00",
-          "end": "2026-12-17T01:00:45+02:00",
+          "end": "2026-12-17T01:06:52+02:00",
           "show": "The War at Home",
           "year": 2005
         }
@@ -695,16 +685,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Caddy",
-          "kind": "episode",
-          "start_ms": 1797287674232,
-          "end_ms": 1797289326927,
-          "start": "2026-12-15T00:34:34+02:00",
-          "end": "2026-12-15T01:02:06+02:00",
-          "show": "Seinfeld",
-          "year": 1996
-        },
         {
           "title": "The Wait Out",
           "kind": "episode",
@@ -1415,9 +1395,19 @@
           "title": "The Bookstore",
           "kind": "episode",
           "start_ms": 1797460214976,
-          "end_ms": 1797461659622,
+          "end_ms": 1797462014869,
           "start": "2026-12-17T00:30:14+02:00",
-          "end": "2026-12-17T00:54:19+02:00",
+          "end": "2026-12-17T01:00:14+02:00",
+          "show": "Seinfeld",
+          "year": 1998
+        },
+        {
+          "title": "The Frogger",
+          "kind": "episode",
+          "start_ms": 1797462014869,
+          "end_ms": 1797462614869,
+          "start": "2026-12-17T01:00:14+02:00",
+          "end": "2026-12-17T01:10:14+02:00",
           "show": "Seinfeld",
           "year": 1998
         }
@@ -1564,9 +1554,9 @@
           "title": "Harry Potter and the Goblet of Fire",
           "kind": "movie",
           "start_ms": 1797454283260,
-          "end_ms": 1797461977728,
+          "end_ms": 1797462721717,
           "start": "2026-12-16T22:51:23+02:00",
-          "end": "2026-12-17T00:59:37+02:00",
+          "end": "2026-12-17T01:12:01+02:00",
           "year": 2005
         }
       ]
@@ -1803,9 +1793,9 @@
           "title": "Revenge of the Pink Panther",
           "kind": "movie",
           "start_ms": 1797460381529,
-          "end_ms": 1797461668086,
+          "end_ms": 1797462409119,
           "start": "2026-12-17T00:33:01+02:00",
-          "end": "2026-12-17T00:54:28+02:00",
+          "end": "2026-12-17T01:06:49+02:00",
           "year": 1978
         }
       ]
