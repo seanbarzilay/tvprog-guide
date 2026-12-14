@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-15T00:13:56+02:00",
-  "generated_at_ms": 1797286436422,
+  "generated_at": "2026-12-15T00:24:00+02:00",
+  "generated_at_ms": 1797287040922,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797286436233,
-    "end_ms": 1797459236233,
-    "start": "2026-12-15T00:13:56+02:00",
-    "end": "2026-12-17T00:13:56+02:00"
+    "start_ms": 1797287040725,
+    "end_ms": 1797459840725,
+    "start": "2026-12-15T00:24:00+02:00",
+    "end": "2026-12-17T00:24:00+02:00"
   },
   "channels": [
     {
@@ -683,9 +683,9 @@
           "title": "Cheers",
           "kind": "episode",
           "start_ms": 1797458827413,
-          "end_ms": 1797459427413,
+          "end_ms": 1797460269190,
           "start": "2026-12-17T00:07:07+02:00",
-          "end": "2026-12-17T00:17:07+02:00",
+          "end": "2026-12-17T00:31:09+02:00",
           "show": "The War at Home",
           "year": 2005
         }
@@ -1564,9 +1564,9 @@
           "title": "Harry Potter and the Goblet of Fire",
           "kind": "movie",
           "start_ms": 1797454283260,
-          "end_ms": 1797459831302,
+          "end_ms": 1797459924192,
           "start": "2026-12-16T22:51:23+02:00",
-          "end": "2026-12-17T00:23:51+02:00",
+          "end": "2026-12-17T00:25:24+02:00",
           "year": 2005
         }
       ]
@@ -1575,15 +1575,6 @@
       "number": 124,
       "name": "Slapstick Movies",
       "programs": [
-        {
-          "title": "The Naked Gun 2½: The Smell of Fear",
-          "kind": "movie",
-          "start_ms": 1797280645752,
-          "end_ms": 1797286655939,
-          "start": "2026-12-14T22:37:25+02:00",
-          "end": "2026-12-15T00:17:35+02:00",
-          "year": 1991
-        },
         {
           "title": "Encino Man",
           "kind": "movie",
@@ -1803,9 +1794,9 @@
           "title": "The Pink Panther Strikes Again",
           "kind": "movie",
           "start_ms": 1797453078109,
-          "end_ms": 1797459307578,
+          "end_ms": 1797460018570,
           "start": "2026-12-16T22:31:18+02:00",
-          "end": "2026-12-17T00:15:07+02:00",
+          "end": "2026-12-17T00:26:58+02:00",
           "year": 1976
         }
       ]
