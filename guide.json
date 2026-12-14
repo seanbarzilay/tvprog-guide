@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-14T19:52:01+02:00",
-  "generated_at_ms": 1797270721668,
+  "generated_at": "2026-12-14T20:02:05+02:00",
+  "generated_at_ms": 1797271325934,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797270721470,
-    "end_ms": 1797443521470,
-    "start": "2026-12-14T19:52:01+02:00",
-    "end": "2026-12-16T19:52:01+02:00"
+    "start_ms": 1797271325724,
+    "end_ms": 1797444125724,
+    "start": "2026-12-14T20:02:05+02:00",
+    "end": "2026-12-16T20:02:05+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Be Careful What You Wish For",
-          "kind": "episode",
-          "start_ms": 1797269429952,
-          "end_ms": 1797271229930,
-          "start": "2026-12-14T19:30:29+02:00",
-          "end": "2026-12-14T20:00:29+02:00",
-          "show": "The War at Home",
-          "year": 2006
-        },
         {
           "title": "Love This",
           "kind": "episode",
@@ -1435,11 +1425,21 @@
           "title": "The Secret Code",
           "kind": "episode",
           "start_ms": 1797442215040,
-          "end_ms": 1797443623126,
+          "end_ms": 1797444030046,
           "start": "2026-12-16T19:30:15+02:00",
-          "end": "2026-12-16T19:53:43+02:00",
+          "end": "2026-12-16T20:00:30+02:00",
           "show": "Seinfeld",
           "year": 1995
+        },
+        {
+          "title": "The Shower Head",
+          "kind": "episode",
+          "start_ms": 1797444030046,
+          "end_ms": 1797444630046,
+          "start": "2026-12-16T20:00:30+02:00",
+          "end": "2026-12-16T20:10:30+02:00",
+          "show": "Seinfeld",
+          "year": 1996
         }
       ]
     },
@@ -1447,15 +1447,6 @@
       "number": 123,
       "name": "Harry Potter",
       "programs": [
-        {
-          "title": "Fantastic Beasts: The Crimes of Grindelwald",
-          "kind": "movie",
-          "start_ms": 1797261401433,
-          "end_ms": 1797270803663,
-          "start": "2026-12-14T17:16:41+02:00",
-          "end": "2026-12-14T19:53:23+02:00",
-          "year": 2018
-        },
         {
           "title": "Fantastic Beasts: The Secrets of Dumbledore",
           "kind": "movie",
@@ -1584,9 +1575,9 @@
           "title": "Harry Potter and the Chamber of Secrets",
           "kind": "movie",
           "start_ms": 1797433214976,
-          "end_ms": 1797443590449,
+          "end_ms": 1797444339108,
           "start": "2026-12-16T17:00:14+02:00",
-          "end": "2026-12-16T19:53:10+02:00",
+          "end": "2026-12-16T20:05:39+02:00",
           "year": 2002
         }
       ]
@@ -1823,9 +1814,9 @@
           "title": "A Shot in the Dark",
           "kind": "movie",
           "start_ms": 1797437652488,
-          "end_ms": 1797443840298,
+          "end_ms": 1797444711305,
           "start": "2026-12-16T18:14:12+02:00",
-          "end": "2026-12-16T19:57:20+02:00",
+          "end": "2026-12-16T20:11:51+02:00",
           "year": 1964
         }
       ]
