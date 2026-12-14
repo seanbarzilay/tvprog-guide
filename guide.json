@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-14T17:00:44+02:00",
-  "generated_at_ms": 1797260444360,
+  "generated_at": "2026-12-14T17:10:48+02:00",
+  "generated_at_ms": 1797261048664,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797260444217,
-    "end_ms": 1797433244217,
-    "start": "2026-12-14T17:00:44+02:00",
-    "end": "2026-12-16T17:00:44+02:00"
+    "start_ms": 1797261048447,
+    "end_ms": 1797433848447,
+    "start": "2026-12-14T17:10:48+02:00",
+    "end": "2026-12-16T17:10:48+02:00"
   },
   "channels": [
     {
@@ -713,9 +713,19 @@
           "title": "Stupid Diaper",
           "kind": "episode",
           "start_ms": 1797430027630,
-          "end_ms": 1797433612697,
+          "end_ms": 1797433628099,
           "start": "2026-12-16T16:07:07+02:00",
-          "end": "2026-12-16T17:06:52+02:00",
+          "end": "2026-12-16T17:07:08+02:00",
+          "show": "Traffic Light",
+          "year": 2014
+        },
+        {
+          "title": "Living with a Shift Manager",
+          "kind": "episode",
+          "start_ms": 1797433628099,
+          "end_ms": 1797434228099,
+          "start": "2026-12-16T17:07:08+02:00",
+          "end": "2026-12-16T17:17:08+02:00",
           "show": "Traffic Light",
           "year": 2014
         }
@@ -725,16 +735,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Strike",
-          "kind": "episode",
-          "start_ms": 1797258659977,
-          "end_ms": 1797260698701,
-          "start": "2026-12-14T16:30:59+02:00",
-          "end": "2026-12-14T17:04:58+02:00",
-          "show": "Seinfeld",
-          "year": 1997
-        },
         {
           "title": "Seinfeld.S09E11.The.Dealership",
           "kind": "episode",
@@ -1465,9 +1465,9 @@
           "title": "Seinfeld.S05E04.The.Sniffing.Accountant",
           "kind": "episode",
           "start_ms": 1797433215040,
-          "end_ms": 1797433815040,
+          "end_ms": 1797433876629,
           "start": "2026-12-16T17:00:15+02:00",
-          "end": "2026-12-16T17:10:15+02:00",
+          "end": "2026-12-16T17:11:16+02:00",
           "show": "Seinfeld",
           "year": 2007
         }
@@ -1623,9 +1623,9 @@
           "title": "Harry Potter and the Chamber of Secrets",
           "kind": "movie",
           "start_ms": 1797433214976,
-          "end_ms": 1797433814976,
+          "end_ms": 1797433931038,
           "start": "2026-12-16T17:00:14+02:00",
-          "end": "2026-12-16T17:10:14+02:00",
+          "end": "2026-12-16T17:12:11+02:00",
           "year": 2002
         }
       ]
@@ -1871,9 +1871,9 @@
           "title": "The Pink Panther",
           "kind": "movie",
           "start_ms": 1797429614933,
-          "end_ms": 1797433751892,
+          "end_ms": 1797433882004,
           "start": "2026-12-16T16:00:14+02:00",
-          "end": "2026-12-16T17:09:11+02:00",
+          "end": "2026-12-16T17:11:22+02:00",
           "year": 1963
         }
       ]
