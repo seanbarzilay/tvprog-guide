@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-14T17:51:05+02:00",
-  "generated_at_ms": 1797263465888,
+  "generated_at": "2026-12-14T18:01:10+02:00",
+  "generated_at_ms": 1797264070428,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797263465728,
-    "end_ms": 1797436265728,
-    "start": "2026-12-14T17:51:05+02:00",
-    "end": "2026-12-16T17:51:05+02:00"
+    "start_ms": 1797264070233,
+    "end_ms": 1797436870233,
+    "start": "2026-12-14T18:01:10+02:00",
+    "end": "2026-12-16T18:01:10+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Dream Crusher",
-          "kind": "episode",
-          "start_ms": 1797262230000,
-          "end_ms": 1797264015139,
-          "start": "2026-12-14T17:30:30+02:00",
-          "end": "2026-12-14T18:00:15+02:00",
-          "show": "The War at Home",
-          "year": 2006
-        },
         {
           "title": "Super Dave",
           "kind": "episode",
@@ -725,16 +715,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Wizard",
-          "kind": "episode",
-          "start_ms": 1797262438181,
-          "end_ms": 1797264038674,
-          "start": "2026-12-14T17:33:58+02:00",
-          "end": "2026-12-14T18:00:38+02:00",
-          "show": "Seinfeld",
-          "year": 1998
-        },
         {
           "title": "The Alternate Side",
           "kind": "episode",
@@ -1455,9 +1435,19 @@
           "title": "The Non-Fat Yogurt",
           "kind": "episode",
           "start_ms": 1797435014848,
-          "end_ms": 1797436472514,
+          "end_ms": 1797436814766,
           "start": "2026-12-16T17:30:14+02:00",
-          "end": "2026-12-16T17:54:32+02:00",
+          "end": "2026-12-16T18:00:14+02:00",
+          "show": "Seinfeld",
+          "year": 1993
+        },
+        {
+          "title": "The Masseuse",
+          "kind": "episode",
+          "start_ms": 1797436814766,
+          "end_ms": 1797437414766,
+          "start": "2026-12-16T18:00:14+02:00",
+          "end": "2026-12-16T18:10:14+02:00",
           "show": "Seinfeld",
           "year": 1993
         }
@@ -1604,9 +1594,9 @@
           "title": "Harry Potter and the Chamber of Secrets",
           "kind": "movie",
           "start_ms": 1797433214976,
-          "end_ms": 1797436604578,
+          "end_ms": 1797437346836,
           "start": "2026-12-16T17:00:14+02:00",
-          "end": "2026-12-16T17:56:44+02:00",
+          "end": "2026-12-16T18:09:06+02:00",
           "year": 2002
         }
       ]
@@ -1843,9 +1833,9 @@
           "title": "The Pink Panther",
           "kind": "movie",
           "start_ms": 1797429614933,
-          "end_ms": 1797436546067,
+          "end_ms": 1797437207198,
           "start": "2026-12-16T16:00:14+02:00",
-          "end": "2026-12-16T17:55:46+02:00",
+          "end": "2026-12-16T18:06:47+02:00",
           "year": 1963
         }
       ]
