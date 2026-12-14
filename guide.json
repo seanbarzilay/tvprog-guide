@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-14T21:22:40+02:00",
-  "generated_at_ms": 1797276160913,
+  "generated_at": "2026-12-14T21:32:45+02:00",
+  "generated_at_ms": 1797276765477,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797276160728,
-    "end_ms": 1797448960728,
-    "start": "2026-12-14T21:22:40+02:00",
-    "end": "2026-12-16T21:22:40+02:00"
+    "start_ms": 1797276765296,
+    "end_ms": 1797449565296,
+    "start": "2026-12-14T21:32:45+02:00",
+    "end": "2026-12-16T21:32:45+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Corkscrewed",
-          "kind": "episode",
-          "start_ms": 1797274814869,
-          "end_ms": 1797276614907,
-          "start": "2026-12-14T21:00:14+02:00",
-          "end": "2026-12-14T21:30:14+02:00",
-          "show": "The War at Home",
-          "year": 2006
-        },
         {
           "title": "Love is Blind",
           "kind": "episode",
@@ -683,9 +673,9 @@
           "title": "Pilot",
           "kind": "episode",
           "start_ms": 1797448028099,
-          "end_ms": 1797449410054,
+          "end_ms": 1797449812697,
           "start": "2026-12-16T21:07:08+02:00",
-          "end": "2026-12-16T21:30:10+02:00",
+          "end": "2026-12-16T21:36:52+02:00",
           "show": "The War at Home",
           "year": 2005
         }
@@ -695,16 +685,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Conversion",
-          "kind": "episode",
-          "start_ms": 1797274998059,
-          "end_ms": 1797276726863,
-          "start": "2026-12-14T21:03:18+02:00",
-          "end": "2026-12-14T21:32:06+02:00",
-          "show": "Seinfeld",
-          "year": 1993
-        },
         {
           "title": "Seinfeld.S06E01.The.Chaperone",
           "kind": "episode",
@@ -1415,11 +1395,21 @@
           "title": "The Bottle Deposit (1) / The Bottle Deposit (2)",
           "kind": "episode",
           "start_ms": 1797445917794,
-          "end_ms": 1797449400000,
+          "end_ms": 1797449518421,
           "start": "2026-12-16T20:31:57+02:00",
-          "end": "2026-12-16T21:30:00+02:00",
+          "end": "2026-12-16T21:31:58+02:00",
           "show": "Seinfeld",
           "year": 1996
+        },
+        {
+          "title": "Seinfeld.S08E01.The.Foundation",
+          "kind": "episode",
+          "start_ms": 1797449518421,
+          "end_ms": 1797450118421,
+          "start": "2026-12-16T21:31:58+02:00",
+          "end": "2026-12-16T21:41:58+02:00",
+          "show": "Seinfeld",
+          "year": 2007
         }
       ]
     },
@@ -1564,9 +1554,9 @@
           "title": "Harry Potter and the Prisoner of Azkaban",
           "kind": "movie",
           "start_ms": 1797444476220,
-          "end_ms": 1797449271266,
+          "end_ms": 1797449954950,
           "start": "2026-12-16T20:07:56+02:00",
-          "end": "2026-12-16T21:27:51+02:00",
+          "end": "2026-12-16T21:39:14+02:00",
           "year": 2004
         }
       ]
@@ -1803,9 +1793,9 @@
           "title": "The Return of the Pink Panther",
           "kind": "movie",
           "start_ms": 1797444836791,
-          "end_ms": 1797449014908,
+          "end_ms": 1797449762834,
           "start": "2026-12-16T20:13:56+02:00",
-          "end": "2026-12-16T21:23:34+02:00",
+          "end": "2026-12-16T21:36:02+02:00",
           "year": 1975
         }
       ]
