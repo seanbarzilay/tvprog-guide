@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-15T00:03:48+02:00",
-  "generated_at_ms": 1797285828631,
+  "generated_at": "2026-12-15T00:13:56+02:00",
+  "generated_at_ms": 1797286436422,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797285828450,
-    "end_ms": 1797458628450,
-    "start": "2026-12-15T00:03:48+02:00",
-    "end": "2026-12-17T00:03:48+02:00"
+    "start_ms": 1797286436233,
+    "end_ms": 1797459236233,
+    "start": "2026-12-15T00:13:56+02:00",
+    "end": "2026-12-17T00:13:56+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "A Lower-Middle-Upper-Middle-Class Problem",
-          "kind": "episode",
-          "start_ms": 1797284059059,
-          "end_ms": 1797285844147,
-          "start": "2026-12-14T23:34:19+02:00",
-          "end": "2026-12-15T00:04:04+02:00",
-          "show": "The War at Home",
-          "year": 2007
-        },
         {
           "title": "Zero Tolerance",
           "kind": "episode",
@@ -683,9 +673,19 @@
           "title": "The Bigger They Come",
           "kind": "episode",
           "start_ms": 1797457042743,
-          "end_ms": 1797458812697,
+          "end_ms": 1797458827413,
           "start": "2026-12-16T23:37:22+02:00",
-          "end": "2026-12-17T00:06:52+02:00",
+          "end": "2026-12-17T00:07:07+02:00",
+          "show": "The War at Home",
+          "year": 2005
+        },
+        {
+          "title": "Cheers",
+          "kind": "episode",
+          "start_ms": 1797458827413,
+          "end_ms": 1797459427413,
+          "start": "2026-12-17T00:07:07+02:00",
+          "end": "2026-12-17T00:17:07+02:00",
           "show": "The War at Home",
           "year": 2005
         }
@@ -1415,9 +1415,9 @@
           "title": "The Muffin Tops",
           "kind": "episode",
           "start_ms": 1797458429973,
-          "end_ms": 1797459029973,
+          "end_ms": 1797459869350,
           "start": "2026-12-17T00:00:29+02:00",
-          "end": "2026-12-17T00:10:29+02:00",
+          "end": "2026-12-17T00:24:29+02:00",
           "show": "Seinfeld",
           "year": 1997
         }
@@ -1564,9 +1564,9 @@
           "title": "Harry Potter and the Goblet of Fire",
           "kind": "movie",
           "start_ms": 1797454283260,
-          "end_ms": 1797459149400,
+          "end_ms": 1797459831302,
           "start": "2026-12-16T22:51:23+02:00",
-          "end": "2026-12-17T00:12:29+02:00",
+          "end": "2026-12-17T00:23:51+02:00",
           "year": 2005
         }
       ]
@@ -1803,9 +1803,9 @@
           "title": "The Pink Panther Strikes Again",
           "kind": "movie",
           "start_ms": 1797453078109,
-          "end_ms": 1797458638549,
+          "end_ms": 1797459307578,
           "start": "2026-12-16T22:31:18+02:00",
-          "end": "2026-12-17T00:03:58+02:00",
+          "end": "2026-12-17T00:15:07+02:00",
           "year": 1976
         }
       ]
