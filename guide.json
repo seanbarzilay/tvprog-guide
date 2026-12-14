@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-14T08:57:11+02:00",
-  "generated_at_ms": 1797231431180,
+  "generated_at": "2026-12-14T09:07:15+02:00",
+  "generated_at_ms": 1797232035426,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797231430969,
-    "end_ms": 1797404230969,
-    "start": "2026-12-14T08:57:10+02:00",
-    "end": "2026-12-16T08:57:10+02:00"
+    "start_ms": 1797232035219,
+    "end_ms": 1797404835219,
+    "start": "2026-12-14T09:07:15+02:00",
+    "end": "2026-12-16T09:07:15+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "The Bigger They Come",
-          "kind": "episode",
-          "start_ms": 1797229830185,
-          "end_ms": 1797231614805,
-          "start": "2026-12-14T08:30:30+02:00",
-          "end": "2026-12-14T09:00:14+02:00",
-          "show": "The War at Home",
-          "year": 2005
-        },
         {
           "title": "Cheers",
           "kind": "episode",
@@ -803,9 +793,19 @@
           "title": "The Ferret",
           "kind": "episode",
           "start_ms": 1797401228904,
-          "end_ms": 1797404812697,
+          "end_ms": 1797404827865,
           "start": "2026-12-16T08:07:08+02:00",
-          "end": "2026-12-16T09:06:52+02:00",
+          "end": "2026-12-16T09:07:07+02:00",
+          "show": "Traffic Light",
+          "year": 2014
+        },
+        {
+          "title": "Reducing Arrivals",
+          "kind": "episode",
+          "start_ms": 1797404827865,
+          "end_ms": 1797405427865,
+          "start": "2026-12-16T09:07:07+02:00",
+          "end": "2026-12-16T09:17:07+02:00",
           "show": "Traffic Light",
           "year": 2014
         }
@@ -815,16 +815,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Bris",
-          "kind": "episode",
-          "start_ms": 1797229926128,
-          "end_ms": 1797231705241,
-          "start": "2026-12-14T08:32:06+02:00",
-          "end": "2026-12-14T09:01:45+02:00",
-          "show": "Seinfeld",
-          "year": 1993
-        },
         {
           "title": "The Conversion",
           "kind": "episode",
@@ -1555,11 +1545,21 @@
           "title": "The Chinese Restaurant",
           "kind": "episode",
           "start_ms": 1797402706568,
-          "end_ms": 1797404400000,
+          "end_ms": 1797404415061,
           "start": "2026-12-16T08:31:46+02:00",
-          "end": "2026-12-16T09:00:00+02:00",
+          "end": "2026-12-16T09:00:15+02:00",
           "show": "Seinfeld",
           "year": 1991
+        },
+        {
+          "title": "Seinfeld.S03E01.The.Note",
+          "kind": "episode",
+          "start_ms": 1797404415061,
+          "end_ms": 1797405015061,
+          "start": "2026-12-16T09:00:15+02:00",
+          "end": "2026-12-16T09:10:15+02:00",
+          "show": "Seinfeld",
+          "year": 2007
         }
       ]
     },
@@ -1570,9 +1570,9 @@
         {
           "title": "Off air",
           "kind": "off",
-          "start_ms": 1797231300000,
+          "start_ms": 1797231900000,
           "end_ms": 1797242570869,
-          "start": "2026-12-14T08:55:00+02:00",
+          "start": "2026-12-14T09:05:00+02:00",
           "end": "2026-12-14T12:02:50+02:00"
         },
         {
@@ -1713,9 +1713,9 @@
           "title": "Off air",
           "kind": "off",
           "start_ms": 1797399426124,
-          "end_ms": 1797404400000,
+          "end_ms": 1797406200000,
           "start": "2026-12-16T07:37:06+02:00",
-          "end": "2026-12-16T09:00:00+02:00"
+          "end": "2026-12-16T09:30:00+02:00"
         }
       ]
     },
@@ -1961,9 +1961,9 @@
           "title": "The Pink Panther Strikes Again",
           "kind": "movie",
           "start_ms": 1797400846741,
-          "end_ms": 1797404340546,
+          "end_ms": 1797405063653,
           "start": "2026-12-16T08:00:46+02:00",
-          "end": "2026-12-16T08:59:00+02:00",
+          "end": "2026-12-16T09:11:03+02:00",
           "year": 1976
         }
       ]
