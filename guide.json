@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-14T22:23:07+02:00",
-  "generated_at_ms": 1797279787433,
+  "generated_at": "2026-12-14T22:33:11+02:00",
+  "generated_at_ms": 1797280391739,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797279787231,
-    "end_ms": 1797452587231,
-    "start": "2026-12-14T22:23:07+02:00",
-    "end": "2026-12-16T22:23:07+02:00"
+    "start_ms": 1797280391553,
+    "end_ms": 1797453191553,
+    "start": "2026-12-14T22:33:11+02:00",
+    "end": "2026-12-16T22:33:11+02:00"
   },
   "channels": [
     {
@@ -683,9 +683,9 @@
           "title": "High Crimes",
           "kind": "episode",
           "start_ms": 1797451627697,
-          "end_ms": 1797453034543,
+          "end_ms": 1797453412697,
           "start": "2026-12-16T22:07:07+02:00",
-          "end": "2026-12-16T22:30:34+02:00",
+          "end": "2026-12-16T22:36:52+02:00",
           "show": "The War at Home",
           "year": 2005
         }
@@ -695,16 +695,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "Seinfeld.S06E02.The.Big.Salad",
-          "kind": "episode",
-          "start_ms": 1797278542040,
-          "end_ms": 1797280327992,
-          "start": "2026-12-14T22:02:22+02:00",
-          "end": "2026-12-14T22:32:07+02:00",
-          "show": "Seinfeld",
-          "year": 2007
-        },
         {
           "title": "The Doorman",
           "kind": "episode",
@@ -1415,9 +1405,19 @@
           "title": "The Money",
           "kind": "episode",
           "start_ms": 1797451339326,
-          "end_ms": 1797452609342,
+          "end_ms": 1797453029963,
           "start": "2026-12-16T22:02:19+02:00",
-          "end": "2026-12-16T22:23:29+02:00",
+          "end": "2026-12-16T22:30:29+02:00",
+          "show": "Seinfeld",
+          "year": 1997
+        },
+        {
+          "title": "The Van Buren Boys",
+          "kind": "episode",
+          "start_ms": 1797453029963,
+          "end_ms": 1797453629963,
+          "start": "2026-12-16T22:30:29+02:00",
+          "end": "2026-12-16T22:40:29+02:00",
           "show": "Seinfeld",
           "year": 1997
         }
@@ -1564,9 +1564,9 @@
           "title": "Harry Potter and the Prisoner of Azkaban",
           "kind": "movie",
           "start_ms": 1797444476220,
-          "end_ms": 1797452746268,
+          "end_ms": 1797453428760,
           "start": "2026-12-16T20:07:56+02:00",
-          "end": "2026-12-16T22:25:46+02:00",
+          "end": "2026-12-16T22:37:08+02:00",
           "year": 2004
         }
       ]
@@ -1803,10 +1803,19 @@
           "title": "The Return of the Pink Panther",
           "kind": "movie",
           "start_ms": 1797444836791,
-          "end_ms": 1797452588758,
+          "end_ms": 1797453078109,
           "start": "2026-12-16T20:13:56+02:00",
-          "end": "2026-12-16T22:23:08+02:00",
+          "end": "2026-12-16T22:31:18+02:00",
           "year": 1975
+        },
+        {
+          "title": "The Pink Panther Strikes Again",
+          "kind": "movie",
+          "start_ms": 1797453078109,
+          "end_ms": 1797453678109,
+          "start": "2026-12-16T22:31:18+02:00",
+          "end": "2026-12-16T22:41:18+02:00",
+          "year": 1976
         }
       ]
     }
