@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-14T22:33:11+02:00",
-  "generated_at_ms": 1797280391739,
+  "generated_at": "2026-12-14T22:43:15+02:00",
+  "generated_at_ms": 1797280995972,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797280391553,
-    "end_ms": 1797453191553,
-    "start": "2026-12-14T22:33:11+02:00",
-    "end": "2026-12-16T22:33:11+02:00"
+    "start_ms": 1797280995781,
+    "end_ms": 1797453795781,
+    "start": "2026-12-14T22:43:15+02:00",
+    "end": "2026-12-16T22:43:15+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Out & In",
-          "kind": "episode",
-          "start_ms": 1797278644019,
-          "end_ms": 1797280444104,
-          "start": "2026-12-14T22:04:04+02:00",
-          "end": "2026-12-14T22:34:04+02:00",
-          "show": "The War at Home",
-          "year": 2007
-        },
         {
           "title": "Put on a Happy Face",
           "kind": "episode",
@@ -683,9 +673,19 @@
           "title": "High Crimes",
           "kind": "episode",
           "start_ms": 1797451627697,
-          "end_ms": 1797453412697,
+          "end_ms": 1797453427566,
           "start": "2026-12-16T22:07:07+02:00",
-          "end": "2026-12-16T22:36:52+02:00",
+          "end": "2026-12-16T22:37:07+02:00",
+          "show": "The War at Home",
+          "year": 2005
+        },
+        {
+          "title": "Guess Who's Coming to BBQ?",
+          "kind": "episode",
+          "start_ms": 1797453427566,
+          "end_ms": 1797454027566,
+          "start": "2026-12-16T22:37:07+02:00",
+          "end": "2026-12-16T22:47:07+02:00",
           "show": "The War at Home",
           "year": 2005
         }
@@ -1415,9 +1415,9 @@
           "title": "The Van Buren Boys",
           "kind": "episode",
           "start_ms": 1797453029963,
-          "end_ms": 1797453629963,
+          "end_ms": 1797454437258,
           "start": "2026-12-16T22:30:29+02:00",
-          "end": "2026-12-16T22:40:29+02:00",
+          "end": "2026-12-16T22:53:57+02:00",
           "show": "Seinfeld",
           "year": 1997
         }
@@ -1427,15 +1427,6 @@
       "number": 123,
       "name": "Harry Potter",
       "programs": [
-        {
-          "title": "Fantastic Beasts: The Secrets of Dumbledore",
-          "kind": "movie",
-          "start_ms": 1797270803663,
-          "end_ms": 1797280813583,
-          "start": "2026-12-14T19:53:23+02:00",
-          "end": "2026-12-14T22:40:13+02:00",
-          "year": 2022
-        },
         {
           "title": "Harry Potter and the Philosopher's Stone",
           "kind": "movie",
@@ -1564,9 +1555,9 @@
           "title": "Harry Potter and the Prisoner of Azkaban",
           "kind": "movie",
           "start_ms": 1797444476220,
-          "end_ms": 1797453428760,
+          "end_ms": 1797454253484,
           "start": "2026-12-16T20:07:56+02:00",
-          "end": "2026-12-16T22:37:08+02:00",
+          "end": "2026-12-16T22:50:53+02:00",
           "year": 2004
         }
       ]
@@ -1575,15 +1566,6 @@
       "number": 124,
       "name": "Slapstick Movies",
       "programs": [
-        {
-          "title": "Ernest Scared Stupid",
-          "kind": "movie",
-          "start_ms": 1797274207604,
-          "end_ms": 1797280645752,
-          "start": "2026-12-14T20:50:07+02:00",
-          "end": "2026-12-14T22:37:25+02:00",
-          "year": 1991
-        },
         {
           "title": "The Naked Gun 2½: The Smell of Fear",
           "kind": "movie",
@@ -1812,9 +1794,9 @@
           "title": "The Pink Panther Strikes Again",
           "kind": "movie",
           "start_ms": 1797453078109,
-          "end_ms": 1797453678109,
+          "end_ms": 1797454353819,
           "start": "2026-12-16T22:31:18+02:00",
-          "end": "2026-12-16T22:41:18+02:00",
+          "end": "2026-12-16T22:52:33+02:00",
           "year": 1976
         }
       ]
