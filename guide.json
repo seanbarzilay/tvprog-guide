@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-15T22:23:43+02:00",
-  "generated_at_ms": 1797366223412,
+  "generated_at": "2026-12-15T22:33:47+02:00",
+  "generated_at_ms": 1797366827929,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797366223223,
-    "end_ms": 1797539023223,
-    "start": "2026-12-15T22:23:43+02:00",
-    "end": "2026-12-17T22:23:43+02:00"
+    "start_ms": 1797366827727,
+    "end_ms": 1797539627727,
+    "start": "2026-12-15T22:33:47+02:00",
+    "end": "2026-12-17T22:33:47+02:00"
   },
   "channels": [
     {
@@ -683,9 +683,9 @@
           "title": "High Crimes",
           "kind": "episode",
           "start_ms": 1797538027697,
-          "end_ms": 1797539434543,
+          "end_ms": 1797539812697,
           "start": "2026-12-17T22:07:07+02:00",
-          "end": "2026-12-17T22:30:34+02:00",
+          "end": "2026-12-17T22:36:52+02:00",
           "show": "The War at Home",
           "year": 2005
         }
@@ -695,16 +695,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Highlights of 100 (1) / The Highlights of 100 (2)",
-          "kind": "episode",
-          "start_ms": 1797363138159,
-          "end_ms": 1797366738095,
-          "start": "2026-12-15T21:32:18+02:00",
-          "end": "2026-12-15T22:32:18+02:00",
-          "show": "Seinfeld",
-          "year": 1995
-        },
         {
           "title": "The Cadillac (1) / The Cadillac (2)",
           "kind": "episode",
@@ -1475,11 +1465,21 @@
           "title": "The Non-Fat Yogurt",
           "kind": "episode",
           "start_ms": 1797537614912,
-          "end_ms": 1797539054587,
+          "end_ms": 1797539587074,
           "start": "2026-12-17T22:00:14+02:00",
-          "end": "2026-12-17T22:24:14+02:00",
+          "end": "2026-12-17T22:33:07+02:00",
           "show": "Seinfeld",
           "year": 1993
+        },
+        {
+          "title": "The Wife",
+          "kind": "episode",
+          "start_ms": 1797539587074,
+          "end_ms": 1797540187074,
+          "start": "2026-12-17T22:33:07+02:00",
+          "end": "2026-12-17T22:43:07+02:00",
+          "show": "Seinfeld",
+          "year": 1994
         }
       ]
     },
@@ -1633,9 +1633,9 @@
           "title": "Fantastic Beasts: The Secrets of Dumbledore",
           "kind": "movie",
           "start_ms": 1797537203663,
-          "end_ms": 1797539200416,
+          "end_ms": 1797539907137,
           "start": "2026-12-17T21:53:23+02:00",
-          "end": "2026-12-17T22:26:40+02:00",
+          "end": "2026-12-17T22:38:27+02:00",
           "year": 2022
         }
       ]
@@ -1872,9 +1872,9 @@
           "title": "Problem Child",
           "kind": "movie",
           "start_ms": 1797535108211,
-          "end_ms": 1797539172433,
+          "end_ms": 1797539845463,
           "start": "2026-12-17T21:18:28+02:00",
-          "end": "2026-12-17T22:26:12+02:00",
+          "end": "2026-12-17T22:37:25+02:00",
           "year": 1990
         }
       ]
