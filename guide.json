@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-15T14:20:11+02:00",
-  "generated_at_ms": 1797337211664,
+  "generated_at": "2026-12-15T14:30:15+02:00",
+  "generated_at_ms": 1797337815896,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797337211477,
-    "end_ms": 1797510011477,
-    "start": "2026-12-15T14:20:11+02:00",
-    "end": "2026-12-17T14:20:11+02:00"
+    "start_ms": 1797337815730,
+    "end_ms": 1797510615730,
+    "start": "2026-12-15T14:30:15+02:00",
+    "end": "2026-12-17T14:30:15+02:00"
   },
   "channels": [
     {
@@ -753,9 +753,9 @@
           "title": "The Sausage",
           "kind": "episode",
           "start_ms": 1797509228313,
-          "end_ms": 1797510572662,
+          "end_ms": 1797510681580,
           "start": "2026-12-17T14:07:08+02:00",
-          "end": "2026-12-17T14:29:32+02:00",
+          "end": "2026-12-17T14:31:21+02:00",
           "show": "Traffic Light",
           "year": 2014
         }
@@ -765,16 +765,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Doll",
-          "kind": "episode",
-          "start_ms": 1797336149745,
-          "end_ms": 1797337815046,
-          "start": "2026-12-15T14:02:29+02:00",
-          "end": "2026-12-15T14:30:15+02:00",
-          "show": "Seinfeld",
-          "year": 1996
-        },
         {
           "title": "The Finale (1) / The Finale (2)",
           "kind": "episode",
@@ -1515,9 +1505,9 @@
           "title": "The Opera",
           "kind": "episode",
           "start_ms": 1797508829930,
-          "end_ms": 1797510099946,
+          "end_ms": 1797510637481,
           "start": "2026-12-17T14:00:29+02:00",
-          "end": "2026-12-17T14:21:39+02:00",
+          "end": "2026-12-17T14:30:37+02:00",
           "show": "Seinfeld",
           "year": 1992
         }
@@ -1673,9 +1663,9 @@
           "title": "Harry Potter and the Deathly Hallows: Part 2",
           "kind": "movie",
           "start_ms": 1797508970869,
-          "end_ms": 1797510260022,
+          "end_ms": 1797510950614,
           "start": "2026-12-17T14:02:50+02:00",
-          "end": "2026-12-17T14:24:20+02:00",
+          "end": "2026-12-17T14:35:50+02:00",
           "year": 2011
         }
       ]
@@ -1912,9 +1902,9 @@
           "title": "Ernest Goes to Camp",
           "kind": "movie",
           "start_ms": 1797508830116,
-          "end_ms": 1797510145824,
+          "end_ms": 1797510816314,
           "start": "2026-12-17T14:00:30+02:00",
-          "end": "2026-12-17T14:22:25+02:00",
+          "end": "2026-12-17T14:33:36+02:00",
           "year": 1987
         }
       ]
