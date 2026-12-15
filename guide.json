@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-15T23:04:01+02:00",
-  "generated_at_ms": 1797368641404,
+  "generated_at": "2026-12-15T23:14:05+02:00",
+  "generated_at_ms": 1797369245872,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797368641228,
-    "end_ms": 1797541441228,
-    "start": "2026-12-15T23:04:01+02:00",
-    "end": "2026-12-17T23:04:01+02:00"
+    "start_ms": 1797369245714,
+    "end_ms": 1797542045714,
+    "start": "2026-12-15T23:14:05+02:00",
+    "end": "2026-12-17T23:14:05+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Put on a Happy Face",
-          "kind": "episode",
-          "start_ms": 1797366844104,
-          "end_ms": 1797368643955,
-          "start": "2026-12-15T22:34:04+02:00",
-          "end": "2026-12-15T23:04:03+02:00",
-          "show": "The War at Home",
-          "year": 2007
-        },
         {
           "title": "It's Not Easy Being Green",
           "kind": "episode",
@@ -683,9 +673,19 @@
           "title": "Guess Who's Coming to BBQ?",
           "kind": "episode",
           "start_ms": 1797539827566,
-          "end_ms": 1797541612697,
+          "end_ms": 1797541642882,
           "start": "2026-12-17T22:37:07+02:00",
-          "end": "2026-12-17T23:06:52+02:00",
+          "end": "2026-12-17T23:07:22+02:00",
+          "show": "The War at Home",
+          "year": 2005
+        },
+        {
+          "title": "Like a Virgin",
+          "kind": "episode",
+          "start_ms": 1797541642882,
+          "end_ms": 1797542242882,
+          "start": "2026-12-17T23:07:22+02:00",
+          "end": "2026-12-17T23:17:22+02:00",
           "show": "The War at Home",
           "year": 2005
         }
@@ -1485,9 +1485,9 @@
           "title": "The Shower Head",
           "kind": "episode",
           "start_ms": 1797541214805,
-          "end_ms": 1797541814805,
+          "end_ms": 1797542632930,
           "start": "2026-12-17T23:00:14+02:00",
-          "end": "2026-12-17T23:10:14+02:00",
+          "end": "2026-12-17T23:23:52+02:00",
           "show": "Seinfeld",
           "year": 1996
         }
@@ -1498,155 +1498,164 @@
       "name": "Harry Potter",
       "programs": [
         {
-          "title": "Harry Potter and the Deathly Hallows: Part 1",
-          "kind": "movie",
-          "start_ms": 1797360862168,
-          "end_ms": 1797371099475,
-          "start": "2026-12-15T20:54:22+02:00",
-          "end": "2026-12-15T23:44:59+02:00",
-          "year": 2010
-        },
-        {
-          "title": "Harry Potter and the Deathly Hallows: Part 2",
-          "kind": "movie",
-          "start_ms": 1797371099475,
-          "end_ms": 1797380504164,
-          "start": "2026-12-15T23:44:59+02:00",
-          "end": "2026-12-16T02:21:44+02:00",
-          "year": 2011
-        },
-        {
-          "title": "Fantastic Beasts and Where to Find Them",
-          "kind": "movie",
-          "start_ms": 1797380504164,
-          "end_ms": 1797389892112,
-          "start": "2026-12-16T02:21:44+02:00",
-          "end": "2026-12-16T04:58:12+02:00",
-          "year": 2016
-        },
-        {
-          "title": "Fantastic Beasts: The Crimes of Grindelwald",
-          "kind": "movie",
-          "start_ms": 1797389892112,
-          "end_ms": 1797399426124,
-          "start": "2026-12-16T04:58:12+02:00",
-          "end": "2026-12-16T07:37:06+02:00",
-          "year": 2018
-        },
-        {
-          "title": "Off air",
-          "kind": "off",
-          "start_ms": 1797399426124,
-          "end_ms": 1797422445061,
-          "start": "2026-12-16T07:37:06+02:00",
-          "end": "2026-12-16T14:00:45+02:00"
-        },
-        {
-          "title": "Harry Potter and the Philosopher's Stone",
-          "kind": "movie",
-          "start_ms": 1797422445061,
-          "end_ms": 1797433214976,
-          "start": "2026-12-16T14:00:45+02:00",
-          "end": "2026-12-16T17:00:14+02:00",
-          "year": 2001
-        },
-        {
-          "title": "Harry Potter and the Chamber of Secrets",
-          "kind": "movie",
-          "start_ms": 1797433214976,
-          "end_ms": 1797444476220,
-          "start": "2026-12-16T17:00:14+02:00",
-          "end": "2026-12-16T20:07:56+02:00",
-          "year": 2002
-        },
-        {
-          "title": "Harry Potter and the Prisoner of Azkaban",
-          "kind": "movie",
-          "start_ms": 1797444476220,
-          "end_ms": 1797454283260,
-          "start": "2026-12-16T20:07:56+02:00",
-          "end": "2026-12-16T22:51:23+02:00",
-          "year": 2004
-        },
-        {
-          "title": "Harry Potter and the Goblet of Fire",
-          "kind": "movie",
-          "start_ms": 1797454283260,
-          "end_ms": 1797465517540,
-          "start": "2026-12-16T22:51:23+02:00",
-          "end": "2026-12-17T01:58:37+02:00",
-          "year": 2005
-        },
-        {
-          "title": "Harry Potter and the Order of the Phoenix",
-          "kind": "movie",
-          "start_ms": 1797465517540,
-          "end_ms": 1797475330696,
-          "start": "2026-12-17T01:58:37+02:00",
-          "end": "2026-12-17T04:42:10+02:00",
-          "year": 2007
-        },
-        {
           "title": "Harry Potter and the Half-Blood Prince",
           "kind": "movie",
-          "start_ms": 1797475330696,
-          "end_ms": 1797485437452,
-          "start": "2026-12-17T04:42:10+02:00",
-          "end": "2026-12-17T07:30:37+02:00",
+          "start_ms": 1797360128817,
+          "end_ms": 1797370237452,
+          "start": "2026-12-15T20:42:08+02:00",
+          "end": "2026-12-15T23:30:37+02:00",
           "year": 2009
         },
         {
           "title": "Harry Potter and the Deathly Hallows: Part 1",
           "kind": "movie",
-          "start_ms": 1797485437452,
-          "end_ms": 1797494202732,
-          "start": "2026-12-17T07:30:37+02:00",
-          "end": "2026-12-17T09:56:42+02:00",
+          "start_ms": 1797370237452,
+          "end_ms": 1797379002732,
+          "start": "2026-12-15T23:30:37+02:00",
+          "end": "2026-12-16T01:56:42+02:00",
           "year": 2010
         },
         {
           "title": "Off air",
           "kind": "off",
-          "start_ms": 1797494202732,
-          "end_ms": 1797508970869,
-          "start": "2026-12-17T09:56:42+02:00",
-          "end": "2026-12-17T14:02:50+02:00"
+          "start_ms": 1797379002732,
+          "end_ms": 1797393770869,
+          "start": "2026-12-16T01:56:42+02:00",
+          "end": "2026-12-16T06:02:50+02:00"
         },
         {
           "title": "Harry Potter and the Deathly Hallows: Part 2",
           "kind": "movie",
-          "start_ms": 1797508970869,
-          "end_ms": 1797518306312,
-          "start": "2026-12-17T14:02:50+02:00",
-          "end": "2026-12-17T16:38:26+02:00",
+          "start_ms": 1797393770869,
+          "end_ms": 1797403106289,
+          "start": "2026-12-16T06:02:50+02:00",
+          "end": "2026-12-16T08:38:26+02:00",
           "year": 2011
         },
         {
           "title": "Fantastic Beasts and Where to Find Them",
           "kind": "movie",
-          "start_ms": 1797518306312,
-          "end_ms": 1797527801433,
-          "start": "2026-12-17T16:38:26+02:00",
-          "end": "2026-12-17T19:16:41+02:00",
+          "start_ms": 1797403106289,
+          "end_ms": 1797412601410,
+          "start": "2026-12-16T08:38:26+02:00",
+          "end": "2026-12-16T11:16:41+02:00",
           "year": 2016
         },
         {
           "title": "Fantastic Beasts: The Crimes of Grindelwald",
           "kind": "movie",
-          "start_ms": 1797527801433,
-          "end_ms": 1797537203663,
-          "start": "2026-12-17T19:16:41+02:00",
-          "end": "2026-12-17T21:53:23+02:00",
+          "start_ms": 1797412601410,
+          "end_ms": 1797422003640,
+          "start": "2026-12-16T11:16:41+02:00",
+          "end": "2026-12-16T13:53:23+02:00",
           "year": 2018
         },
         {
           "title": "Fantastic Beasts: The Secrets of Dumbledore",
           "kind": "movie",
-          "start_ms": 1797537203663,
-          "end_ms": 1797542019496,
-          "start": "2026-12-17T21:53:23+02:00",
-          "end": "2026-12-17T23:13:39+02:00",
+          "start_ms": 1797422003640,
+          "end_ms": 1797432013559,
+          "start": "2026-12-16T13:53:23+02:00",
+          "end": "2026-12-16T16:40:13+02:00",
           "year": 2022
+        },
+        {
+          "title": "Harry Potter and the Philosopher's Stone",
+          "kind": "movie",
+          "start_ms": 1797432013559,
+          "end_ms": 1797442857956,
+          "start": "2026-12-16T16:40:13+02:00",
+          "end": "2026-12-16T19:40:57+02:00",
+          "year": 2001
+        },
+        {
+          "title": "Harry Potter and the Chamber of Secrets",
+          "kind": "movie",
+          "start_ms": 1797442857956,
+          "end_ms": 1797454244557,
+          "start": "2026-12-16T19:40:57+02:00",
+          "end": "2026-12-16T22:50:44+02:00",
+          "year": 2002
+        },
+        {
+          "title": "Harry Potter and the Prisoner of Azkaban",
+          "kind": "movie",
+          "start_ms": 1797454244557,
+          "end_ms": 1797464005700,
+          "start": "2026-12-16T22:50:44+02:00",
+          "end": "2026-12-17T01:33:25+02:00",
+          "year": 2004
+        },
+        {
+          "title": "Off air",
+          "kind": "off",
+          "start_ms": 1797464005700,
+          "end_ms": 1797480015998,
+          "start": "2026-12-17T01:33:25+02:00",
+          "end": "2026-12-17T06:00:15+02:00"
+        },
+        {
+          "title": "Harry Potter and the Goblet of Fire",
+          "kind": "movie",
+          "start_ms": 1797480015998,
+          "end_ms": 1797491284936,
+          "start": "2026-12-17T06:00:15+02:00",
+          "end": "2026-12-17T09:08:04+02:00",
+          "year": 2005
+        },
+        {
+          "title": "Harry Potter and the Order of the Phoenix",
+          "kind": "movie",
+          "start_ms": 1797491284936,
+          "end_ms": 1797501146028,
+          "start": "2026-12-17T09:08:04+02:00",
+          "end": "2026-12-17T11:52:26+02:00",
+          "year": 2007
+        },
+        {
+          "title": "Harry Potter and the Half-Blood Prince",
+          "kind": "movie",
+          "start_ms": 1797501146028,
+          "end_ms": 1797512060277,
+          "start": "2026-12-17T11:52:26+02:00",
+          "end": "2026-12-17T14:54:20+02:00",
+          "year": 2009
+        },
+        {
+          "title": "Harry Potter and the Deathly Hallows: Part 1",
+          "kind": "movie",
+          "start_ms": 1797512060277,
+          "end_ms": 1797522297584,
+          "start": "2026-12-17T14:54:20+02:00",
+          "end": "2026-12-17T17:44:57+02:00",
+          "year": 2010
+        },
+        {
+          "title": "Harry Potter and the Deathly Hallows: Part 2",
+          "kind": "movie",
+          "start_ms": 1797522297584,
+          "end_ms": 1797531702250,
+          "start": "2026-12-17T17:44:57+02:00",
+          "end": "2026-12-17T20:21:42+02:00",
+          "year": 2011
+        },
+        {
+          "title": "Fantastic Beasts and Where to Find Them",
+          "kind": "movie",
+          "start_ms": 1797531702250,
+          "end_ms": 1797541090198,
+          "start": "2026-12-17T20:21:42+02:00",
+          "end": "2026-12-17T22:58:10+02:00",
+          "year": 2016
+        },
+        {
+          "title": "Fantastic Beasts: The Crimes of Grindelwald",
+          "kind": "movie",
+          "start_ms": 1797541090198,
+          "end_ms": 1797542404629,
+          "start": "2026-12-17T22:58:10+02:00",
+          "end": "2026-12-17T23:20:04+02:00",
+          "year": 2018
         }
       ]
     },
@@ -1655,237 +1664,264 @@
       "name": "Slapstick Movies",
       "programs": [
         {
-          "title": "The Waterboy",
-          "kind": "movie",
-          "start_ms": 1797368007819,
-          "end_ms": 1797374494886,
-          "start": "2026-12-15T22:53:27+02:00",
-          "end": "2026-12-16T00:41:34+02:00",
-          "year": 1998
-        },
-        {
-          "title": "Wrongfully Accused",
-          "kind": "movie",
-          "start_ms": 1797374494886,
-          "end_ms": 1797380526248,
-          "start": "2026-12-16T00:41:34+02:00",
-          "end": "2026-12-16T02:22:06+02:00",
-          "year": 1998
-        },
-        {
-          "title": "Austin Powers: The Spy Who Shagged Me",
-          "kind": "movie",
-          "start_ms": 1797380526248,
-          "end_ms": 1797387270220,
-          "start": "2026-12-16T02:22:06+02:00",
-          "end": "2026-12-16T04:14:30+02:00",
-          "year": 1999
-        },
-        {
-          "title": "Scary Movie",
-          "kind": "movie",
-          "start_ms": 1797387270220,
-          "end_ms": 1797393628905,
-          "start": "2026-12-16T04:14:30+02:00",
-          "end": "2026-12-16T06:00:28+02:00",
-          "year": 2000
-        },
-        {
-          "title": "Rat Race",
-          "kind": "movie",
-          "start_ms": 1797393628905,
-          "end_ms": 1797400846741,
-          "start": "2026-12-16T06:00:28+02:00",
-          "end": "2026-12-16T08:00:46+02:00",
-          "year": 2001
-        },
-        {
-          "title": "The Pink Panther Strikes Again",
-          "kind": "movie",
-          "start_ms": 1797400846741,
-          "end_ms": 1797408494616,
-          "start": "2026-12-16T08:00:46+02:00",
-          "end": "2026-12-16T10:08:14+02:00",
-          "year": 1976
-        },
-        {
-          "title": "Revenge of the Pink Panther",
-          "kind": "movie",
-          "start_ms": 1797408494616,
-          "end_ms": 1797415200000,
-          "start": "2026-12-16T10:08:14+02:00",
-          "end": "2026-12-16T12:00:00+02:00",
-          "year": 1978
-        },
-        {
-          "title": "Off air",
-          "kind": "off",
-          "start_ms": 1797415200000,
-          "end_ms": 1797422489538,
-          "start": "2026-12-16T12:00:00+02:00",
-          "end": "2026-12-16T14:01:29+02:00"
-        },
-        {
-          "title": "The Kid",
-          "kind": "movie",
-          "start_ms": 1797422489538,
-          "end_ms": 1797429614933,
-          "start": "2026-12-16T14:01:29+02:00",
-          "end": "2026-12-16T16:00:14+02:00",
-          "year": 1921
-        },
-        {
-          "title": "The Pink Panther",
-          "kind": "movie",
-          "start_ms": 1797429614933,
-          "end_ms": 1797437652488,
-          "start": "2026-12-16T16:00:14+02:00",
-          "end": "2026-12-16T18:14:12+02:00",
-          "year": 1963
-        },
-        {
-          "title": "A Shot in the Dark",
-          "kind": "movie",
-          "start_ms": 1797437652488,
-          "end_ms": 1797444836791,
-          "start": "2026-12-16T18:14:12+02:00",
-          "end": "2026-12-16T20:13:56+02:00",
-          "year": 1964
-        },
-        {
-          "title": "The Return of the Pink Panther",
-          "kind": "movie",
-          "start_ms": 1797444836791,
-          "end_ms": 1797453078109,
-          "start": "2026-12-16T20:13:56+02:00",
-          "end": "2026-12-16T22:31:18+02:00",
-          "year": 1975
-        },
-        {
-          "title": "The Pink Panther Strikes Again",
-          "kind": "movie",
-          "start_ms": 1797453078109,
-          "end_ms": 1797460381529,
-          "start": "2026-12-16T22:31:18+02:00",
-          "end": "2026-12-17T00:33:01+02:00",
-          "year": 1976
-        },
-        {
-          "title": "Revenge of the Pink Panther",
-          "kind": "movie",
-          "start_ms": 1797460381529,
-          "end_ms": 1797467534297,
-          "start": "2026-12-17T00:33:01+02:00",
-          "end": "2026-12-17T02:32:14+02:00",
-          "year": 1978
-        },
-        {
-          "title": "Airplane!",
-          "kind": "movie",
-          "start_ms": 1797467534297,
-          "end_ms": 1797473798477,
-          "start": "2026-12-17T02:32:14+02:00",
-          "end": "2026-12-17T04:16:38+02:00",
-          "year": 1980
-        },
-        {
-          "title": "Airplane II: The Sequel",
-          "kind": "movie",
-          "start_ms": 1797473798477,
-          "end_ms": 1797479857590,
-          "start": "2026-12-17T04:16:38+02:00",
-          "end": "2026-12-17T05:57:37+02:00",
-          "year": 1982
-        },
-        {
-          "title": "National Lampoon's Vacation",
-          "kind": "movie",
-          "start_ms": 1797479857590,
-          "end_ms": 1797487178453,
-          "start": "2026-12-17T05:57:37+02:00",
-          "end": "2026-12-17T07:59:38+02:00",
-          "year": 1983
-        },
-        {
           "title": "Top Secret!",
           "kind": "movie",
-          "start_ms": 1797487178453,
-          "end_ms": 1797494529090,
-          "start": "2026-12-17T07:59:38+02:00",
-          "end": "2026-12-17T10:02:09+02:00",
+          "start_ms": 1797367967636,
+          "end_ms": 1797373664955,
+          "start": "2026-12-15T22:52:47+02:00",
+          "end": "2026-12-16T00:27:44+02:00",
           "year": 1984
-        },
-        {
-          "title": "The Kid",
-          "kind": "movie",
-          "start_ms": 1797494529090,
-          "end_ms": 1797501657411,
-          "start": "2026-12-17T10:02:09+02:00",
-          "end": "2026-12-17T12:00:57+02:00",
-          "year": 1921
-        },
-        {
-          "title": "The Pink Panther",
-          "kind": "movie",
-          "start_ms": 1797501657411,
-          "end_ms": 1797508830116,
-          "start": "2026-12-17T12:00:57+02:00",
-          "end": "2026-12-17T14:00:30+02:00",
-          "year": 1963
         },
         {
           "title": "Ernest Goes to Camp",
           "kind": "movie",
-          "start_ms": 1797508830116,
-          "end_ms": 1797516169828,
-          "start": "2026-12-17T14:00:30+02:00",
-          "end": "2026-12-17T16:02:49+02:00",
+          "start_ms": 1797373664955,
+          "end_ms": 1797379362241,
+          "start": "2026-12-16T00:27:44+02:00",
+          "end": "2026-12-16T02:02:42+02:00",
           "year": 1987
+        },
+        {
+          "title": "The Kid",
+          "kind": "movie",
+          "start_ms": 1797379362241,
+          "end_ms": 1797379962241,
+          "start": "2026-12-16T02:02:42+02:00",
+          "end": "2026-12-16T02:12:42+02:00",
+          "year": 1921
+        },
+        {
+          "title": "Off air",
+          "kind": "off",
+          "start_ms": 1797379962241,
+          "end_ms": 1797381866717,
+          "start": "2026-12-16T02:12:42+02:00",
+          "end": "2026-12-16T02:44:26+02:00"
+        },
+        {
+          "title": "The Kid",
+          "kind": "movie",
+          "start_ms": 1797381866717,
+          "end_ms": 1797384908699,
+          "start": "2026-12-16T02:44:26+02:00",
+          "end": "2026-12-16T03:35:08+02:00",
+          "year": 1921
+        },
+        {
+          "title": "The Pink Panther",
+          "kind": "movie",
+          "start_ms": 1797384908699,
+          "end_ms": 1797393690338,
+          "start": "2026-12-16T03:35:08+02:00",
+          "end": "2026-12-16T06:01:30+02:00",
+          "year": 1963
         },
         {
           "title": "The Naked Gun: From the Files of Police Squad!",
           "kind": "movie",
-          "start_ms": 1797516169828,
-          "end_ms": 1797522135007,
-          "start": "2026-12-17T16:02:49+02:00",
-          "end": "2026-12-17T17:42:15+02:00",
+          "start_ms": 1797393690338,
+          "end_ms": 1797399638701,
+          "start": "2026-12-16T06:01:30+02:00",
+          "end": "2026-12-16T07:40:38+02:00",
           "year": 1988
         },
         {
           "title": "Ernest Goes to Jail",
           "kind": "movie",
-          "start_ms": 1797522135007,
-          "end_ms": 1797527847004,
-          "start": "2026-12-17T17:42:15+02:00",
-          "end": "2026-12-17T19:17:27+02:00",
+          "start_ms": 1797399638701,
+          "end_ms": 1797405377357,
+          "start": "2026-12-16T07:40:38+02:00",
+          "end": "2026-12-16T09:16:17+02:00",
           "year": 1990
         },
         {
           "title": "Home Alone",
           "kind": "movie",
-          "start_ms": 1797527847004,
-          "end_ms": 1797535108211,
-          "start": "2026-12-17T19:17:27+02:00",
-          "end": "2026-12-17T21:18:28+02:00",
+          "start_ms": 1797405377357,
+          "end_ms": 1797412594189,
+          "start": "2026-12-16T09:16:17+02:00",
+          "end": "2026-12-16T11:16:34+02:00",
           "year": 1990
         },
         {
           "title": "Problem Child",
           "kind": "movie",
-          "start_ms": 1797535108211,
-          "end_ms": 1797540607604,
-          "start": "2026-12-17T21:18:28+02:00",
-          "end": "2026-12-17T22:50:07+02:00",
+          "start_ms": 1797412594189,
+          "end_ms": 1797418318591,
+          "start": "2026-12-16T11:16:34+02:00",
+          "end": "2026-12-16T12:51:58+02:00",
           "year": 1990
         },
         {
           "title": "Ernest Scared Stupid",
           "kind": "movie",
-          "start_ms": 1797540607604,
-          "end_ms": 1797541917114,
-          "start": "2026-12-17T22:50:07+02:00",
-          "end": "2026-12-17T23:11:57+02:00",
+          "start_ms": 1797418318591,
+          "end_ms": 1797425483343,
+          "start": "2026-12-16T12:51:58+02:00",
+          "end": "2026-12-16T14:51:23+02:00",
           "year": 1991
+        },
+        {
+          "title": "The Naked Gun 2½: The Smell of Fear",
+          "kind": "movie",
+          "start_ms": 1797425483343,
+          "end_ms": 1797431437933,
+          "start": "2026-12-16T14:51:23+02:00",
+          "end": "2026-12-16T16:30:37+02:00",
+          "year": 1991
+        },
+        {
+          "title": "Encino Man",
+          "kind": "movie",
+          "start_ms": 1797431437933,
+          "end_ms": 1797437741772,
+          "start": "2026-12-16T16:30:37+02:00",
+          "end": "2026-12-16T18:15:41+02:00",
+          "year": 1992
+        },
+        {
+          "title": "Home Alone 2: Lost in New York",
+          "kind": "movie",
+          "start_ms": 1797437741772,
+          "end_ms": 1797446212913,
+          "start": "2026-12-16T18:15:41+02:00",
+          "end": "2026-12-16T20:36:52+02:00",
+          "year": 1992
+        },
+        {
+          "title": "Naked Gun 33⅓: The Final Insult",
+          "kind": "movie",
+          "start_ms": 1797446212913,
+          "end_ms": 1797452100497,
+          "start": "2026-12-16T20:36:52+02:00",
+          "end": "2026-12-16T22:15:00+02:00",
+          "year": 1994
+        },
+        {
+          "title": "The Mask",
+          "kind": "movie",
+          "start_ms": 1797452100497,
+          "end_ms": 1797459255919,
+          "start": "2026-12-16T22:15:00+02:00",
+          "end": "2026-12-17T00:14:15+02:00",
+          "year": 1994
+        },
+        {
+          "title": "Dracula: Dead and Loving It",
+          "kind": "movie",
+          "start_ms": 1797459255919,
+          "end_ms": 1797465709348,
+          "start": "2026-12-17T00:14:15+02:00",
+          "end": "2026-12-17T02:01:49+02:00",
+          "year": 1995
+        },
+        {
+          "title": "A Shot in the Dark",
+          "kind": "movie",
+          "start_ms": 1797465709348,
+          "end_ms": 1797472948312,
+          "start": "2026-12-17T02:01:49+02:00",
+          "end": "2026-12-17T04:02:28+02:00",
+          "year": 1964
+        },
+        {
+          "title": "The Return of the Pink Panther",
+          "kind": "movie",
+          "start_ms": 1797472948312,
+          "end_ms": 1797480015000,
+          "start": "2026-12-17T04:02:28+02:00",
+          "end": "2026-12-17T06:00:15+02:00",
+          "year": 1975
+        },
+        {
+          "title": "Happy Gilmore",
+          "kind": "movie",
+          "start_ms": 1797480015000,
+          "end_ms": 1797486328202,
+          "start": "2026-12-17T06:00:15+02:00",
+          "end": "2026-12-17T07:45:28+02:00",
+          "year": 1996
+        },
+        {
+          "title": "Kingpin",
+          "kind": "movie",
+          "start_ms": 1797486328202,
+          "end_ms": 1797494239426,
+          "start": "2026-12-17T07:45:28+02:00",
+          "end": "2026-12-17T09:57:19+02:00",
+          "year": 1996
+        },
+        {
+          "title": "Spy Hard",
+          "kind": "movie",
+          "start_ms": 1797494239426,
+          "end_ms": 1797499952182,
+          "start": "2026-12-17T09:57:19+02:00",
+          "end": "2026-12-17T11:32:32+02:00",
+          "year": 1996
+        },
+        {
+          "title": "The Nutty Professor",
+          "kind": "movie",
+          "start_ms": 1797499952182,
+          "end_ms": 1797506699908,
+          "start": "2026-12-17T11:32:32+02:00",
+          "end": "2026-12-17T13:24:59+02:00",
+          "year": 1996
+        },
+        {
+          "title": "Austin Powers: International Man of Mystery",
+          "kind": "movie",
+          "start_ms": 1797506699908,
+          "end_ms": 1797513361025,
+          "start": "2026-12-17T13:24:59+02:00",
+          "end": "2026-12-17T15:16:01+02:00",
+          "year": 1997
+        },
+        {
+          "title": "The Waterboy",
+          "kind": "movie",
+          "start_ms": 1797513361025,
+          "end_ms": 1797519673235,
+          "start": "2026-12-17T15:16:01+02:00",
+          "end": "2026-12-17T17:01:13+02:00",
+          "year": 1998
+        },
+        {
+          "title": "Wrongfully Accused",
+          "kind": "movie",
+          "start_ms": 1797519673235,
+          "end_ms": 1797525927266,
+          "start": "2026-12-17T17:01:13+02:00",
+          "end": "2026-12-17T18:45:27+02:00",
+          "year": 1998
+        },
+        {
+          "title": "Austin Powers: The Spy Who Shagged Me",
+          "kind": "movie",
+          "start_ms": 1797525927266,
+          "end_ms": 1797532826502,
+          "start": "2026-12-17T18:45:27+02:00",
+          "end": "2026-12-17T20:40:26+02:00",
+          "year": 1999
+        },
+        {
+          "title": "Scary Movie",
+          "kind": "movie",
+          "start_ms": 1797532826502,
+          "end_ms": 1797539159322,
+          "start": "2026-12-17T20:40:26+02:00",
+          "end": "2026-12-17T22:25:59+02:00",
+          "year": 2000
+        },
+        {
+          "title": "Rat Race",
+          "kind": "movie",
+          "start_ms": 1797539159322,
+          "end_ms": 1797542624796,
+          "start": "2026-12-17T22:25:59+02:00",
+          "end": "2026-12-17T23:23:44+02:00",
+          "year": 2001
         }
       ]
     }
