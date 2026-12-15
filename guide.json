@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-15T13:29:48+02:00",
-  "generated_at_ms": 1797334188641,
+  "generated_at": "2026-12-15T13:39:53+02:00",
+  "generated_at_ms": 1797334793924,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797334188452,
-    "end_ms": 1797506988452,
-    "start": "2026-12-15T13:29:48+02:00",
-    "end": "2026-12-17T13:29:48+02:00"
+    "start_ms": 1797334793729,
+    "end_ms": 1797507593729,
+    "start": "2026-12-15T13:39:53+02:00",
+    "end": "2026-12-17T13:39:53+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Looney Tunes",
-          "kind": "episode",
-          "start_ms": 1797332406291,
-          "end_ms": 1797334215018,
-          "start": "2026-12-15T13:00:06+02:00",
-          "end": "2026-12-15T13:30:15+02:00",
-          "show": "The War at Home",
-          "year": 2006
-        },
         {
           "title": "Oh, Grow Up",
           "kind": "episode",
@@ -763,9 +753,9 @@
           "title": "An Operation in Gaza",
           "kind": "episode",
           "start_ms": 1797505627737,
-          "end_ms": 1797507072565,
+          "end_ms": 1797507672565,
           "start": "2026-12-17T13:07:07+02:00",
-          "end": "2026-12-17T13:31:12+02:00",
+          "end": "2026-12-17T13:41:12+02:00",
           "show": "Traffic Light",
           "year": 2014
         }
@@ -1515,11 +1505,21 @@
           "title": "The Library",
           "kind": "episode",
           "start_ms": 1797505214976,
-          "end_ms": 1797507000000,
+          "end_ms": 1797507183778,
           "start": "2026-12-17T13:00:14+02:00",
-          "end": "2026-12-17T13:30:00+02:00",
+          "end": "2026-12-17T13:33:03+02:00",
           "show": "Seinfeld",
           "year": 1991
+        },
+        {
+          "title": "The Good Samaritan",
+          "kind": "episode",
+          "start_ms": 1797507183778,
+          "end_ms": 1797507783778,
+          "start": "2026-12-17T13:33:03+02:00",
+          "end": "2026-12-17T13:43:03+02:00",
+          "show": "Seinfeld",
+          "year": 1992
         }
       ]
     },
@@ -1665,9 +1665,9 @@
           "title": "Off air",
           "kind": "off",
           "start_ms": 1797494202732,
-          "end_ms": 1797507006291,
+          "end_ms": 1797508806291,
           "start": "2026-12-17T09:56:42+02:00",
-          "end": "2026-12-17T13:30:06+02:00"
+          "end": "2026-12-17T14:00:06+02:00"
         }
       ]
     },
