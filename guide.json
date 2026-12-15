@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-15T08:57:48+02:00",
-  "generated_at_ms": 1797317868645,
+  "generated_at": "2026-12-15T09:07:53+02:00",
+  "generated_at_ms": 1797318473153,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797317868465,
-    "end_ms": 1797490668465,
-    "start": "2026-12-15T08:57:48+02:00",
-    "end": "2026-12-17T08:57:48+02:00"
+    "start_ms": 1797318472967,
+    "end_ms": 1797491272967,
+    "start": "2026-12-15T09:07:52+02:00",
+    "end": "2026-12-17T09:07:52+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "The Bigger They Come",
-          "kind": "episode",
-          "start_ms": 1797316230185,
-          "end_ms": 1797318014805,
-          "start": "2026-12-15T08:30:30+02:00",
-          "end": "2026-12-15T09:00:14+02:00",
-          "show": "The War at Home",
-          "year": 2005
-        },
         {
           "title": "Cheers",
           "kind": "episode",
@@ -803,9 +793,19 @@
           "title": "The Ferret",
           "kind": "episode",
           "start_ms": 1797487628904,
-          "end_ms": 1797491212697,
+          "end_ms": 1797491227865,
           "start": "2026-12-17T08:07:08+02:00",
-          "end": "2026-12-17T09:06:52+02:00",
+          "end": "2026-12-17T09:07:07+02:00",
+          "show": "Traffic Light",
+          "year": 2014
+        },
+        {
+          "title": "Reducing Arrivals",
+          "kind": "episode",
+          "start_ms": 1797491227865,
+          "end_ms": 1797491827865,
+          "start": "2026-12-17T09:07:07+02:00",
+          "end": "2026-12-17T09:17:07+02:00",
           "show": "Traffic Light",
           "year": 2014
         }
@@ -815,16 +815,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Lip Reader",
-          "kind": "episode",
-          "start_ms": 1797316326128,
-          "end_ms": 1797318105241,
-          "start": "2026-12-15T08:32:06+02:00",
-          "end": "2026-12-15T09:01:45+02:00",
-          "show": "Seinfeld",
-          "year": 1993
-        },
         {
           "title": "The Barber",
           "kind": "episode",
@@ -1535,9 +1525,19 @@
           "title": "The Implant",
           "kind": "episode",
           "start_ms": 1797489089907,
-          "end_ms": 1797490800000,
+          "end_ms": 1797490936241,
           "start": "2026-12-17T08:31:29+02:00",
-          "end": "2026-12-17T09:00:00+02:00",
+          "end": "2026-12-17T09:02:16+02:00",
+          "show": "Seinfeld",
+          "year": 1993
+        },
+        {
+          "title": "The Junior Mint",
+          "kind": "episode",
+          "start_ms": 1797490936241,
+          "end_ms": 1797491536241,
+          "start": "2026-12-17T09:02:16+02:00",
+          "end": "2026-12-17T09:12:16+02:00",
           "show": "Seinfeld",
           "year": 1993
         }
@@ -1550,9 +1550,9 @@
         {
           "title": "Off air",
           "kind": "off",
-          "start_ms": 1797317700000,
+          "start_ms": 1797318300000,
           "end_ms": 1797328815998,
-          "start": "2026-12-15T08:55:00+02:00",
+          "start": "2026-12-15T09:05:00+02:00",
           "end": "2026-12-15T12:00:15+02:00"
         },
         {
@@ -1923,9 +1923,9 @@
           "title": "Top Secret!",
           "kind": "movie",
           "start_ms": 1797487178453,
-          "end_ms": 1797490742346,
+          "end_ms": 1797491342346,
           "start": "2026-12-17T07:59:38+02:00",
-          "end": "2026-12-17T08:59:02+02:00",
+          "end": "2026-12-17T09:09:02+02:00",
           "year": 1984
         }
       ]
