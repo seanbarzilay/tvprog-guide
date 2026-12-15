@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-15T17:31:35+02:00",
-  "generated_at_ms": 1797348695414,
+  "generated_at": "2026-12-15T17:41:39+02:00",
+  "generated_at_ms": 1797349299871,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797348695225,
-    "end_ms": 1797521495225,
-    "start": "2026-12-15T17:31:35+02:00",
-    "end": "2026-12-17T17:31:35+02:00"
+    "start_ms": 1797349299720,
+    "end_ms": 1797522099720,
+    "start": "2026-12-15T17:41:39+02:00",
+    "end": "2026-12-17T17:41:39+02:00"
   },
   "channels": [
     {
@@ -713,9 +713,9 @@
           "title": "Living with a Shift Manager",
           "kind": "episode",
           "start_ms": 1797520028099,
-          "end_ms": 1797522007297,
+          "end_ms": 1797522123642,
           "start": "2026-12-17T17:07:08+02:00",
-          "end": "2026-12-17T17:40:07+02:00",
+          "end": "2026-12-17T17:42:03+02:00",
           "show": "Traffic Light",
           "year": 2014
         }
@@ -725,16 +725,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Parking Space",
-          "kind": "episode",
-          "start_ms": 1797346936068,
-          "end_ms": 1797348888800,
-          "start": "2026-12-15T17:02:16+02:00",
-          "end": "2026-12-15T17:34:48+02:00",
-          "show": "Seinfeld",
-          "year": 1992
-        },
         {
           "title": "The Bubble Boy",
           "kind": "episode",
@@ -1495,9 +1485,9 @@
           "title": "The Friars Club",
           "kind": "episode",
           "start_ms": 1797521414997,
-          "end_ms": 1797522014997,
+          "end_ms": 1797522131273,
           "start": "2026-12-17T17:30:14+02:00",
-          "end": "2026-12-17T17:40:14+02:00",
+          "end": "2026-12-17T17:42:11+02:00",
           "show": "Seinfeld",
           "year": 1996
         }
@@ -1653,9 +1643,9 @@
           "title": "Fantastic Beasts and Where to Find Them",
           "kind": "movie",
           "start_ms": 1797518306312,
-          "end_ms": 1797521696296,
+          "end_ms": 1797522441381,
           "start": "2026-12-17T16:38:26+02:00",
-          "end": "2026-12-17T17:34:56+02:00",
+          "end": "2026-12-17T17:47:21+02:00",
           "year": 2016
         }
       ]
@@ -1892,9 +1882,9 @@
           "title": "The Naked Gun: From the Files of Police Squad!",
           "kind": "movie",
           "start_ms": 1797516169828,
-          "end_ms": 1797521707393,
+          "end_ms": 1797522119989,
           "start": "2026-12-17T16:02:49+02:00",
-          "end": "2026-12-17T17:35:07+02:00",
+          "end": "2026-12-17T17:41:59+02:00",
           "year": 1988
         }
       ]
