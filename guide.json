@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-15T15:20:37+02:00",
-  "generated_at_ms": 1797340837923,
+  "generated_at": "2026-12-15T15:30:42+02:00",
+  "generated_at_ms": 1797341442168,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797340837761,
-    "end_ms": 1797513637761,
-    "start": "2026-12-15T15:20:37+02:00",
-    "end": "2026-12-17T15:20:37+02:00"
+    "start_ms": 1797341441975,
+    "end_ms": 1797514241975,
+    "start": "2026-12-15T15:30:41+02:00",
+    "end": "2026-12-17T15:30:41+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Snow Job",
-          "kind": "episode",
-          "start_ms": 1797339614016,
-          "end_ms": 1797341430046,
-          "start": "2026-12-15T15:00:14+02:00",
-          "end": "2026-12-15T15:30:30+02:00",
-          "show": "The War at Home",
-          "year": 2006
-        },
         {
           "title": "The West Palm Beach Story",
           "kind": "episode",
@@ -743,9 +733,9 @@
           "title": "Buying an Appartment",
           "kind": "episode",
           "start_ms": 1797512828313,
-          "end_ms": 1797514154913,
+          "end_ms": 1797514292548,
           "start": "2026-12-17T15:07:08+02:00",
-          "end": "2026-12-17T15:29:14+02:00",
+          "end": "2026-12-17T15:31:32+02:00",
           "show": "Traffic Light",
           "year": 2014
         }
@@ -1515,9 +1505,9 @@
           "title": "The Junior Mint",
           "kind": "episode",
           "start_ms": 1797512485995,
-          "end_ms": 1797513843365,
+          "end_ms": 1797514246324,
           "start": "2026-12-17T15:01:25+02:00",
-          "end": "2026-12-17T15:24:03+02:00",
+          "end": "2026-12-17T15:30:46+02:00",
           "show": "Seinfeld",
           "year": 1993
         }
@@ -1664,9 +1654,9 @@
           "title": "Harry Potter and the Deathly Hallows: Part 2",
           "kind": "movie",
           "start_ms": 1797508970869,
-          "end_ms": 1797513711587,
+          "end_ms": 1797514386586,
           "start": "2026-12-17T14:02:50+02:00",
-          "end": "2026-12-17T15:21:51+02:00",
+          "end": "2026-12-17T15:33:06+02:00",
           "year": 2011
         }
       ]
@@ -1675,15 +1665,6 @@
       "number": 124,
       "name": "Slapstick Movies",
       "programs": [
-        {
-          "title": "Happy Gilmore",
-          "kind": "movie",
-          "start_ms": 1797335114917,
-          "end_ms": 1797341403991,
-          "start": "2026-12-15T13:45:14+02:00",
-          "end": "2026-12-15T15:30:03+02:00",
-          "year": 1996
-        },
         {
           "title": "Kingpin",
           "kind": "movie",
@@ -1903,9 +1884,9 @@
           "title": "Ernest Goes to Camp",
           "kind": "movie",
           "start_ms": 1797508830116,
-          "end_ms": 1797513644049,
+          "end_ms": 1797514316482,
           "start": "2026-12-17T14:00:30+02:00",
-          "end": "2026-12-17T15:20:44+02:00",
+          "end": "2026-12-17T15:31:56+02:00",
           "year": 1987
         }
       ]
