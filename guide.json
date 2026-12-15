@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-15T22:03:34+02:00",
-  "generated_at_ms": 1797365014662,
+  "generated_at": "2026-12-15T22:13:38+02:00",
+  "generated_at_ms": 1797365618911,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797365014477,
-    "end_ms": 1797537814477,
-    "start": "2026-12-15T22:03:34+02:00",
-    "end": "2026-12-17T22:03:34+02:00"
+    "start_ms": 1797365618719,
+    "end_ms": 1797538418719,
+    "start": "2026-12-15T22:13:38+02:00",
+    "end": "2026-12-17T22:13:38+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Love is Blind",
-          "kind": "episode",
-          "start_ms": 1797363014907,
-          "end_ms": 1797365044019,
-          "start": "2026-12-15T21:30:14+02:00",
-          "end": "2026-12-15T22:04:04+02:00",
-          "show": "The War at Home",
-          "year": 2006
-        },
         {
           "title": "Out & In",
           "kind": "episode",
@@ -683,9 +673,19 @@
           "title": "I.M. What I.M.",
           "kind": "episode",
           "start_ms": 1797536227630,
-          "end_ms": 1797538012697,
+          "end_ms": 1797538027697,
           "start": "2026-12-17T21:37:07+02:00",
-          "end": "2026-12-17T22:06:52+02:00",
+          "end": "2026-12-17T22:07:07+02:00",
+          "show": "The War at Home",
+          "year": 2005
+        },
+        {
+          "title": "High Crimes",
+          "kind": "episode",
+          "start_ms": 1797538027697,
+          "end_ms": 1797538627697,
+          "start": "2026-12-17T22:07:07+02:00",
+          "end": "2026-12-17T22:17:07+02:00",
           "show": "The War at Home",
           "year": 2005
         }
@@ -1475,9 +1475,9 @@
           "title": "The Non-Fat Yogurt",
           "kind": "episode",
           "start_ms": 1797537614912,
-          "end_ms": 1797538214912,
+          "end_ms": 1797539054587,
           "start": "2026-12-17T22:00:14+02:00",
-          "end": "2026-12-17T22:10:14+02:00",
+          "end": "2026-12-17T22:24:14+02:00",
           "show": "Seinfeld",
           "year": 1993
         }
@@ -1633,9 +1633,9 @@
           "title": "Fantastic Beasts: The Secrets of Dumbledore",
           "kind": "movie",
           "start_ms": 1797537203663,
-          "end_ms": 1797537893213,
+          "end_ms": 1797538493213,
           "start": "2026-12-17T21:53:23+02:00",
-          "end": "2026-12-17T22:04:53+02:00",
+          "end": "2026-12-17T22:14:53+02:00",
           "year": 2022
         }
       ]
@@ -1872,9 +1872,9 @@
           "title": "Problem Child",
           "kind": "movie",
           "start_ms": 1797535108211,
-          "end_ms": 1797537841024,
+          "end_ms": 1797538441024,
           "start": "2026-12-17T21:18:28+02:00",
-          "end": "2026-12-17T22:04:01+02:00",
+          "end": "2026-12-17T22:14:01+02:00",
           "year": 1990
         }
       ]
