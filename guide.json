@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-15T18:32:02+02:00",
-  "generated_at_ms": 1797352322163,
+  "generated_at": "2026-12-15T18:42:06+02:00",
+  "generated_at_ms": 1797352926691,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797352321992,
-    "end_ms": 1797525121992,
-    "start": "2026-12-15T18:32:01+02:00",
-    "end": "2026-12-17T18:32:01+02:00"
+    "start_ms": 1797352926473,
+    "end_ms": 1797525726473,
+    "start": "2026-12-15T18:42:06+02:00",
+    "end": "2026-12-17T18:42:06+02:00"
   },
   "channels": [
     {
@@ -703,9 +703,9 @@
           "title": "Nanny Sima",
           "kind": "episode",
           "start_ms": 1797523642650,
-          "end_ms": 1797525645468,
+          "end_ms": 1797525732715,
           "start": "2026-12-17T18:07:22+02:00",
-          "end": "2026-12-17T18:40:45+02:00",
+          "end": "2026-12-17T18:42:12+02:00",
           "show": "Traffic Light",
           "year": 2014
         }
@@ -715,16 +715,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Lip Reader",
-          "kind": "episode",
-          "start_ms": 1797350538252,
-          "end_ms": 1797352383160,
-          "start": "2026-12-15T18:02:18+02:00",
-          "end": "2026-12-15T18:33:03+02:00",
-          "show": "Seinfeld",
-          "year": 1993
-        },
         {
           "title": "The Barber",
           "kind": "episode",
@@ -1485,9 +1475,9 @@
           "title": "Seinfeld.S03E03.The.Dog",
           "kind": "episode",
           "start_ms": 1797525015061,
-          "end_ms": 1797525615061,
+          "end_ms": 1797525742866,
           "start": "2026-12-17T18:30:15+02:00",
-          "end": "2026-12-17T18:40:15+02:00",
+          "end": "2026-12-17T18:42:22+02:00",
           "show": "Seinfeld",
           "year": 2007
         }
@@ -1634,9 +1624,9 @@
           "title": "Fantastic Beasts and Where to Find Them",
           "kind": "movie",
           "start_ms": 1797518306312,
-          "end_ms": 1797525336208,
+          "end_ms": 1797526060155,
           "start": "2026-12-17T16:38:26+02:00",
-          "end": "2026-12-17T18:35:36+02:00",
+          "end": "2026-12-17T18:47:40+02:00",
           "year": 2016
         }
       ]
@@ -1873,9 +1863,9 @@
           "title": "Ernest Goes to Jail",
           "kind": "movie",
           "start_ms": 1797522135007,
-          "end_ms": 1797525543594,
+          "end_ms": 1797526272727,
           "start": "2026-12-17T17:42:15+02:00",
-          "end": "2026-12-17T18:39:03+02:00",
+          "end": "2026-12-17T18:51:12+02:00",
           "year": 1990
         }
       ]
