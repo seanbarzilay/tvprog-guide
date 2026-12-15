@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-15T22:33:47+02:00",
-  "generated_at_ms": 1797366827929,
+  "generated_at": "2026-12-15T22:43:48+02:00",
+  "generated_at_ms": 1797367428658,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797366827727,
-    "end_ms": 1797539627727,
-    "start": "2026-12-15T22:33:47+02:00",
-    "end": "2026-12-17T22:33:47+02:00"
+    "start_ms": 1797367428466,
+    "end_ms": 1797540228466,
+    "start": "2026-12-15T22:43:48+02:00",
+    "end": "2026-12-17T22:43:48+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Out & In",
-          "kind": "episode",
-          "start_ms": 1797365044019,
-          "end_ms": 1797366844104,
-          "start": "2026-12-15T22:04:04+02:00",
-          "end": "2026-12-15T22:34:04+02:00",
-          "show": "The War at Home",
-          "year": 2007
-        },
         {
           "title": "Put on a Happy Face",
           "kind": "episode",
@@ -683,9 +673,19 @@
           "title": "High Crimes",
           "kind": "episode",
           "start_ms": 1797538027697,
-          "end_ms": 1797539812697,
+          "end_ms": 1797539827566,
           "start": "2026-12-17T22:07:07+02:00",
-          "end": "2026-12-17T22:36:52+02:00",
+          "end": "2026-12-17T22:37:07+02:00",
+          "show": "The War at Home",
+          "year": 2005
+        },
+        {
+          "title": "Guess Who's Coming to BBQ?",
+          "kind": "episode",
+          "start_ms": 1797539827566,
+          "end_ms": 1797540427566,
+          "start": "2026-12-17T22:37:07+02:00",
+          "end": "2026-12-17T22:47:07+02:00",
           "show": "The War at Home",
           "year": 2005
         }
@@ -1475,9 +1475,9 @@
           "title": "The Wife",
           "kind": "episode",
           "start_ms": 1797539587074,
-          "end_ms": 1797540187074,
+          "end_ms": 1797540267761,
           "start": "2026-12-17T22:33:07+02:00",
-          "end": "2026-12-17T22:43:07+02:00",
+          "end": "2026-12-17T22:44:27+02:00",
           "show": "Seinfeld",
           "year": 1994
         }
@@ -1633,9 +1633,9 @@
           "title": "Fantastic Beasts: The Secrets of Dumbledore",
           "kind": "movie",
           "start_ms": 1797537203663,
-          "end_ms": 1797539907137,
+          "end_ms": 1797540639363,
           "start": "2026-12-17T21:53:23+02:00",
-          "end": "2026-12-17T22:38:27+02:00",
+          "end": "2026-12-17T22:50:39+02:00",
           "year": 2022
         }
       ]
@@ -1872,9 +1872,9 @@
           "title": "Problem Child",
           "kind": "movie",
           "start_ms": 1797535108211,
-          "end_ms": 1797539845463,
+          "end_ms": 1797540561862,
           "start": "2026-12-17T21:18:28+02:00",
-          "end": "2026-12-17T22:37:25+02:00",
+          "end": "2026-12-17T22:49:21+02:00",
           "year": 1990
         }
       ]
