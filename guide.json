@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-15T15:50:48+02:00",
-  "generated_at_ms": 1797342648617,
+  "generated_at": "2026-12-15T16:00:55+02:00",
+  "generated_at_ms": 1797343255379,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797342648445,
-    "end_ms": 1797515448445,
-    "start": "2026-12-15T15:50:48+02:00",
-    "end": "2026-12-17T15:50:48+02:00"
+    "start_ms": 1797343255229,
+    "end_ms": 1797516055229,
+    "start": "2026-12-15T16:00:55+02:00",
+    "end": "2026-12-17T16:00:55+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "The West Palm Beach Story",
-          "kind": "episode",
-          "start_ms": 1797341430046,
-          "end_ms": 1797343214933,
-          "start": "2026-12-15T15:30:30+02:00",
-          "end": "2026-12-15T16:00:14+02:00",
-          "show": "The War at Home",
-          "year": 2006
-        },
         {
           "title": "The Runaways",
           "kind": "episode",
@@ -733,9 +723,9 @@
           "title": "Buying an Appartment",
           "kind": "episode",
           "start_ms": 1797512828313,
-          "end_ms": 1797515524862,
+          "end_ms": 1797516412697,
           "start": "2026-12-17T15:07:08+02:00",
-          "end": "2026-12-17T15:52:04+02:00",
+          "end": "2026-12-17T16:06:52+02:00",
           "show": "Traffic Light",
           "year": 2014
         }
@@ -1505,9 +1495,19 @@
           "title": "The Smelly Car",
           "kind": "episode",
           "start_ms": 1797514246324,
-          "end_ms": 1797515650339,
+          "end_ms": 1797516014933,
           "start": "2026-12-17T15:30:46+02:00",
-          "end": "2026-12-17T15:54:10+02:00",
+          "end": "2026-12-17T16:00:14+02:00",
+          "show": "Seinfeld",
+          "year": 1993
+        },
+        {
+          "title": "The Non-Fat Yogurt",
+          "kind": "episode",
+          "start_ms": 1797516014933,
+          "end_ms": 1797516614933,
+          "start": "2026-12-17T16:00:14+02:00",
+          "end": "2026-12-17T16:10:14+02:00",
           "show": "Seinfeld",
           "year": 1993
         }
@@ -1654,9 +1654,9 @@
           "title": "Harry Potter and the Deathly Hallows: Part 2",
           "kind": "movie",
           "start_ms": 1797508970869,
-          "end_ms": 1797515805702,
+          "end_ms": 1797516515312,
           "start": "2026-12-17T14:02:50+02:00",
-          "end": "2026-12-17T15:56:45+02:00",
+          "end": "2026-12-17T16:08:35+02:00",
           "year": 2011
         }
       ]
@@ -1884,9 +1884,9 @@
           "title": "Ernest Goes to Camp",
           "kind": "movie",
           "start_ms": 1797508830116,
-          "end_ms": 1797516000000,
+          "end_ms": 1797516169828,
           "start": "2026-12-17T14:00:30+02:00",
-          "end": "2026-12-17T16:00:00+02:00",
+          "end": "2026-12-17T16:02:49+02:00",
           "year": 1987
         }
       ]
