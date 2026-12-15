@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-15T21:03:08+02:00",
-  "generated_at_ms": 1797361388181,
+  "generated_at": "2026-12-15T21:13:12+02:00",
+  "generated_at_ms": 1797361992410,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797361387988,
-    "end_ms": 1797534187988,
-    "start": "2026-12-15T21:03:07+02:00",
-    "end": "2026-12-17T21:03:07+02:00"
+    "start_ms": 1797361992228,
+    "end_ms": 1797534792228,
+    "start": "2026-12-15T21:13:12+02:00",
+    "end": "2026-12-17T21:13:12+02:00"
   },
   "channels": [
     {
@@ -673,11 +673,21 @@
           "title": "Yardena's First Birthday",
           "kind": "episode",
           "start_ms": 1797530842790,
-          "end_ms": 1797534349215,
+          "end_ms": 1797534428099,
           "start": "2026-12-17T20:07:22+02:00",
-          "end": "2026-12-17T21:05:49+02:00",
+          "end": "2026-12-17T21:07:08+02:00",
           "show": "Traffic Light",
           "year": 2014
+        },
+        {
+          "title": "Pilot",
+          "kind": "episode",
+          "start_ms": 1797534428099,
+          "end_ms": 1797535028099,
+          "start": "2026-12-17T21:07:08+02:00",
+          "end": "2026-12-17T21:17:08+02:00",
+          "show": "The War at Home",
+          "year": 2005
         }
       ]
     },
@@ -685,16 +695,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Secretary",
-          "kind": "episode",
-          "start_ms": 1797359537988,
-          "end_ms": 1797361479411,
-          "start": "2026-12-15T20:32:17+02:00",
-          "end": "2026-12-15T21:04:39+02:00",
-          "show": "Seinfeld",
-          "year": 1994
-        },
         {
           "title": "The Label Maker",
           "kind": "episode",
@@ -1465,9 +1465,9 @@
           "title": "The Junior Mint",
           "kind": "episode",
           "start_ms": 1797534029888,
-          "end_ms": 1797534629888,
+          "end_ms": 1797535417687,
           "start": "2026-12-17T21:00:29+02:00",
-          "end": "2026-12-17T21:10:29+02:00",
+          "end": "2026-12-17T21:23:37+02:00",
           "show": "Seinfeld",
           "year": 1993
         }
@@ -1614,9 +1614,9 @@
           "title": "Fantastic Beasts: The Crimes of Grindelwald",
           "kind": "movie",
           "start_ms": 1797527801433,
-          "end_ms": 1797534753339,
+          "end_ms": 1797534841400,
           "start": "2026-12-17T19:16:41+02:00",
-          "end": "2026-12-17T21:12:33+02:00",
+          "end": "2026-12-17T21:14:01+02:00",
           "year": 2018
         }
       ]
@@ -1625,15 +1625,6 @@
       "number": 124,
       "name": "Slapstick Movies",
       "programs": [
-        {
-          "title": "The Nutty Professor",
-          "kind": "movie",
-          "start_ms": 1797355016390,
-          "end_ms": 1797361696053,
-          "start": "2026-12-15T19:16:56+02:00",
-          "end": "2026-12-15T21:08:16+02:00",
-          "year": 1996
-        },
         {
           "title": "Austin Powers: International Man of Mystery",
           "kind": "movie",
@@ -1853,9 +1844,9 @@
           "title": "Home Alone",
           "kind": "movie",
           "start_ms": 1797527847004,
-          "end_ms": 1797534653618,
+          "end_ms": 1797534945943,
           "start": "2026-12-17T19:17:27+02:00",
-          "end": "2026-12-17T21:10:53+02:00",
+          "end": "2026-12-17T21:15:45+02:00",
           "year": 1990
         }
       ]
