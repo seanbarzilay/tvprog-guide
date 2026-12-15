@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-15T13:39:53+02:00",
-  "generated_at_ms": 1797334793924,
+  "generated_at": "2026-12-15T13:49:58+02:00",
+  "generated_at_ms": 1797335398183,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797334793729,
-    "end_ms": 1797507593729,
-    "start": "2026-12-15T13:39:53+02:00",
-    "end": "2026-12-17T13:39:53+02:00"
+    "start_ms": 1797335397987,
+    "end_ms": 1797508197987,
+    "start": "2026-12-15T13:49:57+02:00",
+    "end": "2026-12-17T13:49:57+02:00"
   },
   "channels": [
     {
@@ -753,9 +753,9 @@
           "title": "An Operation in Gaza",
           "kind": "episode",
           "start_ms": 1797505627737,
-          "end_ms": 1797507672565,
+          "end_ms": 1797509212697,
           "start": "2026-12-17T13:07:07+02:00",
-          "end": "2026-12-17T13:41:12+02:00",
+          "end": "2026-12-17T14:06:52+02:00",
           "show": "Traffic Light",
           "year": 2014
         }
@@ -1515,9 +1515,9 @@
           "title": "The Good Samaritan",
           "kind": "episode",
           "start_ms": 1797507183778,
-          "end_ms": 1797507783778,
+          "end_ms": 1797508526054,
           "start": "2026-12-17T13:33:03+02:00",
-          "end": "2026-12-17T13:43:03+02:00",
+          "end": "2026-12-17T13:55:26+02:00",
           "show": "Seinfeld",
           "year": 1992
         }
@@ -1675,15 +1675,6 @@
       "number": 124,
       "name": "Slapstick Movies",
       "programs": [
-        {
-          "title": "Dracula: Dead and Loving It",
-          "kind": "movie",
-          "start_ms": 1797328814933,
-          "end_ms": 1797335114917,
-          "start": "2026-12-15T12:00:14+02:00",
-          "end": "2026-12-15T13:45:14+02:00",
-          "year": 1995
-        },
         {
           "title": "Happy Gilmore",
           "kind": "movie",
