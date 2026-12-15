@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-15T14:50:24+02:00",
-  "generated_at_ms": 1797339024895,
+  "generated_at": "2026-12-15T15:00:29+02:00",
+  "generated_at_ms": 1797339629367,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797339024713,
-    "end_ms": 1797511824713,
-    "start": "2026-12-15T14:50:24+02:00",
-    "end": "2026-12-17T14:50:24+02:00"
+    "start_ms": 1797339629214,
+    "end_ms": 1797512429214,
+    "start": "2026-12-15T15:00:29+02:00",
+    "end": "2026-12-17T15:00:29+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "13 Going On $30,000",
-          "kind": "episode",
-          "start_ms": 1797337830116,
-          "end_ms": 1797339614016,
-          "start": "2026-12-15T14:30:30+02:00",
-          "end": "2026-12-15T15:00:14+02:00",
-          "show": "The War at Home",
-          "year": 2006
-        },
         {
           "title": "Snow Job",
           "kind": "episode",
@@ -1505,9 +1495,9 @@
           "title": "The Implant",
           "kind": "episode",
           "start_ms": 1797510637481,
-          "end_ms": 1797512003856,
+          "end_ms": 1797512485995,
           "start": "2026-12-17T14:30:37+02:00",
-          "end": "2026-12-17T14:53:23+02:00",
+          "end": "2026-12-17T15:01:25+02:00",
           "show": "Seinfeld",
           "year": 1993
         }
@@ -1663,9 +1653,9 @@
           "title": "Harry Potter and the Deathly Hallows: Part 2",
           "kind": "movie",
           "start_ms": 1797508970869,
-          "end_ms": 1797512365909,
+          "end_ms": 1797512446887,
           "start": "2026-12-17T14:02:50+02:00",
-          "end": "2026-12-17T14:59:25+02:00",
+          "end": "2026-12-17T15:00:46+02:00",
           "year": 2011
         }
       ]
@@ -1902,9 +1892,9 @@
           "title": "Ernest Goes to Camp",
           "kind": "movie",
           "start_ms": 1797508830116,
-          "end_ms": 1797512225361,
+          "end_ms": 1797512966297,
           "start": "2026-12-17T14:00:30+02:00",
-          "end": "2026-12-17T14:57:05+02:00",
+          "end": "2026-12-17T15:09:26+02:00",
           "year": 1987
         }
       ]
