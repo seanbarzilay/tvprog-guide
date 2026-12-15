@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-15T09:28:02+02:00",
-  "generated_at_ms": 1797319682265,
+  "generated_at": "2026-12-15T09:38:06+02:00",
+  "generated_at_ms": 1797320286409,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797319682077,
-    "end_ms": 1797492482077,
-    "start": "2026-12-15T09:28:02+02:00",
-    "end": "2026-12-17T09:28:02+02:00"
+    "start_ms": 1797320286225,
+    "end_ms": 1797493086225,
+    "start": "2026-12-15T09:38:06+02:00",
+    "end": "2026-12-17T09:38:06+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Cheers",
-          "kind": "episode",
-          "start_ms": 1797318014805,
-          "end_ms": 1797319814933,
-          "start": "2026-12-15T09:00:14+02:00",
-          "end": "2026-12-15T09:30:14+02:00",
-          "show": "The War at Home",
-          "year": 2005
-        },
         {
           "title": "The Empire Spanks Back",
           "kind": "episode",
@@ -803,9 +793,9 @@
           "title": "Reducing Arrivals",
           "kind": "episode",
           "start_ms": 1797491227865,
-          "end_ms": 1797492508117,
+          "end_ms": 1797493222972,
           "start": "2026-12-17T09:07:07+02:00",
-          "end": "2026-12-17T09:28:28+02:00",
+          "end": "2026-12-17T09:40:22+02:00",
           "show": "Traffic Light",
           "year": 2014
         }
@@ -815,16 +805,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Barber",
-          "kind": "episode",
-          "start_ms": 1797318105241,
-          "end_ms": 1797319926677,
-          "start": "2026-12-15T09:01:45+02:00",
-          "end": "2026-12-15T09:32:06+02:00",
-          "show": "Seinfeld",
-          "year": 1993
-        },
         {
           "title": "The Dinner Party",
           "kind": "episode",
@@ -1535,9 +1515,19 @@
           "title": "The Junior Mint",
           "kind": "episode",
           "start_ms": 1797490936241,
-          "end_ms": 1797492600000,
+          "end_ms": 1797492629888,
           "start": "2026-12-17T09:02:16+02:00",
-          "end": "2026-12-17T09:30:00+02:00",
+          "end": "2026-12-17T09:30:29+02:00",
+          "show": "Seinfeld",
+          "year": 1993
+        },
+        {
+          "title": "The Smelly Car",
+          "kind": "episode",
+          "start_ms": 1797492629888,
+          "end_ms": 1797493229888,
+          "start": "2026-12-17T09:30:29+02:00",
+          "end": "2026-12-17T09:40:29+02:00",
           "show": "Seinfeld",
           "year": 1993
         }
@@ -1550,9 +1540,9 @@
         {
           "title": "Off air",
           "kind": "off",
-          "start_ms": 1797319500000,
+          "start_ms": 1797320100000,
           "end_ms": 1797328815998,
-          "start": "2026-12-15T09:25:00+02:00",
+          "start": "2026-12-15T09:35:00+02:00",
           "end": "2026-12-15T12:00:15+02:00"
         },
         {
@@ -1923,9 +1913,9 @@
           "title": "Top Secret!",
           "kind": "movie",
           "start_ms": 1797487178453,
-          "end_ms": 1797492747713,
+          "end_ms": 1797493436589,
           "start": "2026-12-17T07:59:38+02:00",
-          "end": "2026-12-17T09:32:27+02:00",
+          "end": "2026-12-17T09:43:56+02:00",
           "year": 1984
         }
       ]
