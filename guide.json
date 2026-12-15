@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-15T17:41:39+02:00",
-  "generated_at_ms": 1797349299871,
+  "generated_at": "2026-12-15T17:51:44+02:00",
+  "generated_at_ms": 1797349904411,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797349299720,
-    "end_ms": 1797522099720,
-    "start": "2026-12-15T17:41:39+02:00",
-    "end": "2026-12-17T17:41:39+02:00"
+    "start_ms": 1797349904240,
+    "end_ms": 1797522704240,
+    "start": "2026-12-15T17:51:44+02:00",
+    "end": "2026-12-17T17:51:44+02:00"
   },
   "channels": [
     {
@@ -713,9 +713,9 @@
           "title": "Living with a Shift Manager",
           "kind": "episode",
           "start_ms": 1797520028099,
-          "end_ms": 1797522123642,
+          "end_ms": 1797523612697,
           "start": "2026-12-17T17:07:08+02:00",
-          "end": "2026-12-17T17:42:03+02:00",
+          "end": "2026-12-17T18:06:52+02:00",
           "show": "Traffic Light",
           "year": 2014
         }
@@ -1485,9 +1485,9 @@
           "title": "The Friars Club",
           "kind": "episode",
           "start_ms": 1797521414997,
-          "end_ms": 1797522131273,
+          "end_ms": 1797522848873,
           "start": "2026-12-17T17:30:14+02:00",
-          "end": "2026-12-17T17:42:11+02:00",
+          "end": "2026-12-17T17:54:08+02:00",
           "show": "Seinfeld",
           "year": 1996
         }
@@ -1643,9 +1643,9 @@
           "title": "Fantastic Beasts and Where to Find Them",
           "kind": "movie",
           "start_ms": 1797518306312,
-          "end_ms": 1797522441381,
+          "end_ms": 1797523179171,
           "start": "2026-12-17T16:38:26+02:00",
-          "end": "2026-12-17T17:47:21+02:00",
+          "end": "2026-12-17T17:59:39+02:00",
           "year": 2016
         }
       ]
@@ -1654,15 +1654,6 @@
       "number": 124,
       "name": "Slapstick Movies",
       "programs": [
-        {
-          "title": "Kingpin",
-          "kind": "movie",
-          "start_ms": 1797341403991,
-          "end_ms": 1797349403146,
-          "start": "2026-12-15T15:30:03+02:00",
-          "end": "2026-12-15T17:43:23+02:00",
-          "year": 1996
-        },
         {
           "title": "Spy Hard",
           "kind": "movie",
@@ -1882,10 +1873,19 @@
           "title": "The Naked Gun: From the Files of Police Squad!",
           "kind": "movie",
           "start_ms": 1797516169828,
-          "end_ms": 1797522119989,
+          "end_ms": 1797522135007,
           "start": "2026-12-17T16:02:49+02:00",
-          "end": "2026-12-17T17:41:59+02:00",
+          "end": "2026-12-17T17:42:15+02:00",
           "year": 1988
+        },
+        {
+          "title": "Ernest Goes to Jail",
+          "kind": "movie",
+          "start_ms": 1797522135007,
+          "end_ms": 1797522735007,
+          "start": "2026-12-17T17:42:15+02:00",
+          "end": "2026-12-17T17:52:15+02:00",
+          "year": 1990
         }
       ]
     }
