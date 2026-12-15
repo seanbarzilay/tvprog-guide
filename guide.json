@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-15T16:31:08+02:00",
-  "generated_at_ms": 1797345068914,
+  "generated_at": "2026-12-15T16:41:13+02:00",
+  "generated_at_ms": 1797345673400,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797345068720,
-    "end_ms": 1797517868720,
-    "start": "2026-12-15T16:31:08+02:00",
-    "end": "2026-12-17T16:31:08+02:00"
+    "start_ms": 1797345673235,
+    "end_ms": 1797518473235,
+    "start": "2026-12-15T16:41:13+02:00",
+    "end": "2026-12-17T16:41:13+02:00"
   },
   "channels": [
     {
@@ -723,9 +723,9 @@
           "title": "Stupid Diaper",
           "kind": "episode",
           "start_ms": 1797516427630,
-          "end_ms": 1797517890731,
+          "end_ms": 1797518490731,
           "start": "2026-12-17T16:07:07+02:00",
-          "end": "2026-12-17T16:31:30+02:00",
+          "end": "2026-12-17T16:41:30+02:00",
           "show": "Traffic Light",
           "year": 2014
         }
@@ -735,16 +735,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Stranded",
-          "kind": "episode",
-          "start_ms": 1797343338351,
-          "end_ms": 1797345153786,
-          "start": "2026-12-15T16:02:18+02:00",
-          "end": "2026-12-15T16:32:33+02:00",
-          "show": "Seinfeld",
-          "year": 1991
-        },
         {
           "title": "The Limo",
           "kind": "episode",
@@ -1505,9 +1495,9 @@
           "title": "The Wife",
           "kind": "episode",
           "start_ms": 1797517829953,
-          "end_ms": 1797518429953,
+          "end_ms": 1797518547759,
           "start": "2026-12-17T16:30:29+02:00",
-          "end": "2026-12-17T16:40:29+02:00",
+          "end": "2026-12-17T16:42:27+02:00",
           "show": "Seinfeld",
           "year": 1994
         }
@@ -1654,10 +1644,19 @@
           "title": "Harry Potter and the Deathly Hallows: Part 2",
           "kind": "movie",
           "start_ms": 1797508970869,
-          "end_ms": 1797517977702,
+          "end_ms": 1797518306312,
           "start": "2026-12-17T14:02:50+02:00",
-          "end": "2026-12-17T16:32:57+02:00",
+          "end": "2026-12-17T16:38:26+02:00",
           "year": 2011
+        },
+        {
+          "title": "Fantastic Beasts and Where to Find Them",
+          "kind": "movie",
+          "start_ms": 1797518306312,
+          "end_ms": 1797518906312,
+          "start": "2026-12-17T16:38:26+02:00",
+          "end": "2026-12-17T16:48:26+02:00",
+          "year": 2016
         }
       ]
     },
@@ -1893,9 +1892,9 @@
           "title": "The Naked Gun: From the Files of Police Squad!",
           "kind": "movie",
           "start_ms": 1797516169828,
-          "end_ms": 1797518148050,
+          "end_ms": 1797518890061,
           "start": "2026-12-17T16:02:49+02:00",
-          "end": "2026-12-17T16:35:48+02:00",
+          "end": "2026-12-17T16:48:10+02:00",
           "year": 1988
         }
       ]
