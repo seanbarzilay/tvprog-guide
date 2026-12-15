@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-15T19:22:24+02:00",
-  "generated_at_ms": 1797355344444,
+  "generated_at": "2026-12-15T19:32:28+02:00",
+  "generated_at_ms": 1797355948662,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797355344232,
-    "end_ms": 1797528144232,
-    "start": "2026-12-15T19:22:24+02:00",
-    "end": "2026-12-17T19:22:24+02:00"
+    "start_ms": 1797355948470,
+    "end_ms": 1797528748470,
+    "start": "2026-12-15T19:32:28+02:00",
+    "end": "2026-12-17T19:32:28+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "I Wash My Hands of You",
-          "kind": "episode",
-          "start_ms": 1797354030116,
-          "end_ms": 1797355829952,
-          "start": "2026-12-15T19:00:30+02:00",
-          "end": "2026-12-15T19:30:29+02:00",
-          "show": "The War at Home",
-          "year": 2006
-        },
         {
           "title": "Be Careful What You Wish For",
           "kind": "episode",
@@ -703,9 +693,9 @@
           "title": "Hefer Gets a Degree",
           "kind": "episode",
           "start_ms": 1797527242798,
-          "end_ms": 1797528517015,
+          "end_ms": 1797529180770,
           "start": "2026-12-17T19:07:22+02:00",
-          "end": "2026-12-17T19:28:37+02:00",
+          "end": "2026-12-17T19:39:40+02:00",
           "show": "Traffic Light",
           "year": 2014
         }
@@ -1475,11 +1465,21 @@
           "title": "The Library",
           "kind": "episode",
           "start_ms": 1797526880802,
-          "end_ms": 1797528302809,
+          "end_ms": 1797528629928,
           "start": "2026-12-17T19:01:20+02:00",
-          "end": "2026-12-17T19:25:02+02:00",
+          "end": "2026-12-17T19:30:29+02:00",
           "show": "Seinfeld",
           "year": 1991
+        },
+        {
+          "title": "The Good Samaritan",
+          "kind": "episode",
+          "start_ms": 1797528629928,
+          "end_ms": 1797529229928,
+          "start": "2026-12-17T19:30:29+02:00",
+          "end": "2026-12-17T19:40:29+02:00",
+          "show": "Seinfeld",
+          "year": 1992
         }
       ]
     },
@@ -1633,9 +1633,9 @@
           "title": "Fantastic Beasts: The Crimes of Grindelwald",
           "kind": "movie",
           "start_ms": 1797527801433,
-          "end_ms": 1797528401433,
+          "end_ms": 1797529073167,
           "start": "2026-12-17T19:16:41+02:00",
-          "end": "2026-12-17T19:26:41+02:00",
+          "end": "2026-12-17T19:37:53+02:00",
           "year": 2018
         }
       ]
@@ -1872,9 +1872,9 @@
           "title": "Home Alone",
           "kind": "movie",
           "start_ms": 1797527847004,
-          "end_ms": 1797528447004,
+          "end_ms": 1797529142929,
           "start": "2026-12-17T19:17:27+02:00",
-          "end": "2026-12-17T19:27:27+02:00",
+          "end": "2026-12-17T19:39:02+02:00",
           "year": 1990
         }
       ]
