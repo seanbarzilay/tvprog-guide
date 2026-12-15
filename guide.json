@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-15T19:32:28+02:00",
-  "generated_at_ms": 1797355948662,
+  "generated_at": "2026-12-15T19:42:32+02:00",
+  "generated_at_ms": 1797356552903,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797355948470,
-    "end_ms": 1797528748470,
-    "start": "2026-12-15T19:32:28+02:00",
-    "end": "2026-12-17T19:32:28+02:00"
+    "start_ms": 1797356552719,
+    "end_ms": 1797529352719,
+    "start": "2026-12-15T19:42:32+02:00",
+    "end": "2026-12-17T19:42:32+02:00"
   },
   "channels": [
     {
@@ -693,9 +693,9 @@
           "title": "Hefer Gets a Degree",
           "kind": "episode",
           "start_ms": 1797527242798,
-          "end_ms": 1797529180770,
+          "end_ms": 1797529636391,
           "start": "2026-12-17T19:07:22+02:00",
-          "end": "2026-12-17T19:39:40+02:00",
+          "end": "2026-12-17T19:47:16+02:00",
           "show": "Traffic Light",
           "year": 2014
         }
@@ -705,16 +705,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Dinner Party",
-          "kind": "episode",
-          "start_ms": 1797354421884,
-          "end_ms": 1797356161364,
-          "start": "2026-12-15T19:07:01+02:00",
-          "end": "2026-12-15T19:36:01+02:00",
-          "show": "Seinfeld",
-          "year": 1994
-        },
         {
           "title": "The Raincoats (2) / The Fire",
           "kind": "episode",
@@ -1475,9 +1465,9 @@
           "title": "The Good Samaritan",
           "kind": "episode",
           "start_ms": 1797528629928,
-          "end_ms": 1797529229928,
+          "end_ms": 1797529941095,
           "start": "2026-12-17T19:30:29+02:00",
-          "end": "2026-12-17T19:40:29+02:00",
+          "end": "2026-12-17T19:52:21+02:00",
           "show": "Seinfeld",
           "year": 1992
         }
@@ -1633,9 +1623,9 @@
           "title": "Fantastic Beasts: The Crimes of Grindelwald",
           "kind": "movie",
           "start_ms": 1797527801433,
-          "end_ms": 1797529073167,
+          "end_ms": 1797529806150,
           "start": "2026-12-17T19:16:41+02:00",
-          "end": "2026-12-17T19:37:53+02:00",
+          "end": "2026-12-17T19:50:06+02:00",
           "year": 2018
         }
       ]
@@ -1872,9 +1862,9 @@
           "title": "Home Alone",
           "kind": "movie",
           "start_ms": 1797527847004,
-          "end_ms": 1797529142929,
+          "end_ms": 1797529804165,
           "start": "2026-12-17T19:17:27+02:00",
-          "end": "2026-12-17T19:39:02+02:00",
+          "end": "2026-12-17T19:50:04+02:00",
           "year": 1990
         }
       ]
