@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-15T18:01:48+02:00",
-  "generated_at_ms": 1797350508638,
+  "generated_at": "2026-12-15T18:11:53+02:00",
+  "generated_at_ms": 1797351113427,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797350508447,
-    "end_ms": 1797523308447,
-    "start": "2026-12-15T18:01:48+02:00",
-    "end": "2026-12-17T18:01:48+02:00"
+    "start_ms": 1797351113236,
+    "end_ms": 1797523913236,
+    "start": "2026-12-15T18:11:53+02:00",
+    "end": "2026-12-17T18:11:53+02:00"
   },
   "channels": [
     {
@@ -703,9 +703,19 @@
           "title": "Living with a Shift Manager",
           "kind": "episode",
           "start_ms": 1797520028099,
-          "end_ms": 1797523612697,
+          "end_ms": 1797523642650,
           "start": "2026-12-17T17:07:08+02:00",
-          "end": "2026-12-17T18:06:52+02:00",
+          "end": "2026-12-17T18:07:22+02:00",
+          "show": "Traffic Light",
+          "year": 2014
+        },
+        {
+          "title": "Nanny Sima",
+          "kind": "episode",
+          "start_ms": 1797523642650,
+          "end_ms": 1797524242650,
+          "start": "2026-12-17T18:07:22+02:00",
+          "end": "2026-12-17T18:17:22+02:00",
           "show": "Traffic Light",
           "year": 2014
         }
@@ -715,16 +725,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Bubble Boy",
-          "kind": "episode",
-          "start_ms": 1797348888800,
-          "end_ms": 1797350538252,
-          "start": "2026-12-15T17:34:48+02:00",
-          "end": "2026-12-15T18:02:18+02:00",
-          "show": "Seinfeld",
-          "year": 1992
-        },
         {
           "title": "The Lip Reader",
           "kind": "episode",
@@ -1485,9 +1485,9 @@
           "title": "Male Unbonding",
           "kind": "episode",
           "start_ms": 1797523284068,
-          "end_ms": 1797523884068,
+          "end_ms": 1797523999440,
           "start": "2026-12-17T18:01:24+02:00",
-          "end": "2026-12-17T18:11:24+02:00",
+          "end": "2026-12-17T18:13:19+02:00",
           "show": "Seinfeld",
           "year": 1990
         }
@@ -1634,9 +1634,9 @@
           "title": "Fantastic Beasts and Where to Find Them",
           "kind": "movie",
           "start_ms": 1797518306312,
-          "end_ms": 1797523319964,
+          "end_ms": 1797523919964,
           "start": "2026-12-17T16:38:26+02:00",
-          "end": "2026-12-17T18:01:59+02:00",
+          "end": "2026-12-17T18:11:59+02:00",
           "year": 2016
         }
       ]
@@ -1873,9 +1873,9 @@
           "title": "Ernest Goes to Jail",
           "kind": "movie",
           "start_ms": 1797522135007,
-          "end_ms": 1797523418885,
+          "end_ms": 1797524101058,
           "start": "2026-12-17T17:42:15+02:00",
-          "end": "2026-12-17T18:03:38+02:00",
+          "end": "2026-12-17T18:15:01+02:00",
           "year": 1990
         }
       ]
