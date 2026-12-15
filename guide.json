@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-15T23:24:10+02:00",
-  "generated_at_ms": 1797369850380,
+  "generated_at": "2026-12-15T23:34:14+02:00",
+  "generated_at_ms": 1797370454912,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797369850214,
-    "end_ms": 1797542650214,
-    "start": "2026-12-15T23:24:10+02:00",
-    "end": "2026-12-17T23:24:10+02:00"
+    "start_ms": 1797370454743,
+    "end_ms": 1797543254743,
+    "start": "2026-12-15T23:34:14+02:00",
+    "end": "2026-12-17T23:34:14+02:00"
   },
   "channels": [
     {
@@ -683,9 +683,9 @@
           "title": "Like a Virgin",
           "kind": "episode",
           "start_ms": 1797541642882,
-          "end_ms": 1797543080797,
+          "end_ms": 1797543412697,
           "start": "2026-12-17T23:07:22+02:00",
-          "end": "2026-12-17T23:31:20+02:00",
+          "end": "2026-12-17T23:36:52+02:00",
           "show": "The War at Home",
           "year": 2005
         }
@@ -1485,9 +1485,19 @@
           "title": "The Shower Head",
           "kind": "episode",
           "start_ms": 1797541214805,
-          "end_ms": 1797543000000,
+          "end_ms": 1797543014976,
           "start": "2026-12-17T23:00:14+02:00",
-          "end": "2026-12-17T23:30:00+02:00",
+          "end": "2026-12-17T23:30:14+02:00",
+          "show": "Seinfeld",
+          "year": 1996
+        },
+        {
+          "title": "The Friars Club",
+          "kind": "episode",
+          "start_ms": 1797543014976,
+          "end_ms": 1797543614976,
+          "start": "2026-12-17T23:30:14+02:00",
+          "end": "2026-12-17T23:40:14+02:00",
           "show": "Seinfeld",
           "year": 1996
         }
@@ -1497,15 +1507,6 @@
       "number": 123,
       "name": "Harry Potter",
       "programs": [
-        {
-          "title": "Harry Potter and the Half-Blood Prince",
-          "kind": "movie",
-          "start_ms": 1797360128817,
-          "end_ms": 1797370237452,
-          "start": "2026-12-15T20:42:08+02:00",
-          "end": "2026-12-15T23:30:37+02:00",
-          "year": 2009
-        },
         {
           "title": "Harry Potter and the Deathly Hallows: Part 1",
           "kind": "movie",
@@ -1652,9 +1653,9 @@
           "title": "Fantastic Beasts: The Crimes of Grindelwald",
           "kind": "movie",
           "start_ms": 1797541090198,
-          "end_ms": 1797543139194,
+          "end_ms": 1797543833912,
           "start": "2026-12-17T22:58:10+02:00",
-          "end": "2026-12-17T23:32:19+02:00",
+          "end": "2026-12-17T23:43:53+02:00",
           "year": 2018
         }
       ]
@@ -1918,9 +1919,9 @@
           "title": "Rat Race",
           "kind": "movie",
           "start_ms": 1797539159322,
-          "end_ms": 1797542711510,
+          "end_ms": 1797543311510,
           "start": "2026-12-17T22:25:59+02:00",
-          "end": "2026-12-17T23:25:11+02:00",
+          "end": "2026-12-17T23:35:11+02:00",
           "year": 2001
         }
       ]
