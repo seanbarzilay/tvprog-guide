@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-16T01:25:04+02:00",
-  "generated_at_ms": 1797377104121,
+  "generated_at": "2026-12-16T01:35:06+02:00",
+  "generated_at_ms": 1797377706238,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797377103966,
-    "end_ms": 1797549903966,
-    "start": "2026-12-16T01:25:03+02:00",
-    "end": "2026-12-18T01:25:03+02:00"
+    "start_ms": 1797377706063,
+    "end_ms": 1797550506063,
+    "start": "2026-12-16T01:35:06+02:00",
+    "end": "2026-12-18T01:35:06+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Kenny Doesn't Live Here Anymore",
-          "kind": "episode",
-          "start_ms": 1797375844232,
-          "end_ms": 1797377659287,
-          "start": "2026-12-16T01:04:04+02:00",
-          "end": "2026-12-16T01:34:19+02:00",
-          "show": "The War at Home",
-          "year": 2007
-        },
         {
           "title": "Take This Job and Bleep It",
           "kind": "episode",
@@ -683,9 +673,9 @@
           "title": "Dave Get Your Gun",
           "kind": "episode",
           "start_ms": 1797548962442,
-          "end_ms": 1797550327605,
+          "end_ms": 1797550568833,
           "start": "2026-12-18T01:09:22+02:00",
-          "end": "2026-12-18T01:32:07+02:00",
+          "end": "2026-12-18T01:36:08+02:00",
           "show": "The War at Home",
           "year": 2005
         }
@@ -695,16 +685,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Phone Message",
-          "kind": "episode",
-          "start_ms": 1797375823947,
-          "end_ms": 1797377552780,
-          "start": "2026-12-16T01:03:43+02:00",
-          "end": "2026-12-16T01:32:32+02:00",
-          "show": "Seinfeld",
-          "year": 1991
-        },
         {
           "title": "The Stranded",
           "kind": "episode",
@@ -1495,11 +1475,21 @@
           "title": "The Library",
           "kind": "episode",
           "start_ms": 1797548414869,
-          "end_ms": 1797550200000,
+          "end_ms": 1797550215139,
           "start": "2026-12-18T01:00:14+02:00",
-          "end": "2026-12-18T01:30:00+02:00",
+          "end": "2026-12-18T01:30:15+02:00",
           "show": "Seinfeld",
           "year": 1991
+        },
+        {
+          "title": "The Good Samaritan",
+          "kind": "episode",
+          "start_ms": 1797550215139,
+          "end_ms": 1797550815139,
+          "start": "2026-12-18T01:30:15+02:00",
+          "end": "2026-12-18T01:40:15+02:00",
+          "show": "Seinfeld",
+          "year": 1992
         }
       ]
     },
@@ -1653,9 +1643,9 @@
           "title": "Fantastic Beasts: The Crimes of Grindelwald",
           "kind": "movie",
           "start_ms": 1797541090198,
-          "end_ms": 1797550248945,
+          "end_ms": 1797550624210,
           "start": "2026-12-17T22:58:10+02:00",
-          "end": "2026-12-18T01:30:48+02:00",
+          "end": "2026-12-18T01:37:04+02:00",
           "year": 2018
         }
       ]
