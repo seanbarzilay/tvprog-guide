@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-15T19:12:19+02:00",
-  "generated_at_ms": 1797354739934,
+  "generated_at": "2026-12-15T19:22:24+02:00",
+  "generated_at_ms": 1797355344444,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797354739733,
-    "end_ms": 1797527539733,
-    "start": "2026-12-15T19:12:19+02:00",
-    "end": "2026-12-17T19:12:19+02:00"
+    "start_ms": 1797355344232,
+    "end_ms": 1797528144232,
+    "start": "2026-12-15T19:22:24+02:00",
+    "end": "2026-12-17T19:22:24+02:00"
   },
   "channels": [
     {
@@ -703,9 +703,9 @@
           "title": "Hefer Gets a Degree",
           "kind": "episode",
           "start_ms": 1797527242798,
-          "end_ms": 1797527842798,
+          "end_ms": 1797528517015,
           "start": "2026-12-17T19:07:22+02:00",
-          "end": "2026-12-17T19:17:22+02:00",
+          "end": "2026-12-17T19:28:37+02:00",
           "show": "Traffic Light",
           "year": 2014
         }
@@ -1475,9 +1475,9 @@
           "title": "The Library",
           "kind": "episode",
           "start_ms": 1797526880802,
-          "end_ms": 1797527607343,
+          "end_ms": 1797528302809,
           "start": "2026-12-17T19:01:20+02:00",
-          "end": "2026-12-17T19:13:27+02:00",
+          "end": "2026-12-17T19:25:02+02:00",
           "show": "Seinfeld",
           "year": 1991
         }
@@ -1624,10 +1624,19 @@
           "title": "Fantastic Beasts and Where to Find Them",
           "kind": "movie",
           "start_ms": 1797518306312,
-          "end_ms": 1797527583972,
+          "end_ms": 1797527801433,
           "start": "2026-12-17T16:38:26+02:00",
-          "end": "2026-12-17T19:13:03+02:00",
+          "end": "2026-12-17T19:16:41+02:00",
           "year": 2016
+        },
+        {
+          "title": "Fantastic Beasts: The Crimes of Grindelwald",
+          "kind": "movie",
+          "start_ms": 1797527801433,
+          "end_ms": 1797528401433,
+          "start": "2026-12-17T19:16:41+02:00",
+          "end": "2026-12-17T19:26:41+02:00",
+          "year": 2018
         }
       ]
     },
@@ -1635,15 +1644,6 @@
       "number": 124,
       "name": "Slapstick Movies",
       "programs": [
-        {
-          "title": "Spy Hard",
-          "kind": "movie",
-          "start_ms": 1797349403146,
-          "end_ms": 1797355016390,
-          "start": "2026-12-15T17:43:23+02:00",
-          "end": "2026-12-15T19:16:56+02:00",
-          "year": 1996
-        },
         {
           "title": "The Nutty Professor",
           "kind": "movie",
@@ -1863,9 +1863,18 @@
           "title": "Ernest Goes to Jail",
           "kind": "movie",
           "start_ms": 1797522135007,
-          "end_ms": 1797527717237,
+          "end_ms": 1797527847004,
           "start": "2026-12-17T17:42:15+02:00",
-          "end": "2026-12-17T19:15:17+02:00",
+          "end": "2026-12-17T19:17:27+02:00",
+          "year": 1990
+        },
+        {
+          "title": "Home Alone",
+          "kind": "movie",
+          "start_ms": 1797527847004,
+          "end_ms": 1797528447004,
+          "start": "2026-12-17T19:17:27+02:00",
+          "end": "2026-12-17T19:27:27+02:00",
           "year": 1990
         }
       ]
