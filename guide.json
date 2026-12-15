@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-15T07:57:21+02:00",
-  "generated_at_ms": 1797314241903,
+  "generated_at": "2026-12-15T08:07:26+02:00",
+  "generated_at_ms": 1797314846193,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797314241725,
-    "end_ms": 1797487041725,
-    "start": "2026-12-15T07:57:21+02:00",
-    "end": "2026-12-17T07:57:21+02:00"
+    "start_ms": 1797314845995,
+    "end_ms": 1797487645995,
+    "start": "2026-12-15T08:07:25+02:00",
+    "end": "2026-12-17T08:07:25+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Guess Who's Coming to BBQ?",
-          "kind": "episode",
-          "start_ms": 1797312614506,
-          "end_ms": 1797314416207,
-          "start": "2026-12-15T07:30:14+02:00",
-          "end": "2026-12-15T08:00:16+02:00",
-          "show": "The War at Home",
-          "year": 2005
-        },
         {
           "title": "Like a Virgin",
           "kind": "episode",
@@ -813,11 +803,21 @@
           "title": "Episode #3.12",
           "kind": "episode",
           "start_ms": 1797484027766,
-          "end_ms": 1797487612697,
+          "end_ms": 1797487628904,
           "start": "2026-12-17T07:07:07+02:00",
-          "end": "2026-12-17T08:06:52+02:00",
+          "end": "2026-12-17T08:07:08+02:00",
           "show": "Traffic Light",
           "year": 2011
+        },
+        {
+          "title": "The Ferret",
+          "kind": "episode",
+          "start_ms": 1797487628904,
+          "end_ms": 1797488228904,
+          "start": "2026-12-17T08:07:08+02:00",
+          "end": "2026-12-17T08:17:08+02:00",
+          "show": "Traffic Light",
+          "year": 2014
         }
       ]
     },
@@ -825,16 +825,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Parking Space",
-          "kind": "episode",
-          "start_ms": 1797312615061,
-          "end_ms": 1797314485641,
-          "start": "2026-12-15T07:30:15+02:00",
-          "end": "2026-12-15T08:01:25+02:00",
-          "show": "Seinfeld",
-          "year": 1992
-        },
         {
           "title": "The Bubble Boy",
           "kind": "episode",
@@ -1545,9 +1535,19 @@
           "title": "The Good Samaritan",
           "kind": "episode",
           "start_ms": 1797485477537,
-          "end_ms": 1797487110764,
+          "end_ms": 1797487230093,
           "start": "2026-12-17T07:31:17+02:00",
-          "end": "2026-12-17T07:58:30+02:00",
+          "end": "2026-12-17T08:00:30+02:00",
+          "show": "Seinfeld",
+          "year": 1992
+        },
+        {
+          "title": "The Opera",
+          "kind": "episode",
+          "start_ms": 1797487230093,
+          "end_ms": 1797487830093,
+          "start": "2026-12-17T08:00:30+02:00",
+          "end": "2026-12-17T08:10:30+02:00",
           "show": "Seinfeld",
           "year": 1992
         }
@@ -1560,9 +1560,9 @@
         {
           "title": "Off air",
           "kind": "off",
-          "start_ms": 1797314100000,
+          "start_ms": 1797314700000,
           "end_ms": 1797328815998,
-          "start": "2026-12-15T07:55:00+02:00",
+          "start": "2026-12-15T08:05:00+02:00",
           "end": "2026-12-15T12:00:15+02:00"
         },
         {
@@ -1705,15 +1705,6 @@
       "number": 124,
       "name": "Slapstick Movies",
       "programs": [
-        {
-          "title": "The Mask",
-          "kind": "movie",
-          "start_ms": 1797307369755,
-          "end_ms": 1797314532241,
-          "start": "2026-12-15T06:02:49+02:00",
-          "end": "2026-12-15T08:02:12+02:00",
-          "year": 1994
-        },
         {
           "title": "A Shot in the Dark",
           "kind": "movie",
@@ -1933,10 +1924,19 @@
           "title": "National Lampoon's Vacation",
           "kind": "movie",
           "start_ms": 1797479857590,
-          "end_ms": 1797487042405,
+          "end_ms": 1797487178453,
           "start": "2026-12-17T05:57:37+02:00",
-          "end": "2026-12-17T07:57:22+02:00",
+          "end": "2026-12-17T07:59:38+02:00",
           "year": 1983
+        },
+        {
+          "title": "Top Secret!",
+          "kind": "movie",
+          "start_ms": 1797487178453,
+          "end_ms": 1797487778453,
+          "start": "2026-12-17T07:59:38+02:00",
+          "end": "2026-12-17T08:09:38+02:00",
+          "year": 1984
         }
       ]
     }
