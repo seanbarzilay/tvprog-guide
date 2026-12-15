@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-15T22:43:48+02:00",
-  "generated_at_ms": 1797367428658,
+  "generated_at": "2026-12-15T22:53:56+02:00",
+  "generated_at_ms": 1797368036892,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797367428466,
-    "end_ms": 1797540228466,
-    "start": "2026-12-15T22:43:48+02:00",
-    "end": "2026-12-17T22:43:48+02:00"
+    "start_ms": 1797368036725,
+    "end_ms": 1797540836725,
+    "start": "2026-12-15T22:53:56+02:00",
+    "end": "2026-12-17T22:53:56+02:00"
   },
   "channels": [
     {
@@ -683,9 +683,9 @@
           "title": "Guess Who's Coming to BBQ?",
           "kind": "episode",
           "start_ms": 1797539827566,
-          "end_ms": 1797540427566,
+          "end_ms": 1797541277252,
           "start": "2026-12-17T22:37:07+02:00",
-          "end": "2026-12-17T22:47:07+02:00",
+          "end": "2026-12-17T23:01:17+02:00",
           "show": "The War at Home",
           "year": 2005
         }
@@ -1475,9 +1475,9 @@
           "title": "The Wife",
           "kind": "episode",
           "start_ms": 1797539587074,
-          "end_ms": 1797540267761,
+          "end_ms": 1797540867761,
           "start": "2026-12-17T22:33:07+02:00",
-          "end": "2026-12-17T22:44:27+02:00",
+          "end": "2026-12-17T22:54:27+02:00",
           "show": "Seinfeld",
           "year": 1994
         }
@@ -1633,9 +1633,9 @@
           "title": "Fantastic Beasts: The Secrets of Dumbledore",
           "kind": "movie",
           "start_ms": 1797537203663,
-          "end_ms": 1797540639363,
+          "end_ms": 1797541346558,
           "start": "2026-12-17T21:53:23+02:00",
-          "end": "2026-12-17T22:50:39+02:00",
+          "end": "2026-12-17T23:02:26+02:00",
           "year": 2022
         }
       ]
@@ -1644,15 +1644,6 @@
       "number": 124,
       "name": "Slapstick Movies",
       "programs": [
-        {
-          "title": "Austin Powers: International Man of Mystery",
-          "kind": "movie",
-          "start_ms": 1797361696053,
-          "end_ms": 1797368007819,
-          "start": "2026-12-15T21:08:16+02:00",
-          "end": "2026-12-15T22:53:27+02:00",
-          "year": 1997
-        },
         {
           "title": "The Waterboy",
           "kind": "movie",
@@ -1872,10 +1863,19 @@
           "title": "Problem Child",
           "kind": "movie",
           "start_ms": 1797535108211,
-          "end_ms": 1797540561862,
+          "end_ms": 1797540607604,
           "start": "2026-12-17T21:18:28+02:00",
-          "end": "2026-12-17T22:49:21+02:00",
+          "end": "2026-12-17T22:50:07+02:00",
           "year": 1990
+        },
+        {
+          "title": "Ernest Scared Stupid",
+          "kind": "movie",
+          "start_ms": 1797540607604,
+          "end_ms": 1797541207604,
+          "start": "2026-12-17T22:50:07+02:00",
+          "end": "2026-12-17T23:00:07+02:00",
+          "year": 1991
         }
       ]
     }
