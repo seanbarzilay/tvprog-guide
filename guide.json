@@ -1,26 +1,18 @@
 {
-  "generated_at": "2026-12-15T05:56:28+02:00",
-  "generated_at_ms": 1797306988434,
+  "generated_at": "2026-12-15T06:06:32+02:00",
+  "generated_at_ms": 1797307592677,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797306988254,
-    "end_ms": 1797479788254,
-    "start": "2026-12-15T05:56:28+02:00",
-    "end": "2026-12-17T05:56:28+02:00"
+    "start_ms": 1797307592498,
+    "end_ms": 1797480392498,
+    "start": "2026-12-15T06:06:32+02:00",
+    "end": "2026-12-17T06:06:32+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Off air",
-          "kind": "off",
-          "start_ms": 1797306900000,
-          "end_ms": 1797307231045,
-          "start": "2026-12-15T05:55:00+02:00",
-          "end": "2026-12-15T06:00:31+02:00"
-        },
         {
           "title": "Pilot",
           "kind": "episode",
@@ -823,9 +815,19 @@
           "title": "Off air",
           "kind": "off",
           "start_ms": 1797465744755,
-          "end_ms": 1797480000000,
+          "end_ms": 1797480015040,
           "start": "2026-12-17T02:02:24+02:00",
-          "end": "2026-12-17T06:00:00+02:00"
+          "end": "2026-12-17T06:00:15+02:00"
+        },
+        {
+          "title": "Test at Shlomi",
+          "kind": "episode",
+          "start_ms": 1797480015040,
+          "end_ms": 1797480615040,
+          "start": "2026-12-17T06:00:15+02:00",
+          "end": "2026-12-17T06:10:15+02:00",
+          "show": "Traffic Light",
+          "year": 2011
         }
       ]
     },
@@ -833,14 +835,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "Off air",
-          "kind": "off",
-          "start_ms": 1797306900000,
-          "end_ms": 1797307332034,
-          "start": "2026-12-15T05:55:00+02:00",
-          "end": "2026-12-15T06:02:12+02:00"
-        },
         {
           "title": "The Phone Message",
           "kind": "episode",
@@ -1553,9 +1547,19 @@
           "title": "Off air",
           "kind": "off",
           "start_ms": 1797465585000,
-          "end_ms": 1797480000000,
+          "end_ms": 1797480015139,
           "start": "2026-12-17T01:59:45+02:00",
-          "end": "2026-12-17T06:00:00+02:00"
+          "end": "2026-12-17T06:00:15+02:00"
+        },
+        {
+          "title": "Male Unbonding",
+          "kind": "episode",
+          "start_ms": 1797480015139,
+          "end_ms": 1797480615139,
+          "start": "2026-12-17T06:00:15+02:00",
+          "end": "2026-12-17T06:10:15+02:00",
+          "show": "Seinfeld",
+          "year": 1990
         }
       ]
     },
@@ -1700,9 +1704,9 @@
           "title": "Harry Potter and the Half-Blood Prince",
           "kind": "movie",
           "start_ms": 1797475330696,
-          "end_ms": 1797480154429,
+          "end_ms": 1797485229459,
           "start": "2026-12-17T04:42:10+02:00",
-          "end": "2026-12-17T06:02:34+02:00",
+          "end": "2026-12-17T07:27:09+02:00",
           "year": 2009
         }
       ]
@@ -1711,15 +1715,6 @@
       "number": 124,
       "name": "Slapstick Movies",
       "programs": [
-        {
-          "title": "Naked Gun 33⅓: The Final Insult",
-          "kind": "movie",
-          "start_ms": 1797301439347,
-          "end_ms": 1797307369755,
-          "start": "2026-12-15T04:23:59+02:00",
-          "end": "2026-12-15T06:02:49+02:00",
-          "year": 1994
-        },
         {
           "title": "The Mask",
           "kind": "movie",
@@ -1939,10 +1934,19 @@
           "title": "Airplane II: The Sequel",
           "kind": "movie",
           "start_ms": 1797473798477,
-          "end_ms": 1797479842405,
+          "end_ms": 1797479857590,
           "start": "2026-12-17T04:16:38+02:00",
-          "end": "2026-12-17T05:57:22+02:00",
+          "end": "2026-12-17T05:57:37+02:00",
           "year": 1982
+        },
+        {
+          "title": "National Lampoon's Vacation",
+          "kind": "movie",
+          "start_ms": 1797479857590,
+          "end_ms": 1797480457590,
+          "start": "2026-12-17T05:57:37+02:00",
+          "end": "2026-12-17T06:07:37+02:00",
+          "year": 1983
         }
       ]
     }
