@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-15T14:00:19+02:00",
-  "generated_at_ms": 1797336019792,
+  "generated_at": "2026-12-15T14:10:07+02:00",
+  "generated_at_ms": 1797336607155,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797336002474,
-    "end_ms": 1797508802474,
-    "start": "2026-12-15T14:00:02+02:00",
-    "end": "2026-12-17T14:00:02+02:00"
+    "start_ms": 1797336606965,
+    "end_ms": 1797509406965,
+    "start": "2026-12-15T14:10:06+02:00",
+    "end": "2026-12-17T14:10:06+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Oh, Grow Up",
-          "kind": "episode",
-          "start_ms": 1797334215018,
-          "end_ms": 1797336015069,
-          "start": "2026-12-15T13:30:15+02:00",
-          "end": "2026-12-15T14:00:15+02:00",
-          "show": "The War at Home",
-          "year": 2006
-        },
         {
           "title": "The 17 Year Itch",
           "kind": "episode",
@@ -753,9 +743,19 @@
           "title": "An Operation in Gaza",
           "kind": "episode",
           "start_ms": 1797505627737,
-          "end_ms": 1797509212697,
+          "end_ms": 1797509228313,
           "start": "2026-12-17T13:07:07+02:00",
-          "end": "2026-12-17T14:06:52+02:00",
+          "end": "2026-12-17T14:07:08+02:00",
+          "show": "Traffic Light",
+          "year": 2014
+        },
+        {
+          "title": "The Sausage",
+          "kind": "episode",
+          "start_ms": 1797509228313,
+          "end_ms": 1797509828313,
+          "start": "2026-12-17T14:07:08+02:00",
+          "end": "2026-12-17T14:17:08+02:00",
           "show": "Traffic Light",
           "year": 2014
         }
@@ -765,16 +765,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Cadillac (1) / The Cadillac (2)",
-          "kind": "episode",
-          "start_ms": 1797332429909,
-          "end_ms": 1797336149745,
-          "start": "2026-12-15T13:00:29+02:00",
-          "end": "2026-12-15T14:02:29+02:00",
-          "show": "Seinfeld",
-          "year": 1996
-        },
         {
           "title": "The Doll",
           "kind": "episode",
@@ -1520,6 +1510,16 @@
           "end": "2026-12-17T14:00:29+02:00",
           "show": "Seinfeld",
           "year": 1992
+        },
+        {
+          "title": "The Opera",
+          "kind": "episode",
+          "start_ms": 1797508829930,
+          "end_ms": 1797509429930,
+          "start": "2026-12-17T14:00:29+02:00",
+          "end": "2026-12-17T14:10:29+02:00",
+          "show": "Seinfeld",
+          "year": 1992
         }
       ]
     },
@@ -1665,9 +1665,18 @@
           "title": "Off air",
           "kind": "off",
           "start_ms": 1797494202732,
-          "end_ms": 1797508806291,
+          "end_ms": 1797508970869,
           "start": "2026-12-17T09:56:42+02:00",
-          "end": "2026-12-17T14:00:06+02:00"
+          "end": "2026-12-17T14:02:50+02:00"
+        },
+        {
+          "title": "Harry Potter and the Deathly Hallows: Part 2",
+          "kind": "movie",
+          "start_ms": 1797508970869,
+          "end_ms": 1797509570869,
+          "start": "2026-12-17T14:02:50+02:00",
+          "end": "2026-12-17T14:12:50+02:00",
+          "year": 2011
         }
       ]
     },
@@ -1898,6 +1907,15 @@
           "start": "2026-12-17T12:00:57+02:00",
           "end": "2026-12-17T14:00:30+02:00",
           "year": 1963
+        },
+        {
+          "title": "Ernest Goes to Camp",
+          "kind": "movie",
+          "start_ms": 1797508830116,
+          "end_ms": 1797509430116,
+          "start": "2026-12-17T14:00:30+02:00",
+          "end": "2026-12-17T14:10:30+02:00",
+          "year": 1987
         }
       ]
     }
