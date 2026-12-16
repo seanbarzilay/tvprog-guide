@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-16T14:40:53+02:00",
-  "generated_at_ms": 1797424853698,
+  "generated_at": "2026-12-16T14:50:54+02:00",
+  "generated_at_ms": 1797425454952,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797424853499,
-    "end_ms": 1797597653499,
-    "start": "2026-12-16T14:40:53+02:00",
-    "end": "2026-12-18T14:40:53+02:00"
+    "start_ms": 1797425454766,
+    "end_ms": 1797598254766,
+    "start": "2026-12-16T14:50:54+02:00",
+    "end": "2026-12-18T14:50:54+02:00"
   },
   "channels": [
     {
@@ -743,9 +743,9 @@
           "title": "The Sausage",
           "kind": "episode",
           "start_ms": 1797595628313,
-          "end_ms": 1797597681580,
+          "end_ms": 1797599212697,
           "start": "2026-12-18T14:07:08+02:00",
-          "end": "2026-12-18T14:41:21+02:00",
+          "end": "2026-12-18T15:06:52+02:00",
           "show": "Traffic Light",
           "year": 2014
         }
@@ -1565,9 +1565,9 @@
           "title": "The Junior Mint",
           "kind": "episode",
           "start_ms": 1797597039661,
-          "end_ms": 1797597777810,
+          "end_ms": 1797598470810,
           "start": "2026-12-18T14:30:39+02:00",
-          "end": "2026-12-18T14:42:57+02:00",
+          "end": "2026-12-18T14:54:30+02:00",
           "show": "Seinfeld",
           "year": 1993
         }
@@ -1577,15 +1577,6 @@
       "number": 123,
       "name": "Harry Potter",
       "programs": [
-        {
-          "title": "Harry Potter and the Prisoner of Azkaban",
-          "kind": "movie",
-          "start_ms": 1797415634656,
-          "end_ms": 1797425441699,
-          "start": "2026-12-16T12:07:14+02:00",
-          "end": "2026-12-16T14:50:41+02:00",
-          "year": 2004
-        },
         {
           "title": "Harry Potter and the Goblet of Fire",
           "kind": "movie",
@@ -1723,9 +1714,9 @@
           "title": "Harry Potter and the Half-Blood Prince",
           "kind": "movie",
           "start_ms": 1797587689696,
-          "end_ms": 1797598064921,
+          "end_ms": 1797598348165,
           "start": "2026-12-18T11:54:49+02:00",
-          "end": "2026-12-18T14:47:44+02:00",
+          "end": "2026-12-18T14:52:28+02:00",
           "year": 2009
         }
       ]
@@ -1989,9 +1980,9 @@
           "title": "Austin Powers: International Man of Mystery",
           "kind": "movie",
           "start_ms": 1797593085355,
-          "end_ms": 1797597893094,
+          "end_ms": 1797598635165,
           "start": "2026-12-18T13:24:45+02:00",
-          "end": "2026-12-18T14:44:53+02:00",
+          "end": "2026-12-18T14:57:15+02:00",
           "year": 1997
         }
       ]
