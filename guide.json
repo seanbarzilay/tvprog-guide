@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-16T14:50:54+02:00",
-  "generated_at_ms": 1797425454952,
+  "generated_at": "2026-12-16T15:01:02+02:00",
+  "generated_at_ms": 1797426062382,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797425454766,
-    "end_ms": 1797598254766,
-    "start": "2026-12-16T14:50:54+02:00",
-    "end": "2026-12-18T14:50:54+02:00"
+    "start_ms": 1797426062217,
+    "end_ms": 1797598862217,
+    "start": "2026-12-16T15:01:02+02:00",
+    "end": "2026-12-18T15:01:02+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "13 Going On $30,000",
-          "kind": "episode",
-          "start_ms": 1797424230116,
-          "end_ms": 1797426014016,
-          "start": "2026-12-16T14:30:30+02:00",
-          "end": "2026-12-16T15:00:14+02:00",
-          "show": "The War at Home",
-          "year": 2006
-        },
         {
           "title": "Snow Job",
           "kind": "episode",
@@ -755,16 +745,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Outing",
-          "kind": "episode",
-          "start_ms": 1797424215168,
-          "end_ms": 1797426030603,
-          "start": "2026-12-16T14:30:15+02:00",
-          "end": "2026-12-16T15:00:30+02:00",
-          "show": "Seinfeld",
-          "year": 1993
-        },
         {
           "title": "The Old Man",
           "kind": "episode",
@@ -1565,11 +1545,21 @@
           "title": "The Junior Mint",
           "kind": "episode",
           "start_ms": 1797597039661,
-          "end_ms": 1797598470810,
+          "end_ms": 1797598815069,
           "start": "2026-12-18T14:30:39+02:00",
-          "end": "2026-12-18T14:54:30+02:00",
+          "end": "2026-12-18T15:00:15+02:00",
           "show": "Seinfeld",
           "year": 1993
+        },
+        {
+          "title": "Seinfeld.S05E01.The.Mango",
+          "kind": "episode",
+          "start_ms": 1797598815069,
+          "end_ms": 1797599415069,
+          "start": "2026-12-18T15:00:15+02:00",
+          "end": "2026-12-18T15:10:15+02:00",
+          "show": "Seinfeld",
+          "year": 2007
         }
       ]
     },
@@ -1714,10 +1704,19 @@
           "title": "Harry Potter and the Half-Blood Prince",
           "kind": "movie",
           "start_ms": 1797587689696,
-          "end_ms": 1797598348165,
+          "end_ms": 1797598522800,
           "start": "2026-12-18T11:54:49+02:00",
-          "end": "2026-12-18T14:52:28+02:00",
+          "end": "2026-12-18T14:55:22+02:00",
           "year": 2009
+        },
+        {
+          "title": "Harry Potter and the Deathly Hallows: Part 1",
+          "kind": "movie",
+          "start_ms": 1797598522800,
+          "end_ms": 1797599122800,
+          "start": "2026-12-18T14:55:22+02:00",
+          "end": "2026-12-18T15:05:22+02:00",
+          "year": 2010
         }
       ]
     },
@@ -1980,9 +1979,9 @@
           "title": "Austin Powers: International Man of Mystery",
           "kind": "movie",
           "start_ms": 1797593085355,
-          "end_ms": 1797598635165,
+          "end_ms": 1797599361034,
           "start": "2026-12-18T13:24:45+02:00",
-          "end": "2026-12-18T14:57:15+02:00",
+          "end": "2026-12-18T15:09:21+02:00",
           "year": 1997
         }
       ]
