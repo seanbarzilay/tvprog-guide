@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-16T16:21:36+02:00",
-  "generated_at_ms": 1797430896906,
+  "generated_at": "2026-12-16T16:31:41+02:00",
+  "generated_at_ms": 1797431501134,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797430896718,
-    "end_ms": 1797603696718,
-    "start": "2026-12-16T16:21:36+02:00",
-    "end": "2026-12-18T16:21:36+02:00"
+    "start_ms": 1797431500966,
+    "end_ms": 1797604300966,
+    "start": "2026-12-16T16:31:40+02:00",
+    "end": "2026-12-18T16:31:40+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "The Runaways",
-          "kind": "episode",
-          "start_ms": 1797429614933,
-          "end_ms": 1797431415000,
-          "start": "2026-12-16T16:00:14+02:00",
-          "end": "2026-12-16T16:30:15+02:00",
-          "show": "The War at Home",
-          "year": 2006
-        },
         {
           "title": "Drive Me Crazy",
           "kind": "episode",
@@ -733,9 +723,9 @@
           "title": "Stupid Diaper",
           "kind": "episode",
           "start_ms": 1797602827630,
-          "end_ms": 1797604156870,
+          "end_ms": 1797604890731,
           "start": "2026-12-18T16:07:07+02:00",
-          "end": "2026-12-18T16:29:16+02:00",
+          "end": "2026-12-18T16:41:30+02:00",
           "show": "Traffic Light",
           "year": 2014
         }
@@ -745,16 +735,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Smelly Car",
-          "kind": "episode",
-          "start_ms": 1797429761081,
-          "end_ms": 1797431415069,
-          "start": "2026-12-16T16:02:41+02:00",
-          "end": "2026-12-16T16:30:15+02:00",
-          "show": "Seinfeld",
-          "year": 1993
-        },
         {
           "title": "Seinfeld.S05E01.The.Mango",
           "kind": "episode",
@@ -1555,11 +1535,21 @@
           "title": "Seinfeld.S05E04.The.Sniffing.Accountant",
           "kind": "episode",
           "start_ms": 1797602415081,
-          "end_ms": 1797603838556,
+          "end_ms": 1797604214766,
           "start": "2026-12-18T16:00:15+02:00",
-          "end": "2026-12-18T16:23:58+02:00",
+          "end": "2026-12-18T16:30:14+02:00",
           "show": "Seinfeld",
           "year": 2007
+        },
+        {
+          "title": "The Masseuse",
+          "kind": "episode",
+          "start_ms": 1797604214766,
+          "end_ms": 1797604814766,
+          "start": "2026-12-18T16:30:14+02:00",
+          "end": "2026-12-18T16:40:14+02:00",
+          "show": "Seinfeld",
+          "year": 1993
         }
       ]
     },
@@ -1713,9 +1703,9 @@
           "title": "Harry Potter and the Deathly Hallows: Part 1",
           "kind": "movie",
           "start_ms": 1797598522800,
-          "end_ms": 1797604033418,
+          "end_ms": 1797604758572,
           "start": "2026-12-18T14:55:22+02:00",
-          "end": "2026-12-18T16:27:13+02:00",
+          "end": "2026-12-18T16:39:18+02:00",
           "year": 2010
         }
       ]
@@ -1979,9 +1969,9 @@
           "title": "The Waterboy",
           "kind": "movie",
           "start_ms": 1797599767439,
-          "end_ms": 1797603914006,
+          "end_ms": 1797604635760,
           "start": "2026-12-18T15:16:07+02:00",
-          "end": "2026-12-18T16:25:14+02:00",
+          "end": "2026-12-18T16:37:15+02:00",
           "year": 1998
         }
       ]
