@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-16T19:53:08+02:00",
-  "generated_at_ms": 1797443588632,
+  "generated_at": "2026-12-16T20:03:12+02:00",
+  "generated_at_ms": 1797444192876,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797443588471,
-    "end_ms": 1797616388471,
-    "start": "2026-12-16T19:53:08+02:00",
-    "end": "2026-12-18T19:53:08+02:00"
+    "start_ms": 1797444192714,
+    "end_ms": 1797616992714,
+    "start": "2026-12-16T20:03:12+02:00",
+    "end": "2026-12-18T20:03:12+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Be Careful What You Wish For",
-          "kind": "episode",
-          "start_ms": 1797442229952,
-          "end_ms": 1797444029930,
-          "start": "2026-12-16T19:30:29+02:00",
-          "end": "2026-12-16T20:00:29+02:00",
-          "show": "The War at Home",
-          "year": 2006
-        },
         {
           "title": "Love This",
           "kind": "episode",
@@ -705,16 +695,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Secret Code",
-          "kind": "episode",
-          "start_ms": 1797442229888,
-          "end_ms": 1797444015046,
-          "start": "2026-12-16T19:30:29+02:00",
-          "end": "2026-12-16T20:00:15+02:00",
-          "show": "Seinfeld",
-          "year": 1995
-        },
         {
           "title": "The Shower Head",
           "kind": "episode",
@@ -1515,9 +1495,19 @@
           "title": "Seinfeld.S06E01.The.Chaperone",
           "kind": "episode",
           "start_ms": 1797615014805,
-          "end_ms": 1797616440446,
+          "end_ms": 1797616814976,
           "start": "2026-12-18T19:30:14+02:00",
-          "end": "2026-12-18T19:54:00+02:00",
+          "end": "2026-12-18T20:00:14+02:00",
+          "show": "Seinfeld",
+          "year": 2007
+        },
+        {
+          "title": "Seinfeld.S06E02.The.Big.Salad",
+          "kind": "episode",
+          "start_ms": 1797616814976,
+          "end_ms": 1797617414976,
+          "start": "2026-12-18T20:00:14+02:00",
+          "end": "2026-12-18T20:10:14+02:00",
           "show": "Seinfeld",
           "year": 2007
         }
@@ -1673,9 +1663,9 @@
           "title": "Harry Potter and the Deathly Hallows: Part 2",
           "kind": "movie",
           "start_ms": 1797608849869,
-          "end_ms": 1797616602420,
+          "end_ms": 1797617334979,
           "start": "2026-12-18T17:47:29+02:00",
-          "end": "2026-12-18T19:56:42+02:00",
+          "end": "2026-12-18T20:08:54+02:00",
           "year": 2011
         }
       ]
@@ -1939,9 +1929,9 @@
           "title": "Austin Powers: The Spy Who Shagged Me",
           "kind": "movie",
           "start_ms": 1797612338722,
-          "end_ms": 1797616480430,
+          "end_ms": 1797617225412,
           "start": "2026-12-18T18:45:38+02:00",
-          "end": "2026-12-18T19:54:40+02:00",
+          "end": "2026-12-18T20:07:05+02:00",
           "year": 1999
         }
       ]
