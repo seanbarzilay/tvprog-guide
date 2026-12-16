@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-16T18:52:42+02:00",
-  "generated_at_ms": 1797439962401,
+  "generated_at": "2026-12-16T19:02:46+02:00",
+  "generated_at_ms": 1797440566648,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797439962216,
-    "end_ms": 1797612762216,
-    "start": "2026-12-16T18:52:42+02:00",
-    "end": "2026-12-18T18:52:42+02:00"
+    "start_ms": 1797440566472,
+    "end_ms": 1797613366472,
+    "start": "2026-12-16T19:02:46+02:00",
+    "end": "2026-12-18T19:02:46+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Car Wars",
-          "kind": "episode",
-          "start_ms": 1797438630046,
-          "end_ms": 1797440430116,
-          "start": "2026-12-16T18:30:30+02:00",
-          "end": "2026-12-16T19:00:30+02:00",
-          "show": "The War at Home",
-          "year": 2006
-        },
         {
           "title": "I Wash My Hands of You",
           "kind": "episode",
@@ -715,16 +705,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Cigar Store Indian",
-          "kind": "episode",
-          "start_ms": 1797438614805,
-          "end_ms": 1797440430000,
-          "start": "2026-12-16T18:30:14+02:00",
-          "end": "2026-12-16T19:00:30+02:00",
-          "show": "Seinfeld",
-          "year": 1993
-        },
         {
           "title": "The Understudy",
           "kind": "episode",
@@ -1525,9 +1505,9 @@
           "title": "The Wife",
           "kind": "episode",
           "start_ms": 1797611414914,
-          "end_ms": 1797612847992,
+          "end_ms": 1797613373754,
           "start": "2026-12-18T18:30:14+02:00",
-          "end": "2026-12-18T18:54:07+02:00",
+          "end": "2026-12-18T19:02:53+02:00",
           "show": "Seinfeld",
           "year": 1994
         }
@@ -1683,9 +1663,9 @@
           "title": "Harry Potter and the Deathly Hallows: Part 2",
           "kind": "movie",
           "start_ms": 1797608849869,
-          "end_ms": 1797613034635,
+          "end_ms": 1797613764762,
           "start": "2026-12-18T17:47:29+02:00",
-          "end": "2026-12-18T18:57:14+02:00",
+          "end": "2026-12-18T19:09:24+02:00",
           "year": 2011
         }
       ]
@@ -1958,9 +1938,9 @@
           "title": "Austin Powers: The Spy Who Shagged Me",
           "kind": "movie",
           "start_ms": 1797612338722,
-          "end_ms": 1797612938722,
+          "end_ms": 1797613637253,
           "start": "2026-12-18T18:45:38+02:00",
-          "end": "2026-12-18T18:55:38+02:00",
+          "end": "2026-12-18T19:07:17+02:00",
           "year": 1999
         }
       ]
