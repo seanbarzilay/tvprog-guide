@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-17T00:04:58+02:00",
-  "generated_at_ms": 1797458698167,
+  "generated_at": "2026-12-17T00:15:02+02:00",
+  "generated_at_ms": 1797459302461,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797458697976,
-    "end_ms": 1797631497976,
-    "start": "2026-12-17T00:04:57+02:00",
-    "end": "2026-12-19T00:04:57+02:00"
+    "start_ms": 1797459302240,
+    "end_ms": 1797632102240,
+    "start": "2026-12-17T00:15:02+02:00",
+    "end": "2026-12-19T00:15:02+02:00"
   },
   "channels": [
     {
@@ -673,9 +673,19 @@
           "title": "The Bigger They Come",
           "kind": "episode",
           "start_ms": 1797629842743,
-          "end_ms": 1797631612697,
+          "end_ms": 1797631627413,
           "start": "2026-12-18T23:37:22+02:00",
-          "end": "2026-12-19T00:06:52+02:00",
+          "end": "2026-12-19T00:07:07+02:00",
+          "show": "The War at Home",
+          "year": 2005
+        },
+        {
+          "title": "Cheers",
+          "kind": "episode",
+          "start_ms": 1797631627413,
+          "end_ms": 1797632227413,
+          "start": "2026-12-19T00:07:07+02:00",
+          "end": "2026-12-19T00:17:07+02:00",
           "show": "The War at Home",
           "year": 2005
         }
@@ -685,16 +695,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The English Patient",
-          "kind": "episode",
-          "start_ms": 1797456749745,
-          "end_ms": 1797458698701,
-          "start": "2026-12-16T23:32:29+02:00",
-          "end": "2026-12-17T00:04:58+02:00",
-          "show": "Seinfeld",
-          "year": 1997
-        },
         {
           "title": "The Muffin Tops",
           "kind": "episode",
@@ -1515,9 +1515,9 @@
           "title": "The Highlights of 100 (1) / The Highlights of 100 (2)",
           "kind": "episode",
           "start_ms": 1797631244274,
-          "end_ms": 1797631844274,
+          "end_ms": 1797632593419,
           "start": "2026-12-19T00:00:44+02:00",
-          "end": "2026-12-19T00:10:44+02:00",
+          "end": "2026-12-19T00:23:13+02:00",
           "show": "Seinfeld",
           "year": 1995
         }
@@ -1673,9 +1673,9 @@
           "title": "Fantastic Beasts: The Crimes of Grindelwald",
           "kind": "movie",
           "start_ms": 1797627823351,
-          "end_ms": 1797632069916,
+          "end_ms": 1797632155497,
           "start": "2026-12-18T23:03:43+02:00",
-          "end": "2026-12-19T00:14:29+02:00",
+          "end": "2026-12-19T00:15:55+02:00",
           "year": 2018
         }
       ]
