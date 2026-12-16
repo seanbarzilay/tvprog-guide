@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-16T07:57:57+02:00",
-  "generated_at_ms": 1797400677931,
+  "generated_at": "2026-12-16T08:08:02+02:00",
+  "generated_at_ms": 1797401282375,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797400677728,
-    "end_ms": 1797573477728,
-    "start": "2026-12-16T07:57:57+02:00",
-    "end": "2026-12-18T07:57:57+02:00"
+    "start_ms": 1797401282220,
+    "end_ms": 1797574082220,
+    "start": "2026-12-16T08:08:02+02:00",
+    "end": "2026-12-18T08:08:02+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Guess Who's Coming to BBQ?",
-          "kind": "episode",
-          "start_ms": 1797399014506,
-          "end_ms": 1797400816207,
-          "start": "2026-12-16T07:30:14+02:00",
-          "end": "2026-12-16T08:00:16+02:00",
-          "show": "The War at Home",
-          "year": 2005
-        },
         {
           "title": "Like a Virgin",
           "kind": "episode",
@@ -813,11 +803,21 @@
           "title": "Episode #3.12",
           "kind": "episode",
           "start_ms": 1797570427766,
-          "end_ms": 1797574012697,
+          "end_ms": 1797574028904,
           "start": "2026-12-18T07:07:07+02:00",
-          "end": "2026-12-18T08:06:52+02:00",
+          "end": "2026-12-18T08:07:08+02:00",
           "show": "Traffic Light",
           "year": 2011
+        },
+        {
+          "title": "The Ferret",
+          "kind": "episode",
+          "start_ms": 1797574028904,
+          "end_ms": 1797574628904,
+          "start": "2026-12-18T08:07:08+02:00",
+          "end": "2026-12-18T08:17:08+02:00",
+          "show": "Traffic Light",
+          "year": 2014
         }
       ]
     },
@@ -825,16 +825,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Statue",
-          "kind": "episode",
-          "start_ms": 1797399015061,
-          "end_ms": 1797400840061,
-          "start": "2026-12-16T07:30:15+02:00",
-          "end": "2026-12-16T08:00:40+02:00",
-          "show": "Seinfeld",
-          "year": 1991
-        },
         {
           "title": "The Deal",
           "kind": "episode",
@@ -1625,9 +1615,19 @@
           "title": "The Statue",
           "kind": "episode",
           "start_ms": 1797571814976,
-          "end_ms": 1797573600000,
+          "end_ms": 1797573615000,
           "start": "2026-12-18T07:30:14+02:00",
-          "end": "2026-12-18T08:00:00+02:00",
+          "end": "2026-12-18T08:00:15+02:00",
+          "show": "Seinfeld",
+          "year": 1991
+        },
+        {
+          "title": "The Deal",
+          "kind": "episode",
+          "start_ms": 1797573615000,
+          "end_ms": 1797574215000,
+          "start": "2026-12-18T08:00:15+02:00",
+          "end": "2026-12-18T08:10:15+02:00",
           "show": "Seinfeld",
           "year": 1991
         }
@@ -1783,9 +1783,9 @@
           "title": "Harry Potter and the Goblet of Fire",
           "kind": "movie",
           "start_ms": 1797566525381,
-          "end_ms": 1797573491990,
+          "end_ms": 1797574225243,
           "start": "2026-12-18T06:02:05+02:00",
-          "end": "2026-12-18T07:58:11+02:00",
+          "end": "2026-12-18T08:10:25+02:00",
           "year": 2005
         }
       ]
@@ -2049,9 +2049,9 @@
           "title": "Kingpin",
           "kind": "movie",
           "start_ms": 1797572796215,
-          "end_ms": 1797573481179,
+          "end_ms": 1797574151978,
           "start": "2026-12-18T07:46:36+02:00",
-          "end": "2026-12-18T07:58:01+02:00",
+          "end": "2026-12-18T08:09:11+02:00",
           "year": 1996
         }
       ]
