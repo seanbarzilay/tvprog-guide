@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-16T16:01:28+02:00",
-  "generated_at_ms": 1797429688128,
+  "generated_at": "2026-12-16T16:11:32+02:00",
+  "generated_at_ms": 1797430292646,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797429687969,
-    "end_ms": 1797602487969,
-    "start": "2026-12-16T16:01:27+02:00",
-    "end": "2026-12-18T16:01:27+02:00"
+    "start_ms": 1797430292478,
+    "end_ms": 1797603092478,
+    "start": "2026-12-16T16:11:32+02:00",
+    "end": "2026-12-18T16:11:32+02:00"
   },
   "channels": [
     {
@@ -723,9 +723,19 @@
           "title": "Buying an Appartment",
           "kind": "episode",
           "start_ms": 1797599228313,
-          "end_ms": 1797602812697,
+          "end_ms": 1797602827630,
           "start": "2026-12-18T15:07:08+02:00",
-          "end": "2026-12-18T16:06:52+02:00",
+          "end": "2026-12-18T16:07:07+02:00",
+          "show": "Traffic Light",
+          "year": 2014
+        },
+        {
+          "title": "Stupid Diaper",
+          "kind": "episode",
+          "start_ms": 1797602827630,
+          "end_ms": 1797603427630,
+          "start": "2026-12-18T16:07:07+02:00",
+          "end": "2026-12-18T16:17:07+02:00",
           "show": "Traffic Light",
           "year": 2014
         }
@@ -735,16 +745,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Implant",
-          "kind": "episode",
-          "start_ms": 1797427812885,
-          "end_ms": 1797429761081,
-          "start": "2026-12-16T15:30:12+02:00",
-          "end": "2026-12-16T16:02:41+02:00",
-          "show": "Seinfeld",
-          "year": 1993
-        },
         {
           "title": "The Smelly Car",
           "kind": "episode",
@@ -1555,9 +1555,9 @@
           "title": "Seinfeld.S05E04.The.Sniffing.Accountant",
           "kind": "episode",
           "start_ms": 1797602415081,
-          "end_ms": 1797603015081,
+          "end_ms": 1797603121076,
           "start": "2026-12-18T16:00:15+02:00",
-          "end": "2026-12-18T16:10:15+02:00",
+          "end": "2026-12-18T16:12:01+02:00",
           "show": "Seinfeld",
           "year": 2007
         }
@@ -1713,9 +1713,9 @@
           "title": "Harry Potter and the Deathly Hallows: Part 1",
           "kind": "movie",
           "start_ms": 1797598522800,
-          "end_ms": 1797602538730,
+          "end_ms": 1797603286871,
           "start": "2026-12-18T14:55:22+02:00",
-          "end": "2026-12-18T16:02:18+02:00",
+          "end": "2026-12-18T16:14:46+02:00",
           "year": 2010
         }
       ]
@@ -1979,9 +1979,9 @@
           "title": "The Waterboy",
           "kind": "movie",
           "start_ms": 1797599767439,
-          "end_ms": 1797602489521,
+          "end_ms": 1797603170214,
           "start": "2026-12-18T15:16:07+02:00",
-          "end": "2026-12-18T16:01:29+02:00",
+          "end": "2026-12-18T16:12:50+02:00",
           "year": 1998
         }
       ]
