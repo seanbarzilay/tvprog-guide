@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-16T20:03:12+02:00",
-  "generated_at_ms": 1797444192876,
+  "generated_at": "2026-12-16T20:13:17+02:00",
+  "generated_at_ms": 1797444797147,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797444192714,
-    "end_ms": 1797616992714,
-    "start": "2026-12-16T20:03:12+02:00",
-    "end": "2026-12-18T20:03:12+02:00"
+    "start_ms": 1797444796970,
+    "end_ms": 1797617596970,
+    "start": "2026-12-16T20:13:16+02:00",
+    "end": "2026-12-18T20:13:16+02:00"
   },
   "channels": [
     {
@@ -683,9 +683,19 @@
           "title": "Hefer Gets a Degree",
           "kind": "episode",
           "start_ms": 1797613642798,
-          "end_ms": 1797617212697,
+          "end_ms": 1797617242790,
           "start": "2026-12-18T19:07:22+02:00",
-          "end": "2026-12-18T20:06:52+02:00",
+          "end": "2026-12-18T20:07:22+02:00",
+          "show": "Traffic Light",
+          "year": 2014
+        },
+        {
+          "title": "Yardena's First Birthday",
+          "kind": "episode",
+          "start_ms": 1797617242790,
+          "end_ms": 1797617842790,
+          "start": "2026-12-18T20:07:22+02:00",
+          "end": "2026-12-18T20:17:22+02:00",
           "show": "Traffic Light",
           "year": 2014
         }
@@ -1505,9 +1515,9 @@
           "title": "Seinfeld.S06E02.The.Big.Salad",
           "kind": "episode",
           "start_ms": 1797616814976,
-          "end_ms": 1797617414976,
+          "end_ms": 1797618243273,
           "start": "2026-12-18T20:00:14+02:00",
-          "end": "2026-12-18T20:10:14+02:00",
+          "end": "2026-12-18T20:24:03+02:00",
           "show": "Seinfeld",
           "year": 2007
         }
@@ -1663,9 +1673,9 @@
           "title": "Harry Potter and the Deathly Hallows: Part 2",
           "kind": "movie",
           "start_ms": 1797608849869,
-          "end_ms": 1797617334979,
+          "end_ms": 1797618094536,
           "start": "2026-12-18T17:47:29+02:00",
-          "end": "2026-12-18T20:08:54+02:00",
+          "end": "2026-12-18T20:21:34+02:00",
           "year": 2011
         }
       ]
@@ -1929,9 +1939,9 @@
           "title": "Austin Powers: The Spy Who Shagged Me",
           "kind": "movie",
           "start_ms": 1797612338722,
-          "end_ms": 1797617225412,
+          "end_ms": 1797617912708,
           "start": "2026-12-18T18:45:38+02:00",
-          "end": "2026-12-18T20:07:05+02:00",
+          "end": "2026-12-18T20:18:32+02:00",
           "year": 1999
         }
       ]
