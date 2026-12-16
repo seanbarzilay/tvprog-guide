@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-16T20:43:30+02:00",
-  "generated_at_ms": 1797446610394,
+  "generated_at": "2026-12-16T20:53:34+02:00",
+  "generated_at_ms": 1797447214914,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797446610227,
-    "end_ms": 1797619410227,
-    "start": "2026-12-16T20:43:30+02:00",
-    "end": "2026-12-18T20:43:30+02:00"
+    "start_ms": 1797447214714,
+    "end_ms": 1797620014714,
+    "start": "2026-12-16T20:53:34+02:00",
+    "end": "2026-12-18T20:53:34+02:00"
   },
   "channels": [
     {
@@ -683,9 +683,9 @@
           "title": "Yardena's First Birthday",
           "kind": "episode",
           "start_ms": 1797617242790,
-          "end_ms": 1797619891455,
+          "end_ms": 1797620749215,
           "start": "2026-12-18T20:07:22+02:00",
-          "end": "2026-12-18T20:51:31+02:00",
+          "end": "2026-12-18T21:05:49+02:00",
           "show": "Traffic Light",
           "year": 2014
         }
@@ -1505,9 +1505,9 @@
           "title": "Seinfeld.S06E04.The.Chinese.Woman",
           "kind": "episode",
           "start_ms": 1797618629909,
-          "end_ms": 1797620008596,
+          "end_ms": 1797620023529,
           "start": "2026-12-18T20:30:29+02:00",
-          "end": "2026-12-18T20:53:28+02:00",
+          "end": "2026-12-18T20:53:43+02:00",
           "show": "Seinfeld",
           "year": 2007
         }
@@ -1663,9 +1663,9 @@
           "title": "Fantastic Beasts and Where to Find Them",
           "kind": "movie",
           "start_ms": 1797618272258,
-          "end_ms": 1797619603454,
+          "end_ms": 1797620265680,
           "start": "2026-12-18T20:24:32+02:00",
-          "end": "2026-12-18T20:46:43+02:00",
+          "end": "2026-12-18T20:57:45+02:00",
           "year": 2016
         }
       ]
@@ -1674,15 +1674,6 @@
       "number": 124,
       "name": "Slapstick Movies",
       "programs": [
-        {
-          "title": "Airplane II: The Sequel",
-          "kind": "movie",
-          "start_ms": 1797440998686,
-          "end_ms": 1797447138473,
-          "start": "2026-12-16T19:09:58+02:00",
-          "end": "2026-12-16T20:52:18+02:00",
-          "year": 1982
-        },
         {
           "title": "National Lampoon's Vacation",
           "kind": "movie",
@@ -1938,9 +1929,9 @@
           "title": "Scary Movie",
           "kind": "movie",
           "start_ms": 1797619291550,
-          "end_ms": 1797619891550,
+          "end_ms": 1797620020135,
           "start": "2026-12-18T20:41:31+02:00",
-          "end": "2026-12-18T20:51:31+02:00",
+          "end": "2026-12-18T20:53:40+02:00",
           "year": 2000
         }
       ]
