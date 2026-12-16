@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-16T11:59:42+02:00",
-  "generated_at_ms": 1797415182668,
+  "generated_at": "2026-12-16T12:09:47+02:00",
+  "generated_at_ms": 1797415787184,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797415182474,
-    "end_ms": 1797587982474,
-    "start": "2026-12-16T11:59:42+02:00",
-    "end": "2026-12-18T11:59:42+02:00"
+    "start_ms": 1797415786973,
+    "end_ms": 1797588586973,
+    "start": "2026-12-16T12:09:46+02:00",
+    "end": "2026-12-18T12:09:46+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Gimme A Break",
-          "kind": "episode",
-          "start_ms": 1797413518421,
-          "end_ms": 1797415214766,
-          "start": "2026-12-16T11:31:58+02:00",
-          "end": "2026-12-16T12:00:14+02:00",
-          "show": "The War at Home",
-          "year": 2006
-        },
         {
           "title": "Three's Company",
           "kind": "episode",
@@ -773,9 +763,19 @@
           "title": "Sex Because We Have To",
           "kind": "episode",
           "start_ms": 1797584827766,
-          "end_ms": 1797588412697,
+          "end_ms": 1797588428695,
           "start": "2026-12-18T11:07:07+02:00",
-          "end": "2026-12-18T12:06:52+02:00",
+          "end": "2026-12-18T12:07:08+02:00",
+          "show": "Traffic Light",
+          "year": 2014
+        },
+        {
+          "title": "Bad Luck Hagit",
+          "kind": "episode",
+          "start_ms": 1797588428695,
+          "end_ms": 1797589028695,
+          "start": "2026-12-18T12:07:08+02:00",
+          "end": "2026-12-18T12:17:08+02:00",
           "show": "Traffic Light",
           "year": 2014
         }
@@ -785,16 +785,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Suicide / The Fix-Up",
-          "kind": "episode",
-          "start_ms": 1797411689907,
-          "end_ms": 1797415229973,
-          "start": "2026-12-16T11:01:29+02:00",
-          "end": "2026-12-16T12:00:29+02:00",
-          "show": "Seinfeld",
-          "year": 1992
-        },
         {
           "title": "Seinfeld.S04E05.The.Wallet",
           "kind": "episode",
@@ -1595,9 +1585,19 @@
           "title": "The Boyfriend (2)",
           "kind": "episode",
           "start_ms": 1797586240124,
-          "end_ms": 1797588000000,
+          "end_ms": 1797588026958,
           "start": "2026-12-18T11:30:40+02:00",
-          "end": "2026-12-18T12:00:00+02:00",
+          "end": "2026-12-18T12:00:26+02:00",
+          "show": "Seinfeld",
+          "year": 1992
+        },
+        {
+          "title": "The Letter",
+          "kind": "episode",
+          "start_ms": 1797588026958,
+          "end_ms": 1797588626958,
+          "start": "2026-12-18T12:00:26+02:00",
+          "end": "2026-12-18T12:10:26+02:00",
           "show": "Seinfeld",
           "year": 1992
         }
@@ -1607,15 +1607,6 @@
       "number": 123,
       "name": "Harry Potter",
       "programs": [
-        {
-          "title": "Harry Potter and the Chamber of Secrets",
-          "kind": "movie",
-          "start_ms": 1797404377312,
-          "end_ms": 1797415634656,
-          "start": "2026-12-16T08:59:37+02:00",
-          "end": "2026-12-16T12:07:14+02:00",
-          "year": 2002
-        },
         {
           "title": "Harry Potter and the Prisoner of Azkaban",
           "kind": "movie",
@@ -1762,9 +1753,9 @@
           "title": "Harry Potter and the Half-Blood Prince",
           "kind": "movie",
           "start_ms": 1797587689696,
-          "end_ms": 1797588289696,
+          "end_ms": 1797589020839,
           "start": "2026-12-18T11:54:49+02:00",
-          "end": "2026-12-18T12:04:49+02:00",
+          "end": "2026-12-18T12:17:00+02:00",
           "year": 2009
         }
       ]
@@ -2028,9 +2019,9 @@
           "title": "The Nutty Professor",
           "kind": "movie",
           "start_ms": 1797586331215,
-          "end_ms": 1797588366933,
+          "end_ms": 1797589071788,
           "start": "2026-12-18T11:32:11+02:00",
-          "end": "2026-12-18T12:06:06+02:00",
+          "end": "2026-12-18T12:17:51+02:00",
           "year": 1996
         }
       ]
