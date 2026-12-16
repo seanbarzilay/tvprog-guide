@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-16T17:52:16+02:00",
-  "generated_at_ms": 1797436336155,
+  "generated_at": "2026-12-16T18:02:20+02:00",
+  "generated_at_ms": 1797436940663,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797436335970,
-    "end_ms": 1797609135970,
-    "start": "2026-12-16T17:52:15+02:00",
-    "end": "2026-12-18T17:52:15+02:00"
+    "start_ms": 1797436940477,
+    "end_ms": 1797609740477,
+    "start": "2026-12-16T18:02:20+02:00",
+    "end": "2026-12-18T18:02:20+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Dream Crusher",
-          "kind": "episode",
-          "start_ms": 1797435030000,
-          "end_ms": 1797436815139,
-          "start": "2026-12-16T17:30:30+02:00",
-          "end": "2026-12-16T18:00:15+02:00",
-          "show": "The War at Home",
-          "year": 2006
-        },
         {
           "title": "Super Dave",
           "kind": "episode",
@@ -1535,9 +1525,19 @@
           "title": "The Pie",
           "kind": "episode",
           "start_ms": 1797607829909,
-          "end_ms": 1797609272294,
+          "end_ms": 1797609615053,
           "start": "2026-12-18T17:30:29+02:00",
-          "end": "2026-12-18T17:54:32+02:00",
+          "end": "2026-12-18T18:00:15+02:00",
+          "show": "Seinfeld",
+          "year": 1994
+        },
+        {
+          "title": "The Stand-In",
+          "kind": "episode",
+          "start_ms": 1797609615053,
+          "end_ms": 1797610215053,
+          "start": "2026-12-18T18:00:15+02:00",
+          "end": "2026-12-18T18:10:15+02:00",
           "show": "Seinfeld",
           "year": 1994
         }
@@ -1547,15 +1547,6 @@
       "number": 123,
       "name": "Harry Potter",
       "programs": [
-        {
-          "title": "Harry Potter and the Goblet of Fire",
-          "kind": "movie",
-          "start_ms": 1797425441699,
-          "end_ms": 1797436675176,
-          "start": "2026-12-16T14:50:41+02:00",
-          "end": "2026-12-16T17:57:55+02:00",
-          "year": 2005
-        },
         {
           "title": "Harry Potter and the Order of the Phoenix",
           "kind": "movie",
@@ -1702,9 +1693,9 @@
           "title": "Harry Potter and the Deathly Hallows: Part 2",
           "kind": "movie",
           "start_ms": 1797608849869,
-          "end_ms": 1797609449869,
+          "end_ms": 1797610167097,
           "start": "2026-12-18T17:47:29+02:00",
-          "end": "2026-12-18T17:57:29+02:00",
+          "end": "2026-12-18T18:09:27+02:00",
           "year": 2011
         }
       ]
@@ -1968,9 +1959,9 @@
           "title": "Wrongfully Accused",
           "kind": "movie",
           "start_ms": 1797606177258,
-          "end_ms": 1797609658471,
+          "end_ms": 1797609771244,
           "start": "2026-12-18T17:02:57+02:00",
-          "end": "2026-12-18T18:00:58+02:00",
+          "end": "2026-12-18T18:02:51+02:00",
           "year": 1998
         }
       ]
