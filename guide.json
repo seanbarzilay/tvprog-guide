@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-16T19:02:46+02:00",
-  "generated_at_ms": 1797440566648,
+  "generated_at": "2026-12-16T19:12:48+02:00",
+  "generated_at_ms": 1797441168650,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797440566472,
-    "end_ms": 1797613366472,
-    "start": "2026-12-16T19:02:46+02:00",
-    "end": "2026-12-18T19:02:46+02:00"
+    "start_ms": 1797441168451,
+    "end_ms": 1797613968451,
+    "start": "2026-12-16T19:12:48+02:00",
+    "end": "2026-12-18T19:12:48+02:00"
   },
   "channels": [
     {
@@ -693,9 +693,19 @@
           "title": "Nanny Sima",
           "kind": "episode",
           "start_ms": 1797610042650,
-          "end_ms": 1797613612697,
+          "end_ms": 1797613642798,
           "start": "2026-12-18T18:07:22+02:00",
-          "end": "2026-12-18T19:06:52+02:00",
+          "end": "2026-12-18T19:07:22+02:00",
+          "show": "Traffic Light",
+          "year": 2014
+        },
+        {
+          "title": "Hefer Gets a Degree",
+          "kind": "episode",
+          "start_ms": 1797613642798,
+          "end_ms": 1797614242798,
+          "start": "2026-12-18T19:07:22+02:00",
+          "end": "2026-12-18T19:17:22+02:00",
           "show": "Traffic Light",
           "year": 2014
         }
@@ -1510,6 +1520,16 @@
           "end": "2026-12-18T19:02:53+02:00",
           "show": "Seinfeld",
           "year": 1994
+        },
+        {
+          "title": "The Hamptons",
+          "kind": "episode",
+          "start_ms": 1797613373754,
+          "end_ms": 1797613973754,
+          "start": "2026-12-18T19:02:53+02:00",
+          "end": "2026-12-18T19:12:53+02:00",
+          "show": "Seinfeld",
+          "year": 1994
         }
       ]
     },
@@ -1663,9 +1683,9 @@
           "title": "Harry Potter and the Deathly Hallows: Part 2",
           "kind": "movie",
           "start_ms": 1797608849869,
-          "end_ms": 1797613764762,
+          "end_ms": 1797614467742,
           "start": "2026-12-18T17:47:29+02:00",
-          "end": "2026-12-18T19:09:24+02:00",
+          "end": "2026-12-18T19:21:07+02:00",
           "year": 2011
         }
       ]
@@ -1674,15 +1694,6 @@
       "number": 124,
       "name": "Slapstick Movies",
       "programs": [
-        {
-          "title": "Airplane!",
-          "kind": "movie",
-          "start_ms": 1797434839049,
-          "end_ms": 1797440998686,
-          "start": "2026-12-16T17:27:19+02:00",
-          "end": "2026-12-16T19:09:58+02:00",
-          "year": 1980
-        },
         {
           "title": "Airplane II: The Sequel",
           "kind": "movie",
@@ -1938,9 +1949,9 @@
           "title": "Austin Powers: The Spy Who Shagged Me",
           "kind": "movie",
           "start_ms": 1797612338722,
-          "end_ms": 1797613637253,
+          "end_ms": 1797614383880,
           "start": "2026-12-18T18:45:38+02:00",
-          "end": "2026-12-18T19:07:17+02:00",
+          "end": "2026-12-18T19:19:43+02:00",
           "year": 1999
         }
       ]
