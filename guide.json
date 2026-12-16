@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-16T13:00:09+02:00",
-  "generated_at_ms": 1797418809148,
+  "generated_at": "2026-12-16T13:10:13+02:00",
+  "generated_at_ms": 1797419413401,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797418808969,
-    "end_ms": 1797591608969,
-    "start": "2026-12-16T13:00:08+02:00",
-    "end": "2026-12-18T13:00:08+02:00"
+    "start_ms": 1797419413231,
+    "end_ms": 1797592213231,
+    "start": "2026-12-16T13:10:13+02:00",
+    "end": "2026-12-18T13:10:13+02:00"
   },
   "channels": [
     {
@@ -753,9 +753,19 @@
           "title": "Bad Luck Hagit",
           "kind": "episode",
           "start_ms": 1797588428695,
-          "end_ms": 1797592012697,
+          "end_ms": 1797592027737,
           "start": "2026-12-18T12:07:08+02:00",
-          "end": "2026-12-18T13:06:52+02:00",
+          "end": "2026-12-18T13:07:07+02:00",
+          "show": "Traffic Light",
+          "year": 2014
+        },
+        {
+          "title": "An Operation in Gaza",
+          "kind": "episode",
+          "start_ms": 1797592027737,
+          "end_ms": 1797592627737,
+          "start": "2026-12-18T13:07:07+02:00",
+          "end": "2026-12-18T13:17:07+02:00",
           "show": "Traffic Light",
           "year": 2014
         }
@@ -765,16 +775,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Watch",
-          "kind": "episode",
-          "start_ms": 1797417029909,
-          "end_ms": 1797418949745,
-          "start": "2026-12-16T12:30:29+02:00",
-          "end": "2026-12-16T13:02:29+02:00",
-          "show": "Seinfeld",
-          "year": 1992
-        },
         {
           "title": "The Opera",
           "kind": "episode",
@@ -1580,6 +1580,16 @@
           "end": "2026-12-18T13:00:29+02:00",
           "show": "Seinfeld",
           "year": 2007
+        },
+        {
+          "title": "The Watch",
+          "kind": "episode",
+          "start_ms": 1797591629953,
+          "end_ms": 1797592229953,
+          "start": "2026-12-18T13:00:29+02:00",
+          "end": "2026-12-18T13:10:29+02:00",
+          "show": "Seinfeld",
+          "year": 1992
         }
       ]
     },
@@ -1733,9 +1743,9 @@
           "title": "Harry Potter and the Half-Blood Prince",
           "kind": "movie",
           "start_ms": 1797587689696,
-          "end_ms": 1797591761977,
+          "end_ms": 1797592444077,
           "start": "2026-12-18T11:54:49+02:00",
-          "end": "2026-12-18T13:02:41+02:00",
+          "end": "2026-12-18T13:14:04+02:00",
           "year": 2009
         }
       ]
@@ -1999,9 +2009,9 @@
           "title": "The Nutty Professor",
           "kind": "movie",
           "start_ms": 1797586331215,
-          "end_ms": 1797591886878,
+          "end_ms": 1797592607051,
           "start": "2026-12-18T11:32:11+02:00",
-          "end": "2026-12-18T13:04:46+02:00",
+          "end": "2026-12-18T13:16:47+02:00",
           "year": 1996
         }
       ]
