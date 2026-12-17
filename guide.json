@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-17T15:21:43+02:00",
-  "generated_at_ms": 1797513703713,
+  "generated_at": "2026-12-17T15:31:48+02:00",
+  "generated_at_ms": 1797514308149,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797513703514,
-    "end_ms": 1797686503514,
-    "start": "2026-12-17T15:21:43+02:00",
-    "end": "2026-12-19T15:21:43+02:00"
+    "start_ms": 1797514307972,
+    "end_ms": 1797687107972,
+    "start": "2026-12-17T15:31:47+02:00",
+    "end": "2026-12-19T15:31:47+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Snow Job",
-          "kind": "episode",
-          "start_ms": 1797512414016,
-          "end_ms": 1797514230046,
-          "start": "2026-12-17T15:00:14+02:00",
-          "end": "2026-12-17T15:30:30+02:00",
-          "show": "The War at Home",
-          "year": 2006
-        },
         {
           "title": "The West Palm Beach Story",
           "kind": "episode",
@@ -743,9 +733,9 @@
           "title": "Buying an Appartment",
           "kind": "episode",
           "start_ms": 1797685628313,
-          "end_ms": 1797686954913,
+          "end_ms": 1797687692548,
           "start": "2026-12-19T15:07:08+02:00",
-          "end": "2026-12-19T15:29:14+02:00",
+          "end": "2026-12-19T15:41:32+02:00",
           "show": "Traffic Light",
           "year": 2014
         }
@@ -1535,11 +1525,21 @@
           "title": "Seinfeld.S07E01.The.Engagement",
           "kind": "episode",
           "start_ms": 1797685215000,
-          "end_ms": 1797686541541,
+          "end_ms": 1797687040061,
           "start": "2026-12-19T15:00:15+02:00",
-          "end": "2026-12-19T15:22:21+02:00",
+          "end": "2026-12-19T15:30:40+02:00",
           "show": "Seinfeld",
           "year": 2007
+        },
+        {
+          "title": "The Bottle Deposit (1) / The Bottle Deposit (2)",
+          "kind": "episode",
+          "start_ms": 1797687040061,
+          "end_ms": 1797687640061,
+          "start": "2026-12-19T15:30:40+02:00",
+          "end": "2026-12-19T15:40:40+02:00",
+          "show": "Seinfeld",
+          "year": 1996
         }
       ]
     },
@@ -1693,9 +1693,9 @@
           "title": "Harry Potter and the Deathly Hallows: Part 1",
           "kind": "movie",
           "start_ms": 1797684922800,
-          "end_ms": 1797686872716,
+          "end_ms": 1797687547687,
           "start": "2026-12-19T14:55:22+02:00",
-          "end": "2026-12-19T15:27:52+02:00",
+          "end": "2026-12-19T15:39:07+02:00",
           "year": 2010
         }
       ]
@@ -1968,9 +1968,9 @@
           "title": "The Waterboy",
           "kind": "movie",
           "start_ms": 1797686167439,
-          "end_ms": 1797686767439,
+          "end_ms": 1797687437940,
           "start": "2026-12-19T15:16:07+02:00",
-          "end": "2026-12-19T15:26:07+02:00",
+          "end": "2026-12-19T15:37:17+02:00",
           "year": 1998
         }
       ]
