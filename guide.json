@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-17T09:08:59+02:00",
-  "generated_at_ms": 1797491339150,
+  "generated_at": "2026-12-17T09:19:03+02:00",
+  "generated_at_ms": 1797491943640,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797491338969,
-    "end_ms": 1797664138969,
-    "start": "2026-12-17T09:08:58+02:00",
-    "end": "2026-12-19T09:08:58+02:00"
+    "start_ms": 1797491943464,
+    "end_ms": 1797664743464,
+    "start": "2026-12-17T09:19:03+02:00",
+    "end": "2026-12-19T09:19:03+02:00"
   },
   "channels": [
     {
@@ -803,9 +803,9 @@
           "title": "Reducing Arrivals",
           "kind": "episode",
           "start_ms": 1797664027865,
-          "end_ms": 1797664627865,
+          "end_ms": 1797665308117,
           "start": "2026-12-19T09:07:07+02:00",
-          "end": "2026-12-19T09:17:07+02:00",
+          "end": "2026-12-19T09:28:28+02:00",
           "show": "Traffic Light",
           "year": 2014
         }
@@ -1615,9 +1615,9 @@
           "title": "Seinfeld.S07E01.The.Engagement",
           "kind": "episode",
           "start_ms": 1797663629930,
-          "end_ms": 1797664229930,
+          "end_ms": 1797664965074,
           "start": "2026-12-19T09:00:29+02:00",
-          "end": "2026-12-19T09:10:29+02:00",
+          "end": "2026-12-19T09:22:45+02:00",
           "show": "Seinfeld",
           "year": 2007
         }
@@ -1773,9 +1773,9 @@
           "title": "Harry Potter and the Order of the Phoenix",
           "kind": "movie",
           "start_ms": 1797664127797,
-          "end_ms": 1797664727797,
+          "end_ms": 1797664806850,
           "start": "2026-12-19T09:08:47+02:00",
-          "end": "2026-12-19T09:18:47+02:00",
+          "end": "2026-12-19T09:20:06+02:00",
           "year": 2007
         }
       ]
@@ -1784,15 +1784,6 @@
       "number": 124,
       "name": "Slapstick Movies",
       "programs": [
-        {
-          "title": "The Pink Panther",
-          "kind": "movie",
-          "start_ms": 1797483769245,
-          "end_ms": 1797491882772,
-          "start": "2026-12-17T07:02:49+02:00",
-          "end": "2026-12-17T09:18:02+02:00",
-          "year": 1963
-        },
         {
           "title": "A Shot in the Dark",
           "kind": "movie",
@@ -2039,9 +2030,9 @@
           "title": "Kingpin",
           "kind": "movie",
           "start_ms": 1797659196215,
-          "end_ms": 1797664533777,
+          "end_ms": 1797665265629,
           "start": "2026-12-19T07:46:36+02:00",
-          "end": "2026-12-19T09:15:33+02:00",
+          "end": "2026-12-19T09:27:45+02:00",
           "year": 1996
         }
       ]
