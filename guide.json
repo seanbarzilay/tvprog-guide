@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-17T15:01:34+02:00",
-  "generated_at_ms": 1797512494989,
+  "generated_at": "2026-12-17T15:11:39+02:00",
+  "generated_at_ms": 1797513099289,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797512494753,
-    "end_ms": 1797685294753,
-    "start": "2026-12-17T15:01:34+02:00",
-    "end": "2026-12-19T15:01:34+02:00"
+    "start_ms": 1797513099106,
+    "end_ms": 1797685899106,
+    "start": "2026-12-17T15:11:39+02:00",
+    "end": "2026-12-19T15:11:39+02:00"
   },
   "channels": [
     {
@@ -733,9 +733,19 @@
           "title": "The Sausage",
           "kind": "episode",
           "start_ms": 1797682028313,
-          "end_ms": 1797685612697,
+          "end_ms": 1797685628313,
           "start": "2026-12-19T14:07:08+02:00",
-          "end": "2026-12-19T15:06:52+02:00",
+          "end": "2026-12-19T15:07:08+02:00",
+          "show": "Traffic Light",
+          "year": 2014
+        },
+        {
+          "title": "Buying an Appartment",
+          "kind": "episode",
+          "start_ms": 1797685628313,
+          "end_ms": 1797686228313,
+          "start": "2026-12-19T15:07:08+02:00",
+          "end": "2026-12-19T15:17:08+02:00",
           "show": "Traffic Light",
           "year": 2014
         }
@@ -1525,9 +1535,9 @@
           "title": "Seinfeld.S07E01.The.Engagement",
           "kind": "episode",
           "start_ms": 1797685215000,
-          "end_ms": 1797685815000,
+          "end_ms": 1797685941541,
           "start": "2026-12-19T15:00:15+02:00",
-          "end": "2026-12-19T15:10:15+02:00",
+          "end": "2026-12-19T15:12:21+02:00",
           "show": "Seinfeld",
           "year": 2007
         }
@@ -1683,9 +1693,9 @@
           "title": "Harry Potter and the Deathly Hallows: Part 1",
           "kind": "movie",
           "start_ms": 1797684922800,
-          "end_ms": 1797685522800,
+          "end_ms": 1797686193546,
           "start": "2026-12-19T14:55:22+02:00",
-          "end": "2026-12-19T15:05:22+02:00",
+          "end": "2026-12-19T15:16:33+02:00",
           "year": 2010
         }
       ]
@@ -1949,9 +1959,9 @@
           "title": "Austin Powers: International Man of Mystery",
           "kind": "movie",
           "start_ms": 1797679485355,
-          "end_ms": 1797685761034,
+          "end_ms": 1797686107478,
           "start": "2026-12-19T13:24:45+02:00",
-          "end": "2026-12-19T15:09:21+02:00",
+          "end": "2026-12-19T15:15:07+02:00",
           "year": 1997
         }
       ]
