@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-17T17:52:48+02:00",
-  "generated_at_ms": 1797522768626,
+  "generated_at": "2026-12-17T18:02:54+02:00",
+  "generated_at_ms": 1797523374260,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797522768454,
-    "end_ms": 1797695568454,
-    "start": "2026-12-17T17:52:48+02:00",
-    "end": "2026-12-19T17:52:48+02:00"
+    "start_ms": 1797523374001,
+    "end_ms": 1797696174001,
+    "start": "2026-12-17T18:02:54+02:00",
+    "end": "2026-12-19T18:02:54+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Dream Crusher",
-          "kind": "episode",
-          "start_ms": 1797521430000,
-          "end_ms": 1797523215139,
-          "start": "2026-12-17T17:30:30+02:00",
-          "end": "2026-12-17T18:00:15+02:00",
-          "show": "The War at Home",
-          "year": 2006
-        },
         {
           "title": "Super Dave",
           "kind": "episode",
@@ -725,16 +715,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Friars Club",
-          "kind": "episode",
-          "start_ms": 1797521597021,
-          "end_ms": 1797523214805,
-          "start": "2026-12-17T17:33:17+02:00",
-          "end": "2026-12-17T18:00:14+02:00",
-          "show": "Seinfeld",
-          "year": 1996
-        },
         {
           "title": "Male Unbonding",
           "kind": "episode",
@@ -1495,11 +1475,21 @@
           "title": "The Bookstore",
           "kind": "episode",
           "start_ms": 1797694215081,
-          "end_ms": 1797695617107,
+          "end_ms": 1797696014766,
           "start": "2026-12-19T17:30:15+02:00",
-          "end": "2026-12-19T17:53:37+02:00",
+          "end": "2026-12-19T18:00:14+02:00",
           "show": "Seinfeld",
           "year": 1998
+        },
+        {
+          "title": "The Revenge",
+          "kind": "episode",
+          "start_ms": 1797696014766,
+          "end_ms": 1797696614766,
+          "start": "2026-12-19T18:00:14+02:00",
+          "end": "2026-12-19T18:10:14+02:00",
+          "show": "Seinfeld",
+          "year": 1991
         }
       ]
     },
@@ -1507,15 +1497,6 @@
       "number": 123,
       "name": "Harry Potter",
       "programs": [
-        {
-          "title": "Harry Potter and the Goblet of Fire",
-          "kind": "movie",
-          "start_ms": 1797511841699,
-          "end_ms": 1797523075176,
-          "start": "2026-12-17T14:50:41+02:00",
-          "end": "2026-12-17T17:57:55+02:00",
-          "year": 2005
-        },
         {
           "title": "Harry Potter and the Order of the Phoenix",
           "kind": "movie",
@@ -1662,9 +1643,9 @@
           "title": "Harry Potter and the Deathly Hallows: Part 2",
           "kind": "movie",
           "start_ms": 1797695249869,
-          "end_ms": 1797695849869,
+          "end_ms": 1797696567097,
           "start": "2026-12-19T17:47:29+02:00",
-          "end": "2026-12-19T17:57:29+02:00",
+          "end": "2026-12-19T18:09:27+02:00",
           "year": 2011
         }
       ]
@@ -1928,9 +1909,9 @@
           "title": "Wrongfully Accused",
           "kind": "movie",
           "start_ms": 1797692577258,
-          "end_ms": 1797696058471,
+          "end_ms": 1797696771244,
           "start": "2026-12-19T17:02:57+02:00",
-          "end": "2026-12-19T18:00:58+02:00",
+          "end": "2026-12-19T18:12:51+02:00",
           "year": 1998
         }
       ]
