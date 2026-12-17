@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-17T20:23:55+02:00",
-  "generated_at_ms": 1797531835659,
+  "generated_at": "2026-12-17T20:33:59+02:00",
+  "generated_at_ms": 1797532439888,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797531835470,
-    "end_ms": 1797704635470,
-    "start": "2026-12-17T20:23:55+02:00",
-    "end": "2026-12-19T20:23:55+02:00"
+    "start_ms": 1797532439716,
+    "end_ms": 1797705239716,
+    "start": "2026-12-17T20:33:59+02:00",
+    "end": "2026-12-19T20:33:59+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Love This",
-          "kind": "episode",
-          "start_ms": 1797530429930,
-          "end_ms": 1797532215116,
-          "start": "2026-12-17T20:00:29+02:00",
-          "end": "2026-12-17T20:30:15+02:00",
-          "show": "The War at Home",
-          "year": 2006
-        },
         {
           "title": "Gaza Strip",
           "kind": "episode",
@@ -693,9 +683,9 @@
           "title": "Yardena's First Birthday",
           "kind": "episode",
           "start_ms": 1797703642790,
-          "end_ms": 1797704917071,
+          "end_ms": 1797705621656,
           "start": "2026-12-19T20:07:22+02:00",
-          "end": "2026-12-19T20:28:37+02:00",
+          "end": "2026-12-19T20:40:21+02:00",
           "show": "Traffic Light",
           "year": 2014
         }
@@ -705,16 +695,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Opera",
-          "kind": "episode",
-          "start_ms": 1797530573701,
-          "end_ms": 1797532260261,
-          "start": "2026-12-17T20:02:53+02:00",
-          "end": "2026-12-17T20:31:00+02:00",
-          "show": "Seinfeld",
-          "year": 1992
-        },
         {
           "title": "The Implant",
           "kind": "episode",
@@ -1465,11 +1445,21 @@
           "title": "Seinfeld.S06E02.The.Big.Salad",
           "kind": "episode",
           "start_ms": 1797703215046,
-          "end_ms": 1797704663821,
+          "end_ms": 1797705014912,
           "start": "2026-12-19T20:00:15+02:00",
-          "end": "2026-12-19T20:24:23+02:00",
+          "end": "2026-12-19T20:30:14+02:00",
           "show": "Seinfeld",
           "year": 2007
+        },
+        {
+          "title": "The Scofflaw",
+          "kind": "episode",
+          "start_ms": 1797705014912,
+          "end_ms": 1797705614912,
+          "start": "2026-12-19T20:30:14+02:00",
+          "end": "2026-12-19T20:40:14+02:00",
+          "show": "Seinfeld",
+          "year": 1995
         }
       ]
     },
@@ -1623,10 +1613,19 @@
           "title": "Harry Potter and the Deathly Hallows: Part 2",
           "kind": "movie",
           "start_ms": 1797695249869,
-          "end_ms": 1797704657217,
+          "end_ms": 1797704672258,
           "start": "2026-12-19T17:47:29+02:00",
-          "end": "2026-12-19T20:24:17+02:00",
+          "end": "2026-12-19T20:24:32+02:00",
           "year": 2011
+        },
+        {
+          "title": "Fantastic Beasts and Where to Find Them",
+          "kind": "movie",
+          "start_ms": 1797704672258,
+          "end_ms": 1797705272258,
+          "start": "2026-12-19T20:24:32+02:00",
+          "end": "2026-12-19T20:34:32+02:00",
+          "year": 2016
         }
       ]
     },
@@ -1889,9 +1888,9 @@
           "title": "Austin Powers: The Spy Who Shagged Me",
           "kind": "movie",
           "start_ms": 1797698738722,
-          "end_ms": 1797705039118,
+          "end_ms": 1797705433168,
           "start": "2026-12-19T18:45:38+02:00",
-          "end": "2026-12-19T20:30:39+02:00",
+          "end": "2026-12-19T20:37:13+02:00",
           "year": 1999
         }
       ]
