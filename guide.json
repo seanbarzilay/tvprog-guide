@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-18T01:36:12+02:00",
-  "generated_at_ms": 1797550572662,
+  "generated_at": "2026-12-18T01:46:17+02:00",
+  "generated_at_ms": 1797551177168,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797550572468,
-    "end_ms": 1797723372468,
-    "start": "2026-12-18T01:36:12+02:00",
-    "end": "2026-12-20T01:36:12+02:00"
+    "start_ms": 1797551176978,
+    "end_ms": 1797723976978,
+    "start": "2026-12-18T01:46:16+02:00",
+    "end": "2026-12-20T01:46:16+02:00"
   },
   "channels": [
     {
@@ -676,6 +676,16 @@
           "end_ms": 1797723383702,
           "start": "2026-12-20T01:09:22+02:00",
           "end": "2026-12-20T01:36:23+02:00",
+          "show": "The War at Home",
+          "year": 2005
+        },
+        {
+          "title": "Breaking Up Is Hard to Do",
+          "kind": "episode",
+          "start_ms": 1797723383702,
+          "end_ms": 1797723983702,
+          "start": "2026-12-20T01:36:23+02:00",
+          "end": "2026-12-20T01:46:23+02:00",
           "show": "The War at Home",
           "year": 2005
         }
@@ -1425,9 +1435,9 @@
           "title": "Seinfeld.S04E03-4.The.Pitch.and.The.Ticket",
           "kind": "episode",
           "start_ms": 1797721247961,
-          "end_ms": 1797723406600,
+          "end_ms": 1797724006600,
           "start": "2026-12-20T01:00:47+02:00",
-          "end": "2026-12-20T01:36:46+02:00",
+          "end": "2026-12-20T01:46:46+02:00",
           "show": "Seinfeld",
           "year": 2007
         }
@@ -1583,9 +1593,9 @@
           "title": "Fantastic Beasts: The Crimes of Grindelwald",
           "kind": "movie",
           "start_ms": 1797714223351,
-          "end_ms": 1797723412948,
+          "end_ms": 1797724800000,
           "start": "2026-12-19T23:03:43+02:00",
-          "end": "2026-12-20T01:36:52+02:00",
+          "end": "2026-12-20T02:00:00+02:00",
           "year": 2018
         }
       ]
