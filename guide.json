@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-17T21:24:22+02:00",
-  "generated_at_ms": 1797535462419,
+  "generated_at": "2026-12-17T21:34:26+02:00",
+  "generated_at_ms": 1797536066627,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797535462220,
-    "end_ms": 1797708262220,
-    "start": "2026-12-17T21:24:22+02:00",
-    "end": "2026-12-19T21:24:22+02:00"
+    "start_ms": 1797536066466,
+    "end_ms": 1797708866466,
+    "start": "2026-12-17T21:34:26+02:00",
+    "end": "2026-12-19T21:34:26+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Corkscrewed",
-          "kind": "episode",
-          "start_ms": 1797534014869,
-          "end_ms": 1797535814907,
-          "start": "2026-12-17T21:00:14+02:00",
-          "end": "2026-12-17T21:30:14+02:00",
-          "show": "The War at Home",
-          "year": 2006
-        },
         {
           "title": "Love is Blind",
           "kind": "episode",
@@ -683,9 +673,9 @@
           "title": "Pilot",
           "kind": "episode",
           "start_ms": 1797707228099,
-          "end_ms": 1797708610054,
+          "end_ms": 1797709012697,
           "start": "2026-12-19T21:07:08+02:00",
-          "end": "2026-12-19T21:30:10+02:00",
+          "end": "2026-12-19T21:36:52+02:00",
           "show": "The War at Home",
           "year": 2005
         }
@@ -695,16 +685,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Junior Mint",
-          "kind": "episode",
-          "start_ms": 1797534070206,
-          "end_ms": 1797535845014,
-          "start": "2026-12-17T21:01:10+02:00",
-          "end": "2026-12-17T21:30:45+02:00",
-          "show": "Seinfeld",
-          "year": 1993
-        },
         {
           "title": "The Smelly Car",
           "kind": "episode",
@@ -1455,11 +1435,21 @@
           "title": "Seinfeld.S07E01.The.Engagement",
           "kind": "episode",
           "start_ms": 1797706973754,
-          "end_ms": 1797708314597,
+          "end_ms": 1797708647697,
           "start": "2026-12-19T21:02:53+02:00",
-          "end": "2026-12-19T21:25:14+02:00",
+          "end": "2026-12-19T21:30:47+02:00",
           "show": "Seinfeld",
           "year": 2007
+        },
+        {
+          "title": "The Bottle Deposit (1) / The Bottle Deposit (2)",
+          "kind": "episode",
+          "start_ms": 1797708647697,
+          "end_ms": 1797709247697,
+          "start": "2026-12-19T21:30:47+02:00",
+          "end": "2026-12-19T21:40:47+02:00",
+          "show": "Seinfeld",
+          "year": 1996
         }
       ]
     },
@@ -1613,9 +1603,9 @@
           "title": "Fantastic Beasts and Where to Find Them",
           "kind": "movie",
           "start_ms": 1797704672258,
-          "end_ms": 1797708833820,
+          "end_ms": 1797708910283,
           "start": "2026-12-19T20:24:32+02:00",
-          "end": "2026-12-19T21:33:53+02:00",
+          "end": "2026-12-19T21:35:10+02:00",
           "year": 2016
         }
       ]
@@ -1879,9 +1869,9 @@
           "title": "Scary Movie",
           "kind": "movie",
           "start_ms": 1797705691550,
-          "end_ms": 1797708411259,
+          "end_ms": 1797709129692,
           "start": "2026-12-19T20:41:31+02:00",
-          "end": "2026-12-19T21:26:51+02:00",
+          "end": "2026-12-19T21:38:49+02:00",
           "year": 2000
         }
       ]
