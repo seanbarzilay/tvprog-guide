@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-17T13:30:54+02:00",
-  "generated_at_ms": 1797507054908,
+  "generated_at": "2026-12-17T13:40:59+02:00",
+  "generated_at_ms": 1797507659403,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797507054722,
-    "end_ms": 1797679854722,
-    "start": "2026-12-17T13:30:54+02:00",
-    "end": "2026-12-19T13:30:54+02:00"
+    "start_ms": 1797507659226,
+    "end_ms": 1797680459226,
+    "start": "2026-12-17T13:40:59+02:00",
+    "end": "2026-12-19T13:40:59+02:00"
   },
   "channels": [
     {
@@ -753,9 +753,9 @@
           "title": "An Operation in Gaza",
           "kind": "episode",
           "start_ms": 1797678427737,
-          "end_ms": 1797679872565,
+          "end_ms": 1797680472565,
           "start": "2026-12-19T13:07:07+02:00",
-          "end": "2026-12-19T13:31:12+02:00",
+          "end": "2026-12-19T13:41:12+02:00",
           "show": "Traffic Light",
           "year": 2014
         }
@@ -765,16 +765,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Library",
-          "kind": "episode",
-          "start_ms": 1797505215046,
-          "end_ms": 1797507099561,
-          "start": "2026-12-17T13:00:15+02:00",
-          "end": "2026-12-17T13:31:39+02:00",
-          "show": "Seinfeld",
-          "year": 1991
-        },
         {
           "title": "The Good Samaritan",
           "kind": "episode",
@@ -1555,9 +1545,9 @@
           "title": "Seinfeld.S04E03-4.The.Pitch.and.The.Ticket",
           "kind": "episode",
           "start_ms": 1797678014933,
-          "end_ms": 1797680039018,
+          "end_ms": 1797680768255,
           "start": "2026-12-19T13:00:14+02:00",
-          "end": "2026-12-19T13:33:59+02:00",
+          "end": "2026-12-19T13:46:08+02:00",
           "show": "Seinfeld",
           "year": 2007
         }
@@ -1713,9 +1703,9 @@
           "title": "Harry Potter and the Half-Blood Prince",
           "kind": "movie",
           "start_ms": 1797674089696,
-          "end_ms": 1797680272686,
+          "end_ms": 1797681004988,
           "start": "2026-12-19T11:54:49+02:00",
-          "end": "2026-12-19T13:37:52+02:00",
+          "end": "2026-12-19T13:50:04+02:00",
           "year": 2009
         }
       ]
@@ -1724,15 +1714,6 @@
       "number": 124,
       "name": "Slapstick Movies",
       "programs": [
-        {
-          "title": "The Return of the Pink Panther",
-          "kind": "movie",
-          "start_ms": 1797498907884,
-          "end_ms": 1797507130601,
-          "start": "2026-12-17T11:15:07+02:00",
-          "end": "2026-12-17T13:32:10+02:00",
-          "year": 1975
-        },
         {
           "title": "The Pink Panther Strikes Again",
           "kind": "movie",
@@ -1988,9 +1969,9 @@
           "title": "Austin Powers: International Man of Mystery",
           "kind": "movie",
           "start_ms": 1797679485355,
-          "end_ms": 1797680085355,
+          "end_ms": 1797680774630,
           "start": "2026-12-19T13:24:45+02:00",
-          "end": "2026-12-19T13:34:45+02:00",
+          "end": "2026-12-19T13:46:14+02:00",
           "year": 1997
         }
       ]
