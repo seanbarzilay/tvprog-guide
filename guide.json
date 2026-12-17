@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-17T10:59:47+02:00",
-  "generated_at_ms": 1797497987909,
+  "generated_at": "2026-12-17T11:09:48+02:00",
+  "generated_at_ms": 1797498588630,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797497987730,
-    "end_ms": 1797670787730,
-    "start": "2026-12-17T10:59:47+02:00",
-    "end": "2026-12-19T10:59:47+02:00"
+    "start_ms": 1797498588448,
+    "end_ms": 1797671388448,
+    "start": "2026-12-17T11:09:48+02:00",
+    "end": "2026-12-19T11:09:48+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Breaking Up Is Hard to Do",
-          "kind": "episode",
-          "start_ms": 1797496214933,
-          "end_ms": 1797498014976,
-          "start": "2026-12-17T10:30:14+02:00",
-          "end": "2026-12-17T11:00:14+02:00",
-          "show": "The War at Home",
-          "year": 2005
-        },
         {
           "title": "It's a Living",
           "kind": "episode",
@@ -783,9 +773,19 @@
           "title": "Cigarette Break",
           "kind": "episode",
           "start_ms": 1797667627566,
-          "end_ms": 1797671212697,
+          "end_ms": 1797671227766,
           "start": "2026-12-19T10:07:07+02:00",
-          "end": "2026-12-19T11:06:52+02:00",
+          "end": "2026-12-19T11:07:07+02:00",
+          "show": "Traffic Light",
+          "year": 2014
+        },
+        {
+          "title": "Sex Because We Have To",
+          "kind": "episode",
+          "start_ms": 1797671227766,
+          "end_ms": 1797671827766,
+          "start": "2026-12-19T11:07:07+02:00",
+          "end": "2026-12-19T11:17:07+02:00",
           "show": "Traffic Light",
           "year": 2014
         }
@@ -795,16 +795,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Wife",
-          "kind": "episode",
-          "start_ms": 1797496215116,
-          "end_ms": 1797498089907,
-          "start": "2026-12-17T10:30:15+02:00",
-          "end": "2026-12-17T11:01:29+02:00",
-          "show": "Seinfeld",
-          "year": 1994
-        },
         {
           "title": "The Shower Head",
           "kind": "episode",
@@ -1585,11 +1575,21 @@
           "title": "The Andrea Doria",
           "kind": "episode",
           "start_ms": 1797669172321,
-          "end_ms": 1797670800000,
+          "end_ms": 1797670829930,
           "start": "2026-12-19T10:32:52+02:00",
-          "end": "2026-12-19T11:00:00+02:00",
+          "end": "2026-12-19T11:00:29+02:00",
           "show": "Seinfeld",
           "year": 1996
+        },
+        {
+          "title": "Seinfeld.S09E12.The.Reverse.People",
+          "kind": "episode",
+          "start_ms": 1797670829930,
+          "end_ms": 1797671429930,
+          "start": "2026-12-19T11:00:29+02:00",
+          "end": "2026-12-19T11:10:29+02:00",
+          "show": "Seinfeld",
+          "year": 2007
         }
       ]
     },
@@ -1743,9 +1743,9 @@
           "title": "Harry Potter and the Order of the Phoenix",
           "kind": "movie",
           "start_ms": 1797664127797,
-          "end_ms": 1797670998459,
+          "end_ms": 1797671685247,
           "start": "2026-12-19T09:08:47+02:00",
-          "end": "2026-12-19T11:03:18+02:00",
+          "end": "2026-12-19T11:14:45+02:00",
           "year": 2007
         }
       ]
@@ -2009,9 +2009,9 @@
           "title": "Spy Hard",
           "kind": "movie",
           "start_ms": 1797667047488,
-          "end_ms": 1797671212361,
+          "end_ms": 1797671928847,
           "start": "2026-12-19T09:57:27+02:00",
-          "end": "2026-12-19T11:06:52+02:00",
+          "end": "2026-12-19T11:18:48+02:00",
           "year": 1996
         }
       ]
