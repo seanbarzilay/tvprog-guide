@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-17T17:42:45+02:00",
-  "generated_at_ms": 1797522165418,
+  "generated_at": "2026-12-17T17:52:48+02:00",
+  "generated_at_ms": 1797522768626,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797522165248,
-    "end_ms": 1797694965248,
-    "start": "2026-12-17T17:42:45+02:00",
-    "end": "2026-12-19T17:42:45+02:00"
+    "start_ms": 1797522768454,
+    "end_ms": 1797695568454,
+    "start": "2026-12-17T17:52:48+02:00",
+    "end": "2026-12-19T17:52:48+02:00"
   },
   "channels": [
     {
@@ -713,9 +713,9 @@
           "title": "Living with a Shift Manager",
           "kind": "episode",
           "start_ms": 1797692828099,
-          "end_ms": 1797695358362,
+          "end_ms": 1797696412697,
           "start": "2026-12-19T17:07:08+02:00",
-          "end": "2026-12-19T17:49:18+02:00",
+          "end": "2026-12-19T18:06:52+02:00",
           "show": "Traffic Light",
           "year": 2014
         }
@@ -1653,10 +1653,19 @@
           "title": "Harry Potter and the Deathly Hallows: Part 1",
           "kind": "movie",
           "start_ms": 1797684922800,
-          "end_ms": 1797695214646,
+          "end_ms": 1797695249869,
           "start": "2026-12-19T14:55:22+02:00",
-          "end": "2026-12-19T17:46:54+02:00",
+          "end": "2026-12-19T17:47:29+02:00",
           "year": 2010
+        },
+        {
+          "title": "Harry Potter and the Deathly Hallows: Part 2",
+          "kind": "movie",
+          "start_ms": 1797695249869,
+          "end_ms": 1797695849869,
+          "start": "2026-12-19T17:47:29+02:00",
+          "end": "2026-12-19T17:57:29+02:00",
+          "year": 2011
         }
       ]
     },
@@ -1919,9 +1928,9 @@
           "title": "Wrongfully Accused",
           "kind": "movie",
           "start_ms": 1797692577258,
-          "end_ms": 1797695333150,
+          "end_ms": 1797696058471,
           "start": "2026-12-19T17:02:57+02:00",
-          "end": "2026-12-19T17:48:53+02:00",
+          "end": "2026-12-19T18:00:58+02:00",
           "year": 1998
         }
       ]
