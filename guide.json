@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-17T15:31:48+02:00",
-  "generated_at_ms": 1797514308149,
+  "generated_at": "2026-12-17T15:41:48+02:00",
+  "generated_at_ms": 1797514908621,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797514307972,
-    "end_ms": 1797687107972,
-    "start": "2026-12-17T15:31:47+02:00",
-    "end": "2026-12-19T15:31:47+02:00"
+    "start_ms": 1797514908448,
+    "end_ms": 1797687708448,
+    "start": "2026-12-17T15:41:48+02:00",
+    "end": "2026-12-19T15:41:48+02:00"
   },
   "channels": [
     {
@@ -733,9 +733,9 @@
           "title": "Buying an Appartment",
           "kind": "episode",
           "start_ms": 1797685628313,
-          "end_ms": 1797687692548,
+          "end_ms": 1797687810062,
           "start": "2026-12-19T15:07:08+02:00",
-          "end": "2026-12-19T15:41:32+02:00",
+          "end": "2026-12-19T15:43:30+02:00",
           "show": "Traffic Light",
           "year": 2014
         }
@@ -745,16 +745,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Junior Mint",
-          "kind": "episode",
-          "start_ms": 1797512412885,
-          "end_ms": 1797514361081,
-          "start": "2026-12-17T15:00:12+02:00",
-          "end": "2026-12-17T15:32:41+02:00",
-          "show": "Seinfeld",
-          "year": 1993
-        },
         {
           "title": "The Smelly Car",
           "kind": "episode",
@@ -1535,9 +1525,9 @@
           "title": "The Bottle Deposit (1) / The Bottle Deposit (2)",
           "kind": "episode",
           "start_ms": 1797687040061,
-          "end_ms": 1797687640061,
+          "end_ms": 1797687738071,
           "start": "2026-12-19T15:30:40+02:00",
-          "end": "2026-12-19T15:40:40+02:00",
+          "end": "2026-12-19T15:42:18+02:00",
           "show": "Seinfeld",
           "year": 1996
         }
@@ -1693,9 +1683,9 @@
           "title": "Harry Potter and the Deathly Hallows: Part 1",
           "kind": "movie",
           "start_ms": 1797684922800,
-          "end_ms": 1797687547687,
+          "end_ms": 1797688213137,
           "start": "2026-12-19T14:55:22+02:00",
-          "end": "2026-12-19T15:39:07+02:00",
+          "end": "2026-12-19T15:50:13+02:00",
           "year": 2010
         }
       ]
@@ -1704,15 +1694,6 @@
       "number": 124,
       "name": "Slapstick Movies",
       "programs": [
-        {
-          "title": "The Pink Panther Strikes Again",
-          "kind": "movie",
-          "start_ms": 1797507130601,
-          "end_ms": 1797514401822,
-          "start": "2026-12-17T13:32:10+02:00",
-          "end": "2026-12-17T15:33:21+02:00",
-          "year": 1976
-        },
         {
           "title": "Revenge of the Pink Panther",
           "kind": "movie",
@@ -1968,9 +1949,9 @@
           "title": "The Waterboy",
           "kind": "movie",
           "start_ms": 1797686167439,
-          "end_ms": 1797687437940,
+          "end_ms": 1797688182278,
           "start": "2026-12-19T15:16:07+02:00",
-          "end": "2026-12-19T15:37:17+02:00",
+          "end": "2026-12-19T15:49:42+02:00",
           "year": 1998
         }
       ]
