@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-17T20:54:06+02:00",
-  "generated_at_ms": 1797533646091,
+  "generated_at": "2026-12-17T21:04:13+02:00",
+  "generated_at_ms": 1797534253409,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797533645931,
-    "end_ms": 1797706445931,
-    "start": "2026-12-17T20:54:05+02:00",
-    "end": "2026-12-19T20:54:05+02:00"
+    "start_ms": 1797534253246,
+    "end_ms": 1797707053246,
+    "start": "2026-12-17T21:04:13+02:00",
+    "end": "2026-12-19T21:04:13+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Gaza Strip",
-          "kind": "episode",
-          "start_ms": 1797532215116,
-          "end_ms": 1797534014869,
-          "start": "2026-12-17T20:30:15+02:00",
-          "end": "2026-12-17T21:00:14+02:00",
-          "show": "The War at Home",
-          "year": 2006
-        },
         {
           "title": "Corkscrewed",
           "kind": "episode",
@@ -695,16 +685,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Implant",
-          "kind": "episode",
-          "start_ms": 1797532260261,
-          "end_ms": 1797534070206,
-          "start": "2026-12-17T20:31:00+02:00",
-          "end": "2026-12-17T21:01:10+02:00",
-          "show": "Seinfeld",
-          "year": 1993
-        },
         {
           "title": "The Junior Mint",
           "kind": "episode",
@@ -1455,11 +1435,21 @@
           "title": "The Scofflaw",
           "kind": "episode",
           "start_ms": 1797705014912,
-          "end_ms": 1797706461356,
+          "end_ms": 1797706973754,
           "start": "2026-12-19T20:30:14+02:00",
-          "end": "2026-12-19T20:54:21+02:00",
+          "end": "2026-12-19T21:02:53+02:00",
           "show": "Seinfeld",
           "year": 1995
+        },
+        {
+          "title": "Seinfeld.S07E01.The.Engagement",
+          "kind": "episode",
+          "start_ms": 1797706973754,
+          "end_ms": 1797707573754,
+          "start": "2026-12-19T21:02:53+02:00",
+          "end": "2026-12-19T21:12:53+02:00",
+          "show": "Seinfeld",
+          "year": 2007
         }
       ]
     },
@@ -1613,9 +1603,9 @@
           "title": "Fantastic Beasts and Where to Find Them",
           "kind": "movie",
           "start_ms": 1797704672258,
-          "end_ms": 1797706665680,
+          "end_ms": 1797707391677,
           "start": "2026-12-19T20:24:32+02:00",
-          "end": "2026-12-19T20:57:45+02:00",
+          "end": "2026-12-19T21:09:51+02:00",
           "year": 2016
         }
       ]
@@ -1879,9 +1869,9 @@
           "title": "Scary Movie",
           "kind": "movie",
           "start_ms": 1797705691550,
-          "end_ms": 1797707020135,
+          "end_ms": 1797707117580,
           "start": "2026-12-19T20:41:31+02:00",
-          "end": "2026-12-19T21:03:40+02:00",
+          "end": "2026-12-19T21:05:17+02:00",
           "year": 2000
         }
       ]
