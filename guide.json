@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-17T22:55:01+02:00",
-  "generated_at_ms": 1797540901643,
+  "generated_at": "2026-12-17T23:05:06+02:00",
+  "generated_at_ms": 1797541506156,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797540901470,
-    "end_ms": 1797713701470,
-    "start": "2026-12-17T22:55:01+02:00",
-    "end": "2026-12-19T22:55:01+02:00"
+    "start_ms": 1797541505975,
+    "end_ms": 1797714305975,
+    "start": "2026-12-17T23:05:05+02:00",
+    "end": "2026-12-19T23:05:05+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Put on a Happy Face",
-          "kind": "episode",
-          "start_ms": 1797539644104,
-          "end_ms": 1797541443955,
-          "start": "2026-12-17T22:34:04+02:00",
-          "end": "2026-12-17T23:04:03+02:00",
-          "show": "The War at Home",
-          "year": 2007
-        },
         {
           "title": "It's Not Easy Being Green",
           "kind": "episode",
@@ -683,9 +673,9 @@
           "title": "Guess Who's Coming to BBQ?",
           "kind": "episode",
           "start_ms": 1797712627566,
-          "end_ms": 1797714077252,
+          "end_ms": 1797714412697,
           "start": "2026-12-19T22:37:07+02:00",
-          "end": "2026-12-19T23:01:17+02:00",
+          "end": "2026-12-19T23:06:52+02:00",
           "show": "The War at Home",
           "year": 2005
         }
@@ -695,16 +685,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Wife",
-          "kind": "episode",
-          "start_ms": 1797539446143,
-          "end_ms": 1797541260033,
-          "start": "2026-12-17T22:30:46+02:00",
-          "end": "2026-12-17T23:01:00+02:00",
-          "show": "Seinfeld",
-          "year": 1994
-        },
         {
           "title": "The Shower Head",
           "kind": "episode",
@@ -1445,11 +1425,21 @@
           "title": "The Andrea Doria",
           "kind": "episode",
           "start_ms": 1797712247868,
-          "end_ms": 1797713708168,
+          "end_ms": 1797714062801,
           "start": "2026-12-19T22:30:47+02:00",
-          "end": "2026-12-19T22:55:08+02:00",
+          "end": "2026-12-19T23:01:02+02:00",
           "show": "Seinfeld",
           "year": 1996
+        },
+        {
+          "title": "Seinfeld.S09E12.The.Reverse.People",
+          "kind": "episode",
+          "start_ms": 1797714062801,
+          "end_ms": 1797714662801,
+          "start": "2026-12-19T23:01:02+02:00",
+          "end": "2026-12-19T23:11:02+02:00",
+          "show": "Seinfeld",
+          "year": 2007
         }
       ]
     },
@@ -1603,10 +1593,19 @@
           "title": "Fantastic Beasts and Where to Find Them",
           "kind": "movie",
           "start_ms": 1797704672258,
-          "end_ms": 1797713725757,
+          "end_ms": 1797714223351,
           "start": "2026-12-19T20:24:32+02:00",
-          "end": "2026-12-19T22:55:25+02:00",
+          "end": "2026-12-19T23:03:43+02:00",
           "year": 2016
+        },
+        {
+          "title": "Fantastic Beasts: The Crimes of Grindelwald",
+          "kind": "movie",
+          "start_ms": 1797714223351,
+          "end_ms": 1797714823351,
+          "start": "2026-12-19T23:03:43+02:00",
+          "end": "2026-12-19T23:13:43+02:00",
+          "year": 2018
         }
       ]
     },
@@ -1869,9 +1868,9 @@
           "title": "Rat Race",
           "kind": "movie",
           "start_ms": 1797711968136,
-          "end_ms": 1797713970011,
+          "end_ms": 1797714667558,
           "start": "2026-12-19T22:26:08+02:00",
-          "end": "2026-12-19T22:59:30+02:00",
+          "end": "2026-12-19T23:11:07+02:00",
           "year": 2001
         }
       ]
