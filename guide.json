@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-17T17:02:27+02:00",
-  "generated_at_ms": 1797519747908,
+  "generated_at": "2026-12-17T17:12:32+02:00",
+  "generated_at_ms": 1797520352414,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797519747744,
-    "end_ms": 1797692547744,
-    "start": "2026-12-17T17:02:27+02:00",
-    "end": "2026-12-19T17:02:27+02:00"
+    "start_ms": 1797520352234,
+    "end_ms": 1797693152234,
+    "start": "2026-12-17T17:12:32+02:00",
+    "end": "2026-12-19T17:12:32+02:00"
   },
   "channels": [
     {
@@ -713,9 +713,19 @@
           "title": "Stupid Diaper",
           "kind": "episode",
           "start_ms": 1797689227630,
-          "end_ms": 1797692812697,
+          "end_ms": 1797692828099,
           "start": "2026-12-19T16:07:07+02:00",
-          "end": "2026-12-19T17:06:52+02:00",
+          "end": "2026-12-19T17:07:08+02:00",
+          "show": "Traffic Light",
+          "year": 2014
+        },
+        {
+          "title": "Living with a Shift Manager",
+          "kind": "episode",
+          "start_ms": 1797692828099,
+          "end_ms": 1797693428099,
+          "start": "2026-12-19T17:07:08+02:00",
+          "end": "2026-12-19T17:17:08+02:00",
           "show": "Traffic Light",
           "year": 2014
         }
@@ -725,16 +735,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Wife",
-          "kind": "episode",
-          "start_ms": 1797517859977,
-          "end_ms": 1797519898701,
-          "start": "2026-12-17T16:30:59+02:00",
-          "end": "2026-12-17T17:04:58+02:00",
-          "show": "Seinfeld",
-          "year": 1994
-        },
         {
           "title": "The Shower Head",
           "kind": "episode",
@@ -1505,9 +1505,9 @@
           "title": "Seinfeld.S09E12.The.Reverse.People",
           "kind": "episode",
           "start_ms": 1797692435401,
-          "end_ms": 1797693035401,
+          "end_ms": 1797693842840,
           "start": "2026-12-19T17:00:35+02:00",
-          "end": "2026-12-19T17:10:35+02:00",
+          "end": "2026-12-19T17:24:02+02:00",
           "show": "Seinfeld",
           "year": 2007
         }
@@ -1663,9 +1663,9 @@
           "title": "Harry Potter and the Deathly Hallows: Part 1",
           "kind": "movie",
           "start_ms": 1797684922800,
-          "end_ms": 1797692579752,
+          "end_ms": 1797693269259,
           "start": "2026-12-19T14:55:22+02:00",
-          "end": "2026-12-19T17:02:59+02:00",
+          "end": "2026-12-19T17:14:29+02:00",
           "year": 2010
         }
       ]
@@ -1932,6 +1932,15 @@
           "end_ms": 1797692577258,
           "start": "2026-12-19T15:16:07+02:00",
           "end": "2026-12-19T17:02:57+02:00",
+          "year": 1998
+        },
+        {
+          "title": "Wrongfully Accused",
+          "kind": "movie",
+          "start_ms": 1797692577258,
+          "end_ms": 1797693177258,
+          "start": "2026-12-19T17:02:57+02:00",
+          "end": "2026-12-19T17:12:57+02:00",
           "year": 1998
         }
       ]
