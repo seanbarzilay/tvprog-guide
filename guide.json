@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-17T06:58:00+02:00",
-  "generated_at_ms": 1797483480911,
+  "generated_at": "2026-12-17T07:08:05+02:00",
+  "generated_at_ms": 1797484085393,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797483480720,
-    "end_ms": 1797656280720,
-    "start": "2026-12-17T06:58:00+02:00",
-    "end": "2026-12-19T06:58:00+02:00"
+    "start_ms": 1797484085222,
+    "end_ms": 1797656885222,
+    "start": "2026-12-17T07:08:05+02:00",
+    "end": "2026-12-19T07:08:05+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "I.M. What I.M.",
-          "kind": "episode",
-          "start_ms": 1797481829953,
-          "end_ms": 1797483630743,
-          "start": "2026-12-17T06:30:29+02:00",
-          "end": "2026-12-17T07:00:30+02:00",
-          "show": "The War at Home",
-          "year": 2005
-        },
         {
           "title": "High Crimes",
           "kind": "episode",
@@ -823,9 +813,19 @@
           "title": "Falafel Friend",
           "kind": "episode",
           "start_ms": 1797654845808,
-          "end_ms": 1797656782651,
+          "end_ms": 1797656827766,
           "start": "2026-12-19T06:34:05+02:00",
-          "end": "2026-12-19T07:06:22+02:00",
+          "end": "2026-12-19T07:07:07+02:00",
+          "show": "Traffic Light",
+          "year": 2011
+        },
+        {
+          "title": "Episode #3.12",
+          "kind": "episode",
+          "start_ms": 1797656827766,
+          "end_ms": 1797657427766,
+          "start": "2026-12-19T07:07:07+02:00",
+          "end": "2026-12-19T07:17:07+02:00",
           "show": "Traffic Light",
           "year": 2011
         }
@@ -835,16 +835,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "Seinfeld.S03E03.The.Dog",
-          "kind": "episode",
-          "start_ms": 1797481820021,
-          "end_ms": 1797483673801,
-          "start": "2026-12-17T06:30:20+02:00",
-          "end": "2026-12-17T07:01:13+02:00",
-          "show": "Seinfeld",
-          "year": 2007
-        },
         {
           "title": "The Library",
           "kind": "episode",
@@ -1645,11 +1635,21 @@
           "title": "The Boyfriend (2)",
           "kind": "episode",
           "start_ms": 1797654630116,
-          "end_ms": 1797656400000,
+          "end_ms": 1797656414976,
           "start": "2026-12-19T06:30:30+02:00",
-          "end": "2026-12-19T07:00:00+02:00",
+          "end": "2026-12-19T07:00:14+02:00",
           "show": "Seinfeld",
           "year": 1992
+        },
+        {
+          "title": "Seinfeld.S04E03-4.The.Pitch.and.The.Ticket",
+          "kind": "episode",
+          "start_ms": 1797656414976,
+          "end_ms": 1797657014976,
+          "start": "2026-12-19T07:00:14+02:00",
+          "end": "2026-12-19T07:10:14+02:00",
+          "show": "Seinfeld",
+          "year": 2007
         }
       ]
     },
@@ -1803,9 +1803,9 @@
           "title": "Harry Potter and the Goblet of Fire",
           "kind": "movie",
           "start_ms": 1797652925381,
-          "end_ms": 1797656356903,
+          "end_ms": 1797657024387,
           "start": "2026-12-19T06:02:05+02:00",
-          "end": "2026-12-19T06:59:16+02:00",
+          "end": "2026-12-19T07:10:24+02:00",
           "year": 2005
         }
       ]
@@ -1814,15 +1814,6 @@
       "number": 124,
       "name": "Slapstick Movies",
       "programs": [
-        {
-          "title": "The Kid",
-          "kind": "movie",
-          "start_ms": 1797480045081,
-          "end_ms": 1797483769245,
-          "start": "2026-12-17T06:00:45+02:00",
-          "end": "2026-12-17T07:02:49+02:00",
-          "year": 1921
-        },
         {
           "title": "The Pink Panther",
           "kind": "movie",
@@ -2069,9 +2060,9 @@
           "title": "Happy Gilmore",
           "kind": "movie",
           "start_ms": 1797652815048,
-          "end_ms": 1797656292191,
+          "end_ms": 1797656892191,
           "start": "2026-12-19T06:00:15+02:00",
-          "end": "2026-12-19T06:58:12+02:00",
+          "end": "2026-12-19T07:08:12+02:00",
           "year": 1996
         }
       ]
