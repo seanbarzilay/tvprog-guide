@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-17T21:54:35+02:00",
-  "generated_at_ms": 1797537275406,
+  "generated_at": "2026-12-17T22:04:39+02:00",
+  "generated_at_ms": 1797537879623,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797537275223,
-    "end_ms": 1797710075223,
-    "start": "2026-12-17T21:54:35+02:00",
-    "end": "2026-12-19T21:54:35+02:00"
+    "start_ms": 1797537879466,
+    "end_ms": 1797710679466,
+    "start": "2026-12-17T22:04:39+02:00",
+    "end": "2026-12-19T22:04:39+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Love is Blind",
-          "kind": "episode",
-          "start_ms": 1797535814907,
-          "end_ms": 1797537844019,
-          "start": "2026-12-17T21:30:14+02:00",
-          "end": "2026-12-17T22:04:04+02:00",
-          "show": "The War at Home",
-          "year": 2006
-        },
         {
           "title": "Out & In",
           "kind": "episode",
@@ -683,9 +673,9 @@
           "title": "I.M. What I.M.",
           "kind": "episode",
           "start_ms": 1797709027630,
-          "end_ms": 1797710419919,
+          "end_ms": 1797710812697,
           "start": "2026-12-19T21:37:07+02:00",
-          "end": "2026-12-19T22:00:19+02:00",
+          "end": "2026-12-19T22:06:52+02:00",
           "show": "The War at Home",
           "year": 2005
         }
@@ -695,16 +685,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Smelly Car",
-          "kind": "episode",
-          "start_ms": 1797535845014,
-          "end_ms": 1797537660191,
-          "start": "2026-12-17T21:30:45+02:00",
-          "end": "2026-12-17T22:01:00+02:00",
-          "show": "Seinfeld",
-          "year": 1993
-        },
         {
           "title": "The Non-Fat Yogurt",
           "kind": "episode",
@@ -1455,9 +1435,9 @@
           "title": "The Bottle Deposit (1) / The Bottle Deposit (2)",
           "kind": "episode",
           "start_ms": 1797708647697,
-          "end_ms": 1797710621542,
+          "end_ms": 1797710712235,
           "start": "2026-12-19T21:30:47+02:00",
-          "end": "2026-12-19T22:03:41+02:00",
+          "end": "2026-12-19T22:05:12+02:00",
           "show": "Seinfeld",
           "year": 1996
         }
@@ -1613,9 +1593,9 @@
           "title": "Fantastic Beasts and Where to Find Them",
           "kind": "movie",
           "start_ms": 1797704672258,
-          "end_ms": 1797710192085,
+          "end_ms": 1797710921297,
           "start": "2026-12-19T20:24:32+02:00",
-          "end": "2026-12-19T21:56:32+02:00",
+          "end": "2026-12-19T22:08:41+02:00",
           "year": 2016
         }
       ]
@@ -1879,9 +1859,9 @@
           "title": "Scary Movie",
           "kind": "movie",
           "start_ms": 1797705691550,
-          "end_ms": 1797710595363,
+          "end_ms": 1797710695572,
           "start": "2026-12-19T20:41:31+02:00",
-          "end": "2026-12-19T22:03:15+02:00",
+          "end": "2026-12-19T22:04:55+02:00",
           "year": 2000
         }
       ]
