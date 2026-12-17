@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-17T23:25:15+02:00",
-  "generated_at_ms": 1797542715213,
+  "generated_at": "2026-12-17T23:35:19+02:00",
+  "generated_at_ms": 1797543319665,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797542714994,
-    "end_ms": 1797715514994,
-    "start": "2026-12-17T23:25:14+02:00",
-    "end": "2026-12-19T23:25:14+02:00"
+    "start_ms": 1797543319474,
+    "end_ms": 1797716119474,
+    "start": "2026-12-17T23:35:19+02:00",
+    "end": "2026-12-19T23:35:19+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "It's Not Easy Being Green",
-          "kind": "episode",
-          "start_ms": 1797541443955,
-          "end_ms": 1797543259059,
-          "start": "2026-12-17T23:04:03+02:00",
-          "end": "2026-12-17T23:34:19+02:00",
-          "show": "The War at Home",
-          "year": 2007
-        },
         {
           "title": "A Lower-Middle-Upper-Middle-Class Problem",
           "kind": "episode",
@@ -683,9 +673,9 @@
           "title": "Like a Virgin",
           "kind": "episode",
           "start_ms": 1797714442882,
-          "end_ms": 1797715880797,
+          "end_ms": 1797716212697,
           "start": "2026-12-19T23:07:22+02:00",
-          "end": "2026-12-19T23:31:20+02:00",
+          "end": "2026-12-19T23:36:52+02:00",
           "show": "The War at Home",
           "year": 2005
         }
@@ -695,16 +685,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Shower Head",
-          "kind": "episode",
-          "start_ms": 1797541260033,
-          "end_ms": 1797543045059,
-          "start": "2026-12-17T23:01:00+02:00",
-          "end": "2026-12-17T23:30:45+02:00",
-          "show": "Seinfeld",
-          "year": 1996
-        },
         {
           "title": "The Friars Club",
           "kind": "episode",
@@ -1445,11 +1425,21 @@
           "title": "Seinfeld.S09E12.The.Reverse.People",
           "kind": "episode",
           "start_ms": 1797714062801,
-          "end_ms": 1797715832892,
+          "end_ms": 1797715979493,
           "start": "2026-12-19T23:01:02+02:00",
-          "end": "2026-12-19T23:30:32+02:00",
+          "end": "2026-12-19T23:32:59+02:00",
           "show": "Seinfeld",
           "year": 2007
+        },
+        {
+          "title": "The Bookstore",
+          "kind": "episode",
+          "start_ms": 1797715979493,
+          "end_ms": 1797716579493,
+          "start": "2026-12-19T23:32:59+02:00",
+          "end": "2026-12-19T23:42:59+02:00",
+          "show": "Seinfeld",
+          "year": 1998
         }
       ]
     },
@@ -1457,15 +1447,6 @@
       "number": 123,
       "name": "Harry Potter",
       "programs": [
-        {
-          "title": "Harry Potter and the Half-Blood Prince",
-          "kind": "movie",
-          "start_ms": 1797532887014,
-          "end_ms": 1797543053999,
-          "start": "2026-12-17T20:41:27+02:00",
-          "end": "2026-12-17T23:30:53+02:00",
-          "year": 2009
-        },
         {
           "title": "Harry Potter and the Deathly Hallows: Part 1",
           "kind": "movie",
@@ -1612,9 +1593,9 @@
           "title": "Fantastic Beasts: The Crimes of Grindelwald",
           "kind": "movie",
           "start_ms": 1797714223351,
-          "end_ms": 1797715557916,
+          "end_ms": 1797716252634,
           "start": "2026-12-19T23:03:43+02:00",
-          "end": "2026-12-19T23:25:57+02:00",
+          "end": "2026-12-19T23:37:32+02:00",
           "year": 2018
         }
       ]
@@ -1878,9 +1859,9 @@
           "title": "Rat Race",
           "kind": "movie",
           "start_ms": 1797711968136,
-          "end_ms": 1797716040588,
+          "end_ms": 1797716140047,
           "start": "2026-12-19T22:26:08+02:00",
-          "end": "2026-12-19T23:34:00+02:00",
+          "end": "2026-12-19T23:35:40+02:00",
           "year": 2001
         }
       ]
