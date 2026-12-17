@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-17T09:59:21+02:00",
-  "generated_at_ms": 1797494361648,
+  "generated_at": "2026-12-17T10:09:25+02:00",
+  "generated_at_ms": 1797494965913,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797494361470,
-    "end_ms": 1797667161470,
-    "start": "2026-12-17T09:59:21+02:00",
-    "end": "2026-12-19T09:59:21+02:00"
+    "start_ms": 1797494965717,
+    "end_ms": 1797667765717,
+    "start": "2026-12-17T10:09:25+02:00",
+    "end": "2026-12-19T10:09:25+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "The Empire Spanks Back",
-          "kind": "episode",
-          "start_ms": 1797492614933,
-          "end_ms": 1797494429836,
-          "start": "2026-12-17T09:30:14+02:00",
-          "end": "2026-12-17T10:00:29+02:00",
-          "show": "The War at Home",
-          "year": 2005
-        },
         {
           "title": "Dave Get Your Gun",
           "kind": "episode",
@@ -793,9 +783,19 @@
           "title": "Reducing Arrivals",
           "kind": "episode",
           "start_ms": 1797664027865,
-          "end_ms": 1797667612697,
+          "end_ms": 1797667627566,
           "start": "2026-12-19T09:07:07+02:00",
-          "end": "2026-12-19T10:06:52+02:00",
+          "end": "2026-12-19T10:07:07+02:00",
+          "show": "Traffic Light",
+          "year": 2014
+        },
+        {
+          "title": "Cigarette Break",
+          "kind": "episode",
+          "start_ms": 1797667627566,
+          "end_ms": 1797668227566,
+          "start": "2026-12-19T10:07:07+02:00",
+          "end": "2026-12-19T10:17:07+02:00",
           "show": "Traffic Light",
           "year": 2014
         }
@@ -805,16 +805,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Smelly Car",
-          "kind": "episode",
-          "start_ms": 1797492725521,
-          "end_ms": 1797494416880,
-          "start": "2026-12-17T09:32:05+02:00",
-          "end": "2026-12-17T10:00:16+02:00",
-          "show": "Seinfeld",
-          "year": 1993
-        },
         {
           "title": "The Non-Fat Yogurt",
           "kind": "episode",
@@ -1605,9 +1595,9 @@
           "title": "The Bottle Deposit (1) / The Bottle Deposit (2)",
           "kind": "episode",
           "start_ms": 1797665414976,
-          "end_ms": 1797667424597,
+          "end_ms": 1797668106335,
           "start": "2026-12-19T09:30:14+02:00",
-          "end": "2026-12-19T10:03:44+02:00",
+          "end": "2026-12-19T10:15:06+02:00",
           "show": "Seinfeld",
           "year": 1996
         }
@@ -1763,9 +1753,9 @@
           "title": "Harry Potter and the Order of the Phoenix",
           "kind": "movie",
           "start_ms": 1797664127797,
-          "end_ms": 1797667519983,
+          "end_ms": 1797668205862,
           "start": "2026-12-19T09:08:47+02:00",
-          "end": "2026-12-19T10:05:19+02:00",
+          "end": "2026-12-19T10:16:45+02:00",
           "year": 2007
         }
       ]
@@ -2029,9 +2019,9 @@
           "title": "Spy Hard",
           "kind": "movie",
           "start_ms": 1797667047488,
-          "end_ms": 1797667647488,
+          "end_ms": 1797667788985,
           "start": "2026-12-19T09:57:27+02:00",
-          "end": "2026-12-19T10:07:27+02:00",
+          "end": "2026-12-19T10:09:48+02:00",
           "year": 1996
         }
       ]
