@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-17T08:58:54+02:00",
-  "generated_at_ms": 1797490734664,
+  "generated_at": "2026-12-17T09:08:59+02:00",
+  "generated_at_ms": 1797491339150,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797490734481,
-    "end_ms": 1797663534481,
-    "start": "2026-12-17T08:58:54+02:00",
-    "end": "2026-12-19T08:58:54+02:00"
+    "start_ms": 1797491338969,
+    "end_ms": 1797664138969,
+    "start": "2026-12-17T09:08:58+02:00",
+    "end": "2026-12-19T09:08:58+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "The Bigger They Come",
-          "kind": "episode",
-          "start_ms": 1797489030185,
-          "end_ms": 1797490814805,
-          "start": "2026-12-17T08:30:30+02:00",
-          "end": "2026-12-17T09:00:14+02:00",
-          "show": "The War at Home",
-          "year": 2005
-        },
         {
           "title": "Cheers",
           "kind": "episode",
@@ -803,9 +793,19 @@
           "title": "The Ferret",
           "kind": "episode",
           "start_ms": 1797660428904,
-          "end_ms": 1797664012697,
+          "end_ms": 1797664027865,
           "start": "2026-12-19T08:07:08+02:00",
-          "end": "2026-12-19T09:06:52+02:00",
+          "end": "2026-12-19T09:07:07+02:00",
+          "show": "Traffic Light",
+          "year": 2014
+        },
+        {
+          "title": "Reducing Arrivals",
+          "kind": "episode",
+          "start_ms": 1797664027865,
+          "end_ms": 1797664627865,
+          "start": "2026-12-19T09:07:07+02:00",
+          "end": "2026-12-19T09:17:07+02:00",
           "show": "Traffic Light",
           "year": 2014
         }
@@ -815,16 +815,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Implant",
-          "kind": "episode",
-          "start_ms": 1797489125001,
-          "end_ms": 1797490891901,
-          "start": "2026-12-17T08:32:05+02:00",
-          "end": "2026-12-17T09:01:31+02:00",
-          "show": "Seinfeld",
-          "year": 1993
-        },
         {
           "title": "The Junior Mint",
           "kind": "episode",
@@ -1615,11 +1605,21 @@
           "title": "The Scofflaw",
           "kind": "episode",
           "start_ms": 1797661814549,
-          "end_ms": 1797663600000,
+          "end_ms": 1797663629930,
           "start": "2026-12-19T08:30:14+02:00",
-          "end": "2026-12-19T09:00:00+02:00",
+          "end": "2026-12-19T09:00:29+02:00",
           "show": "Seinfeld",
           "year": 1995
+        },
+        {
+          "title": "Seinfeld.S07E01.The.Engagement",
+          "kind": "episode",
+          "start_ms": 1797663629930,
+          "end_ms": 1797664229930,
+          "start": "2026-12-19T09:00:29+02:00",
+          "end": "2026-12-19T09:10:29+02:00",
+          "show": "Seinfeld",
+          "year": 2007
         }
       ]
     },
@@ -1627,15 +1627,6 @@
       "number": 123,
       "name": "Harry Potter",
       "programs": [
-        {
-          "title": "Harry Potter and the Philosopher's Stone",
-          "kind": "movie",
-          "start_ms": 1797480026461,
-          "end_ms": 1797490777312,
-          "start": "2026-12-17T06:00:26+02:00",
-          "end": "2026-12-17T08:59:37+02:00",
-          "year": 2001
-        },
         {
           "title": "Harry Potter and the Chamber of Secrets",
           "kind": "movie",
@@ -1773,10 +1764,19 @@
           "title": "Harry Potter and the Goblet of Fire",
           "kind": "movie",
           "start_ms": 1797652925381,
-          "end_ms": 1797663536802,
+          "end_ms": 1797664127797,
           "start": "2026-12-19T06:02:05+02:00",
-          "end": "2026-12-19T08:58:56+02:00",
+          "end": "2026-12-19T09:08:47+02:00",
           "year": 2005
+        },
+        {
+          "title": "Harry Potter and the Order of the Phoenix",
+          "kind": "movie",
+          "start_ms": 1797664127797,
+          "end_ms": 1797664727797,
+          "start": "2026-12-19T09:08:47+02:00",
+          "end": "2026-12-19T09:18:47+02:00",
+          "year": 2007
         }
       ]
     },
@@ -2039,9 +2039,9 @@
           "title": "Kingpin",
           "kind": "movie",
           "start_ms": 1797659196215,
-          "end_ms": 1797663853825,
+          "end_ms": 1797664533777,
           "start": "2026-12-19T07:46:36+02:00",
-          "end": "2026-12-19T09:04:13+02:00",
+          "end": "2026-12-19T09:15:33+02:00",
           "year": 1996
         }
       ]
