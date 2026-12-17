@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-17T12:00:14+02:00",
-  "generated_at_ms": 1797501614623,
+  "generated_at": "2026-12-17T12:10:18+02:00",
+  "generated_at_ms": 1797502218922,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797501614466,
-    "end_ms": 1797674414466,
-    "start": "2026-12-17T12:00:14+02:00",
-    "end": "2026-12-19T12:00:14+02:00"
+    "start_ms": 1797502218730,
+    "end_ms": 1797675018730,
+    "start": "2026-12-17T12:10:18+02:00",
+    "end": "2026-12-19T12:10:18+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Gimme A Break",
-          "kind": "episode",
-          "start_ms": 1797499918421,
-          "end_ms": 1797501614766,
-          "start": "2026-12-17T11:31:58+02:00",
-          "end": "2026-12-17T12:00:14+02:00",
-          "show": "The War at Home",
-          "year": 2006
-        },
         {
           "title": "Three's Company",
           "kind": "episode",
@@ -773,9 +763,19 @@
           "title": "Sex Because We Have To",
           "kind": "episode",
           "start_ms": 1797671227766,
-          "end_ms": 1797674812697,
+          "end_ms": 1797674828695,
           "start": "2026-12-19T11:07:07+02:00",
-          "end": "2026-12-19T12:06:52+02:00",
+          "end": "2026-12-19T12:07:08+02:00",
+          "show": "Traffic Light",
+          "year": 2014
+        },
+        {
+          "title": "Bad Luck Hagit",
+          "kind": "episode",
+          "start_ms": 1797674828695,
+          "end_ms": 1797675428695,
+          "start": "2026-12-19T12:07:08+02:00",
+          "end": "2026-12-19T12:17:08+02:00",
           "show": "Traffic Light",
           "year": 2014
         }
@@ -785,16 +785,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Friars Club",
-          "kind": "episode",
-          "start_ms": 1797499829973,
-          "end_ms": 1797501629909,
-          "start": "2026-12-17T11:30:29+02:00",
-          "end": "2026-12-17T12:00:29+02:00",
-          "show": "Seinfeld",
-          "year": 1996
-        },
         {
           "title": "Male Unbonding",
           "kind": "episode",
@@ -1580,6 +1570,16 @@
           "end": "2026-12-19T12:00:40+02:00",
           "show": "Seinfeld",
           "year": 1998
+        },
+        {
+          "title": "The Revenge",
+          "kind": "episode",
+          "start_ms": 1797674440124,
+          "end_ms": 1797675040124,
+          "start": "2026-12-19T12:00:40+02:00",
+          "end": "2026-12-19T12:10:40+02:00",
+          "show": "Seinfeld",
+          "year": 1991
         }
       ]
     },
@@ -1587,15 +1587,6 @@
       "number": 123,
       "name": "Harry Potter",
       "programs": [
-        {
-          "title": "Harry Potter and the Chamber of Secrets",
-          "kind": "movie",
-          "start_ms": 1797490777312,
-          "end_ms": 1797502034656,
-          "start": "2026-12-17T08:59:37+02:00",
-          "end": "2026-12-17T12:07:14+02:00",
-          "year": 2002
-        },
         {
           "title": "Harry Potter and the Prisoner of Azkaban",
           "kind": "movie",
@@ -1742,9 +1733,9 @@
           "title": "Harry Potter and the Half-Blood Prince",
           "kind": "movie",
           "start_ms": 1797674089696,
-          "end_ms": 1797674689696,
+          "end_ms": 1797675420839,
           "start": "2026-12-19T11:54:49+02:00",
-          "end": "2026-12-19T12:04:49+02:00",
+          "end": "2026-12-19T12:17:00+02:00",
           "year": 2009
         }
       ]
@@ -2008,9 +1999,9 @@
           "title": "The Nutty Professor",
           "kind": "movie",
           "start_ms": 1797672731215,
-          "end_ms": 1797674766933,
+          "end_ms": 1797675471788,
           "start": "2026-12-19T11:32:11+02:00",
-          "end": "2026-12-19T12:06:06+02:00",
+          "end": "2026-12-19T12:17:51+02:00",
           "year": 1996
         }
       ]
