@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-18T06:28:21+02:00",
-  "generated_at_ms": 1797568101656,
+  "generated_at": "2026-12-18T06:38:26+02:00",
+  "generated_at_ms": 1797568706131,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797568101473,
-    "end_ms": 1797740901473,
-    "start": "2026-12-18T06:28:21+02:00",
-    "end": "2026-12-20T06:28:21+02:00"
+    "start_ms": 1797568705968,
+    "end_ms": 1797741505968,
+    "start": "2026-12-18T06:38:25+02:00",
+    "end": "2026-12-20T06:38:25+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Pilot",
-          "kind": "episode",
-          "start_ms": 1797566431045,
-          "end_ms": 1797568229953,
-          "start": "2026-12-18T06:00:31+02:00",
-          "end": "2026-12-18T06:30:29+02:00",
-          "show": "The War at Home",
-          "year": 2005
-        },
         {
           "title": "I.M. What I.M.",
           "kind": "episode",
@@ -823,9 +813,19 @@
           "title": "Test at Shlomi",
           "kind": "episode",
           "start_ms": 1797739215040,
-          "end_ms": 1797741155920,
+          "end_ms": 1797741245808,
           "start": "2026-12-20T06:00:15+02:00",
-          "end": "2026-12-20T06:32:35+02:00",
+          "end": "2026-12-20T06:34:05+02:00",
+          "show": "Traffic Light",
+          "year": 2011
+        },
+        {
+          "title": "Falafel Friend",
+          "kind": "episode",
+          "start_ms": 1797741245808,
+          "end_ms": 1797741845808,
+          "start": "2026-12-20T06:34:05+02:00",
+          "end": "2026-12-20T06:44:05+02:00",
           "show": "Traffic Light",
           "year": 2011
         }
@@ -835,16 +835,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Stock Tip",
-          "kind": "episode",
-          "start_ms": 1797566530201,
-          "end_ms": 1797568220021,
-          "start": "2026-12-18T06:02:10+02:00",
-          "end": "2026-12-18T06:30:20+02:00",
-          "show": "Seinfeld",
-          "year": 1990
-        },
         {
           "title": "Seinfeld.S02E01.The.Ex-Girlfriend",
           "kind": "episode",
@@ -1575,9 +1565,19 @@
           "title": "Seinfeld.S01E01.The.Seinfeld.Chronicles",
           "kind": "episode",
           "start_ms": 1797739221267,
-          "end_ms": 1797741006291,
+          "end_ms": 1797741036179,
           "start": "2026-12-20T06:00:21+02:00",
-          "end": "2026-12-20T06:30:06+02:00",
+          "end": "2026-12-20T06:30:36+02:00",
+          "show": "Seinfeld",
+          "year": 2007
+        },
+        {
+          "title": "Seinfeld.S01E03.The.Stake.Out",
+          "kind": "episode",
+          "start_ms": 1797741036179,
+          "end_ms": 1797741636179,
+          "start": "2026-12-20T06:30:36+02:00",
+          "end": "2026-12-20T06:40:36+02:00",
           "show": "Seinfeld",
           "year": 2007
         }
@@ -1733,9 +1733,9 @@
           "title": "Harry Potter and the Goblet of Fire",
           "kind": "movie",
           "start_ms": 1797739325381,
-          "end_ms": 1797741336150,
+          "end_ms": 1797742070311,
           "start": "2026-12-20T06:02:05+02:00",
-          "end": "2026-12-20T06:35:36+02:00",
+          "end": "2026-12-20T06:47:50+02:00",
           "year": 2005
         }
       ]
@@ -1999,9 +1999,9 @@
           "title": "Happy Gilmore",
           "kind": "movie",
           "start_ms": 1797739215048,
-          "end_ms": 1797741216172,
+          "end_ms": 1797741885492,
           "start": "2026-12-20T06:00:15+02:00",
-          "end": "2026-12-20T06:33:36+02:00",
+          "end": "2026-12-20T06:44:45+02:00",
           "year": 1996
         }
       ]
