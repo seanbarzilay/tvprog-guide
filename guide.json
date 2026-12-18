@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-18T10:50:18+02:00",
-  "generated_at_ms": 1797583818148,
+  "generated_at": "2026-12-18T11:00:22+02:00",
+  "generated_at_ms": 1797584422647,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797583817969,
-    "end_ms": 1797756617969,
-    "start": "2026-12-18T10:50:17+02:00",
-    "end": "2026-12-20T10:50:17+02:00"
+    "start_ms": 1797584422477,
+    "end_ms": 1797757222477,
+    "start": "2026-12-18T11:00:22+02:00",
+    "end": "2026-12-20T11:00:22+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Breaking Up Is Hard to Do",
-          "kind": "episode",
-          "start_ms": 1797582614933,
-          "end_ms": 1797584414976,
-          "start": "2026-12-18T10:30:14+02:00",
-          "end": "2026-12-18T11:00:14+02:00",
-          "show": "The War at Home",
-          "year": 2005
-        },
         {
           "title": "It's a Living",
           "kind": "episode",
@@ -1505,9 +1495,9 @@
           "title": "Seinfeld.S02E03.The.Busboy",
           "kind": "episode",
           "start_ms": 1797755450096,
-          "end_ms": 1797756922432,
+          "end_ms": 1797757235227,
           "start": "2026-12-20T10:30:50+02:00",
-          "end": "2026-12-20T10:55:22+02:00",
+          "end": "2026-12-20T11:00:35+02:00",
           "show": "Seinfeld",
           "year": 2007
         }
@@ -1663,9 +1653,9 @@
           "title": "Harry Potter and the Order of the Phoenix",
           "kind": "movie",
           "start_ms": 1797750527797,
-          "end_ms": 1797756728267,
+          "end_ms": 1797757398459,
           "start": "2026-12-20T09:08:47+02:00",
-          "end": "2026-12-20T10:52:08+02:00",
+          "end": "2026-12-20T11:03:18+02:00",
           "year": 2007
         }
       ]
@@ -1929,9 +1919,9 @@
           "title": "Spy Hard",
           "kind": "movie",
           "start_ms": 1797753446977,
-          "end_ms": 1797756916935,
+          "end_ms": 1797757611850,
           "start": "2026-12-20T09:57:26+02:00",
-          "end": "2026-12-20T10:55:16+02:00",
+          "end": "2026-12-20T11:06:51+02:00",
           "year": 1996
         }
       ]
