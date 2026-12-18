@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-18T14:21:48+02:00",
-  "generated_at_ms": 1797596508691,
+  "generated_at": "2026-12-18T14:31:56+02:00",
+  "generated_at_ms": 1797597116490,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797596508494,
-    "end_ms": 1797769308494,
-    "start": "2026-12-18T14:21:48+02:00",
-    "end": "2026-12-20T14:21:48+02:00"
+    "start_ms": 1797597116298,
+    "end_ms": 1797769916298,
+    "start": "2026-12-18T14:31:56+02:00",
+    "end": "2026-12-20T14:31:56+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "The 17 Year Itch",
-          "kind": "episode",
-          "start_ms": 1797595215069,
-          "end_ms": 1797597030116,
-          "start": "2026-12-18T14:00:15+02:00",
-          "end": "2026-12-18T14:30:30+02:00",
-          "show": "The War at Home",
-          "year": 2006
-        },
         {
           "title": "13 Going On $30,000",
           "kind": "episode",
@@ -753,9 +743,9 @@
           "title": "The Sausage",
           "kind": "episode",
           "start_ms": 1797768428313,
-          "end_ms": 1797769772662,
+          "end_ms": 1797770481580,
           "start": "2026-12-20T14:07:08+02:00",
-          "end": "2026-12-20T14:29:32+02:00",
+          "end": "2026-12-20T14:41:21+02:00",
           "show": "Traffic Light",
           "year": 2014
         }
@@ -765,16 +755,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Visa",
-          "kind": "episode",
-          "start_ms": 1797595215168,
-          "end_ms": 1797597030603,
-          "start": "2026-12-18T14:00:15+02:00",
-          "end": "2026-12-18T14:30:30+02:00",
-          "show": "Seinfeld",
-          "year": 1993
-        },
         {
           "title": "The Junior Mint",
           "kind": "episode",
@@ -1475,9 +1455,19 @@
           "title": "Seinfeld.S06E01.The.Chaperone",
           "kind": "episode",
           "start_ms": 1797768036337,
-          "end_ms": 1797769414262,
+          "end_ms": 1797769836267,
           "start": "2026-12-20T14:00:36+02:00",
-          "end": "2026-12-20T14:23:34+02:00",
+          "end": "2026-12-20T14:30:36+02:00",
+          "show": "Seinfeld",
+          "year": 2007
+        },
+        {
+          "title": "Seinfeld.S06E03.The.Pledge.Drive",
+          "kind": "episode",
+          "start_ms": 1797769836267,
+          "end_ms": 1797770436267,
+          "start": "2026-12-20T14:30:36+02:00",
+          "end": "2026-12-20T14:40:36+02:00",
           "show": "Seinfeld",
           "year": 2007
         }
@@ -1633,9 +1623,9 @@
           "title": "Harry Potter and the Half-Blood Prince",
           "kind": "movie",
           "start_ms": 1797760489696,
-          "end_ms": 1797769483850,
+          "end_ms": 1797770174104,
           "start": "2026-12-20T11:54:49+02:00",
-          "end": "2026-12-20T14:24:43+02:00",
+          "end": "2026-12-20T14:36:14+02:00",
           "year": 2009
         }
       ]
@@ -1899,9 +1889,9 @@
           "title": "Austin Powers: International Man of Mystery",
           "kind": "movie",
           "start_ms": 1797765884844,
-          "end_ms": 1797769402773,
+          "end_ms": 1797770002773,
           "start": "2026-12-20T13:24:44+02:00",
-          "end": "2026-12-20T14:23:22+02:00",
+          "end": "2026-12-20T14:33:22+02:00",
           "year": 1997
         }
       ]
