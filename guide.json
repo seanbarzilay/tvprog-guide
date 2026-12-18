@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-18T13:31:29+02:00",
-  "generated_at_ms": 1797593489416,
+  "generated_at": "2026-12-18T13:41:33+02:00",
+  "generated_at_ms": 1797594093925,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797593489225,
-    "end_ms": 1797766289225,
-    "start": "2026-12-18T13:31:29+02:00",
-    "end": "2026-12-20T13:31:29+02:00"
+    "start_ms": 1797594093731,
+    "end_ms": 1797766893731,
+    "start": "2026-12-18T13:41:33+02:00",
+    "end": "2026-12-20T13:41:33+02:00"
   },
   "channels": [
     {
@@ -753,9 +753,9 @@
           "title": "An Operation in Gaza",
           "kind": "episode",
           "start_ms": 1797764827737,
-          "end_ms": 1797766872565,
+          "end_ms": 1797766977100,
           "start": "2026-12-20T13:07:07+02:00",
-          "end": "2026-12-20T13:41:12+02:00",
+          "end": "2026-12-20T13:42:57+02:00",
           "show": "Traffic Light",
           "year": 2014
         }
@@ -765,16 +765,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Watch",
-          "kind": "episode",
-          "start_ms": 1797591615046,
-          "end_ms": 1797593499321,
-          "start": "2026-12-18T13:00:15+02:00",
-          "end": "2026-12-18T13:31:39+02:00",
-          "show": "Seinfeld",
-          "year": 1992
-        },
         {
           "title": "The Opera",
           "kind": "episode",
@@ -1480,6 +1470,16 @@
           "end": "2026-12-20T13:32:36+02:00",
           "show": "Seinfeld",
           "year": 1992
+        },
+        {
+          "title": "The Opposite",
+          "kind": "episode",
+          "start_ms": 1797766356692,
+          "end_ms": 1797766956692,
+          "start": "2026-12-20T13:32:36+02:00",
+          "end": "2026-12-20T13:42:36+02:00",
+          "show": "Seinfeld",
+          "year": 1994
         }
       ]
     },
@@ -1633,9 +1633,9 @@
           "title": "Harry Potter and the Half-Blood Prince",
           "kind": "movie",
           "start_ms": 1797760489696,
-          "end_ms": 1797766672686,
+          "end_ms": 1797767404988,
           "start": "2026-12-20T11:54:49+02:00",
-          "end": "2026-12-20T13:37:52+02:00",
+          "end": "2026-12-20T13:50:04+02:00",
           "year": 2009
         }
       ]
@@ -1644,15 +1644,6 @@
       "number": 124,
       "name": "Slapstick Movies",
       "programs": [
-        {
-          "title": "The Return of the Pink Panther",
-          "kind": "movie",
-          "start_ms": 1797585307204,
-          "end_ms": 1797593529921,
-          "start": "2026-12-18T11:15:07+02:00",
-          "end": "2026-12-18T13:32:09+02:00",
-          "year": 1975
-        },
         {
           "title": "The Pink Panther Strikes Again",
           "kind": "movie",
@@ -1908,9 +1899,9 @@
           "title": "Austin Powers: International Man of Mystery",
           "kind": "movie",
           "start_ms": 1797765884844,
-          "end_ms": 1797766484844,
+          "end_ms": 1797767174119,
           "start": "2026-12-20T13:24:44+02:00",
-          "end": "2026-12-20T13:34:44+02:00",
+          "end": "2026-12-20T13:46:14+02:00",
           "year": 1997
         }
       ]
