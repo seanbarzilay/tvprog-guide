@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-18T22:25:22+02:00",
-  "generated_at_ms": 1797625522942,
+  "generated_at": "2026-12-18T22:35:27+02:00",
+  "generated_at_ms": 1797626127417,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797625522717,
-    "end_ms": 1797798322717,
-    "start": "2026-12-18T22:25:22+02:00",
-    "end": "2026-12-20T22:25:22+02:00"
+    "start_ms": 1797626127218,
+    "end_ms": 1797798927218,
+    "start": "2026-12-18T22:35:27+02:00",
+    "end": "2026-12-20T22:35:27+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Out & In",
-          "kind": "episode",
-          "start_ms": 1797624244019,
-          "end_ms": 1797626044104,
-          "start": "2026-12-18T22:04:04+02:00",
-          "end": "2026-12-18T22:34:04+02:00",
-          "show": "The War at Home",
-          "year": 2007
-        },
         {
           "title": "Put on a Happy Face",
           "kind": "episode",
@@ -683,9 +673,9 @@
           "title": "High Crimes",
           "kind": "episode",
           "start_ms": 1797797227697,
-          "end_ms": 1797798634543,
+          "end_ms": 1797799012697,
           "start": "2026-12-20T22:07:07+02:00",
-          "end": "2026-12-20T22:30:34+02:00",
+          "end": "2026-12-20T22:36:52+02:00",
           "show": "The War at Home",
           "year": 2005
         }
@@ -695,16 +685,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Soup",
-          "kind": "episode",
-          "start_ms": 1797624030046,
-          "end_ms": 1797625815998,
-          "start": "2026-12-18T22:00:30+02:00",
-          "end": "2026-12-18T22:30:15+02:00",
-          "show": "Seinfeld",
-          "year": 1994
-        },
         {
           "title": "The Race",
           "kind": "episode",
@@ -1405,9 +1385,19 @@
           "title": "The Parking Space",
           "kind": "episode",
           "start_ms": 1797796952812,
-          "end_ms": 1797798448868,
+          "end_ms": 1797798621160,
           "start": "2026-12-20T22:02:32+02:00",
-          "end": "2026-12-20T22:27:28+02:00",
+          "end": "2026-12-20T22:30:21+02:00",
+          "show": "Seinfeld",
+          "year": 1992
+        },
+        {
+          "title": "The Bubble Boy",
+          "kind": "episode",
+          "start_ms": 1797798621160,
+          "end_ms": 1797799221160,
+          "start": "2026-12-20T22:30:21+02:00",
+          "end": "2026-12-20T22:40:21+02:00",
           "show": "Seinfeld",
           "year": 1992
         }
@@ -1563,9 +1553,9 @@
           "title": "Fantastic Beasts and Where to Find Them",
           "kind": "movie",
           "start_ms": 1797791072245,
-          "end_ms": 1797798737564,
+          "end_ms": 1797799404492,
           "start": "2026-12-20T20:24:32+02:00",
-          "end": "2026-12-20T22:32:17+02:00",
+          "end": "2026-12-20T22:43:24+02:00",
           "year": 2016
         }
       ]
@@ -1829,10 +1819,19 @@
           "title": "Scary Movie",
           "kind": "movie",
           "start_ms": 1797792089439,
-          "end_ms": 1797798335979,
+          "end_ms": 1797798366025,
           "start": "2026-12-20T20:41:29+02:00",
-          "end": "2026-12-20T22:25:35+02:00",
+          "end": "2026-12-20T22:26:06+02:00",
           "year": 2000
+        },
+        {
+          "title": "Rat Race",
+          "kind": "movie",
+          "start_ms": 1797798366025,
+          "end_ms": 1797798966025,
+          "start": "2026-12-20T22:26:06+02:00",
+          "end": "2026-12-20T22:36:06+02:00",
+          "year": 2001
         }
       ]
     }
