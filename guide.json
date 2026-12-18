@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-18T01:56:21+02:00",
-  "generated_at_ms": 1797551781666,
+  "generated_at": "2026-12-18T02:06:26+02:00",
+  "generated_at_ms": 1797552386151,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797551781485,
-    "end_ms": 1797724581485,
-    "start": "2026-12-18T01:56:21+02:00",
-    "end": "2026-12-20T01:56:21+02:00"
+    "start_ms": 1797552385972,
+    "end_ms": 1797725185972,
+    "start": "2026-12-18T02:06:25+02:00",
+    "end": "2026-12-20T02:06:25+02:00"
   },
   "channels": [
     {
@@ -14,21 +14,11 @@
       "name": "Sitcoms (JP CMs)",
       "programs": [
         {
-          "title": "Take This Job and Bleep It",
-          "kind": "episode",
-          "start_ms": 1797550459287,
-          "end_ms": 1797551826336,
-          "start": "2026-12-18T01:34:19+02:00",
-          "end": "2026-12-18T01:57:06+02:00",
-          "show": "The War at Home",
-          "year": 2007
-        },
-        {
           "title": "Off air",
           "kind": "off",
-          "start_ms": 1797551826336,
+          "start_ms": 1797552300000,
           "end_ms": 1797566414848,
-          "start": "2026-12-18T01:57:06+02:00",
+          "start": "2026-12-18T02:05:00+02:00",
           "end": "2026-12-18T06:00:14+02:00"
         },
         {
@@ -683,11 +673,19 @@
           "title": "Breaking Up Is Hard to Do",
           "kind": "episode",
           "start_ms": 1797723383702,
-          "end_ms": 1797724816625,
+          "end_ms": 1797724831694,
           "start": "2026-12-20T01:36:23+02:00",
-          "end": "2026-12-20T02:00:16+02:00",
+          "end": "2026-12-20T02:00:31+02:00",
           "show": "The War at Home",
           "year": 2005
+        },
+        {
+          "title": "Off air",
+          "kind": "off",
+          "start_ms": 1797724831694,
+          "end_ms": 1797739200000,
+          "start": "2026-12-20T02:00:31+02:00",
+          "end": "2026-12-20T06:00:00+02:00"
         }
       ]
     },
@@ -696,21 +694,11 @@
       "name": "Seinfeld (JP CMs)",
       "programs": [
         {
-          "title": "The Good Samaritan",
-          "kind": "episode",
-          "start_ms": 1797550245078,
-          "end_ms": 1797551835233,
-          "start": "2026-12-18T01:30:45+02:00",
-          "end": "2026-12-18T01:57:15+02:00",
-          "show": "Seinfeld",
-          "year": 1992
-        },
-        {
           "title": "Off air",
           "kind": "off",
-          "start_ms": 1797551835233,
+          "start_ms": 1797552300000,
           "end_ms": 1797566459977,
-          "start": "2026-12-18T01:57:15+02:00",
+          "start": "2026-12-18T02:05:00+02:00",
           "end": "2026-12-18T06:00:59+02:00"
         },
         {
@@ -1435,11 +1423,19 @@
           "title": "Seinfeld.S04E03-4.The.Pitch.and.The.Ticket",
           "kind": "episode",
           "start_ms": 1797721247961,
-          "end_ms": 1797724800000,
+          "end_ms": 1797724375821,
           "start": "2026-12-20T01:00:47+02:00",
-          "end": "2026-12-20T02:00:00+02:00",
+          "end": "2026-12-20T01:52:55+02:00",
           "show": "Seinfeld",
           "year": 2007
+        },
+        {
+          "title": "Off air",
+          "kind": "off",
+          "start_ms": 1797724375821,
+          "end_ms": 1797726600000,
+          "start": "2026-12-20T01:52:55+02:00",
+          "end": "2026-12-20T02:30:00+02:00"
         }
       ]
     },
@@ -1448,20 +1444,11 @@
       "name": "Harry Potter",
       "programs": [
         {
-          "title": "Harry Potter and the Deathly Hallows: Part 1",
-          "kind": "movie",
-          "start_ms": 1797543053999,
-          "end_ms": 1797551819279,
-          "start": "2026-12-17T23:30:53+02:00",
-          "end": "2026-12-18T01:56:59+02:00",
-          "year": 2010
-        },
-        {
           "title": "Off air",
           "kind": "off",
-          "start_ms": 1797551819279,
+          "start_ms": 1797552300000,
           "end_ms": 1797566557772,
-          "start": "2026-12-18T01:56:59+02:00",
+          "start": "2026-12-18T02:05:00+02:00",
           "end": "2026-12-18T06:02:37+02:00"
         },
         {
@@ -1593,10 +1580,18 @@
           "title": "Fantastic Beasts: The Crimes of Grindelwald",
           "kind": "movie",
           "start_ms": 1797714223351,
-          "end_ms": 1797724800000,
+          "end_ms": 1797723708300,
           "start": "2026-12-19T23:03:43+02:00",
-          "end": "2026-12-20T02:00:00+02:00",
+          "end": "2026-12-20T01:41:48+02:00",
           "year": 2018
+        },
+        {
+          "title": "Off air",
+          "kind": "off",
+          "start_ms": 1797723708300,
+          "end_ms": 1797726600000,
+          "start": "2026-12-20T01:41:48+02:00",
+          "end": "2026-12-20T02:30:00+02:00"
         }
       ]
     },
@@ -1604,15 +1599,6 @@
       "number": 124,
       "name": "Slapstick Movies",
       "programs": [
-        {
-          "title": "Ernest Goes to Camp",
-          "kind": "movie",
-          "start_ms": 1797546464955,
-          "end_ms": 1797552127361,
-          "start": "2026-12-18T00:27:44+02:00",
-          "end": "2026-12-18T02:02:07+02:00",
-          "year": 1987
-        },
         {
           "title": "The Kid",
           "kind": "movie",
@@ -1859,10 +1845,19 @@
           "title": "Shaolin Soccer",
           "kind": "movie",
           "start_ms": 1797719587168,
-          "end_ms": 1797724784384,
+          "end_ms": 1797724814914,
           "start": "2026-12-20T00:33:07+02:00",
-          "end": "2026-12-20T01:59:44+02:00",
+          "end": "2026-12-20T02:00:14+02:00",
           "year": 2001
+        },
+        {
+          "title": "The Pink Panther Strikes Again",
+          "kind": "movie",
+          "start_ms": 1797724814914,
+          "end_ms": 1797725414914,
+          "start": "2026-12-20T02:00:14+02:00",
+          "end": "2026-12-20T02:10:14+02:00",
+          "year": 1976
         }
       ]
     }
