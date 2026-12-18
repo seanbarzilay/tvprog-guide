@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-18T16:52:57+02:00",
-  "generated_at_ms": 1797605577765,
+  "generated_at": "2026-12-18T17:03:01+02:00",
+  "generated_at_ms": 1797606181877,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797605577545,
-    "end_ms": 1797778377545,
-    "start": "2026-12-18T16:52:57+02:00",
-    "end": "2026-12-20T16:52:57+02:00"
+    "start_ms": 1797606181721,
+    "end_ms": 1797778981721,
+    "start": "2026-12-18T17:03:01+02:00",
+    "end": "2026-12-20T17:03:01+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Drive Me Crazy",
-          "kind": "episode",
-          "start_ms": 1797604215000,
-          "end_ms": 1797606014912,
-          "start": "2026-12-18T16:30:15+02:00",
-          "end": "2026-12-18T17:00:14+02:00",
-          "show": "The War at Home",
-          "year": 2006
-        },
         {
           "title": "Back to School",
           "kind": "episode",
@@ -1445,11 +1435,21 @@
           "title": "Seinfeld.S07E04.The.Wink",
           "kind": "episode",
           "start_ms": 1797777021272,
-          "end_ms": 1797778508808,
+          "end_ms": 1797778821693,
           "start": "2026-12-20T16:30:21+02:00",
-          "end": "2026-12-20T16:55:08+02:00",
+          "end": "2026-12-20T17:00:21+02:00",
           "show": "Seinfeld",
           "year": 2007
+        },
+        {
+          "title": "The Hot Tub",
+          "kind": "episode",
+          "start_ms": 1797778821693,
+          "end_ms": 1797779421693,
+          "start": "2026-12-20T17:00:21+02:00",
+          "end": "2026-12-20T17:10:21+02:00",
+          "show": "Seinfeld",
+          "year": 1995
         }
       ]
     },
@@ -1603,9 +1603,9 @@
           "title": "Harry Potter and the Deathly Hallows: Part 1",
           "kind": "movie",
           "start_ms": 1797771322780,
-          "end_ms": 1797778379732,
+          "end_ms": 1797779069239,
           "start": "2026-12-20T14:55:22+02:00",
-          "end": "2026-12-20T16:52:59+02:00",
+          "end": "2026-12-20T17:04:29+02:00",
           "year": 2010
         }
       ]
@@ -1869,9 +1869,18 @@
           "title": "The Waterboy",
           "kind": "movie",
           "start_ms": 1797772566928,
-          "end_ms": 1797778831610,
+          "end_ms": 1797778976167,
           "start": "2026-12-20T15:16:06+02:00",
-          "end": "2026-12-20T17:00:31+02:00",
+          "end": "2026-12-20T17:02:56+02:00",
+          "year": 1998
+        },
+        {
+          "title": "Wrongfully Accused",
+          "kind": "movie",
+          "start_ms": 1797778976167,
+          "end_ms": 1797779576167,
+          "start": "2026-12-20T17:02:56+02:00",
+          "end": "2026-12-20T17:12:56+02:00",
           "year": 1998
         }
       ]
