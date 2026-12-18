@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-18T17:53:24+02:00",
-  "generated_at_ms": 1797609204402,
+  "generated_at": "2026-12-18T18:03:28+02:00",
+  "generated_at_ms": 1797609808906,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797609204230,
-    "end_ms": 1797782004230,
-    "start": "2026-12-18T17:53:24+02:00",
-    "end": "2026-12-20T17:53:24+02:00"
+    "start_ms": 1797609808725,
+    "end_ms": 1797782608725,
+    "start": "2026-12-18T18:03:28+02:00",
+    "end": "2026-12-20T18:03:28+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Dream Crusher",
-          "kind": "episode",
-          "start_ms": 1797607830000,
-          "end_ms": 1797609615139,
-          "start": "2026-12-18T17:30:30+02:00",
-          "end": "2026-12-18T18:00:15+02:00",
-          "show": "The War at Home",
-          "year": 2006
-        },
         {
           "title": "Super Dave",
           "kind": "episode",
@@ -726,16 +716,6 @@
       "name": "Seinfeld (JP CMs)",
       "programs": [
         {
-          "title": "The Pie",
-          "kind": "episode",
-          "start_ms": 1797607997021,
-          "end_ms": 1797609614805,
-          "start": "2026-12-18T17:33:17+02:00",
-          "end": "2026-12-18T18:00:14+02:00",
-          "show": "Seinfeld",
-          "year": 1994
-        },
-        {
           "title": "The Stand-In",
           "kind": "episode",
           "start_ms": 1797609614805,
@@ -1435,9 +1415,19 @@
           "title": "The Caddy",
           "kind": "episode",
           "start_ms": 1797780621224,
-          "end_ms": 1797782065336,
+          "end_ms": 1797782456172,
           "start": "2026-12-20T17:30:21+02:00",
-          "end": "2026-12-20T17:54:25+02:00",
+          "end": "2026-12-20T18:00:56+02:00",
+          "show": "Seinfeld",
+          "year": 1996
+        },
+        {
+          "title": "The Calzone",
+          "kind": "episode",
+          "start_ms": 1797782456172,
+          "end_ms": 1797783056172,
+          "start": "2026-12-20T18:00:56+02:00",
+          "end": "2026-12-20T18:10:56+02:00",
           "show": "Seinfeld",
           "year": 1996
         }
@@ -1447,15 +1437,6 @@
       "number": 123,
       "name": "Harry Potter",
       "programs": [
-        {
-          "title": "Harry Potter and the Goblet of Fire",
-          "kind": "movie",
-          "start_ms": 1797598241912,
-          "end_ms": 1797609475389,
-          "start": "2026-12-18T14:50:41+02:00",
-          "end": "2026-12-18T17:57:55+02:00",
-          "year": 2005
-        },
         {
           "title": "Harry Potter and the Order of the Phoenix",
           "kind": "movie",
@@ -1602,9 +1583,9 @@
           "title": "Harry Potter and the Deathly Hallows: Part 2",
           "kind": "movie",
           "start_ms": 1797781649856,
-          "end_ms": 1797782249856,
+          "end_ms": 1797782967084,
           "start": "2026-12-20T17:47:29+02:00",
-          "end": "2026-12-20T17:57:29+02:00",
+          "end": "2026-12-20T18:09:27+02:00",
           "year": 2011
         }
       ]
@@ -1868,9 +1849,9 @@
           "title": "Wrongfully Accused",
           "kind": "movie",
           "start_ms": 1797778976167,
-          "end_ms": 1797782457380,
+          "end_ms": 1797783170153,
           "start": "2026-12-20T17:02:56+02:00",
-          "end": "2026-12-20T18:00:57+02:00",
+          "end": "2026-12-20T18:12:50+02:00",
           "year": 1998
         }
       ]
