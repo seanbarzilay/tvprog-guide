@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-18T13:21:24+02:00",
-  "generated_at_ms": 1797592884920,
+  "generated_at": "2026-12-18T13:31:29+02:00",
+  "generated_at_ms": 1797593489416,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797592884721,
-    "end_ms": 1797765684721,
-    "start": "2026-12-18T13:21:24+02:00",
-    "end": "2026-12-20T13:21:24+02:00"
+    "start_ms": 1797593489225,
+    "end_ms": 1797766289225,
+    "start": "2026-12-18T13:31:29+02:00",
+    "end": "2026-12-20T13:31:29+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Looney Tunes",
-          "kind": "episode",
-          "start_ms": 1797591606291,
-          "end_ms": 1797593415018,
-          "start": "2026-12-18T13:00:06+02:00",
-          "end": "2026-12-18T13:30:15+02:00",
-          "show": "The War at Home",
-          "year": 2006
-        },
         {
           "title": "Oh, Grow Up",
           "kind": "episode",
@@ -763,9 +753,9 @@
           "title": "An Operation in Gaza",
           "kind": "episode",
           "start_ms": 1797764827737,
-          "end_ms": 1797766131623,
+          "end_ms": 1797766872565,
           "start": "2026-12-20T13:07:07+02:00",
-          "end": "2026-12-20T13:28:51+02:00",
+          "end": "2026-12-20T13:41:12+02:00",
           "show": "Traffic Light",
           "year": 2014
         }
@@ -1485,9 +1475,9 @@
           "title": "The Letter",
           "kind": "episode",
           "start_ms": 1797764421360,
-          "end_ms": 1797765737949,
+          "end_ms": 1797766356692,
           "start": "2026-12-20T13:00:21+02:00",
-          "end": "2026-12-20T13:22:17+02:00",
+          "end": "2026-12-20T13:32:36+02:00",
           "show": "Seinfeld",
           "year": 1992
         }
@@ -1643,9 +1633,9 @@
           "title": "Harry Potter and the Half-Blood Prince",
           "kind": "movie",
           "start_ms": 1797760489696,
-          "end_ms": 1797765949144,
+          "end_ms": 1797766672686,
           "start": "2026-12-20T11:54:49+02:00",
-          "end": "2026-12-20T13:25:49+02:00",
+          "end": "2026-12-20T13:37:52+02:00",
           "year": 2009
         }
       ]
@@ -1909,10 +1899,19 @@
           "title": "The Nutty Professor",
           "kind": "movie",
           "start_ms": 1797759130704,
-          "end_ms": 1797765837511,
+          "end_ms": 1797765884844,
           "start": "2026-12-20T11:32:10+02:00",
-          "end": "2026-12-20T13:23:57+02:00",
+          "end": "2026-12-20T13:24:44+02:00",
           "year": 1996
+        },
+        {
+          "title": "Austin Powers: International Man of Mystery",
+          "kind": "movie",
+          "start_ms": 1797765884844,
+          "end_ms": 1797766484844,
+          "start": "2026-12-20T13:24:44+02:00",
+          "end": "2026-12-20T13:34:44+02:00",
+          "year": 1997
         }
       ]
     }
