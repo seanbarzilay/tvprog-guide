@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-19T00:56:32+02:00",
-  "generated_at_ms": 1797634592158,
+  "generated_at": "2026-12-19T01:06:36+02:00",
+  "generated_at_ms": 1797635196637,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797634591983,
-    "end_ms": 1797807391983,
-    "start": "2026-12-19T00:56:31+02:00",
-    "end": "2026-12-21T00:56:31+02:00"
+    "start_ms": 1797635196467,
+    "end_ms": 1797807996467,
+    "start": "2026-12-19T01:06:36+02:00",
+    "end": "2026-12-21T01:06:36+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "No Weddings and a Funeral",
-          "kind": "episode",
-          "start_ms": 1797633244147,
-          "end_ms": 1797635044232,
-          "start": "2026-12-19T00:34:04+02:00",
-          "end": "2026-12-19T01:04:04+02:00",
-          "show": "The War at Home",
-          "year": 2007
-        },
         {
           "title": "Kenny Doesn't Live Here Anymore",
           "kind": "episode",
@@ -683,9 +673,9 @@
           "title": "The Empire Spanks Back",
           "kind": "episode",
           "start_ms": 1797806272674,
-          "end_ms": 1797807645012,
+          "end_ms": 1797808012697,
           "start": "2026-12-21T00:37:52+02:00",
-          "end": "2026-12-21T01:00:45+02:00",
+          "end": "2026-12-21T01:06:52+02:00",
           "show": "The War at Home",
           "year": 2005
         }
@@ -695,16 +685,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Highlights of 100 (1) / The Highlights of 100 (2)",
-          "kind": "episode",
-          "start_ms": 1797631230061,
-          "end_ms": 1797634957341,
-          "start": "2026-12-19T00:00:30+02:00",
-          "end": "2026-12-19T01:02:37+02:00",
-          "show": "Seinfeld",
-          "year": 1995
-        },
         {
           "title": "The Beard",
           "kind": "episode",
@@ -1415,11 +1395,21 @@
           "title": "The Junior Mint",
           "kind": "episode",
           "start_ms": 1797805821309,
-          "end_ms": 1797807606291,
+          "end_ms": 1797807622498,
           "start": "2026-12-21T00:30:21+02:00",
-          "end": "2026-12-21T01:00:06+02:00",
+          "end": "2026-12-21T01:00:22+02:00",
           "show": "Seinfeld",
           "year": 1993
+        },
+        {
+          "title": "The Marine Biologist",
+          "kind": "episode",
+          "start_ms": 1797807622498,
+          "end_ms": 1797808222498,
+          "start": "2026-12-21T01:00:22+02:00",
+          "end": "2026-12-21T01:10:22+02:00",
+          "show": "Seinfeld",
+          "year": 1994
         }
       ]
     },
@@ -1573,9 +1563,9 @@
           "title": "Fantastic Beasts: The Crimes of Grindelwald",
           "kind": "movie",
           "start_ms": 1797800623338,
-          "end_ms": 1797807654535,
+          "end_ms": 1797808317928,
           "start": "2026-12-20T23:03:43+02:00",
-          "end": "2026-12-21T01:00:54+02:00",
+          "end": "2026-12-21T01:11:57+02:00",
           "year": 2018
         }
       ]
