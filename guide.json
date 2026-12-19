@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-20T00:26:59+02:00",
-  "generated_at_ms": 1797719219897,
+  "generated_at": "2026-12-20T00:37:04+02:00",
+  "generated_at_ms": 1797719824398,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797719219716,
-    "end_ms": 1797892019716,
-    "start": "2026-12-20T00:26:59+02:00",
-    "end": "2026-12-22T00:26:59+02:00"
+    "start_ms": 1797719824225,
+    "end_ms": 1797892624225,
+    "start": "2026-12-20T00:37:04+02:00",
+    "end": "2026-12-22T00:37:04+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Zero Tolerance",
-          "kind": "episode",
-          "start_ms": 1797717844147,
-          "end_ms": 1797719644147,
-          "start": "2026-12-20T00:04:04+02:00",
-          "end": "2026-12-20T00:34:04+02:00",
-          "show": "The War at Home",
-          "year": 2007
-        },
         {
           "title": "No Weddings and a Funeral",
           "kind": "episode",
@@ -683,9 +673,9 @@
           "title": "Cheers",
           "kind": "episode",
           "start_ms": 1797890827413,
-          "end_ms": 1797892269190,
+          "end_ms": 1797892672674,
           "start": "2026-12-22T00:07:07+02:00",
-          "end": "2026-12-22T00:31:09+02:00",
+          "end": "2026-12-22T00:37:52+02:00",
           "show": "The War at Home",
           "year": 2005
         }
@@ -695,16 +685,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Revenge",
-          "kind": "episode",
-          "start_ms": 1797717640124,
-          "end_ms": 1797719414869,
-          "start": "2026-12-20T00:00:40+02:00",
-          "end": "2026-12-20T00:30:14+02:00",
-          "show": "Seinfeld",
-          "year": 1991
-        },
         {
           "title": "The Boyfriend (2)",
           "kind": "episode",
@@ -1475,11 +1455,21 @@
           "title": "The Pool Guy",
           "kind": "episode",
           "start_ms": 1797890416880,
-          "end_ms": 1797892200000,
+          "end_ms": 1797892214869,
           "start": "2026-12-22T00:00:16+02:00",
-          "end": "2026-12-22T00:30:00+02:00",
+          "end": "2026-12-22T00:30:14+02:00",
           "show": "Seinfeld",
           "year": 1995
+        },
+        {
+          "title": "The Caddy",
+          "kind": "episode",
+          "start_ms": 1797892214869,
+          "end_ms": 1797892814869,
+          "start": "2026-12-22T00:30:14+02:00",
+          "end": "2026-12-22T00:40:14+02:00",
+          "show": "Seinfeld",
+          "year": 1996
         }
       ]
     },
@@ -1633,9 +1623,9 @@
           "title": "Fantastic Beasts: The Crimes of Grindelwald",
           "kind": "movie",
           "start_ms": 1797887023338,
-          "end_ms": 1797892062811,
+          "end_ms": 1797892662811,
           "start": "2026-12-21T23:03:43+02:00",
-          "end": "2026-12-22T00:27:42+02:00",
+          "end": "2026-12-22T00:37:42+02:00",
           "year": 2018
         }
       ]
@@ -1644,15 +1634,6 @@
       "number": 124,
       "name": "Slapstick Movies",
       "programs": [
-        {
-          "title": "Top Secret!",
-          "kind": "movie",
-          "start_ms": 1797713365799,
-          "end_ms": 1797719264955,
-          "start": "2026-12-19T22:49:25+02:00",
-          "end": "2026-12-20T00:27:44+02:00",
-          "year": 1984
-        },
         {
           "title": "Ernest Goes to Camp",
           "kind": "movie",
@@ -1899,9 +1880,18 @@
           "title": "Rat Race",
           "kind": "movie",
           "start_ms": 1797884766025,
-          "end_ms": 1797892131666,
+          "end_ms": 1797892387168,
           "start": "2026-12-21T22:26:06+02:00",
-          "end": "2026-12-22T00:28:51+02:00",
+          "end": "2026-12-22T00:33:07+02:00",
+          "year": 2001
+        },
+        {
+          "title": "Shaolin Soccer",
+          "kind": "movie",
+          "start_ms": 1797892387168,
+          "end_ms": 1797897584384,
+          "start": "2026-12-22T00:33:07+02:00",
+          "end": "2026-12-22T01:59:44+02:00",
           "year": 2001
         }
       ]
