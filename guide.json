@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-20T01:27:26+02:00",
-  "generated_at_ms": 1797722846898,
+  "generated_at": "2026-12-20T01:37:31+02:00",
+  "generated_at_ms": 1797723451402,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797722846737,
-    "end_ms": 1797895646737,
-    "start": "2026-12-20T01:27:26+02:00",
-    "end": "2026-12-22T01:27:26+02:00"
+    "start_ms": 1797723451224,
+    "end_ms": 1797896251224,
+    "start": "2026-12-20T01:37:31+02:00",
+    "end": "2026-12-22T01:37:31+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Kenny Doesn't Live Here Anymore",
-          "kind": "episode",
-          "start_ms": 1797721444232,
-          "end_ms": 1797723259287,
-          "start": "2026-12-20T01:04:04+02:00",
-          "end": "2026-12-20T01:34:19+02:00",
-          "show": "The War at Home",
-          "year": 2007
-        },
         {
           "title": "Take This Job and Bleep It",
           "kind": "episode",
@@ -683,9 +673,19 @@
           "title": "Dave Get Your Gun",
           "kind": "episode",
           "start_ms": 1797894562442,
-          "end_ms": 1797895927605,
+          "end_ms": 1797896183702,
           "start": "2026-12-22T01:09:22+02:00",
-          "end": "2026-12-22T01:32:07+02:00",
+          "end": "2026-12-22T01:36:23+02:00",
+          "show": "The War at Home",
+          "year": 2005
+        },
+        {
+          "title": "Breaking Up Is Hard to Do",
+          "kind": "episode",
+          "start_ms": 1797896183702,
+          "end_ms": 1797896783702,
+          "start": "2026-12-22T01:36:23+02:00",
+          "end": "2026-12-22T01:46:23+02:00",
           "show": "The War at Home",
           "year": 2005
         }
@@ -1475,9 +1475,19 @@
           "title": "The Wait Out",
           "kind": "episode",
           "start_ms": 1797894029963,
-          "end_ms": 1797895800000,
+          "end_ms": 1797895814976,
           "start": "2026-12-22T01:00:29+02:00",
-          "end": "2026-12-22T01:30:00+02:00",
+          "end": "2026-12-22T01:30:14+02:00",
+          "show": "Seinfeld",
+          "year": 1996
+        },
+        {
+          "title": "The Chicken Roaster",
+          "kind": "episode",
+          "start_ms": 1797895814976,
+          "end_ms": 1797896414976,
+          "start": "2026-12-22T01:30:14+02:00",
+          "end": "2026-12-22T01:40:14+02:00",
           "show": "Seinfeld",
           "year": 1996
         }
@@ -1633,9 +1643,9 @@
           "title": "Fantastic Beasts: The Crimes of Grindelwald",
           "kind": "movie",
           "start_ms": 1797887023338,
-          "end_ms": 1797896212935,
+          "end_ms": 1797896278303,
           "start": "2026-12-21T23:03:43+02:00",
-          "end": "2026-12-22T01:36:52+02:00",
+          "end": "2026-12-22T01:37:58+02:00",
           "year": 2018
         }
       ]
