@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-19T13:52:17+02:00",
-  "generated_at_ms": 1797681137898,
+  "generated_at": "2026-12-19T14:02:22+02:00",
+  "generated_at_ms": 1797681742358,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797681137720,
-    "end_ms": 1797853937720,
-    "start": "2026-12-19T13:52:17+02:00",
-    "end": "2026-12-21T13:52:17+02:00"
+    "start_ms": 1797681742219,
+    "end_ms": 1797854542219,
+    "start": "2026-12-19T14:02:22+02:00",
+    "end": "2026-12-21T14:02:22+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Oh, Grow Up",
-          "kind": "episode",
-          "start_ms": 1797679815018,
-          "end_ms": 1797681615069,
-          "start": "2026-12-19T13:30:15+02:00",
-          "end": "2026-12-19T14:00:15+02:00",
-          "show": "The War at Home",
-          "year": 2006
-        },
         {
           "title": "The 17 Year Itch",
           "kind": "episode",
@@ -1515,9 +1505,19 @@
           "title": "The Chicken Roaster",
           "kind": "episode",
           "start_ms": 1797852626958,
-          "end_ms": 1797854020783,
+          "end_ms": 1797854458154,
           "start": "2026-12-21T13:30:26+02:00",
-          "end": "2026-12-21T13:53:40+02:00",
+          "end": "2026-12-21T14:00:58+02:00",
+          "show": "Seinfeld",
+          "year": 1996
+        },
+        {
+          "title": "The Abstinence",
+          "kind": "episode",
+          "start_ms": 1797854458154,
+          "end_ms": 1797855058154,
+          "start": "2026-12-21T14:00:58+02:00",
+          "end": "2026-12-21T14:10:58+02:00",
           "show": "Seinfeld",
           "year": 1996
         }
@@ -1673,9 +1673,9 @@
           "title": "Harry Potter and the Half-Blood Prince",
           "kind": "movie",
           "start_ms": 1797846889696,
-          "end_ms": 1797854484658,
+          "end_ms": 1797854557836,
           "start": "2026-12-21T11:54:49+02:00",
-          "end": "2026-12-21T14:01:24+02:00",
+          "end": "2026-12-21T14:02:37+02:00",
           "year": 2009
         }
       ]
@@ -1939,9 +1939,9 @@
           "title": "Austin Powers: International Man of Mystery",
           "kind": "movie",
           "start_ms": 1797852284844,
-          "end_ms": 1797854269136,
+          "end_ms": 1797854957859,
           "start": "2026-12-21T13:24:44+02:00",
-          "end": "2026-12-21T13:57:49+02:00",
+          "end": "2026-12-21T14:09:17+02:00",
           "year": 1997
         }
       ]
