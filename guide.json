@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-19T08:50:03+02:00",
-  "generated_at_ms": 1797663003162,
+  "generated_at": "2026-12-19T09:00:07+02:00",
+  "generated_at_ms": 1797663607625,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797663002973,
-    "end_ms": 1797835802973,
-    "start": "2026-12-19T08:50:02+02:00",
-    "end": "2026-12-21T08:50:02+02:00"
+    "start_ms": 1797663607468,
+    "end_ms": 1797836407468,
+    "start": "2026-12-19T09:00:07+02:00",
+    "end": "2026-12-21T09:00:07+02:00"
   },
   "channels": [
     {
@@ -1545,9 +1545,9 @@
           "title": "The Bris",
           "kind": "episode",
           "start_ms": 1797834719981,
-          "end_ms": 1797836105277,
+          "end_ms": 1797836429952,
           "start": "2026-12-21T08:31:59+02:00",
-          "end": "2026-12-21T08:55:05+02:00",
+          "end": "2026-12-21T09:00:29+02:00",
           "show": "Seinfeld",
           "year": 1993
         }
@@ -1557,15 +1557,6 @@
       "number": 123,
       "name": "Harry Potter",
       "programs": [
-        {
-          "title": "Harry Potter and the Philosopher's Stone",
-          "kind": "movie",
-          "start_ms": 1797652826461,
-          "end_ms": 1797663578125,
-          "start": "2026-12-19T06:00:26+02:00",
-          "end": "2026-12-19T08:59:38+02:00",
-          "year": 2001
-        },
         {
           "title": "Harry Potter and the Chamber of Secrets",
           "kind": "movie",
@@ -1703,9 +1694,9 @@
           "title": "Harry Potter and the Goblet of Fire",
           "kind": "movie",
           "start_ms": 1797825725381,
-          "end_ms": 1797836192257,
+          "end_ms": 1797836762431,
           "start": "2026-12-21T06:02:05+02:00",
-          "end": "2026-12-21T08:56:32+02:00",
+          "end": "2026-12-21T09:06:02+02:00",
           "year": 2005
         }
       ]
@@ -1969,9 +1960,9 @@
           "title": "Kingpin",
           "kind": "movie",
           "start_ms": 1797831995704,
-          "end_ms": 1797835970397,
+          "end_ms": 1797836653314,
           "start": "2026-12-21T07:46:35+02:00",
-          "end": "2026-12-21T08:52:50+02:00",
+          "end": "2026-12-21T09:04:13+02:00",
           "year": 1996
         }
       ]
