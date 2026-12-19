@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-19T20:45:21+02:00",
-  "generated_at_ms": 1797705921416,
+  "generated_at": "2026-12-19T20:55:25+02:00",
+  "generated_at_ms": 1797706525954,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797705921242,
-    "end_ms": 1797878721242,
-    "start": "2026-12-19T20:45:21+02:00",
-    "end": "2026-12-21T20:45:21+02:00"
+    "start_ms": 1797706525760,
+    "end_ms": 1797879325760,
+    "start": "2026-12-19T20:55:25+02:00",
+    "end": "2026-12-21T20:55:25+02:00"
   },
   "channels": [
     {
@@ -683,9 +683,9 @@
           "title": "Yardena's First Birthday",
           "kind": "episode",
           "start_ms": 1797876442790,
-          "end_ms": 1797879091455,
+          "end_ms": 1797879949215,
           "start": "2026-12-21T20:07:22+02:00",
-          "end": "2026-12-21T20:51:31+02:00",
+          "end": "2026-12-21T21:05:49+02:00",
           "show": "Traffic Light",
           "year": 2014
         }
@@ -1623,9 +1623,9 @@
           "title": "Fantastic Beasts and Where to Find Them",
           "kind": "movie",
           "start_ms": 1797877472245,
-          "end_ms": 1797878803441,
+          "end_ms": 1797879465667,
           "start": "2026-12-21T20:24:32+02:00",
-          "end": "2026-12-21T20:46:43+02:00",
+          "end": "2026-12-21T20:57:45+02:00",
           "year": 2016
         }
       ]
@@ -1634,15 +1634,6 @@
       "number": 124,
       "name": "Slapstick Movies",
       "programs": [
-        {
-          "title": "Airplane II: The Sequel",
-          "kind": "movie",
-          "start_ms": 1797700198006,
-          "end_ms": 1797706337727,
-          "start": "2026-12-19T19:09:58+02:00",
-          "end": "2026-12-19T20:52:17+02:00",
-          "year": 1982
-        },
         {
           "title": "National Lampoon's Vacation",
           "kind": "movie",
@@ -1898,9 +1889,9 @@
           "title": "Scary Movie",
           "kind": "movie",
           "start_ms": 1797878489439,
-          "end_ms": 1797879089439,
+          "end_ms": 1797879818024,
           "start": "2026-12-21T20:41:29+02:00",
-          "end": "2026-12-21T20:51:29+02:00",
+          "end": "2026-12-21T21:03:38+02:00",
           "year": 2000
         }
       ]
