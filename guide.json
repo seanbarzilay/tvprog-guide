@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-19T12:01:28+02:00",
-  "generated_at_ms": 1797674488633,
+  "generated_at": "2026-12-19T12:11:33+02:00",
+  "generated_at_ms": 1797675093155,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797674488472,
-    "end_ms": 1797847288472,
-    "start": "2026-12-19T12:01:28+02:00",
-    "end": "2026-12-21T12:01:28+02:00"
+    "start_ms": 1797675092983,
+    "end_ms": 1797847892983,
+    "start": "2026-12-19T12:11:32+02:00",
+    "end": "2026-12-21T12:11:32+02:00"
   },
   "channels": [
     {
@@ -763,9 +763,19 @@
           "title": "Sex Because We Have To",
           "kind": "episode",
           "start_ms": 1797844027766,
-          "end_ms": 1797847612697,
+          "end_ms": 1797847628695,
           "start": "2026-12-21T11:07:07+02:00",
-          "end": "2026-12-21T12:06:52+02:00",
+          "end": "2026-12-21T12:07:08+02:00",
+          "show": "Traffic Light",
+          "year": 2014
+        },
+        {
+          "title": "Bad Luck Hagit",
+          "kind": "episode",
+          "start_ms": 1797847628695,
+          "end_ms": 1797848228695,
+          "start": "2026-12-21T12:07:08+02:00",
+          "end": "2026-12-21T12:17:08+02:00",
           "show": "Traffic Light",
           "year": 2014
         }
@@ -775,16 +785,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Bookstore",
-          "kind": "episode",
-          "start_ms": 1797672615116,
-          "end_ms": 1797674489907,
-          "start": "2026-12-19T11:30:15+02:00",
-          "end": "2026-12-19T12:01:29+02:00",
-          "show": "Seinfeld",
-          "year": 1998
-        },
         {
           "title": "The Revenge",
           "kind": "episode",
@@ -1525,9 +1525,9 @@
           "title": "The Pool Guy",
           "kind": "episode",
           "start_ms": 1797847214997,
-          "end_ms": 1797847814997,
+          "end_ms": 1797847946276,
           "start": "2026-12-21T12:00:14+02:00",
-          "end": "2026-12-21T12:10:14+02:00",
+          "end": "2026-12-21T12:12:26+02:00",
           "show": "Seinfeld",
           "year": 1995
         }
@@ -1537,15 +1537,6 @@
       "number": 123,
       "name": "Harry Potter",
       "programs": [
-        {
-          "title": "Harry Potter and the Chamber of Secrets",
-          "kind": "movie",
-          "start_ms": 1797663578125,
-          "end_ms": 1797674834869,
-          "start": "2026-12-19T08:59:38+02:00",
-          "end": "2026-12-19T12:07:14+02:00",
-          "year": 2002
-        },
         {
           "title": "Harry Potter and the Prisoner of Azkaban",
           "kind": "movie",
@@ -1692,9 +1683,9 @@
           "title": "Harry Potter and the Half-Blood Prince",
           "kind": "movie",
           "start_ms": 1797846889696,
-          "end_ms": 1797847489696,
+          "end_ms": 1797848220839,
           "start": "2026-12-21T11:54:49+02:00",
-          "end": "2026-12-21T12:04:49+02:00",
+          "end": "2026-12-21T12:17:00+02:00",
           "year": 2009
         }
       ]
@@ -1958,9 +1949,9 @@
           "title": "The Nutty Professor",
           "kind": "movie",
           "start_ms": 1797845530704,
-          "end_ms": 1797847566422,
+          "end_ms": 1797848271277,
           "start": "2026-12-21T11:32:10+02:00",
-          "end": "2026-12-21T12:06:06+02:00",
+          "end": "2026-12-21T12:17:51+02:00",
           "year": 1996
         }
       ]
