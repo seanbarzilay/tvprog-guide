@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-19T23:56:46+02:00",
-  "generated_at_ms": 1797717406420,
+  "generated_at": "2026-12-20T00:06:48+02:00",
+  "generated_at_ms": 1797718008604,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797717406227,
-    "end_ms": 1797890206227,
-    "start": "2026-12-19T23:56:46+02:00",
-    "end": "2026-12-21T23:56:46+02:00"
+    "start_ms": 1797718008447,
+    "end_ms": 1797890808447,
+    "start": "2026-12-20T00:06:48+02:00",
+    "end": "2026-12-22T00:06:48+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "A Lower-Middle-Upper-Middle-Class Problem",
-          "kind": "episode",
-          "start_ms": 1797716059059,
-          "end_ms": 1797717844147,
-          "start": "2026-12-19T23:34:19+02:00",
-          "end": "2026-12-20T00:04:04+02:00",
-          "show": "The War at Home",
-          "year": 2007
-        },
         {
           "title": "Zero Tolerance",
           "kind": "episode",
@@ -683,9 +673,9 @@
           "title": "The Bigger They Come",
           "kind": "episode",
           "start_ms": 1797889042743,
-          "end_ms": 1797890443046,
+          "end_ms": 1797890812697,
           "start": "2026-12-21T23:37:22+02:00",
-          "end": "2026-12-22T00:00:43+02:00",
+          "end": "2026-12-22T00:06:52+02:00",
           "show": "The War at Home",
           "year": 2005
         }
@@ -695,16 +685,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Bookstore",
-          "kind": "episode",
-          "start_ms": 1797715830116,
-          "end_ms": 1797717640124,
-          "start": "2026-12-19T23:30:30+02:00",
-          "end": "2026-12-20T00:00:40+02:00",
-          "show": "Seinfeld",
-          "year": 1998
-        },
         {
           "title": "The Revenge",
           "kind": "episode",
@@ -1475,9 +1455,19 @@
           "title": "The Hot Tub",
           "kind": "episode",
           "start_ms": 1797888629953,
-          "end_ms": 1797890223127,
+          "end_ms": 1797890416880,
           "start": "2026-12-21T23:30:29+02:00",
-          "end": "2026-12-21T23:57:03+02:00",
+          "end": "2026-12-22T00:00:16+02:00",
+          "show": "Seinfeld",
+          "year": 1995
+        },
+        {
+          "title": "The Pool Guy",
+          "kind": "episode",
+          "start_ms": 1797890416880,
+          "end_ms": 1797891016880,
+          "start": "2026-12-22T00:00:16+02:00",
+          "end": "2026-12-22T00:10:16+02:00",
           "show": "Seinfeld",
           "year": 1995
         }
@@ -1633,9 +1623,9 @@
           "title": "Fantastic Beasts: The Crimes of Grindelwald",
           "kind": "movie",
           "start_ms": 1797887023338,
-          "end_ms": 1797890521982,
+          "end_ms": 1797891269903,
           "start": "2026-12-21T23:03:43+02:00",
-          "end": "2026-12-22T00:02:01+02:00",
+          "end": "2026-12-22T00:14:29+02:00",
           "year": 2018
         }
       ]
