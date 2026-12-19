@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-19T09:30:21+02:00",
-  "generated_at_ms": 1797665421149,
+  "generated_at": "2026-12-19T09:40:25+02:00",
+  "generated_at_ms": 1797666025666,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797665420973,
-    "end_ms": 1797838220973,
-    "start": "2026-12-19T09:30:20+02:00",
-    "end": "2026-12-21T09:30:20+02:00"
+    "start_ms": 1797666025478,
+    "end_ms": 1797838825478,
+    "start": "2026-12-19T09:40:25+02:00",
+    "end": "2026-12-21T09:40:25+02:00"
   },
   "channels": [
     {
@@ -793,9 +793,9 @@
           "title": "Reducing Arrivals",
           "kind": "episode",
           "start_ms": 1797836827865,
-          "end_ms": 1797838222972,
+          "end_ms": 1797838897508,
           "start": "2026-12-21T09:07:07+02:00",
-          "end": "2026-12-21T09:30:22+02:00",
+          "end": "2026-12-21T09:41:37+02:00",
           "show": "Traffic Light",
           "year": 2014
         }
@@ -805,16 +805,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "Seinfeld.S07E01.The.Engagement",
-          "kind": "episode",
-          "start_ms": 1797663724621,
-          "end_ms": 1797665491901,
-          "start": "2026-12-19T09:02:04+02:00",
-          "end": "2026-12-19T09:31:31+02:00",
-          "show": "Seinfeld",
-          "year": 2007
-        },
         {
           "title": "The Bottle Deposit (1) / The Bottle Deposit (2)",
           "kind": "episode",
@@ -1540,6 +1530,16 @@
           "end": "2026-12-21T09:30:30+02:00",
           "show": "Seinfeld",
           "year": 1993
+        },
+        {
+          "title": "Seinfeld.S06E01.The.Chaperone",
+          "kind": "episode",
+          "start_ms": 1797838230116,
+          "end_ms": 1797838830116,
+          "start": "2026-12-21T09:30:30+02:00",
+          "end": "2026-12-21T09:40:30+02:00",
+          "show": "Seinfeld",
+          "year": 2007
         }
       ]
     },
@@ -1693,9 +1693,9 @@
           "title": "Harry Potter and the Order of the Phoenix",
           "kind": "movie",
           "start_ms": 1797836927797,
-          "end_ms": 1797838329828,
+          "end_ms": 1797838929828,
           "start": "2026-12-21T09:08:47+02:00",
-          "end": "2026-12-21T09:32:09+02:00",
+          "end": "2026-12-21T09:42:09+02:00",
           "year": 2007
         }
       ]
@@ -1950,9 +1950,9 @@
           "title": "Kingpin",
           "kind": "movie",
           "start_ms": 1797831995704,
-          "end_ms": 1797838783499,
+          "end_ms": 1797838913183,
           "start": "2026-12-21T07:46:35+02:00",
-          "end": "2026-12-21T09:39:43+02:00",
+          "end": "2026-12-21T09:41:53+02:00",
           "year": 1996
         }
       ]
