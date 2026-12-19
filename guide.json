@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-19T11:51:24+02:00",
-  "generated_at_ms": 1797673884161,
+  "generated_at": "2026-12-19T12:01:28+02:00",
+  "generated_at_ms": 1797674488633,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797673883970,
-    "end_ms": 1797846683970,
-    "start": "2026-12-19T11:51:23+02:00",
-    "end": "2026-12-21T11:51:23+02:00"
+    "start_ms": 1797674488472,
+    "end_ms": 1797847288472,
+    "start": "2026-12-19T12:01:28+02:00",
+    "end": "2026-12-21T12:01:28+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Gimme A Break",
-          "kind": "episode",
-          "start_ms": 1797672718421,
-          "end_ms": 1797674414766,
-          "start": "2026-12-19T11:31:58+02:00",
-          "end": "2026-12-19T12:00:14+02:00",
-          "show": "The War at Home",
-          "year": 2006
-        },
         {
           "title": "Three's Company",
           "kind": "episode",
@@ -1525,9 +1515,19 @@
           "title": "The Hot Tub",
           "kind": "episode",
           "start_ms": 1797845431101,
-          "end_ms": 1797846824302,
+          "end_ms": 1797847214997,
           "start": "2026-12-21T11:30:31+02:00",
-          "end": "2026-12-21T11:53:44+02:00",
+          "end": "2026-12-21T12:00:14+02:00",
+          "show": "Seinfeld",
+          "year": 1995
+        },
+        {
+          "title": "The Pool Guy",
+          "kind": "episode",
+          "start_ms": 1797847214997,
+          "end_ms": 1797847814997,
+          "start": "2026-12-21T12:00:14+02:00",
+          "end": "2026-12-21T12:10:14+02:00",
           "show": "Seinfeld",
           "year": 1995
         }
@@ -1683,10 +1683,19 @@
           "title": "Harry Potter and the Order of the Phoenix",
           "kind": "movie",
           "start_ms": 1797836927797,
-          "end_ms": 1797846829719,
+          "end_ms": 1797846889696,
           "start": "2026-12-21T09:08:47+02:00",
-          "end": "2026-12-21T11:53:49+02:00",
+          "end": "2026-12-21T11:54:49+02:00",
           "year": 2007
+        },
+        {
+          "title": "Harry Potter and the Half-Blood Prince",
+          "kind": "movie",
+          "start_ms": 1797846889696,
+          "end_ms": 1797847489696,
+          "start": "2026-12-21T11:54:49+02:00",
+          "end": "2026-12-21T12:04:49+02:00",
+          "year": 2009
         }
       ]
     },
@@ -1949,9 +1958,9 @@
           "title": "The Nutty Professor",
           "kind": "movie",
           "start_ms": 1797845530704,
-          "end_ms": 1797846857952,
+          "end_ms": 1797847566422,
           "start": "2026-12-21T11:32:10+02:00",
-          "end": "2026-12-21T11:54:17+02:00",
+          "end": "2026-12-21T12:06:06+02:00",
           "year": 1996
         }
       ]
