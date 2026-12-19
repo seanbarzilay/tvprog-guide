@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-19T10:30:48+02:00",
-  "generated_at_ms": 1797669048146,
+  "generated_at": "2026-12-19T10:40:48+02:00",
+  "generated_at_ms": 1797669648627,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797669047969,
-    "end_ms": 1797841847969,
-    "start": "2026-12-19T10:30:47+02:00",
-    "end": "2026-12-21T10:30:47+02:00"
+    "start_ms": 1797669648449,
+    "end_ms": 1797842448449,
+    "start": "2026-12-19T10:40:48+02:00",
+    "end": "2026-12-21T10:40:48+02:00"
   },
   "channels": [
     {
@@ -783,9 +783,9 @@
           "title": "Cigarette Break",
           "kind": "episode",
           "start_ms": 1797840427566,
-          "end_ms": 1797841860142,
+          "end_ms": 1797842460142,
           "start": "2026-12-21T10:07:07+02:00",
-          "end": "2026-12-21T10:31:00+02:00",
+          "end": "2026-12-21T10:41:00+02:00",
           "show": "Traffic Light",
           "year": 2014
         }
@@ -795,16 +795,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Bottle Deposit (1) / The Bottle Deposit (2)",
-          "kind": "episode",
-          "start_ms": 1797665491901,
-          "end_ms": 1797669125521,
-          "start": "2026-12-19T09:31:31+02:00",
-          "end": "2026-12-19T10:32:05+02:00",
-          "show": "Seinfeld",
-          "year": 1996
-        },
         {
           "title": "The Andrea Doria",
           "kind": "episode",
@@ -1545,9 +1535,9 @@
           "title": "The Doorman",
           "kind": "episode",
           "start_ms": 1797841814976,
-          "end_ms": 1797842414976,
+          "end_ms": 1797842490938,
           "start": "2026-12-21T10:30:14+02:00",
-          "end": "2026-12-21T10:40:14+02:00",
+          "end": "2026-12-21T10:41:30+02:00",
           "show": "Seinfeld",
           "year": 1995
         }
@@ -1703,9 +1693,9 @@
           "title": "Harry Potter and the Order of the Phoenix",
           "kind": "movie",
           "start_ms": 1797836927797,
-          "end_ms": 1797842393554,
+          "end_ms": 1797842528267,
           "start": "2026-12-21T09:08:47+02:00",
-          "end": "2026-12-21T10:39:53+02:00",
+          "end": "2026-12-21T10:42:08+02:00",
           "year": 2007
         }
       ]
@@ -1969,9 +1959,9 @@
           "title": "Spy Hard",
           "kind": "movie",
           "start_ms": 1797839846977,
-          "end_ms": 1797841933391,
+          "end_ms": 1797842644557,
           "start": "2026-12-21T09:57:26+02:00",
-          "end": "2026-12-21T10:32:13+02:00",
+          "end": "2026-12-21T10:44:04+02:00",
           "year": 1996
         }
       ]
