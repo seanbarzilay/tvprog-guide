@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-20T11:31:56+02:00",
-  "generated_at_ms": 1797759116428,
+  "generated_at": "2026-12-20T11:42:00+02:00",
+  "generated_at_ms": 1797759720939,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797759116221,
-    "end_ms": 1797931916221,
-    "start": "2026-12-20T11:31:56+02:00",
-    "end": "2026-12-22T11:31:56+02:00"
+    "start_ms": 1797759720733,
+    "end_ms": 1797932520733,
+    "start": "2026-12-20T11:42:00+02:00",
+    "end": "2026-12-22T11:42:00+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "It's a Living",
-          "kind": "episode",
-          "start_ms": 1797757214976,
-          "end_ms": 1797759118421,
-          "start": "2026-12-20T11:00:14+02:00",
-          "end": "2026-12-20T11:31:58+02:00",
-          "show": "The War at Home",
-          "year": 2006
-        },
         {
           "title": "Gimme A Break",
           "kind": "episode",
@@ -1605,9 +1595,9 @@
           "title": "The Label Maker",
           "kind": "episode",
           "start_ms": 1797931826958,
-          "end_ms": 1797932426958,
+          "end_ms": 1797933221736,
           "start": "2026-12-22T11:30:26+02:00",
-          "end": "2026-12-22T11:40:26+02:00",
+          "end": "2026-12-22T11:53:41+02:00",
           "show": "Seinfeld",
           "year": 1995
         }
@@ -1763,9 +1753,9 @@
           "title": "Harry Potter and the Order of the Phoenix",
           "kind": "movie",
           "start_ms": 1797923327797,
-          "end_ms": 1797932333663,
+          "end_ms": 1797932931018,
           "start": "2026-12-22T09:08:47+02:00",
-          "end": "2026-12-22T11:38:53+02:00",
+          "end": "2026-12-22T11:48:51+02:00",
           "year": 2007
         }
       ]
@@ -2023,6 +2013,15 @@
           "end_ms": 1797931930704,
           "start": "2026-12-22T09:57:26+02:00",
           "end": "2026-12-22T11:32:10+02:00",
+          "year": 1996
+        },
+        {
+          "title": "The Nutty Professor",
+          "kind": "movie",
+          "start_ms": 1797931930704,
+          "end_ms": 1797932530704,
+          "start": "2026-12-22T11:32:10+02:00",
+          "end": "2026-12-22T11:42:10+02:00",
           "year": 1996
         }
       ]
