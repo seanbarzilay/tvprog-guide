@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-20T22:57:01+02:00",
-  "generated_at_ms": 1797800221906,
+  "generated_at": "2026-12-20T23:07:06+02:00",
+  "generated_at_ms": 1797800826395,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797800221737,
-    "end_ms": 1797973021737,
-    "start": "2026-12-20T22:57:01+02:00",
-    "end": "2026-12-22T22:57:01+02:00"
+    "start_ms": 1797800826228,
+    "end_ms": 1797973626228,
+    "start": "2026-12-20T23:07:06+02:00",
+    "end": "2026-12-22T23:07:06+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Put on a Happy Face",
-          "kind": "episode",
-          "start_ms": 1797798844104,
-          "end_ms": 1797800643955,
-          "start": "2026-12-20T22:34:04+02:00",
-          "end": "2026-12-20T23:04:03+02:00",
-          "show": "The War at Home",
-          "year": 2007
-        },
         {
           "title": "It's Not Easy Being Green",
           "kind": "episode",
@@ -683,9 +673,9 @@
           "title": "Guess Who's Coming to BBQ?",
           "kind": "episode",
           "start_ms": 1797971827566,
-          "end_ms": 1797973277252,
+          "end_ms": 1797973642882,
           "start": "2026-12-22T22:37:07+02:00",
-          "end": "2026-12-22T23:01:17+02:00",
+          "end": "2026-12-22T23:07:22+02:00",
           "show": "The War at Home",
           "year": 2005
         }
@@ -695,16 +685,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Bubble Boy",
-          "kind": "episode",
-          "start_ms": 1797798637645,
-          "end_ms": 1797800437773,
-          "start": "2026-12-20T22:30:37+02:00",
-          "end": "2026-12-20T23:00:37+02:00",
-          "show": "Seinfeld",
-          "year": 1992
-        },
         {
           "title": "The Contest",
           "kind": "episode",
@@ -1455,9 +1435,9 @@
           "title": "The Cadillac (1) / The Cadillac (2)",
           "kind": "episode",
           "start_ms": 1797971595141,
-          "end_ms": 1797973030657,
+          "end_ms": 1797973630657,
           "start": "2026-12-22T22:33:15+02:00",
-          "end": "2026-12-22T22:57:10+02:00",
+          "end": "2026-12-22T23:07:10+02:00",
           "show": "Seinfeld",
           "year": 1996
         }
@@ -1613,10 +1593,19 @@
           "title": "Fantastic Beasts and Where to Find Them",
           "kind": "movie",
           "start_ms": 1797963872245,
-          "end_ms": 1797973040175,
+          "end_ms": 1797973423338,
           "start": "2026-12-22T20:24:32+02:00",
-          "end": "2026-12-22T22:57:20+02:00",
+          "end": "2026-12-22T23:03:43+02:00",
           "year": 2016
+        },
+        {
+          "title": "Fantastic Beasts: The Crimes of Grindelwald",
+          "kind": "movie",
+          "start_ms": 1797973423338,
+          "end_ms": 1797974023338,
+          "start": "2026-12-22T23:03:43+02:00",
+          "end": "2026-12-22T23:13:43+02:00",
+          "year": 2018
         }
       ]
     },
@@ -1879,9 +1868,9 @@
           "title": "Rat Race",
           "kind": "movie",
           "start_ms": 1797971166025,
-          "end_ms": 1797973167900,
+          "end_ms": 1797973865447,
           "start": "2026-12-22T22:26:06+02:00",
-          "end": "2026-12-22T22:59:27+02:00",
+          "end": "2026-12-22T23:11:05+02:00",
           "year": 2001
         }
       ]
