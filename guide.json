@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-21T00:27:42+02:00",
-  "generated_at_ms": 1797805662388,
+  "generated_at": "2026-12-21T00:37:46+02:00",
+  "generated_at_ms": 1797806266892,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797805662220,
-    "end_ms": 1797978462220,
-    "start": "2026-12-21T00:27:42+02:00",
-    "end": "2026-12-23T00:27:42+02:00"
+    "start_ms": 1797806266726,
+    "end_ms": 1797979066726,
+    "start": "2026-12-21T00:37:46+02:00",
+    "end": "2026-12-23T00:37:46+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Zero Tolerance",
-          "kind": "episode",
-          "start_ms": 1797804244147,
-          "end_ms": 1797806044147,
-          "start": "2026-12-21T00:04:04+02:00",
-          "end": "2026-12-21T00:34:04+02:00",
-          "show": "The War at Home",
-          "year": 2007
-        },
         {
           "title": "No Weddings and a Funeral",
           "kind": "episode",
@@ -683,9 +673,9 @@
           "title": "Cheers",
           "kind": "episode",
           "start_ms": 1797977227413,
-          "end_ms": 1797978669190,
+          "end_ms": 1797979072674,
           "start": "2026-12-23T00:07:07+02:00",
-          "end": "2026-12-23T00:31:09+02:00",
+          "end": "2026-12-23T00:37:52+02:00",
           "show": "The War at Home",
           "year": 2005
         }
@@ -695,16 +685,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Implant",
-          "kind": "episode",
-          "start_ms": 1797804172542,
-          "end_ms": 1797806121498,
-          "start": "2026-12-21T00:02:52+02:00",
-          "end": "2026-12-21T00:35:21+02:00",
-          "show": "Seinfeld",
-          "year": 1993
-        },
         {
           "title": "The Junior Mint",
           "kind": "episode",
@@ -1445,9 +1425,9 @@
           "title": "The Finale (1) / The Finale (2)",
           "kind": "episode",
           "start_ms": 1797977023786,
-          "end_ms": 1797978478132,
+          "end_ms": 1797979078132,
           "start": "2026-12-23T00:03:43+02:00",
-          "end": "2026-12-23T00:27:58+02:00",
+          "end": "2026-12-23T00:37:58+02:00",
           "show": "Seinfeld",
           "year": 1998
         }
@@ -1603,9 +1583,9 @@
           "title": "Fantastic Beasts: The Crimes of Grindelwald",
           "kind": "movie",
           "start_ms": 1797973423338,
-          "end_ms": 1797978462811,
+          "end_ms": 1797979179618,
           "start": "2026-12-22T23:03:43+02:00",
-          "end": "2026-12-23T00:27:42+02:00",
+          "end": "2026-12-23T00:39:39+02:00",
           "year": 2018
         }
       ]
@@ -1614,15 +1594,6 @@
       "number": 124,
       "name": "Slapstick Movies",
       "programs": [
-        {
-          "title": "Top Secret!",
-          "kind": "movie",
-          "start_ms": 1797799765799,
-          "end_ms": 1797805664955,
-          "start": "2026-12-20T22:49:25+02:00",
-          "end": "2026-12-21T00:27:44+02:00",
-          "year": 1984
-        },
         {
           "title": "Ernest Goes to Camp",
           "kind": "movie",
@@ -1869,9 +1840,18 @@
           "title": "Rat Race",
           "kind": "movie",
           "start_ms": 1797971166025,
-          "end_ms": 1797978531666,
+          "end_ms": 1797978787168,
           "start": "2026-12-22T22:26:06+02:00",
-          "end": "2026-12-23T00:28:51+02:00",
+          "end": "2026-12-23T00:33:07+02:00",
+          "year": 2001
+        },
+        {
+          "title": "Shaolin Soccer",
+          "kind": "movie",
+          "start_ms": 1797978787168,
+          "end_ms": 1797983984384,
+          "start": "2026-12-23T00:33:07+02:00",
+          "end": "2026-12-23T01:59:44+02:00",
           "year": 2001
         }
       ]
