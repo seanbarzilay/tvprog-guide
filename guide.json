@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-20T11:11:47+02:00",
-  "generated_at_ms": 1797757907392,
+  "generated_at": "2026-12-20T11:21:48+02:00",
+  "generated_at_ms": 1797758508609,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797757907224,
-    "end_ms": 1797930707224,
-    "start": "2026-12-20T11:11:47+02:00",
-    "end": "2026-12-22T11:11:47+02:00"
+    "start_ms": 1797758508444,
+    "end_ms": 1797931308444,
+    "start": "2026-12-20T11:21:48+02:00",
+    "end": "2026-12-22T11:21:48+02:00"
   },
   "channels": [
     {
@@ -783,9 +783,9 @@
           "title": "Sex Because We Have To",
           "kind": "episode",
           "start_ms": 1797930427766,
-          "end_ms": 1797931027766,
+          "end_ms": 1797931758404,
           "start": "2026-12-22T11:07:07+02:00",
-          "end": "2026-12-22T11:17:07+02:00",
+          "end": "2026-12-22T11:29:18+02:00",
           "show": "Traffic Light",
           "year": 2014
         }
@@ -1605,9 +1605,9 @@
           "title": "The Secretary",
           "kind": "episode",
           "start_ms": 1797930117441,
-          "end_ms": 1797930717441,
+          "end_ms": 1797931558020,
           "start": "2026-12-22T11:01:57+02:00",
-          "end": "2026-12-22T11:11:57+02:00",
+          "end": "2026-12-22T11:25:58+02:00",
           "show": "Seinfeld",
           "year": 1994
         }
@@ -1763,9 +1763,9 @@
           "title": "Harry Potter and the Order of the Phoenix",
           "kind": "movie",
           "start_ms": 1797923327797,
-          "end_ms": 1797930885247,
+          "end_ms": 1797931584584,
           "start": "2026-12-22T09:08:47+02:00",
-          "end": "2026-12-22T11:14:45+02:00",
+          "end": "2026-12-22T11:26:24+02:00",
           "year": 2007
         }
       ]
@@ -1774,15 +1774,6 @@
       "number": 124,
       "name": "Slapstick Movies",
       "programs": [
-        {
-          "title": "A Shot in the Dark",
-          "kind": "movie",
-          "start_ms": 1797751082092,
-          "end_ms": 1797758107204,
-          "start": "2026-12-20T09:18:02+02:00",
-          "end": "2026-12-20T11:15:07+02:00",
-          "year": 1964
-        },
         {
           "title": "The Return of the Pink Panther",
           "kind": "movie",
@@ -2029,9 +2020,9 @@
           "title": "Spy Hard",
           "kind": "movie",
           "start_ms": 1797926246977,
-          "end_ms": 1797931128336,
+          "end_ms": 1797931884733,
           "start": "2026-12-22T09:57:26+02:00",
-          "end": "2026-12-22T11:18:48+02:00",
+          "end": "2026-12-22T11:31:24+02:00",
           "year": 1996
         }
       ]
