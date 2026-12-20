@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-20T12:02:09+02:00",
-  "generated_at_ms": 1797760929902,
+  "generated_at": "2026-12-20T12:12:14+02:00",
+  "generated_at_ms": 1797761534423,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797760929724,
-    "end_ms": 1797933729724,
-    "start": "2026-12-20T12:02:09+02:00",
-    "end": "2026-12-22T12:02:09+02:00"
+    "start_ms": 1797761534222,
+    "end_ms": 1797934334222,
+    "start": "2026-12-20T12:12:14+02:00",
+    "end": "2026-12-22T12:12:14+02:00"
   },
   "channels": [
     {
@@ -763,9 +763,19 @@
           "title": "Sex Because We Have To",
           "kind": "episode",
           "start_ms": 1797930427766,
-          "end_ms": 1797934012697,
+          "end_ms": 1797934028695,
           "start": "2026-12-22T11:07:07+02:00",
-          "end": "2026-12-22T12:06:52+02:00",
+          "end": "2026-12-22T12:07:08+02:00",
+          "show": "Traffic Light",
+          "year": 2014
+        },
+        {
+          "title": "Bad Luck Hagit",
+          "kind": "episode",
+          "start_ms": 1797934028695,
+          "end_ms": 1797934628695,
+          "start": "2026-12-22T12:07:08+02:00",
+          "end": "2026-12-22T12:17:08+02:00",
           "show": "Traffic Light",
           "year": 2014
         }
@@ -1585,9 +1595,9 @@
           "title": "The Highlights of 100 (1) / The Highlights of 100 (2)",
           "kind": "episode",
           "start_ms": 1797933658154,
-          "end_ms": 1797934258154,
+          "end_ms": 1797934378283,
           "start": "2026-12-22T12:00:58+02:00",
-          "end": "2026-12-22T12:10:58+02:00",
+          "end": "2026-12-22T12:12:58+02:00",
           "show": "Seinfeld",
           "year": 1995
         }
@@ -1597,15 +1607,6 @@
       "number": 123,
       "name": "Harry Potter",
       "programs": [
-        {
-          "title": "Harry Potter and the Chamber of Secrets",
-          "kind": "movie",
-          "start_ms": 1797749978125,
-          "end_ms": 1797761234869,
-          "start": "2026-12-20T08:59:38+02:00",
-          "end": "2026-12-20T12:07:14+02:00",
-          "year": 2002
-        },
         {
           "title": "Harry Potter and the Prisoner of Azkaban",
           "kind": "movie",
@@ -1752,9 +1753,9 @@
           "title": "Harry Potter and the Half-Blood Prince",
           "kind": "movie",
           "start_ms": 1797933289696,
-          "end_ms": 1797933889696,
+          "end_ms": 1797934620839,
           "start": "2026-12-22T11:54:49+02:00",
-          "end": "2026-12-22T12:04:49+02:00",
+          "end": "2026-12-22T12:17:00+02:00",
           "year": 2009
         }
       ]
@@ -2018,9 +2019,9 @@
           "title": "The Nutty Professor",
           "kind": "movie",
           "start_ms": 1797931930704,
-          "end_ms": 1797933966422,
+          "end_ms": 1797934671277,
           "start": "2026-12-22T11:32:10+02:00",
-          "end": "2026-12-22T12:06:06+02:00",
+          "end": "2026-12-22T12:17:51+02:00",
           "year": 1996
         }
       ]
