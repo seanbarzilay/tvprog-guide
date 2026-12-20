@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-20T11:52:05+02:00",
-  "generated_at_ms": 1797760325395,
+  "generated_at": "2026-12-20T12:02:09+02:00",
+  "generated_at_ms": 1797760929902,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797760325222,
-    "end_ms": 1797933125222,
-    "start": "2026-12-20T11:52:05+02:00",
-    "end": "2026-12-22T11:52:05+02:00"
+    "start_ms": 1797760929724,
+    "end_ms": 1797933729724,
+    "start": "2026-12-20T12:02:09+02:00",
+    "end": "2026-12-22T12:02:09+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Gimme A Break",
-          "kind": "episode",
-          "start_ms": 1797759118421,
-          "end_ms": 1797760814766,
-          "start": "2026-12-20T11:31:58+02:00",
-          "end": "2026-12-20T12:00:14+02:00",
-          "show": "The War at Home",
-          "year": 2006
-        },
         {
           "title": "Three's Company",
           "kind": "episode",
@@ -785,16 +775,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "Seinfeld.S02E05.The.Jacket",
-          "kind": "episode",
-          "start_ms": 1797759016880,
-          "end_ms": 1797760829973,
-          "start": "2026-12-20T11:30:16+02:00",
-          "end": "2026-12-20T12:00:29+02:00",
-          "show": "Seinfeld",
-          "year": 2007
-        },
         {
           "title": "The Boyfriend (1)",
           "kind": "episode",
@@ -1595,9 +1575,19 @@
           "title": "The Label Maker",
           "kind": "episode",
           "start_ms": 1797931826958,
-          "end_ms": 1797933221736,
+          "end_ms": 1797933658154,
           "start": "2026-12-22T11:30:26+02:00",
-          "end": "2026-12-22T11:53:41+02:00",
+          "end": "2026-12-22T12:00:58+02:00",
+          "show": "Seinfeld",
+          "year": 1995
+        },
+        {
+          "title": "The Highlights of 100 (1) / The Highlights of 100 (2)",
+          "kind": "episode",
+          "start_ms": 1797933658154,
+          "end_ms": 1797934258154,
+          "start": "2026-12-22T12:00:58+02:00",
+          "end": "2026-12-22T12:10:58+02:00",
           "show": "Seinfeld",
           "year": 1995
         }
@@ -1753,10 +1743,19 @@
           "title": "Harry Potter and the Order of the Phoenix",
           "kind": "movie",
           "start_ms": 1797923327797,
-          "end_ms": 1797933229719,
+          "end_ms": 1797933289696,
           "start": "2026-12-22T09:08:47+02:00",
-          "end": "2026-12-22T11:53:49+02:00",
+          "end": "2026-12-22T11:54:49+02:00",
           "year": 2007
+        },
+        {
+          "title": "Harry Potter and the Half-Blood Prince",
+          "kind": "movie",
+          "start_ms": 1797933289696,
+          "end_ms": 1797933889696,
+          "start": "2026-12-22T11:54:49+02:00",
+          "end": "2026-12-22T12:04:49+02:00",
+          "year": 2009
         }
       ]
     },
@@ -2019,9 +2018,9 @@
           "title": "The Nutty Professor",
           "kind": "movie",
           "start_ms": 1797931930704,
-          "end_ms": 1797933257952,
+          "end_ms": 1797933966422,
           "start": "2026-12-22T11:32:10+02:00",
-          "end": "2026-12-22T11:54:17+02:00",
+          "end": "2026-12-22T12:06:06+02:00",
           "year": 1996
         }
       ]
