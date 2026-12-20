@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-20T22:46:57+02:00",
-  "generated_at_ms": 1797799617377,
+  "generated_at": "2026-12-20T22:57:01+02:00",
+  "generated_at_ms": 1797800221906,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797799617223,
-    "end_ms": 1797972417223,
-    "start": "2026-12-20T22:46:57+02:00",
-    "end": "2026-12-22T22:46:57+02:00"
+    "start_ms": 1797800221737,
+    "end_ms": 1797973021737,
+    "start": "2026-12-20T22:57:01+02:00",
+    "end": "2026-12-22T22:57:01+02:00"
   },
   "channels": [
     {
@@ -683,9 +683,9 @@
           "title": "Guess Who's Coming to BBQ?",
           "kind": "episode",
           "start_ms": 1797971827566,
-          "end_ms": 1797972427566,
+          "end_ms": 1797973277252,
           "start": "2026-12-22T22:37:07+02:00",
-          "end": "2026-12-22T22:47:07+02:00",
+          "end": "2026-12-22T23:01:17+02:00",
           "show": "The War at Home",
           "year": 2005
         }
@@ -1455,9 +1455,9 @@
           "title": "The Cadillac (1) / The Cadillac (2)",
           "kind": "episode",
           "start_ms": 1797971595141,
-          "end_ms": 1797972901420,
+          "end_ms": 1797973030657,
           "start": "2026-12-22T22:33:15+02:00",
-          "end": "2026-12-22T22:55:01+02:00",
+          "end": "2026-12-22T22:57:10+02:00",
           "show": "Seinfeld",
           "year": 1996
         }
@@ -1613,9 +1613,9 @@
           "title": "Fantastic Beasts and Where to Find Them",
           "kind": "movie",
           "start_ms": 1797963872245,
-          "end_ms": 1797972925744,
+          "end_ms": 1797973040175,
           "start": "2026-12-22T20:24:32+02:00",
-          "end": "2026-12-22T22:55:25+02:00",
+          "end": "2026-12-22T22:57:20+02:00",
           "year": 2016
         }
       ]
@@ -1624,15 +1624,6 @@
       "number": 124,
       "name": "Slapstick Movies",
       "programs": [
-        {
-          "title": "National Lampoon's Vacation",
-          "kind": "movie",
-          "start_ms": 1797792737727,
-          "end_ms": 1797799765799,
-          "start": "2026-12-20T20:52:17+02:00",
-          "end": "2026-12-20T22:49:25+02:00",
-          "year": 1983
-        },
         {
           "title": "Top Secret!",
           "kind": "movie",
@@ -1888,9 +1879,9 @@
           "title": "Rat Race",
           "kind": "movie",
           "start_ms": 1797971166025,
-          "end_ms": 1797972481186,
+          "end_ms": 1797973167900,
           "start": "2026-12-22T22:26:06+02:00",
-          "end": "2026-12-22T22:48:01+02:00",
+          "end": "2026-12-22T22:59:27+02:00",
           "year": 2001
         }
       ]
