@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-20T23:57:28+02:00",
-  "generated_at_ms": 1797803848863,
+  "generated_at": "2026-12-21T00:07:33+02:00",
+  "generated_at_ms": 1797804453386,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797803848717,
-    "end_ms": 1797976648717,
-    "start": "2026-12-20T23:57:28+02:00",
-    "end": "2026-12-22T23:57:28+02:00"
+    "start_ms": 1797804453225,
+    "end_ms": 1797977253225,
+    "start": "2026-12-21T00:07:33+02:00",
+    "end": "2026-12-23T00:07:33+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "A Lower-Middle-Upper-Middle-Class Problem",
-          "kind": "episode",
-          "start_ms": 1797802459059,
-          "end_ms": 1797804244147,
-          "start": "2026-12-20T23:34:19+02:00",
-          "end": "2026-12-21T00:04:04+02:00",
-          "show": "The War at Home",
-          "year": 2007
-        },
         {
           "title": "Zero Tolerance",
           "kind": "episode",
@@ -683,9 +673,19 @@
           "title": "The Bigger They Come",
           "kind": "episode",
           "start_ms": 1797975442743,
-          "end_ms": 1797976843046,
+          "end_ms": 1797977227413,
           "start": "2026-12-22T23:37:22+02:00",
-          "end": "2026-12-23T00:00:43+02:00",
+          "end": "2026-12-23T00:07:07+02:00",
+          "show": "The War at Home",
+          "year": 2005
+        },
+        {
+          "title": "Cheers",
+          "kind": "episode",
+          "start_ms": 1797977227413,
+          "end_ms": 1797977827413,
+          "start": "2026-12-23T00:07:07+02:00",
+          "end": "2026-12-23T00:17:07+02:00",
           "show": "The War at Home",
           "year": 2005
         }
@@ -695,16 +695,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Outing",
-          "kind": "episode",
-          "start_ms": 1797802239394,
-          "end_ms": 1797804172542,
-          "start": "2026-12-20T23:30:39+02:00",
-          "end": "2026-12-21T00:02:52+02:00",
-          "show": "Seinfeld",
-          "year": 1993
-        },
         {
           "title": "The Implant",
           "kind": "episode",
@@ -1445,11 +1435,21 @@
           "title": "The Doll",
           "kind": "episode",
           "start_ms": 1797975202981,
-          "end_ms": 1797976651758,
+          "end_ms": 1797977023786,
           "start": "2026-12-22T23:33:22+02:00",
-          "end": "2026-12-22T23:57:31+02:00",
+          "end": "2026-12-23T00:03:43+02:00",
           "show": "Seinfeld",
           "year": 1996
+        },
+        {
+          "title": "The Finale (1) / The Finale (2)",
+          "kind": "episode",
+          "start_ms": 1797977023786,
+          "end_ms": 1797977623786,
+          "start": "2026-12-23T00:03:43+02:00",
+          "end": "2026-12-23T00:13:43+02:00",
+          "show": "Seinfeld",
+          "year": 1998
         }
       ]
     },
@@ -1603,9 +1603,9 @@
           "title": "Fantastic Beasts: The Crimes of Grindelwald",
           "kind": "movie",
           "start_ms": 1797973423338,
-          "end_ms": 1797976921982,
+          "end_ms": 1797977669903,
           "start": "2026-12-22T23:03:43+02:00",
-          "end": "2026-12-23T00:02:01+02:00",
+          "end": "2026-12-23T00:14:29+02:00",
           "year": 2018
         }
       ]
