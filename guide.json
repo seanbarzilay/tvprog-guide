@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-20T10:31:29+02:00",
-  "generated_at_ms": 1797755489462,
+  "generated_at": "2026-12-20T10:41:33+02:00",
+  "generated_at_ms": 1797756093921,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797755489242,
-    "end_ms": 1797928289242,
-    "start": "2026-12-20T10:31:29+02:00",
-    "end": "2026-12-22T10:31:29+02:00"
+    "start_ms": 1797756093740,
+    "end_ms": 1797928893740,
+    "start": "2026-12-20T10:41:33+02:00",
+    "end": "2026-12-22T10:41:33+02:00"
   },
   "channels": [
     {
@@ -783,9 +783,9 @@
           "title": "Cigarette Break",
           "kind": "episode",
           "start_ms": 1797926827566,
-          "end_ms": 1797928860142,
+          "end_ms": 1797928984758,
           "start": "2026-12-22T10:07:07+02:00",
-          "end": "2026-12-22T10:41:00+02:00",
+          "end": "2026-12-22T10:43:04+02:00",
           "show": "Traffic Light",
           "year": 2014
         }
@@ -795,16 +795,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "Seinfeld.S02E02.The.Pony.Remark",
-          "kind": "episode",
-          "start_ms": 1797753724621,
-          "end_ms": 1797755491901,
-          "start": "2026-12-20T10:02:04+02:00",
-          "end": "2026-12-20T10:31:31+02:00",
-          "show": "Seinfeld",
-          "year": 2007
-        },
         {
           "title": "Seinfeld.S02E03.The.Busboy",
           "kind": "episode",
@@ -1615,9 +1605,9 @@
           "title": "The Raincoats (2) / The Fire",
           "kind": "episode",
           "start_ms": 1797926542821,
-          "end_ms": 1797928565597,
+          "end_ms": 1797929332403,
           "start": "2026-12-22T10:02:22+02:00",
-          "end": "2026-12-22T10:36:05+02:00",
+          "end": "2026-12-22T10:48:52+02:00",
           "show": "Seinfeld",
           "year": 1994
         }
@@ -1773,9 +1763,9 @@
           "title": "Harry Potter and the Order of the Phoenix",
           "kind": "movie",
           "start_ms": 1797923327797,
-          "end_ms": 1797928793554,
+          "end_ms": 1797928928267,
           "start": "2026-12-22T09:08:47+02:00",
-          "end": "2026-12-22T10:39:53+02:00",
+          "end": "2026-12-22T10:42:08+02:00",
           "year": 2007
         }
       ]
@@ -2039,9 +2029,9 @@
           "title": "Spy Hard",
           "kind": "movie",
           "start_ms": 1797926246977,
-          "end_ms": 1797928333391,
+          "end_ms": 1797929044557,
           "start": "2026-12-22T09:57:26+02:00",
-          "end": "2026-12-22T10:32:13+02:00",
+          "end": "2026-12-22T10:44:04+02:00",
           "year": 1996
         }
       ]
