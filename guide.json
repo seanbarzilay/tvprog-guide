@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-20T20:35:58+02:00",
-  "generated_at_ms": 1797791758889,
+  "generated_at": "2026-12-20T20:46:03+02:00",
+  "generated_at_ms": 1797792363397,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797791758720,
-    "end_ms": 1797964558720,
-    "start": "2026-12-20T20:35:58+02:00",
-    "end": "2026-12-22T20:35:58+02:00"
+    "start_ms": 1797792363226,
+    "end_ms": 1797965163226,
+    "start": "2026-12-20T20:46:03+02:00",
+    "end": "2026-12-22T20:46:03+02:00"
   },
   "channels": [
     {
@@ -683,9 +683,9 @@
           "title": "Yardena's First Birthday",
           "kind": "episode",
           "start_ms": 1797962842790,
-          "end_ms": 1797964821656,
+          "end_ms": 1797965491455,
           "start": "2026-12-22T20:07:22+02:00",
-          "end": "2026-12-22T20:40:21+02:00",
+          "end": "2026-12-22T20:51:31+02:00",
           "show": "Traffic Light",
           "year": 2014
         }
@@ -1465,9 +1465,9 @@
           "title": "The Secretary",
           "kind": "episode",
           "start_ms": 1797964432517,
-          "end_ms": 1797965032517,
+          "end_ms": 1797965845225,
           "start": "2026-12-22T20:33:52+02:00",
-          "end": "2026-12-22T20:43:52+02:00",
+          "end": "2026-12-22T20:57:25+02:00",
           "show": "Seinfeld",
           "year": 1994
         }
@@ -1477,15 +1477,6 @@
       "number": 123,
       "name": "Harry Potter",
       "programs": [
-        {
-          "title": "Harry Potter and the Order of the Phoenix",
-          "kind": "movie",
-          "start_ms": 1797782275389,
-          "end_ms": 1797792087014,
-          "start": "2026-12-20T17:57:55+02:00",
-          "end": "2026-12-20T20:41:27+02:00",
-          "year": 2007
-        },
         {
           "title": "Harry Potter and the Half-Blood Prince",
           "kind": "movie",
@@ -1632,9 +1623,9 @@
           "title": "Fantastic Beasts and Where to Find Them",
           "kind": "movie",
           "start_ms": 1797963872245,
-          "end_ms": 1797964603441,
+          "end_ms": 1797965203441,
           "start": "2026-12-22T20:24:32+02:00",
-          "end": "2026-12-22T20:36:43+02:00",
+          "end": "2026-12-22T20:46:43+02:00",
           "year": 2016
         }
       ]
@@ -1898,10 +1889,19 @@
           "title": "Austin Powers: The Spy Who Shagged Me",
           "kind": "movie",
           "start_ms": 1797957937011,
-          "end_ms": 1797964631457,
+          "end_ms": 1797964889439,
           "start": "2026-12-22T18:45:37+02:00",
-          "end": "2026-12-22T20:37:11+02:00",
+          "end": "2026-12-22T20:41:29+02:00",
           "year": 1999
+        },
+        {
+          "title": "Scary Movie",
+          "kind": "movie",
+          "start_ms": 1797964889439,
+          "end_ms": 1797965489439,
+          "start": "2026-12-22T20:41:29+02:00",
+          "end": "2026-12-22T20:51:29+02:00",
+          "year": 2000
         }
       ]
     }
