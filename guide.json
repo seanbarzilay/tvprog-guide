@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-20T07:30:08+02:00",
-  "generated_at_ms": 1797744608904,
+  "generated_at": "2026-12-20T07:40:13+02:00",
+  "generated_at_ms": 1797745213396,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797744608721,
-    "end_ms": 1797917408721,
-    "start": "2026-12-20T07:30:08+02:00",
-    "end": "2026-12-22T07:30:08+02:00"
+    "start_ms": 1797745213218,
+    "end_ms": 1797918013218,
+    "start": "2026-12-20T07:40:13+02:00",
+    "end": "2026-12-22T07:40:13+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "High Crimes",
-          "kind": "episode",
-          "start_ms": 1797742830743,
-          "end_ms": 1797744614506,
-          "start": "2026-12-20T07:00:30+02:00",
-          "end": "2026-12-20T07:30:14+02:00",
-          "show": "The War at Home",
-          "year": 2005
-        },
         {
           "title": "Guess Who's Coming to BBQ?",
           "kind": "episode",
@@ -823,9 +813,9 @@
           "title": "Episode #3.12",
           "kind": "episode",
           "start_ms": 1797916027766,
-          "end_ms": 1797917483619,
+          "end_ms": 1797918083619,
           "start": "2026-12-22T07:07:07+02:00",
-          "end": "2026-12-22T07:31:23+02:00",
+          "end": "2026-12-22T07:41:23+02:00",
           "show": "Traffic Light",
           "year": 2011
         }
@@ -1640,6 +1630,16 @@
           "end": "2026-12-22T07:30:30+02:00",
           "show": "Seinfeld",
           "year": 1992
+        },
+        {
+          "title": "The Parking Space",
+          "kind": "episode",
+          "start_ms": 1797917430116,
+          "end_ms": 1797918030116,
+          "start": "2026-12-22T07:30:30+02:00",
+          "end": "2026-12-22T07:40:30+02:00",
+          "show": "Seinfeld",
+          "year": 1992
         }
       ]
     },
@@ -1793,9 +1793,9 @@
           "title": "Harry Potter and the Goblet of Fire",
           "kind": "movie",
           "start_ms": 1797912125381,
-          "end_ms": 1797917700018,
+          "end_ms": 1797918361037,
           "start": "2026-12-22T06:02:05+02:00",
-          "end": "2026-12-22T07:35:00+02:00",
+          "end": "2026-12-22T07:46:01+02:00",
           "year": 2005
         }
       ]
@@ -2050,9 +2050,9 @@
           "title": "Happy Gilmore",
           "kind": "movie",
           "start_ms": 1797912015048,
-          "end_ms": 1797917501995,
+          "end_ms": 1797918320915,
           "start": "2026-12-22T06:00:15+02:00",
-          "end": "2026-12-22T07:31:41+02:00",
+          "end": "2026-12-22T07:45:20+02:00",
           "year": 1996
         }
       ]
