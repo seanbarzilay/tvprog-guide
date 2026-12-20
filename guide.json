@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-20T14:53:26+02:00",
-  "generated_at_ms": 1797771206424,
+  "generated_at": "2026-12-20T15:03:30+02:00",
+  "generated_at_ms": 1797771810895,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797771206237,
-    "end_ms": 1797944006237,
-    "start": "2026-12-20T14:53:26+02:00",
-    "end": "2026-12-22T14:53:26+02:00"
+    "start_ms": 1797771810727,
+    "end_ms": 1797944610727,
+    "start": "2026-12-20T15:03:30+02:00",
+    "end": "2026-12-22T15:03:30+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "13 Going On $30,000",
-          "kind": "episode",
-          "start_ms": 1797769830116,
-          "end_ms": 1797771614016,
-          "start": "2026-12-20T14:30:30+02:00",
-          "end": "2026-12-20T15:00:14+02:00",
-          "show": "The War at Home",
-          "year": 2006
-        },
         {
           "title": "Snow Job",
           "kind": "episode",
@@ -755,16 +745,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "Seinfeld.S06E03.The.Pledge.Drive",
-          "kind": "episode",
-          "start_ms": 1797769826732,
-          "end_ms": 1797771642167,
-          "start": "2026-12-20T14:30:26+02:00",
-          "end": "2026-12-20T15:00:42+02:00",
-          "show": "Seinfeld",
-          "year": 2007
-        },
         {
           "title": "The Secretary",
           "kind": "episode",
@@ -1545,9 +1525,9 @@
           "title": "The Finale (1) / The Finale (2)",
           "kind": "episode",
           "start_ms": 1797942658154,
-          "end_ms": 1797944010293,
+          "end_ms": 1797944756168,
           "start": "2026-12-22T14:30:58+02:00",
-          "end": "2026-12-22T14:53:30+02:00",
+          "end": "2026-12-22T15:05:56+02:00",
           "show": "Seinfeld",
           "year": 1998
         }
@@ -1694,10 +1674,19 @@
           "title": "Harry Potter and the Half-Blood Prince",
           "kind": "movie",
           "start_ms": 1797933289696,
-          "end_ms": 1797944029719,
+          "end_ms": 1797944122780,
           "start": "2026-12-22T11:54:49+02:00",
-          "end": "2026-12-22T14:53:49+02:00",
+          "end": "2026-12-22T14:55:22+02:00",
           "year": 2009
+        },
+        {
+          "title": "Harry Potter and the Deathly Hallows: Part 1",
+          "kind": "movie",
+          "start_ms": 1797944122780,
+          "end_ms": 1797944722780,
+          "start": "2026-12-22T14:55:22+02:00",
+          "end": "2026-12-22T15:05:22+02:00",
+          "year": 2010
         }
       ]
     },
@@ -1960,9 +1949,9 @@
           "title": "Austin Powers: International Man of Mystery",
           "kind": "movie",
           "start_ms": 1797938684844,
-          "end_ms": 1797944234654,
+          "end_ms": 1797944960523,
           "start": "2026-12-22T13:24:44+02:00",
-          "end": "2026-12-22T14:57:14+02:00",
+          "end": "2026-12-22T15:09:20+02:00",
           "year": 1997
         }
       ]
