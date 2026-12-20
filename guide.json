@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-21T01:28:09+02:00",
-  "generated_at_ms": 1797809289373,
+  "generated_at": "2026-12-21T01:38:13+02:00",
+  "generated_at_ms": 1797809893891,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797809289221,
-    "end_ms": 1797982089221,
-    "start": "2026-12-21T01:28:09+02:00",
-    "end": "2026-12-23T01:28:09+02:00"
+    "start_ms": 1797809893732,
+    "end_ms": 1797982693732,
+    "start": "2026-12-21T01:38:13+02:00",
+    "end": "2026-12-23T01:38:13+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Kenny Doesn't Live Here Anymore",
-          "kind": "episode",
-          "start_ms": 1797807844232,
-          "end_ms": 1797809659287,
-          "start": "2026-12-21T01:04:04+02:00",
-          "end": "2026-12-21T01:34:19+02:00",
-          "show": "The War at Home",
-          "year": 2007
-        },
         {
           "title": "Take This Job and Bleep It",
           "kind": "episode",
@@ -683,9 +673,19 @@
           "title": "Dave Get Your Gun",
           "kind": "episode",
           "start_ms": 1797980962442,
-          "end_ms": 1797982327605,
+          "end_ms": 1797982583702,
           "start": "2026-12-23T01:09:22+02:00",
-          "end": "2026-12-23T01:32:07+02:00",
+          "end": "2026-12-23T01:36:23+02:00",
+          "show": "The War at Home",
+          "year": 2005
+        },
+        {
+          "title": "Breaking Up Is Hard to Do",
+          "kind": "episode",
+          "start_ms": 1797982583702,
+          "end_ms": 1797983183702,
+          "start": "2026-12-23T01:36:23+02:00",
+          "end": "2026-12-23T01:46:23+02:00",
           "show": "The War at Home",
           "year": 2005
         }
@@ -695,16 +695,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Marine Biologist",
-          "kind": "episode",
-          "start_ms": 1797807677275,
-          "end_ms": 1797809462177,
-          "start": "2026-12-21T01:01:17+02:00",
-          "end": "2026-12-21T01:31:02+02:00",
-          "show": "Seinfeld",
-          "year": 1994
-        },
         {
           "title": "The Hamptons",
           "kind": "episode",
@@ -1435,9 +1425,19 @@
           "title": "The Phone Message",
           "kind": "episode",
           "start_ms": 1797980748843,
-          "end_ms": 1797982188321,
+          "end_ms": 1797982535770,
           "start": "2026-12-23T01:05:48+02:00",
-          "end": "2026-12-23T01:29:48+02:00",
+          "end": "2026-12-23T01:35:35+02:00",
+          "show": "Seinfeld",
+          "year": 1991
+        },
+        {
+          "title": "The Stranded",
+          "kind": "episode",
+          "start_ms": 1797982535770,
+          "end_ms": 1797983135770,
+          "start": "2026-12-23T01:35:35+02:00",
+          "end": "2026-12-23T01:45:35+02:00",
           "show": "Seinfeld",
           "year": 1991
         }
@@ -1593,9 +1593,9 @@
           "title": "Fantastic Beasts: The Crimes of Grindelwald",
           "kind": "movie",
           "start_ms": 1797973423338,
-          "end_ms": 1797982612935,
+          "end_ms": 1797982908287,
           "start": "2026-12-22T23:03:43+02:00",
-          "end": "2026-12-23T01:36:52+02:00",
+          "end": "2026-12-23T01:41:48+02:00",
           "year": 2018
         }
       ]
