@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-20T17:34:38+02:00",
-  "generated_at_ms": 1797780878396,
+  "generated_at": "2026-12-20T17:44:42+02:00",
+  "generated_at_ms": 1797781482906,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797780878222,
-    "end_ms": 1797953678222,
-    "start": "2026-12-20T17:34:38+02:00",
-    "end": "2026-12-22T17:34:38+02:00"
+    "start_ms": 1797781482729,
+    "end_ms": 1797954282729,
+    "start": "2026-12-20T17:44:42+02:00",
+    "end": "2026-12-22T17:44:42+02:00"
   },
   "channels": [
     {
@@ -713,9 +713,9 @@
           "title": "Living with a Shift Manager",
           "kind": "episode",
           "start_ms": 1797952028099,
-          "end_ms": 1797954007297,
+          "end_ms": 1797954558362,
           "start": "2026-12-22T17:07:08+02:00",
-          "end": "2026-12-22T17:40:07+02:00",
+          "end": "2026-12-22T17:49:18+02:00",
           "show": "Traffic Light",
           "year": 2014
         }
@@ -725,16 +725,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Hot Tub",
-          "kind": "episode",
-          "start_ms": 1797778871541,
-          "end_ms": 1797780910265,
-          "start": "2026-12-20T17:01:11+02:00",
-          "end": "2026-12-20T17:35:10+02:00",
-          "show": "Seinfeld",
-          "year": 1995
-        },
         {
           "title": "The Caddy",
           "kind": "episode",
@@ -1515,9 +1505,9 @@
           "title": "The Bubble Boy",
           "kind": "episode",
           "start_ms": 1797953544537,
-          "end_ms": 1797954144537,
+          "end_ms": 1797955022616,
           "start": "2026-12-22T17:32:24+02:00",
-          "end": "2026-12-22T17:42:24+02:00",
+          "end": "2026-12-22T17:57:02+02:00",
           "show": "Seinfeld",
           "year": 1992
         }
@@ -1673,9 +1663,9 @@
           "title": "Harry Potter and the Deathly Hallows: Part 1",
           "kind": "movie",
           "start_ms": 1797944122780,
-          "end_ms": 1797953901235,
+          "end_ms": 1797954414626,
           "start": "2026-12-22T14:55:22+02:00",
-          "end": "2026-12-22T17:38:21+02:00",
+          "end": "2026-12-22T17:46:54+02:00",
           "year": 2010
         }
       ]
@@ -1939,9 +1929,9 @@
           "title": "Wrongfully Accused",
           "kind": "movie",
           "start_ms": 1797951776167,
-          "end_ms": 1797953844261,
+          "end_ms": 1797954532059,
           "start": "2026-12-22T17:02:56+02:00",
-          "end": "2026-12-22T17:37:24+02:00",
+          "end": "2026-12-22T17:48:52+02:00",
           "year": 1998
         }
       ]
