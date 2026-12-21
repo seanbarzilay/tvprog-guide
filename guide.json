@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-22T00:28:16+02:00",
-  "generated_at_ms": 1797892096659,
+  "generated_at": "2026-12-22T00:38:20+02:00",
+  "generated_at_ms": 1797892700899,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797892096492,
-    "end_ms": 1798064896492,
-    "start": "2026-12-22T00:28:16+02:00",
-    "end": "2026-12-24T00:28:16+02:00"
+    "start_ms": 1797892700723,
+    "end_ms": 1798065500723,
+    "start": "2026-12-22T00:38:20+02:00",
+    "end": "2026-12-24T00:38:20+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Zero Tolerance",
-          "kind": "episode",
-          "start_ms": 1797890644147,
-          "end_ms": 1797892444147,
-          "start": "2026-12-22T00:04:04+02:00",
-          "end": "2026-12-22T00:34:04+02:00",
-          "show": "The War at Home",
-          "year": 2007
-        },
         {
           "title": "No Weddings and a Funeral",
           "kind": "episode",
@@ -683,9 +673,19 @@
           "title": "Cheers",
           "kind": "episode",
           "start_ms": 1798063627413,
-          "end_ms": 1798065069190,
+          "end_ms": 1798065472674,
           "start": "2026-12-24T00:07:07+02:00",
-          "end": "2026-12-24T00:31:09+02:00",
+          "end": "2026-12-24T00:37:52+02:00",
+          "show": "The War at Home",
+          "year": 2005
+        },
+        {
+          "title": "The Empire Spanks Back",
+          "kind": "episode",
+          "start_ms": 1798065472674,
+          "end_ms": 1798066072674,
+          "start": "2026-12-24T00:37:52+02:00",
+          "end": "2026-12-24T00:47:52+02:00",
           "show": "The War at Home",
           "year": 2005
         }
@@ -695,16 +695,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Pool Guy",
-          "kind": "episode",
-          "start_ms": 1797890518186,
-          "end_ms": 1797892445466,
-          "start": "2026-12-22T00:01:58+02:00",
-          "end": "2026-12-22T00:34:05+02:00",
-          "show": "Seinfeld",
-          "year": 1995
-        },
         {
           "title": "The Caddy",
           "kind": "episode",
@@ -1415,11 +1405,21 @@
           "title": "The Muffin Tops",
           "kind": "episode",
           "start_ms": 1798063229973,
-          "end_ms": 1798065000000,
+          "end_ms": 1798065014976,
           "start": "2026-12-24T00:00:29+02:00",
-          "end": "2026-12-24T00:30:00+02:00",
+          "end": "2026-12-24T00:30:14+02:00",
           "show": "Seinfeld",
           "year": 1997
+        },
+        {
+          "title": "The Bookstore",
+          "kind": "episode",
+          "start_ms": 1798065014976,
+          "end_ms": 1798065614976,
+          "start": "2026-12-24T00:30:14+02:00",
+          "end": "2026-12-24T00:40:14+02:00",
+          "show": "Seinfeld",
+          "year": 1998
         }
       ]
     },
@@ -1573,9 +1573,9 @@
           "title": "Fantastic Beasts: The Crimes of Grindelwald",
           "kind": "movie",
           "start_ms": 1798059823338,
-          "end_ms": 1798065462811,
+          "end_ms": 1798065579618,
           "start": "2026-12-23T23:03:43+02:00",
-          "end": "2026-12-24T00:37:42+02:00",
+          "end": "2026-12-24T00:39:39+02:00",
           "year": 2018
         }
       ]
@@ -1830,9 +1830,18 @@
           "title": "Rat Race",
           "kind": "movie",
           "start_ms": 1798057566025,
-          "end_ms": 1798064931666,
+          "end_ms": 1798065187168,
           "start": "2026-12-23T22:26:06+02:00",
-          "end": "2026-12-24T00:28:51+02:00",
+          "end": "2026-12-24T00:33:07+02:00",
+          "year": 2001
+        },
+        {
+          "title": "Shaolin Soccer",
+          "kind": "movie",
+          "start_ms": 1798065187168,
+          "end_ms": 1798070384384,
+          "start": "2026-12-24T00:33:07+02:00",
+          "end": "2026-12-24T01:59:44+02:00",
           "year": 2001
         }
       ]
