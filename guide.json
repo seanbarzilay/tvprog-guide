@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-21T07:20:46+02:00",
-  "generated_at_ms": 1797830446127,
+  "generated_at": "2026-12-21T07:30:48+02:00",
+  "generated_at_ms": 1797831048645,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797830445968,
-    "end_ms": 1798003245968,
-    "start": "2026-12-21T07:20:45+02:00",
-    "end": "2026-12-23T07:20:45+02:00"
+    "start_ms": 1797831048455,
+    "end_ms": 1798003848455,
+    "start": "2026-12-21T07:30:48+02:00",
+    "end": "2026-12-23T07:30:48+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "High Crimes",
-          "kind": "episode",
-          "start_ms": 1797829230743,
-          "end_ms": 1797831014506,
-          "start": "2026-12-21T07:00:30+02:00",
-          "end": "2026-12-21T07:30:14+02:00",
-          "show": "The War at Home",
-          "year": 2005
-        },
         {
           "title": "Guess Who's Coming to BBQ?",
           "kind": "episode",
@@ -823,9 +813,9 @@
           "title": "Episode #3.12",
           "kind": "episode",
           "start_ms": 1798002427766,
-          "end_ms": 1798003758321,
+          "end_ms": 1798003883619,
           "start": "2026-12-23T07:07:07+02:00",
-          "end": "2026-12-23T07:29:18+02:00",
+          "end": "2026-12-23T07:31:23+02:00",
           "show": "Traffic Light",
           "year": 2011
         }
@@ -835,16 +825,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "Seinfeld.S04E01.The.Trip.Part1",
-          "kind": "episode",
-          "start_ms": 1797829272181,
-          "end_ms": 1797831015061,
-          "start": "2026-12-21T07:01:12+02:00",
-          "end": "2026-12-21T07:30:15+02:00",
-          "show": "Seinfeld",
-          "year": 2007
-        },
         {
           "title": "Seinfeld.S04E02.The.Trip.Part2",
           "kind": "episode",
@@ -1575,11 +1555,21 @@
           "title": "Seinfeld.S02E01.The.Ex-Girlfriend",
           "kind": "episode",
           "start_ms": 1798002015069,
-          "end_ms": 1798003457985,
+          "end_ms": 1798003829953,
           "start": "2026-12-23T07:00:15+02:00",
-          "end": "2026-12-23T07:24:17+02:00",
+          "end": "2026-12-23T07:30:29+02:00",
           "show": "Seinfeld",
           "year": 2007
+        },
+        {
+          "title": "The Statue",
+          "kind": "episode",
+          "start_ms": 1798003829953,
+          "end_ms": 1798004429953,
+          "start": "2026-12-23T07:30:29+02:00",
+          "end": "2026-12-23T07:40:29+02:00",
+          "show": "Seinfeld",
+          "year": 1991
         }
       ]
     },
@@ -1733,9 +1723,9 @@
           "title": "Harry Potter and the Goblet of Fire",
           "kind": "movie",
           "start_ms": 1797998525381,
-          "end_ms": 1798003356701,
+          "end_ms": 1798004100018,
           "start": "2026-12-23T06:02:05+02:00",
-          "end": "2026-12-23T07:22:36+02:00",
+          "end": "2026-12-23T07:35:00+02:00",
           "year": 2005
         }
       ]
@@ -1990,9 +1980,9 @@
           "title": "Happy Gilmore",
           "kind": "movie",
           "start_ms": 1797998415048,
-          "end_ms": 1798003301995,
+          "end_ms": 1798003901995,
           "start": "2026-12-23T06:00:15+02:00",
-          "end": "2026-12-23T07:21:41+02:00",
+          "end": "2026-12-23T07:31:41+02:00",
           "year": 1996
         }
       ]
