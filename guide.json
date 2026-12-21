@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-21T19:26:04+02:00",
-  "generated_at_ms": 1797873964817,
+  "generated_at": "2026-12-21T19:36:09+02:00",
+  "generated_at_ms": 1797874569441,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797873964609,
-    "end_ms": 1798046764609,
-    "start": "2026-12-21T19:26:04+02:00",
-    "end": "2026-12-23T19:26:04+02:00"
+    "start_ms": 1797874569264,
+    "end_ms": 1798047369264,
+    "start": "2026-12-21T19:36:09+02:00",
+    "end": "2026-12-23T19:36:09+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "I Wash My Hands of You",
-          "kind": "episode",
-          "start_ms": 1797872430116,
-          "end_ms": 1797874229952,
-          "start": "2026-12-21T19:00:30+02:00",
-          "end": "2026-12-21T19:30:29+02:00",
-          "show": "The War at Home",
-          "year": 2006
-        },
         {
           "title": "Be Careful What You Wish For",
           "kind": "episode",
@@ -703,9 +693,9 @@
           "title": "Hefer Gets a Degree",
           "kind": "episode",
           "start_ms": 1798045642798,
-          "end_ms": 1798046917015,
+          "end_ms": 1798047580770,
           "start": "2026-12-23T19:07:22+02:00",
-          "end": "2026-12-23T19:28:37+02:00",
+          "end": "2026-12-23T19:39:40+02:00",
           "show": "Traffic Light",
           "year": 2014
         }
@@ -715,16 +705,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "Seinfeld.S04E01.The.Trip.Part1",
-          "kind": "episode",
-          "start_ms": 1797872414976,
-          "end_ms": 1797874303037,
-          "start": "2026-12-21T19:00:14+02:00",
-          "end": "2026-12-21T19:31:43+02:00",
-          "show": "Seinfeld",
-          "year": 2007
-        },
         {
           "title": "Seinfeld.S04E02.The.Trip.Part2",
           "kind": "episode",
@@ -1445,9 +1425,19 @@
           "title": "The Understudy",
           "kind": "episode",
           "start_ms": 1798045347881,
-          "end_ms": 1798046872683,
+          "end_ms": 1798047015040,
           "start": "2026-12-23T19:02:27+02:00",
-          "end": "2026-12-23T19:27:52+02:00",
+          "end": "2026-12-23T19:30:15+02:00",
+          "show": "Seinfeld",
+          "year": 1995
+        },
+        {
+          "title": "The Secret Code",
+          "kind": "episode",
+          "start_ms": 1798047015040,
+          "end_ms": 1798047615040,
+          "start": "2026-12-23T19:30:15+02:00",
+          "end": "2026-12-23T19:40:15+02:00",
           "show": "Seinfeld",
           "year": 1995
         }
@@ -1603,9 +1593,9 @@
           "title": "Harry Potter and the Deathly Hallows: Part 2",
           "kind": "movie",
           "start_ms": 1798040849856,
-          "end_ms": 1798047132122,
+          "end_ms": 1798047876061,
           "start": "2026-12-23T17:47:29+02:00",
-          "end": "2026-12-23T19:32:12+02:00",
+          "end": "2026-12-23T19:44:36+02:00",
           "year": 2011
         }
       ]
@@ -1869,9 +1859,9 @@
           "title": "Austin Powers: The Spy Who Shagged Me",
           "kind": "movie",
           "start_ms": 1798044337011,
-          "end_ms": 1798047081981,
+          "end_ms": 1798047785785,
           "start": "2026-12-23T18:45:37+02:00",
-          "end": "2026-12-23T19:31:21+02:00",
+          "end": "2026-12-23T19:43:05+02:00",
           "year": 1999
         }
       ]
