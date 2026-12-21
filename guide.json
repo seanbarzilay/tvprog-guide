@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-22T01:48:48+02:00",
-  "generated_at_ms": 1797896928615,
+  "generated_at": "2026-12-22T01:58:56+02:00",
+  "generated_at_ms": 1797897536913,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797896928448,
-    "end_ms": 1798069728448,
-    "start": "2026-12-22T01:48:48+02:00",
-    "end": "2026-12-24T01:48:48+02:00"
+    "start_ms": 1797897536728,
+    "end_ms": 1798070336728,
+    "start": "2026-12-22T01:58:56+02:00",
+    "end": "2026-12-24T01:58:56+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Take This Job and Bleep It",
-          "kind": "episode",
-          "start_ms": 1797896059287,
-          "end_ms": 1797897426336,
-          "start": "2026-12-22T01:34:19+02:00",
-          "end": "2026-12-22T01:57:06+02:00",
-          "show": "The War at Home",
-          "year": 2007
-        },
         {
           "title": "Off air",
           "kind": "off",
@@ -695,16 +685,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Chicken Roaster",
-          "kind": "episode",
-          "start_ms": 1797895903058,
-          "end_ms": 1797897367319,
-          "start": "2026-12-22T01:31:43+02:00",
-          "end": "2026-12-22T01:56:07+02:00",
-          "show": "Seinfeld",
-          "year": 1996
-        },
         {
           "title": "Off air",
           "kind": "off",
@@ -1415,9 +1395,9 @@
           "title": "The Understudy",
           "kind": "episode",
           "start_ms": 1798068660101,
-          "end_ms": 1798069989338,
+          "end_ms": 1798070353078,
           "start": "2026-12-24T01:31:00+02:00",
-          "end": "2026-12-24T01:53:09+02:00",
+          "end": "2026-12-24T01:59:13+02:00",
           "show": "Seinfeld",
           "year": 1995
         }
@@ -1427,15 +1407,6 @@
       "number": 123,
       "name": "Harry Potter",
       "programs": [
-        {
-          "title": "Harry Potter and the Deathly Hallows: Part 1",
-          "kind": "movie",
-          "start_ms": 1797888653999,
-          "end_ms": 1797897419279,
-          "start": "2026-12-21T23:30:53+02:00",
-          "end": "2026-12-22T01:56:59+02:00",
-          "year": 2010
-        },
         {
           "title": "Off air",
           "kind": "off",
