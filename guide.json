@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-21T13:53:39+02:00",
-  "generated_at_ms": 1797854019417,
+  "generated_at": "2026-12-21T14:03:43+02:00",
+  "generated_at_ms": 1797854623945,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797854019246,
-    "end_ms": 1798026819246,
-    "start": "2026-12-21T13:53:39+02:00",
-    "end": "2026-12-23T13:53:39+02:00"
+    "start_ms": 1797854623747,
+    "end_ms": 1798027423747,
+    "start": "2026-12-21T14:03:43+02:00",
+    "end": "2026-12-23T14:03:43+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Oh, Grow Up",
-          "kind": "episode",
-          "start_ms": 1797852615018,
-          "end_ms": 1797854415069,
-          "start": "2026-12-21T13:30:15+02:00",
-          "end": "2026-12-21T14:00:15+02:00",
-          "show": "The War at Home",
-          "year": 2006
-        },
         {
           "title": "The 17 Year Itch",
           "kind": "episode",
@@ -766,16 +756,6 @@
       "name": "Seinfeld (JP CMs)",
       "programs": [
         {
-          "title": "The Chicken Roaster",
-          "kind": "episode",
-          "start_ms": 1797852699321,
-          "end_ms": 1797854415168,
-          "start": "2026-12-21T13:31:39+02:00",
-          "end": "2026-12-21T14:00:15+02:00",
-          "show": "Seinfeld",
-          "year": 1996
-        },
-        {
           "title": "The Abstinence",
           "kind": "episode",
           "start_ms": 1797854415168,
@@ -1495,11 +1475,21 @@
           "title": "The Virgin",
           "kind": "episode",
           "start_ms": 1798025414933,
-          "end_ms": 1798026929326,
+          "end_ms": 1798027214933,
           "start": "2026-12-23T13:30:14+02:00",
-          "end": "2026-12-23T13:55:29+02:00",
+          "end": "2026-12-23T14:00:14+02:00",
           "show": "Seinfeld",
           "year": 1992
+        },
+        {
+          "title": "The Shoes",
+          "kind": "episode",
+          "start_ms": 1798027214933,
+          "end_ms": 1798027814933,
+          "start": "2026-12-23T14:00:14+02:00",
+          "end": "2026-12-23T14:10:14+02:00",
+          "show": "Seinfeld",
+          "year": 1993
         }
       ]
     },
@@ -1653,9 +1643,9 @@
           "title": "Harry Potter and the Half-Blood Prince",
           "kind": "movie",
           "start_ms": 1798019689696,
-          "end_ms": 1798027284658,
+          "end_ms": 1798027957836,
           "start": "2026-12-23T11:54:49+02:00",
-          "end": "2026-12-23T14:01:24+02:00",
+          "end": "2026-12-23T14:12:37+02:00",
           "year": 2009
         }
       ]
@@ -1919,9 +1909,9 @@
           "title": "Austin Powers: International Man of Mystery",
           "kind": "movie",
           "start_ms": 1798025084844,
-          "end_ms": 1798027069136,
+          "end_ms": 1798027757859,
           "start": "2026-12-23T13:24:44+02:00",
-          "end": "2026-12-23T13:57:49+02:00",
+          "end": "2026-12-23T14:09:17+02:00",
           "year": 1997
         }
       ]
