@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-21T09:31:44+02:00",
-  "generated_at_ms": 1797838304410,
+  "generated_at": "2026-12-21T09:41:48+02:00",
+  "generated_at_ms": 1797838908635,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797838304230,
-    "end_ms": 1798011104230,
-    "start": "2026-12-21T09:31:44+02:00",
-    "end": "2026-12-23T09:31:44+02:00"
+    "start_ms": 1797838908457,
+    "end_ms": 1798011708457,
+    "start": "2026-12-21T09:41:48+02:00",
+    "end": "2026-12-23T09:41:48+02:00"
   },
   "channels": [
     {
@@ -793,9 +793,9 @@
           "title": "Reducing Arrivals",
           "kind": "episode",
           "start_ms": 1798009627865,
-          "end_ms": 1798011622972,
+          "end_ms": 1798011848068,
           "start": "2026-12-23T09:07:07+02:00",
-          "end": "2026-12-23T09:40:22+02:00",
+          "end": "2026-12-23T09:44:08+02:00",
           "show": "Traffic Light",
           "year": 2014
         }
@@ -805,16 +805,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Conversion",
-          "kind": "episode",
-          "start_ms": 1797836491901,
-          "end_ms": 1797838325521,
-          "start": "2026-12-21T09:01:31+02:00",
-          "end": "2026-12-21T09:32:05+02:00",
-          "show": "Seinfeld",
-          "year": 1993
-        },
         {
           "title": "Seinfeld.S06E01.The.Chaperone",
           "kind": "episode",
@@ -1555,9 +1545,9 @@
           "title": "Seinfeld.S03E03.The.Dog",
           "kind": "episode",
           "start_ms": 1798011030116,
-          "end_ms": 1798011630116,
+          "end_ms": 1798012393754,
           "start": "2026-12-23T09:30:30+02:00",
-          "end": "2026-12-23T09:40:30+02:00",
+          "end": "2026-12-23T09:53:13+02:00",
           "show": "Seinfeld",
           "year": 2007
         }
@@ -1713,9 +1703,9 @@
           "title": "Harry Potter and the Order of the Phoenix",
           "kind": "movie",
           "start_ms": 1798009727797,
-          "end_ms": 1798011129828,
+          "end_ms": 1798011729828,
           "start": "2026-12-23T09:08:47+02:00",
-          "end": "2026-12-23T09:32:09+02:00",
+          "end": "2026-12-23T09:42:09+02:00",
           "year": 2007
         }
       ]
@@ -1970,9 +1960,9 @@
           "title": "Kingpin",
           "kind": "movie",
           "start_ms": 1798004795704,
-          "end_ms": 1798011583499,
+          "end_ms": 1798011713183,
           "start": "2026-12-23T07:46:35+02:00",
-          "end": "2026-12-23T09:39:43+02:00",
+          "end": "2026-12-23T09:41:53+02:00",
           "year": 1996
         }
       ]
