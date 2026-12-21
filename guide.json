@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-21T14:54:05+02:00",
-  "generated_at_ms": 1797857645900,
+  "generated_at": "2026-12-21T15:04:10+02:00",
+  "generated_at_ms": 1797858250451,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797857645724,
-    "end_ms": 1798030445724,
-    "start": "2026-12-21T14:54:05+02:00",
-    "end": "2026-12-23T14:54:05+02:00"
+    "start_ms": 1797858250271,
+    "end_ms": 1798031050271,
+    "start": "2026-12-21T15:04:10+02:00",
+    "end": "2026-12-23T15:04:10+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "13 Going On $30,000",
-          "kind": "episode",
-          "start_ms": 1797856230116,
-          "end_ms": 1797858014016,
-          "start": "2026-12-21T14:30:30+02:00",
-          "end": "2026-12-21T15:00:14+02:00",
-          "show": "The War at Home",
-          "year": 2006
-        },
         {
           "title": "Snow Job",
           "kind": "episode",
@@ -756,16 +746,6 @@
       "name": "Seinfeld (JP CMs)",
       "programs": [
         {
-          "title": "The Muffin Tops",
-          "kind": "episode",
-          "start_ms": 1797856230603,
-          "end_ms": 1797858012885,
-          "start": "2026-12-21T14:30:30+02:00",
-          "end": "2026-12-21T15:00:12+02:00",
-          "show": "Seinfeld",
-          "year": 1997
-        },
-        {
           "title": "The Butter Shave",
           "kind": "episode",
           "start_ms": 1797858012885,
@@ -1485,9 +1465,19 @@
           "title": "The Outing",
           "kind": "episode",
           "start_ms": 1798029125561,
-          "end_ms": 1798030501891,
+          "end_ms": 1798030815139,
           "start": "2026-12-23T14:32:05+02:00",
-          "end": "2026-12-23T14:55:01+02:00",
+          "end": "2026-12-23T15:00:15+02:00",
+          "show": "Seinfeld",
+          "year": 1993
+        },
+        {
+          "title": "The Old Man",
+          "kind": "episode",
+          "start_ms": 1798030815139,
+          "end_ms": 1798031415139,
+          "start": "2026-12-23T15:00:15+02:00",
+          "end": "2026-12-23T15:10:15+02:00",
           "show": "Seinfeld",
           "year": 1993
         }
@@ -1638,6 +1628,15 @@
           "start": "2026-12-23T11:54:49+02:00",
           "end": "2026-12-23T14:55:22+02:00",
           "year": 2009
+        },
+        {
+          "title": "Harry Potter and the Deathly Hallows: Part 1",
+          "kind": "movie",
+          "start_ms": 1798030522780,
+          "end_ms": 1798031122780,
+          "start": "2026-12-23T14:55:22+02:00",
+          "end": "2026-12-23T15:05:22+02:00",
+          "year": 2010
         }
       ]
     },
@@ -1900,9 +1899,9 @@
           "title": "Austin Powers: International Man of Mystery",
           "kind": "movie",
           "start_ms": 1798025084844,
-          "end_ms": 1798030634654,
+          "end_ms": 1798031360523,
           "start": "2026-12-23T13:24:44+02:00",
-          "end": "2026-12-23T14:57:14+02:00",
+          "end": "2026-12-23T15:09:20+02:00",
           "year": 1997
         }
       ]
