@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-21T09:51:53+02:00",
-  "generated_at_ms": 1797839513408,
+  "generated_at": "2026-12-21T10:01:57+02:00",
+  "generated_at_ms": 1797840117890,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797839513224,
-    "end_ms": 1798012313224,
-    "start": "2026-12-21T09:51:53+02:00",
-    "end": "2026-12-23T09:51:53+02:00"
+    "start_ms": 1797840117725,
+    "end_ms": 1798012917725,
+    "start": "2026-12-21T10:01:57+02:00",
+    "end": "2026-12-23T10:01:57+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "The Empire Spanks Back",
-          "kind": "episode",
-          "start_ms": 1797838214933,
-          "end_ms": 1797840029836,
-          "start": "2026-12-21T09:30:14+02:00",
-          "end": "2026-12-21T10:00:29+02:00",
-          "show": "The War at Home",
-          "year": 2005
-        },
         {
           "title": "Dave Get Your Gun",
           "kind": "episode",
@@ -806,16 +796,6 @@
       "name": "Seinfeld (JP CMs)",
       "programs": [
         {
-          "title": "Seinfeld.S06E01.The.Chaperone",
-          "kind": "episode",
-          "start_ms": 1797838325521,
-          "end_ms": 1797840016880,
-          "start": "2026-12-21T09:32:05+02:00",
-          "end": "2026-12-21T10:00:16+02:00",
-          "show": "Seinfeld",
-          "year": 2007
-        },
-        {
           "title": "Seinfeld.S06E02.The.Big.Salad",
           "kind": "episode",
           "start_ms": 1797840016880,
@@ -1545,11 +1525,21 @@
           "title": "Seinfeld.S03E03.The.Dog",
           "kind": "episode",
           "start_ms": 1798011030116,
-          "end_ms": 1798012393754,
+          "end_ms": 1798012815000,
           "start": "2026-12-23T09:30:30+02:00",
-          "end": "2026-12-23T09:53:13+02:00",
+          "end": "2026-12-23T10:00:15+02:00",
           "show": "Seinfeld",
           "year": 2007
+        },
+        {
+          "title": "The Tape",
+          "kind": "episode",
+          "start_ms": 1798012815000,
+          "end_ms": 1798013415000,
+          "start": "2026-12-23T10:00:15+02:00",
+          "end": "2026-12-23T10:10:15+02:00",
+          "show": "Seinfeld",
+          "year": 1991
         }
       ]
     },
@@ -1703,9 +1693,9 @@
           "title": "Harry Potter and the Order of the Phoenix",
           "kind": "movie",
           "start_ms": 1798009727797,
-          "end_ms": 1798012426911,
+          "end_ms": 1798013119983,
           "start": "2026-12-23T09:08:47+02:00",
-          "end": "2026-12-23T09:53:46+02:00",
+          "end": "2026-12-23T10:05:19+02:00",
           "year": 2007
         }
       ]
@@ -1960,9 +1950,18 @@
           "title": "Kingpin",
           "kind": "movie",
           "start_ms": 1798004795704,
-          "end_ms": 1798012374468,
+          "end_ms": 1798012646977,
           "start": "2026-12-23T07:46:35+02:00",
-          "end": "2026-12-23T09:52:54+02:00",
+          "end": "2026-12-23T09:57:26+02:00",
+          "year": 1996
+        },
+        {
+          "title": "Spy Hard",
+          "kind": "movie",
+          "start_ms": 1798012646977,
+          "end_ms": 1798013246977,
+          "start": "2026-12-23T09:57:26+02:00",
+          "end": "2026-12-23T10:07:26+02:00",
           "year": 1996
         }
       ]
