@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-21T15:24:19+02:00",
-  "generated_at_ms": 1797859459259,
+  "generated_at": "2026-12-21T15:34:23+02:00",
+  "generated_at_ms": 1797860063687,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797859459078,
-    "end_ms": 1798032259078,
-    "start": "2026-12-21T15:24:19+02:00",
-    "end": "2026-12-23T15:24:19+02:00"
+    "start_ms": 1797860063502,
+    "end_ms": 1798032863502,
+    "start": "2026-12-21T15:34:23+02:00",
+    "end": "2026-12-23T15:34:23+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Snow Job",
-          "kind": "episode",
-          "start_ms": 1797858014016,
-          "end_ms": 1797859830046,
-          "start": "2026-12-21T15:00:14+02:00",
-          "end": "2026-12-21T15:30:30+02:00",
-          "show": "The War at Home",
-          "year": 2006
-        },
         {
           "title": "The West Palm Beach Story",
           "kind": "episode",
@@ -743,9 +733,9 @@
           "title": "Buying an Appartment",
           "kind": "episode",
           "start_ms": 1798031228313,
-          "end_ms": 1798032554913,
+          "end_ms": 1798033292548,
           "start": "2026-12-23T15:07:08+02:00",
-          "end": "2026-12-23T15:29:14+02:00",
+          "end": "2026-12-23T15:41:32+02:00",
           "show": "Traffic Light",
           "year": 2014
         }
@@ -755,16 +745,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Butter Shave",
-          "kind": "episode",
-          "start_ms": 1797858012885,
-          "end_ms": 1797859961081,
-          "start": "2026-12-21T15:00:12+02:00",
-          "end": "2026-12-21T15:32:41+02:00",
-          "show": "Seinfeld",
-          "year": 1997
-        },
         {
           "title": "The Voice",
           "kind": "episode",
@@ -1485,9 +1465,19 @@
           "title": "The Old Man",
           "kind": "episode",
           "start_ms": 1798030815139,
-          "end_ms": 1798032262589,
+          "end_ms": 1798032717441,
           "start": "2026-12-23T15:00:15+02:00",
-          "end": "2026-12-23T15:24:22+02:00",
+          "end": "2026-12-23T15:31:57+02:00",
+          "show": "Seinfeld",
+          "year": 1993
+        },
+        {
+          "title": "The Implant",
+          "kind": "episode",
+          "start_ms": 1798032717441,
+          "end_ms": 1798033317441,
+          "start": "2026-12-23T15:31:57+02:00",
+          "end": "2026-12-23T15:41:57+02:00",
           "show": "Seinfeld",
           "year": 1993
         }
@@ -1643,9 +1633,9 @@
           "title": "Harry Potter and the Deathly Hallows: Part 1",
           "kind": "movie",
           "start_ms": 1798030522780,
-          "end_ms": 1798032472696,
+          "end_ms": 1798033147667,
           "start": "2026-12-23T14:55:22+02:00",
-          "end": "2026-12-23T15:27:52+02:00",
+          "end": "2026-12-23T15:39:07+02:00",
           "year": 2010
         }
       ]
@@ -1654,15 +1644,6 @@
       "number": 124,
       "name": "Slapstick Movies",
       "programs": [
-        {
-          "title": "The Pink Panther Strikes Again",
-          "kind": "movie",
-          "start_ms": 1797852729921,
-          "end_ms": 1797860001142,
-          "start": "2026-12-21T13:32:09+02:00",
-          "end": "2026-12-21T15:33:21+02:00",
-          "year": 1976
-        },
         {
           "title": "Revenge of the Pink Panther",
           "kind": "movie",
@@ -1918,9 +1899,9 @@
           "title": "The Waterboy",
           "kind": "movie",
           "start_ms": 1798031766928,
-          "end_ms": 1798032366928,
+          "end_ms": 1798033037429,
           "start": "2026-12-23T15:16:06+02:00",
-          "end": "2026-12-23T15:26:06+02:00",
+          "end": "2026-12-23T15:37:17+02:00",
           "year": 1998
         }
       ]
