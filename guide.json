@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-21T15:54:31+02:00",
-  "generated_at_ms": 1797861271445,
+  "generated_at": "2026-12-21T16:04:36+02:00",
+  "generated_at_ms": 1797861876688,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797861271258,
-    "end_ms": 1798034071258,
-    "start": "2026-12-21T15:54:31+02:00",
-    "end": "2026-12-23T15:54:31+02:00"
+    "start_ms": 1797861876508,
+    "end_ms": 1798034676508,
+    "start": "2026-12-21T16:04:36+02:00",
+    "end": "2026-12-23T16:04:36+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "The West Palm Beach Story",
-          "kind": "episode",
-          "start_ms": 1797859830046,
-          "end_ms": 1797861614933,
-          "start": "2026-12-21T15:30:30+02:00",
-          "end": "2026-12-21T16:00:14+02:00",
-          "show": "The War at Home",
-          "year": 2006
-        },
         {
           "title": "The Runaways",
           "kind": "episode",
@@ -746,16 +736,6 @@
       "name": "Seinfeld (JP CMs)",
       "programs": [
         {
-          "title": "The Voice",
-          "kind": "episode",
-          "start_ms": 1797859961081,
-          "end_ms": 1797861615069,
-          "start": "2026-12-21T15:32:41+02:00",
-          "end": "2026-12-21T16:00:15+02:00",
-          "show": "Seinfeld",
-          "year": 1997
-        },
-        {
           "title": "The Merv Griffin Show",
           "kind": "episode",
           "start_ms": 1797861615069,
@@ -1475,9 +1455,19 @@
           "title": "The Implant",
           "kind": "episode",
           "start_ms": 1798032717441,
-          "end_ms": 1798034103454,
+          "end_ms": 1798034578201,
           "start": "2026-12-23T15:31:57+02:00",
-          "end": "2026-12-23T15:55:03+02:00",
+          "end": "2026-12-23T16:02:58+02:00",
+          "show": "Seinfeld",
+          "year": 1993
+        },
+        {
+          "title": "The Smelly Car",
+          "kind": "episode",
+          "start_ms": 1798034578201,
+          "end_ms": 1798035178201,
+          "start": "2026-12-23T16:02:58+02:00",
+          "end": "2026-12-23T16:12:58+02:00",
           "show": "Seinfeld",
           "year": 1993
         }
@@ -1633,9 +1623,9 @@
           "title": "Harry Potter and the Deathly Hallows: Part 1",
           "kind": "movie",
           "start_ms": 1798030522780,
-          "end_ms": 1798034538710,
+          "end_ms": 1798034686851,
           "start": "2026-12-23T14:55:22+02:00",
-          "end": "2026-12-23T16:02:18+02:00",
+          "end": "2026-12-23T16:04:46+02:00",
           "year": 2010
         }
       ]
@@ -1899,9 +1889,9 @@
           "title": "The Waterboy",
           "kind": "movie",
           "start_ms": 1798031766928,
-          "end_ms": 1798034489010,
+          "end_ms": 1798035169703,
           "start": "2026-12-23T15:16:06+02:00",
-          "end": "2026-12-23T16:01:29+02:00",
+          "end": "2026-12-23T16:12:49+02:00",
           "year": 1998
         }
       ]
