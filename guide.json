@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-21T13:23:26+02:00",
-  "generated_at_ms": 1797852206438,
+  "generated_at": "2026-12-21T13:33:30+02:00",
+  "generated_at_ms": 1797852810632,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797852206254,
-    "end_ms": 1798025006254,
-    "start": "2026-12-21T13:23:26+02:00",
-    "end": "2026-12-23T13:23:26+02:00"
+    "start_ms": 1797852810471,
+    "end_ms": 1798025610471,
+    "start": "2026-12-21T13:33:30+02:00",
+    "end": "2026-12-23T13:33:30+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Looney Tunes",
-          "kind": "episode",
-          "start_ms": 1797850806291,
-          "end_ms": 1797852615018,
-          "start": "2026-12-21T13:00:06+02:00",
-          "end": "2026-12-21T13:30:15+02:00",
-          "show": "The War at Home",
-          "year": 2006
-        },
         {
           "title": "Oh, Grow Up",
           "kind": "episode",
@@ -763,9 +753,9 @@
           "title": "An Operation in Gaza",
           "kind": "episode",
           "start_ms": 1798024027737,
-          "end_ms": 1798025331623,
+          "end_ms": 1798026072565,
           "start": "2026-12-23T13:07:07+02:00",
-          "end": "2026-12-23T13:28:51+02:00",
+          "end": "2026-12-23T13:41:12+02:00",
           "show": "Traffic Light",
           "year": 2014
         }
@@ -775,16 +765,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Wait Out",
-          "kind": "episode",
-          "start_ms": 1797850815046,
-          "end_ms": 1797852699321,
-          "start": "2026-12-21T13:00:15+02:00",
-          "end": "2026-12-21T13:31:39+02:00",
-          "show": "Seinfeld",
-          "year": 1996
-        },
         {
           "title": "The Chicken Roaster",
           "kind": "episode",
@@ -1505,9 +1485,19 @@
           "title": "The Opera",
           "kind": "episode",
           "start_ms": 1798023630603,
-          "end_ms": 1798025037496,
+          "end_ms": 1798025414933,
           "start": "2026-12-23T13:00:30+02:00",
-          "end": "2026-12-23T13:23:57+02:00",
+          "end": "2026-12-23T13:30:14+02:00",
+          "show": "Seinfeld",
+          "year": 1992
+        },
+        {
+          "title": "The Virgin",
+          "kind": "episode",
+          "start_ms": 1798025414933,
+          "end_ms": 1798026014933,
+          "start": "2026-12-23T13:30:14+02:00",
+          "end": "2026-12-23T13:40:14+02:00",
           "show": "Seinfeld",
           "year": 1992
         }
@@ -1663,9 +1653,9 @@
           "title": "Harry Potter and the Half-Blood Prince",
           "kind": "movie",
           "start_ms": 1798019689696,
-          "end_ms": 1798025149144,
+          "end_ms": 1798025872686,
           "start": "2026-12-23T11:54:49+02:00",
-          "end": "2026-12-23T13:25:49+02:00",
+          "end": "2026-12-23T13:37:52+02:00",
           "year": 2009
         }
       ]
@@ -1674,15 +1664,6 @@
       "number": 124,
       "name": "Slapstick Movies",
       "programs": [
-        {
-          "title": "The Return of the Pink Panther",
-          "kind": "movie",
-          "start_ms": 1797844507204,
-          "end_ms": 1797852729921,
-          "start": "2026-12-21T11:15:07+02:00",
-          "end": "2026-12-21T13:32:09+02:00",
-          "year": 1975
-        },
         {
           "title": "The Pink Panther Strikes Again",
           "kind": "movie",
@@ -1929,10 +1910,19 @@
           "title": "The Nutty Professor",
           "kind": "movie",
           "start_ms": 1798018330704,
-          "end_ms": 1798025037511,
+          "end_ms": 1798025084844,
           "start": "2026-12-23T11:32:10+02:00",
-          "end": "2026-12-23T13:23:57+02:00",
+          "end": "2026-12-23T13:24:44+02:00",
           "year": 1996
+        },
+        {
+          "title": "Austin Powers: International Man of Mystery",
+          "kind": "movie",
+          "start_ms": 1798025084844,
+          "end_ms": 1798025684844,
+          "start": "2026-12-23T13:24:44+02:00",
+          "end": "2026-12-23T13:34:44+02:00",
+          "year": 1997
         }
       ]
     }
