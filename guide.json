@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-21T14:44:01+02:00",
-  "generated_at_ms": 1797857041693,
+  "generated_at": "2026-12-21T14:54:05+02:00",
+  "generated_at_ms": 1797857645900,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797857041496,
-    "end_ms": 1798029841496,
-    "start": "2026-12-21T14:44:01+02:00",
-    "end": "2026-12-23T14:44:01+02:00"
+    "start_ms": 1797857645724,
+    "end_ms": 1798030445724,
+    "start": "2026-12-21T14:54:05+02:00",
+    "end": "2026-12-23T14:54:05+02:00"
   },
   "channels": [
     {
@@ -743,9 +743,9 @@
           "title": "The Sausage",
           "kind": "episode",
           "start_ms": 1798027628313,
-          "end_ms": 1798030043576,
+          "end_ms": 1798031212697,
           "start": "2026-12-23T14:07:08+02:00",
-          "end": "2026-12-23T14:47:23+02:00",
+          "end": "2026-12-23T15:06:52+02:00",
           "show": "Traffic Light",
           "year": 2014
         }
@@ -1498,15 +1498,6 @@
       "name": "Harry Potter",
       "programs": [
         {
-          "title": "Harry Potter and the Prisoner of Azkaban",
-          "kind": "movie",
-          "start_ms": 1797847634869,
-          "end_ms": 1797857441912,
-          "start": "2026-12-21T12:07:14+02:00",
-          "end": "2026-12-21T14:50:41+02:00",
-          "year": 2004
-        },
-        {
           "title": "Harry Potter and the Goblet of Fire",
           "kind": "movie",
           "start_ms": 1797857441912,
@@ -1643,9 +1634,9 @@
           "title": "Harry Potter and the Half-Blood Prince",
           "kind": "movie",
           "start_ms": 1798019689696,
-          "end_ms": 1798030064921,
+          "end_ms": 1798030522780,
           "start": "2026-12-23T11:54:49+02:00",
-          "end": "2026-12-23T14:47:44+02:00",
+          "end": "2026-12-23T14:55:22+02:00",
           "year": 2009
         }
       ]
@@ -1909,9 +1900,9 @@
           "title": "Austin Powers: International Man of Mystery",
           "kind": "movie",
           "start_ms": 1798025084844,
-          "end_ms": 1798029892583,
+          "end_ms": 1798030634654,
           "start": "2026-12-23T13:24:44+02:00",
-          "end": "2026-12-23T14:44:52+02:00",
+          "end": "2026-12-23T14:57:14+02:00",
           "year": 1997
         }
       ]
