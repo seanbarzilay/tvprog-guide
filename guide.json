@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-21T09:21:39+02:00",
-  "generated_at_ms": 1797837699887,
+  "generated_at": "2026-12-21T09:31:44+02:00",
+  "generated_at_ms": 1797838304410,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797837699719,
-    "end_ms": 1798010499719,
-    "start": "2026-12-21T09:21:39+02:00",
-    "end": "2026-12-23T09:21:39+02:00"
+    "start_ms": 1797838304230,
+    "end_ms": 1798011104230,
+    "start": "2026-12-21T09:31:44+02:00",
+    "end": "2026-12-23T09:31:44+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Cheers",
-          "kind": "episode",
-          "start_ms": 1797836414805,
-          "end_ms": 1797838214933,
-          "start": "2026-12-21T09:00:14+02:00",
-          "end": "2026-12-21T09:30:14+02:00",
-          "show": "The War at Home",
-          "year": 2005
-        },
         {
           "title": "The Empire Spanks Back",
           "kind": "episode",
@@ -803,9 +793,9 @@
           "title": "Reducing Arrivals",
           "kind": "episode",
           "start_ms": 1798009627865,
-          "end_ms": 1798010908117,
+          "end_ms": 1798011622972,
           "start": "2026-12-23T09:07:07+02:00",
-          "end": "2026-12-23T09:28:28+02:00",
+          "end": "2026-12-23T09:40:22+02:00",
           "show": "Traffic Light",
           "year": 2014
         }
@@ -1555,9 +1545,19 @@
           "title": "Seinfeld.S03E01.The.Note",
           "kind": "episode",
           "start_ms": 1798009215061,
-          "end_ms": 1798010614712,
+          "end_ms": 1798011030116,
           "start": "2026-12-23T09:00:15+02:00",
-          "end": "2026-12-23T09:23:34+02:00",
+          "end": "2026-12-23T09:30:30+02:00",
+          "show": "Seinfeld",
+          "year": 2007
+        },
+        {
+          "title": "Seinfeld.S03E03.The.Dog",
+          "kind": "episode",
+          "start_ms": 1798011030116,
+          "end_ms": 1798011630116,
+          "start": "2026-12-23T09:30:30+02:00",
+          "end": "2026-12-23T09:40:30+02:00",
           "show": "Seinfeld",
           "year": 2007
         }
@@ -1713,9 +1713,9 @@
           "title": "Harry Potter and the Order of the Phoenix",
           "kind": "movie",
           "start_ms": 1798009727797,
-          "end_ms": 1798011006850,
+          "end_ms": 1798011129828,
           "start": "2026-12-23T09:08:47+02:00",
-          "end": "2026-12-23T09:30:06+02:00",
+          "end": "2026-12-23T09:32:09+02:00",
           "year": 2007
         }
       ]
@@ -1970,9 +1970,9 @@
           "title": "Kingpin",
           "kind": "movie",
           "start_ms": 1798004795704,
-          "end_ms": 1798010865118,
+          "end_ms": 1798011583499,
           "start": "2026-12-23T07:46:35+02:00",
-          "end": "2026-12-23T09:27:45+02:00",
+          "end": "2026-12-23T09:39:43+02:00",
           "year": 1996
         }
       ]
