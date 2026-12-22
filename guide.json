@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-22T22:58:09+02:00",
-  "generated_at_ms": 1797973089945,
+  "generated_at": "2026-12-22T23:08:14+02:00",
+  "generated_at_ms": 1797973694421,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797973089767,
-    "end_ms": 1798145889767,
-    "start": "2026-12-22T22:58:09+02:00",
-    "end": "2026-12-24T22:58:09+02:00"
+    "start_ms": 1797973694244,
+    "end_ms": 1798146494244,
+    "start": "2026-12-22T23:08:14+02:00",
+    "end": "2026-12-24T23:08:14+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Put on a Happy Face",
-          "kind": "episode",
-          "start_ms": 1797971644104,
-          "end_ms": 1797973443955,
-          "start": "2026-12-22T22:34:04+02:00",
-          "end": "2026-12-22T23:04:03+02:00",
-          "show": "The War at Home",
-          "year": 2007
-        },
         {
           "title": "It's Not Easy Being Green",
           "kind": "episode",
@@ -683,9 +673,19 @@
           "title": "Guess Who's Coming to BBQ?",
           "kind": "episode",
           "start_ms": 1798144627566,
-          "end_ms": 1798146077252,
+          "end_ms": 1798146442882,
           "start": "2026-12-24T22:37:07+02:00",
-          "end": "2026-12-24T23:01:17+02:00",
+          "end": "2026-12-24T23:07:22+02:00",
+          "show": "The War at Home",
+          "year": 2005
+        },
+        {
+          "title": "Like a Virgin",
+          "kind": "episode",
+          "start_ms": 1798146442882,
+          "end_ms": 1798147042882,
+          "start": "2026-12-24T23:07:22+02:00",
+          "end": "2026-12-24T23:17:22+02:00",
           "show": "The War at Home",
           "year": 2005
         }
@@ -1475,11 +1475,21 @@
           "title": "The Wife",
           "kind": "episode",
           "start_ms": 1798144373754,
-          "end_ms": 1798145898281,
+          "end_ms": 1798146014805,
           "start": "2026-12-24T22:32:53+02:00",
-          "end": "2026-12-24T22:58:18+02:00",
+          "end": "2026-12-24T23:00:14+02:00",
           "show": "Seinfeld",
           "year": 1994
+        },
+        {
+          "title": "The Shower Head",
+          "kind": "episode",
+          "start_ms": 1798146014805,
+          "end_ms": 1798146614805,
+          "start": "2026-12-24T23:00:14+02:00",
+          "end": "2026-12-24T23:10:14+02:00",
+          "show": "Seinfeld",
+          "year": 1996
         }
       ]
     },
@@ -1633,10 +1643,19 @@
           "title": "Fantastic Beasts and Where to Find Them",
           "kind": "movie",
           "start_ms": 1798136672245,
-          "end_ms": 1798146012527,
+          "end_ms": 1798146223338,
           "start": "2026-12-24T20:24:32+02:00",
-          "end": "2026-12-24T23:00:12+02:00",
+          "end": "2026-12-24T23:03:43+02:00",
           "year": 2016
+        },
+        {
+          "title": "Fantastic Beasts: The Crimes of Grindelwald",
+          "kind": "movie",
+          "start_ms": 1798146223338,
+          "end_ms": 1798146823338,
+          "start": "2026-12-24T23:03:43+02:00",
+          "end": "2026-12-24T23:13:43+02:00",
+          "year": 2018
         }
       ]
     },
@@ -1899,9 +1918,9 @@
           "title": "Rat Race",
           "kind": "movie",
           "start_ms": 1798143966025,
-          "end_ms": 1798145967900,
+          "end_ms": 1798146665447,
           "start": "2026-12-24T22:26:06+02:00",
-          "end": "2026-12-24T22:59:27+02:00",
+          "end": "2026-12-24T23:11:05+02:00",
           "year": 2001
         }
       ]
