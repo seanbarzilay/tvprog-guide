@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-22T06:20:48+02:00",
-  "generated_at_ms": 1797913248627,
+  "generated_at": "2026-12-22T06:30:56+02:00",
+  "generated_at_ms": 1797913856627,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797913248453,
-    "end_ms": 1798086048453,
-    "start": "2026-12-22T06:20:48+02:00",
-    "end": "2026-12-24T06:20:48+02:00"
+    "start_ms": 1797913856474,
+    "end_ms": 1798086656474,
+    "start": "2026-12-22T06:30:56+02:00",
+    "end": "2026-12-24T06:30:56+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Pilot",
-          "kind": "episode",
-          "start_ms": 1797912031045,
-          "end_ms": 1797913829953,
-          "start": "2026-12-22T06:00:31+02:00",
-          "end": "2026-12-22T06:30:29+02:00",
-          "show": "The War at Home",
-          "year": 2005
-        },
         {
           "title": "I.M. What I.M.",
           "kind": "episode",
@@ -823,9 +813,9 @@
           "title": "Test at Shlomi",
           "kind": "episode",
           "start_ms": 1798084815040,
-          "end_ms": 1798086131347,
+          "end_ms": 1798086755920,
           "start": "2026-12-24T06:00:15+02:00",
-          "end": "2026-12-24T06:22:11+02:00",
+          "end": "2026-12-24T06:32:35+02:00",
           "show": "Traffic Light",
           "year": 2011
         }
@@ -835,16 +825,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Phone Message",
-          "kind": "episode",
-          "start_ms": 1797912130201,
-          "end_ms": 1797913820021,
-          "start": "2026-12-22T06:02:10+02:00",
-          "end": "2026-12-22T06:30:20+02:00",
-          "show": "Seinfeld",
-          "year": 1991
-        },
         {
           "title": "The Stranded",
           "kind": "episode",
@@ -1555,11 +1535,21 @@
           "title": "Male Unbonding",
           "kind": "episode",
           "start_ms": 1798084815139,
-          "end_ms": 1798086255852,
+          "end_ms": 1798086630101,
           "start": "2026-12-24T06:00:15+02:00",
-          "end": "2026-12-24T06:24:15+02:00",
+          "end": "2026-12-24T06:30:30+02:00",
           "show": "Seinfeld",
           "year": 1990
+        },
+        {
+          "title": "Seinfeld.S03E03.The.Dog",
+          "kind": "episode",
+          "start_ms": 1798086630101,
+          "end_ms": 1798087230101,
+          "start": "2026-12-24T06:30:30+02:00",
+          "end": "2026-12-24T06:40:30+02:00",
+          "show": "Seinfeld",
+          "year": 2007
         }
       ]
     },
@@ -1713,9 +1703,9 @@
           "title": "Harry Potter and the Goblet of Fire",
           "kind": "movie",
           "start_ms": 1798084925381,
-          "end_ms": 1798086228258,
+          "end_ms": 1798086936150,
           "start": "2026-12-24T06:02:05+02:00",
-          "end": "2026-12-24T06:23:48+02:00",
+          "end": "2026-12-24T06:35:36+02:00",
           "year": 2005
         }
       ]
@@ -1979,9 +1969,9 @@
           "title": "Happy Gilmore",
           "kind": "movie",
           "start_ms": 1798084815048,
-          "end_ms": 1798086132729,
+          "end_ms": 1798086816172,
           "start": "2026-12-24T06:00:15+02:00",
-          "end": "2026-12-24T06:22:12+02:00",
+          "end": "2026-12-24T06:33:36+02:00",
           "year": 1996
         }
       ]
