@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-22T16:55:30+02:00",
-  "generated_at_ms": 1797951330410,
+  "generated_at": "2026-12-22T17:05:34+02:00",
+  "generated_at_ms": 1797951934719,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797951330231,
-    "end_ms": 1798124130231,
-    "start": "2026-12-22T16:55:30+02:00",
-    "end": "2026-12-24T16:55:30+02:00"
+    "start_ms": 1797951934480,
+    "end_ms": 1798124734480,
+    "start": "2026-12-22T17:05:34+02:00",
+    "end": "2026-12-24T17:05:34+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Drive Me Crazy",
-          "kind": "episode",
-          "start_ms": 1797949815000,
-          "end_ms": 1797951614912,
-          "start": "2026-12-22T16:30:15+02:00",
-          "end": "2026-12-22T17:00:14+02:00",
-          "show": "The War at Home",
-          "year": 2006
-        },
         {
           "title": "Back to School",
           "kind": "episode",
@@ -735,16 +725,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Limo",
-          "kind": "episode",
-          "start_ms": 1797949939745,
-          "end_ms": 1797951722027,
-          "start": "2026-12-22T16:32:19+02:00",
-          "end": "2026-12-22T17:02:02+02:00",
-          "show": "Seinfeld",
-          "year": 1992
-        },
         {
           "title": "The Parking Space",
           "kind": "episode",
@@ -1495,11 +1475,21 @@
           "title": "The Wife",
           "kind": "episode",
           "start_ms": 1798122629953,
-          "end_ms": 1798124229283,
+          "end_ms": 1798124415053,
           "start": "2026-12-24T16:30:29+02:00",
-          "end": "2026-12-24T16:57:09+02:00",
+          "end": "2026-12-24T17:00:15+02:00",
           "show": "Seinfeld",
           "year": 1994
+        },
+        {
+          "title": "The Shower Head",
+          "kind": "episode",
+          "start_ms": 1798124415053,
+          "end_ms": 1798125015053,
+          "start": "2026-12-24T17:00:15+02:00",
+          "end": "2026-12-24T17:10:15+02:00",
+          "show": "Seinfeld",
+          "year": 1996
         }
       ]
     },
@@ -1653,9 +1643,9 @@
           "title": "Harry Potter and the Deathly Hallows: Part 1",
           "kind": "movie",
           "start_ms": 1798116922780,
-          "end_ms": 1798124579732,
+          "end_ms": 1798125269239,
           "start": "2026-12-24T14:55:22+02:00",
-          "end": "2026-12-24T17:02:59+02:00",
+          "end": "2026-12-24T17:14:29+02:00",
           "year": 2010
         }
       ]
@@ -1919,9 +1909,18 @@
           "title": "The Waterboy",
           "kind": "movie",
           "start_ms": 1798118166928,
-          "end_ms": 1798124431610,
+          "end_ms": 1798124576167,
           "start": "2026-12-24T15:16:06+02:00",
-          "end": "2026-12-24T17:00:31+02:00",
+          "end": "2026-12-24T17:02:56+02:00",
+          "year": 1998
+        },
+        {
+          "title": "Wrongfully Accused",
+          "kind": "movie",
+          "start_ms": 1798124576167,
+          "end_ms": 1798125176167,
+          "start": "2026-12-24T17:02:56+02:00",
+          "end": "2026-12-24T17:12:56+02:00",
           "year": 1998
         }
       ]
