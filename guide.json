@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-22T19:56:48+02:00",
-  "generated_at_ms": 1797962208689,
+  "generated_at": "2026-12-22T20:06:54+02:00",
+  "generated_at_ms": 1797962814190,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797962208486,
-    "end_ms": 1798135008486,
-    "start": "2026-12-22T19:56:48+02:00",
-    "end": "2026-12-24T19:56:48+02:00"
+    "start_ms": 1797962814004,
+    "end_ms": 1798135614004,
+    "start": "2026-12-22T20:06:54+02:00",
+    "end": "2026-12-24T20:06:54+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Be Careful What You Wish For",
-          "kind": "episode",
-          "start_ms": 1797960629952,
-          "end_ms": 1797962429930,
-          "start": "2026-12-22T19:30:29+02:00",
-          "end": "2026-12-22T20:00:29+02:00",
-          "show": "The War at Home",
-          "year": 2006
-        },
         {
           "title": "Love This",
           "kind": "episode",
@@ -693,9 +683,9 @@
           "title": "Hefer Gets a Degree",
           "kind": "episode",
           "start_ms": 1798132042798,
-          "end_ms": 1798135612697,
+          "end_ms": 1798135642790,
           "start": "2026-12-24T19:07:22+02:00",
-          "end": "2026-12-24T20:06:52+02:00",
+          "end": "2026-12-24T20:07:22+02:00",
           "show": "Traffic Light",
           "year": 2014
         }
@@ -1465,9 +1455,19 @@
           "title": "The Good Samaritan",
           "kind": "episode",
           "start_ms": 1798133415081,
-          "end_ms": 1798135200000,
+          "end_ms": 1798135214766,
           "start": "2026-12-24T19:30:15+02:00",
-          "end": "2026-12-24T20:00:00+02:00",
+          "end": "2026-12-24T20:00:14+02:00",
+          "show": "Seinfeld",
+          "year": 1992
+        },
+        {
+          "title": "The Opera",
+          "kind": "episode",
+          "start_ms": 1798135214766,
+          "end_ms": 1798135814766,
+          "start": "2026-12-24T20:00:14+02:00",
+          "end": "2026-12-24T20:10:14+02:00",
           "show": "Seinfeld",
           "year": 1992
         }
@@ -1623,9 +1623,9 @@
           "title": "Harry Potter and the Deathly Hallows: Part 2",
           "kind": "movie",
           "start_ms": 1798127249856,
-          "end_ms": 1798135134966,
+          "end_ms": 1798135734966,
           "start": "2026-12-24T17:47:29+02:00",
-          "end": "2026-12-24T19:58:54+02:00",
+          "end": "2026-12-24T20:08:54+02:00",
           "year": 2011
         }
       ]
@@ -1889,9 +1889,9 @@
           "title": "Austin Powers: The Spy Who Shagged Me",
           "kind": "movie",
           "start_ms": 1798130737011,
-          "end_ms": 1798135023701,
+          "end_ms": 1798135623701,
           "start": "2026-12-24T18:45:37+02:00",
-          "end": "2026-12-24T19:57:03+02:00",
+          "end": "2026-12-24T20:07:03+02:00",
           "year": 1999
         }
       ]
