@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-22T21:27:29+02:00",
-  "generated_at_ms": 1797967649906,
+  "generated_at": "2026-12-22T21:37:34+02:00",
+  "generated_at_ms": 1797968254434,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797967649734,
-    "end_ms": 1798140449734,
-    "start": "2026-12-22T21:27:29+02:00",
-    "end": "2026-12-24T21:27:29+02:00"
+    "start_ms": 1797968254261,
+    "end_ms": 1798141054261,
+    "start": "2026-12-22T21:37:34+02:00",
+    "end": "2026-12-24T21:37:34+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Corkscrewed",
-          "kind": "episode",
-          "start_ms": 1797966014869,
-          "end_ms": 1797967814907,
-          "start": "2026-12-22T21:00:14+02:00",
-          "end": "2026-12-22T21:30:14+02:00",
-          "show": "The War at Home",
-          "year": 2006
-        },
         {
           "title": "Love is Blind",
           "kind": "episode",
@@ -683,9 +673,19 @@
           "title": "Pilot",
           "kind": "episode",
           "start_ms": 1798139228099,
-          "end_ms": 1798140610054,
+          "end_ms": 1798141027630,
           "start": "2026-12-24T21:07:08+02:00",
-          "end": "2026-12-24T21:30:10+02:00",
+          "end": "2026-12-24T21:37:07+02:00",
+          "show": "The War at Home",
+          "year": 2005
+        },
+        {
+          "title": "I.M. What I.M.",
+          "kind": "episode",
+          "start_ms": 1798141027630,
+          "end_ms": 1798141627630,
+          "start": "2026-12-24T21:37:07+02:00",
+          "end": "2026-12-24T21:47:07+02:00",
           "show": "The War at Home",
           "year": 2005
         }
@@ -695,16 +695,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Label Maker",
-          "kind": "episode",
-          "start_ms": 1797966262927,
-          "end_ms": 1797967924118,
-          "start": "2026-12-22T21:04:22+02:00",
-          "end": "2026-12-22T21:32:04+02:00",
-          "show": "Seinfeld",
-          "year": 1995
-        },
         {
           "title": "The Highlights of 100 (1) / The Highlights of 100 (2)",
           "kind": "episode",
@@ -1465,9 +1455,19 @@
           "title": "The Junior Mint",
           "kind": "episode",
           "start_ms": 1798138829888,
-          "end_ms": 1798140600000,
+          "end_ms": 1798140615046,
           "start": "2026-12-24T21:00:29+02:00",
-          "end": "2026-12-24T21:30:00+02:00",
+          "end": "2026-12-24T21:30:15+02:00",
+          "show": "Seinfeld",
+          "year": 1993
+        },
+        {
+          "title": "The Smelly Car",
+          "kind": "episode",
+          "start_ms": 1798140615046,
+          "end_ms": 1798141215046,
+          "start": "2026-12-24T21:30:15+02:00",
+          "end": "2026-12-24T21:40:15+02:00",
           "show": "Seinfeld",
           "year": 1993
         }
@@ -1623,9 +1623,9 @@
           "title": "Fantastic Beasts and Where to Find Them",
           "kind": "movie",
           "start_ms": 1798136672245,
-          "end_ms": 1798140833807,
+          "end_ms": 1798141510270,
           "start": "2026-12-24T20:24:32+02:00",
-          "end": "2026-12-24T21:33:53+02:00",
+          "end": "2026-12-24T21:45:10+02:00",
           "year": 2016
         }
       ]
@@ -1889,9 +1889,9 @@
           "title": "Scary Movie",
           "kind": "movie",
           "start_ms": 1798137689439,
-          "end_ms": 1798140527581,
+          "end_ms": 1798141127581,
           "start": "2026-12-24T20:41:29+02:00",
-          "end": "2026-12-24T21:28:47+02:00",
+          "end": "2026-12-24T21:38:47+02:00",
           "year": 2000
         }
       ]
