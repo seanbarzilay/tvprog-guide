@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-22T08:51:58+02:00",
-  "generated_at_ms": 1797922318414,
+  "generated_at": "2026-12-22T09:02:02+02:00",
+  "generated_at_ms": 1797922922938,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797922318227,
-    "end_ms": 1798095118227,
-    "start": "2026-12-22T08:51:58+02:00",
-    "end": "2026-12-24T08:51:58+02:00"
+    "start_ms": 1797922922766,
+    "end_ms": 1798095722766,
+    "start": "2026-12-22T09:02:02+02:00",
+    "end": "2026-12-24T09:02:02+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "The Bigger They Come",
-          "kind": "episode",
-          "start_ms": 1797921030185,
-          "end_ms": 1797922814805,
-          "start": "2026-12-22T08:30:30+02:00",
-          "end": "2026-12-22T09:00:14+02:00",
-          "show": "The War at Home",
-          "year": 2005
-        },
         {
           "title": "Cheers",
           "kind": "episode",
@@ -816,16 +806,6 @@
       "name": "Seinfeld (JP CMs)",
       "programs": [
         {
-          "title": "The Lip Reader",
-          "kind": "episode",
-          "start_ms": 1797921124621,
-          "end_ms": 1797922891901,
-          "start": "2026-12-22T08:32:04+02:00",
-          "end": "2026-12-22T09:01:31+02:00",
-          "show": "Seinfeld",
-          "year": 1993
-        },
-        {
           "title": "The Barber",
           "kind": "episode",
           "start_ms": 1797922891901,
@@ -1535,9 +1515,9 @@
           "title": "The Implant",
           "kind": "episode",
           "start_ms": 1798093889907,
-          "end_ms": 1798095280403,
+          "end_ms": 1798095736141,
           "start": "2026-12-24T08:31:29+02:00",
-          "end": "2026-12-24T08:54:40+02:00",
+          "end": "2026-12-24T09:02:16+02:00",
           "show": "Seinfeld",
           "year": 1993
         }
@@ -1547,15 +1527,6 @@
       "number": 123,
       "name": "Harry Potter",
       "programs": [
-        {
-          "title": "Harry Potter and the Philosopher's Stone",
-          "kind": "movie",
-          "start_ms": 1797912026461,
-          "end_ms": 1797922778125,
-          "start": "2026-12-22T06:00:26+02:00",
-          "end": "2026-12-22T08:59:38+02:00",
-          "year": 2001
-        },
         {
           "title": "Harry Potter and the Chamber of Secrets",
           "kind": "movie",
@@ -1693,9 +1664,9 @@
           "title": "Harry Potter and the Goblet of Fire",
           "kind": "movie",
           "start_ms": 1798084925381,
-          "end_ms": 1798095392257,
+          "end_ms": 1798095962431,
           "start": "2026-12-24T06:02:05+02:00",
-          "end": "2026-12-24T08:56:32+02:00",
+          "end": "2026-12-24T09:06:02+02:00",
           "year": 2005
         }
       ]
@@ -1959,9 +1930,9 @@
           "title": "Kingpin",
           "kind": "movie",
           "start_ms": 1798091195704,
-          "end_ms": 1798095170397,
+          "end_ms": 1798095853314,
           "start": "2026-12-24T07:46:35+02:00",
-          "end": "2026-12-24T08:52:50+02:00",
+          "end": "2026-12-24T09:04:13+02:00",
           "year": 1996
         }
       ]
