@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-22T20:57:16+02:00",
-  "generated_at_ms": 1797965836477,
+  "generated_at": "2026-12-22T21:07:20+02:00",
+  "generated_at_ms": 1797966440949,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797965836271,
-    "end_ms": 1798138636271,
-    "start": "2026-12-22T20:57:16+02:00",
-    "end": "2026-12-24T20:57:16+02:00"
+    "start_ms": 1797966440745,
+    "end_ms": 1798139240745,
+    "start": "2026-12-22T21:07:20+02:00",
+    "end": "2026-12-24T21:07:20+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Gaza Strip",
-          "kind": "episode",
-          "start_ms": 1797964215116,
-          "end_ms": 1797966014869,
-          "start": "2026-12-22T20:30:15+02:00",
-          "end": "2026-12-22T21:00:14+02:00",
-          "show": "The War at Home",
-          "year": 2006
-        },
         {
           "title": "Corkscrewed",
           "kind": "episode",
@@ -683,11 +673,21 @@
           "title": "Yardena's First Birthday",
           "kind": "episode",
           "start_ms": 1798135642790,
-          "end_ms": 1798139149215,
+          "end_ms": 1798139228099,
           "start": "2026-12-24T20:07:22+02:00",
-          "end": "2026-12-24T21:05:49+02:00",
+          "end": "2026-12-24T21:07:08+02:00",
           "show": "Traffic Light",
           "year": 2014
+        },
+        {
+          "title": "Pilot",
+          "kind": "episode",
+          "start_ms": 1798139228099,
+          "end_ms": 1798139828099,
+          "start": "2026-12-24T21:07:08+02:00",
+          "end": "2026-12-24T21:17:08+02:00",
+          "show": "The War at Home",
+          "year": 2005
         }
       ]
     },
@@ -695,16 +695,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Secretary",
-          "kind": "episode",
-          "start_ms": 1797964323947,
-          "end_ms": 1797966262927,
-          "start": "2026-12-22T20:32:03+02:00",
-          "end": "2026-12-22T21:04:22+02:00",
-          "show": "Seinfeld",
-          "year": 1994
-        },
         {
           "title": "The Label Maker",
           "kind": "episode",
@@ -1465,9 +1455,19 @@
           "title": "The Implant",
           "kind": "episode",
           "start_ms": 1798137015998,
-          "end_ms": 1798138800000,
+          "end_ms": 1798138829888,
           "start": "2026-12-24T20:30:15+02:00",
-          "end": "2026-12-24T21:00:00+02:00",
+          "end": "2026-12-24T21:00:29+02:00",
+          "show": "Seinfeld",
+          "year": 1993
+        },
+        {
+          "title": "The Junior Mint",
+          "kind": "episode",
+          "start_ms": 1798138829888,
+          "end_ms": 1798139429888,
+          "start": "2026-12-24T21:00:29+02:00",
+          "end": "2026-12-24T21:10:29+02:00",
           "show": "Seinfeld",
           "year": 1993
         }
@@ -1623,9 +1623,9 @@
           "title": "Fantastic Beasts and Where to Find Them",
           "kind": "movie",
           "start_ms": 1798136672245,
-          "end_ms": 1798138665667,
+          "end_ms": 1798139391664,
           "start": "2026-12-24T20:24:32+02:00",
-          "end": "2026-12-24T20:57:45+02:00",
+          "end": "2026-12-24T21:09:51+02:00",
           "year": 2016
         }
       ]
@@ -1889,9 +1889,9 @@
           "title": "Scary Movie",
           "kind": "movie",
           "start_ms": 1798137689439,
-          "end_ms": 1798139018024,
+          "end_ms": 1798139715469,
           "start": "2026-12-24T20:41:29+02:00",
-          "end": "2026-12-24T21:03:38+02:00",
+          "end": "2026-12-24T21:15:15+02:00",
           "year": 2000
         }
       ]
