@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-22T18:26:10+02:00",
-  "generated_at_ms": 1797956770198,
+  "generated_at": "2026-12-22T18:36:14+02:00",
+  "generated_at_ms": 1797957374694,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797956770020,
-    "end_ms": 1798129570020,
-    "start": "2026-12-22T18:26:10+02:00",
-    "end": "2026-12-24T18:26:10+02:00"
+    "start_ms": 1797957374527,
+    "end_ms": 1798130174527,
+    "start": "2026-12-22T18:36:14+02:00",
+    "end": "2026-12-24T18:36:14+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Super Dave",
-          "kind": "episode",
-          "start_ms": 1797955215139,
-          "end_ms": 1797957030046,
-          "start": "2026-12-22T18:00:15+02:00",
-          "end": "2026-12-22T18:30:30+02:00",
-          "show": "The War at Home",
-          "year": 2006
-        },
         {
           "title": "Car Wars",
           "kind": "episode",
@@ -713,9 +703,9 @@
           "title": "Nanny Sima",
           "kind": "episode",
           "start_ms": 1798128442650,
-          "end_ms": 1798129754588,
+          "end_ms": 1798130445468,
           "start": "2026-12-24T18:07:22+02:00",
-          "end": "2026-12-24T18:29:14+02:00",
+          "end": "2026-12-24T18:40:45+02:00",
           "show": "Traffic Light",
           "year": 2014
         }
@@ -725,16 +715,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Lip Reader",
-          "kind": "episode",
-          "start_ms": 1797955324211,
-          "end_ms": 1797957169119,
-          "start": "2026-12-22T18:02:04+02:00",
-          "end": "2026-12-22T18:32:49+02:00",
-          "show": "Seinfeld",
-          "year": 1993
-        },
         {
           "title": "The Barber",
           "kind": "episode",
@@ -1485,11 +1465,21 @@
           "title": "Male Unbonding",
           "kind": "episode",
           "start_ms": 1798128040061,
-          "end_ms": 1798129800000,
+          "end_ms": 1798129815061,
           "start": "2026-12-24T18:00:40+02:00",
-          "end": "2026-12-24T18:30:00+02:00",
+          "end": "2026-12-24T18:30:15+02:00",
           "show": "Seinfeld",
           "year": 1990
+        },
+        {
+          "title": "Seinfeld.S03E03.The.Dog",
+          "kind": "episode",
+          "start_ms": 1798129815061,
+          "end_ms": 1798130415061,
+          "start": "2026-12-24T18:30:15+02:00",
+          "end": "2026-12-24T18:40:15+02:00",
+          "show": "Seinfeld",
+          "year": 2007
         }
       ]
     },
@@ -1643,9 +1633,9 @@
           "title": "Harry Potter and the Deathly Hallows: Part 2",
           "kind": "movie",
           "start_ms": 1798127249856,
-          "end_ms": 1798129990698,
+          "end_ms": 1798130736521,
           "start": "2026-12-24T17:47:29+02:00",
-          "end": "2026-12-24T18:33:10+02:00",
+          "end": "2026-12-24T18:45:36+02:00",
           "year": 2011
         }
       ]
@@ -1909,9 +1899,9 @@
           "title": "Wrongfully Accused",
           "kind": "movie",
           "start_ms": 1798124576167,
-          "end_ms": 1798130137789,
+          "end_ms": 1798130228325,
           "start": "2026-12-24T17:02:56+02:00",
-          "end": "2026-12-24T18:35:37+02:00",
+          "end": "2026-12-24T18:37:08+02:00",
           "year": 1998
         }
       ]
