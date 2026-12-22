@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-23T00:18:40+02:00",
-  "generated_at_ms": 1797977920183,
+  "generated_at": "2026-12-23T00:28:41+02:00",
+  "generated_at_ms": 1797978521026,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1797977920017,
-    "end_ms": 1798150720017,
-    "start": "2026-12-23T00:18:40+02:00",
-    "end": "2026-12-25T00:18:40+02:00"
+    "start_ms": 1797978520848,
+    "end_ms": 1798151320848,
+    "start": "2026-12-23T00:28:40+02:00",
+    "end": "2026-12-25T00:28:40+02:00"
   },
   "channels": [
     {
@@ -683,9 +683,9 @@
           "title": "Cheers",
           "kind": "episode",
           "start_ms": 1798150027413,
-          "end_ms": 1798150768550,
+          "end_ms": 1798151469190,
           "start": "2026-12-25T00:07:07+02:00",
-          "end": "2026-12-25T00:19:28+02:00",
+          "end": "2026-12-25T00:31:09+02:00",
           "show": "The War at Home",
           "year": 2005
         }
@@ -1485,9 +1485,9 @@
           "title": "Male Unbonding",
           "kind": "episode",
           "start_ms": 1798149629909,
-          "end_ms": 1798151017602,
+          "end_ms": 1798151400000,
           "start": "2026-12-25T00:00:29+02:00",
-          "end": "2026-12-25T00:23:37+02:00",
+          "end": "2026-12-25T00:30:00+02:00",
           "show": "Seinfeld",
           "year": 1990
         }
@@ -1643,9 +1643,9 @@
           "title": "Fantastic Beasts: The Crimes of Grindelwald",
           "kind": "movie",
           "start_ms": 1798146223338,
-          "end_ms": 1798151155484,
+          "end_ms": 1798151862811,
           "start": "2026-12-24T23:03:43+02:00",
-          "end": "2026-12-25T00:25:55+02:00",
+          "end": "2026-12-25T00:37:42+02:00",
           "year": 2018
         }
       ]
@@ -1654,15 +1654,6 @@
       "number": 124,
       "name": "Slapstick Movies",
       "programs": [
-        {
-          "title": "Top Secret!",
-          "kind": "movie",
-          "start_ms": 1797972565799,
-          "end_ms": 1797978464955,
-          "start": "2026-12-22T22:49:25+02:00",
-          "end": "2026-12-23T00:27:44+02:00",
-          "year": 1984
-        },
         {
           "title": "Ernest Goes to Camp",
           "kind": "movie",
