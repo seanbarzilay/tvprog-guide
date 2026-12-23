@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-23T18:26:44+02:00",
-  "generated_at_ms": 1798043204379,
+  "generated_at": "2026-12-23T18:36:48+02:00",
+  "generated_at_ms": 1798043808625,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1798043204220,
-    "end_ms": 1798216004220,
-    "start": "2026-12-23T18:26:44+02:00",
-    "end": "2026-12-25T18:26:44+02:00"
+    "start_ms": 1798043808447,
+    "end_ms": 1798216608447,
+    "start": "2026-12-23T18:36:48+02:00",
+    "end": "2026-12-25T18:36:48+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Super Dave",
-          "kind": "episode",
-          "start_ms": 1798041615139,
-          "end_ms": 1798043430046,
-          "start": "2026-12-23T18:00:15+02:00",
-          "end": "2026-12-23T18:30:30+02:00",
-          "show": "The War at Home",
-          "year": 2006
-        },
         {
           "title": "Car Wars",
           "kind": "episode",
@@ -713,9 +703,9 @@
           "title": "Nanny Sima",
           "kind": "episode",
           "start_ms": 1798214842650,
-          "end_ms": 1798216154588,
+          "end_ms": 1798216845468,
           "start": "2026-12-25T18:07:22+02:00",
-          "end": "2026-12-25T18:29:14+02:00",
+          "end": "2026-12-25T18:40:45+02:00",
           "show": "Traffic Light",
           "year": 2014
         }
@@ -725,16 +715,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Masseuse",
-          "kind": "episode",
-          "start_ms": 1798041797021,
-          "end_ms": 1798043414805,
-          "start": "2026-12-23T18:03:17+02:00",
-          "end": "2026-12-23T18:30:14+02:00",
-          "show": "Seinfeld",
-          "year": 1993
-        },
         {
           "title": "The Cigar Store Indian",
           "kind": "episode",
@@ -1535,9 +1515,19 @@
           "title": "The Stand-In",
           "kind": "episode",
           "start_ms": 1798214415053,
-          "end_ms": 1798216200000,
+          "end_ms": 1798216214914,
           "start": "2026-12-25T18:00:15+02:00",
-          "end": "2026-12-25T18:30:00+02:00",
+          "end": "2026-12-25T18:30:14+02:00",
+          "show": "Seinfeld",
+          "year": 1994
+        },
+        {
+          "title": "The Wife",
+          "kind": "episode",
+          "start_ms": 1798216214914,
+          "end_ms": 1798216814914,
+          "start": "2026-12-25T18:30:14+02:00",
+          "end": "2026-12-25T18:40:14+02:00",
           "show": "Seinfeld",
           "year": 1994
         }
@@ -1693,9 +1683,9 @@
           "title": "Harry Potter and the Deathly Hallows: Part 2",
           "kind": "movie",
           "start_ms": 1798213649856,
-          "end_ms": 1798216390698,
+          "end_ms": 1798217136521,
           "start": "2026-12-25T17:47:29+02:00",
-          "end": "2026-12-25T18:33:10+02:00",
+          "end": "2026-12-25T18:45:36+02:00",
           "year": 2011
         }
       ]
@@ -1959,9 +1949,9 @@
           "title": "Wrongfully Accused",
           "kind": "movie",
           "start_ms": 1798210976167,
-          "end_ms": 1798216537789,
+          "end_ms": 1798216628325,
           "start": "2026-12-25T17:02:56+02:00",
-          "end": "2026-12-25T18:35:37+02:00",
+          "end": "2026-12-25T18:37:08+02:00",
           "year": 1998
         }
       ]
