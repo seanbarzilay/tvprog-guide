@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-23T23:28:57+02:00",
-  "generated_at_ms": 1798061337139,
+  "generated_at": "2026-12-23T23:39:01+02:00",
+  "generated_at_ms": 1798061941654,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1798061336978,
-    "end_ms": 1798234136978,
-    "start": "2026-12-23T23:28:56+02:00",
-    "end": "2026-12-25T23:28:56+02:00"
+    "start_ms": 1798061941470,
+    "end_ms": 1798234741470,
+    "start": "2026-12-23T23:39:01+02:00",
+    "end": "2026-12-25T23:39:01+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "It's Not Easy Being Green",
-          "kind": "episode",
-          "start_ms": 1798059843955,
-          "end_ms": 1798061659059,
-          "start": "2026-12-23T23:04:03+02:00",
-          "end": "2026-12-23T23:34:19+02:00",
-          "show": "The War at Home",
-          "year": 2007
-        },
         {
           "title": "A Lower-Middle-Upper-Middle-Class Problem",
           "kind": "episode",
@@ -683,9 +673,19 @@
           "title": "Like a Virgin",
           "kind": "episode",
           "start_ms": 1798232842882,
-          "end_ms": 1798234280797,
+          "end_ms": 1798234642743,
           "start": "2026-12-25T23:07:22+02:00",
-          "end": "2026-12-25T23:31:20+02:00",
+          "end": "2026-12-25T23:37:22+02:00",
+          "show": "The War at Home",
+          "year": 2005
+        },
+        {
+          "title": "The Bigger They Come",
+          "kind": "episode",
+          "start_ms": 1798234642743,
+          "end_ms": 1798235242743,
+          "start": "2026-12-25T23:37:22+02:00",
+          "end": "2026-12-25T23:47:22+02:00",
           "show": "The War at Home",
           "year": 2005
         }
@@ -695,16 +695,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Susie",
-          "kind": "episode",
-          "start_ms": 1798059616597,
-          "end_ms": 1798061549745,
-          "start": "2026-12-23T23:00:16+02:00",
-          "end": "2026-12-23T23:32:29+02:00",
-          "show": "Seinfeld",
-          "year": 1997
-        },
         {
           "title": "The English Patient",
           "kind": "episode",
@@ -1515,9 +1505,19 @@
           "title": "The Switch",
           "kind": "episode",
           "start_ms": 1798232489907,
-          "end_ms": 1798234227607,
+          "end_ms": 1798234242625,
           "start": "2026-12-25T23:01:29+02:00",
-          "end": "2026-12-25T23:30:27+02:00",
+          "end": "2026-12-25T23:30:42+02:00",
+          "show": "Seinfeld",
+          "year": 1995
+        },
+        {
+          "title": "The Label Maker",
+          "kind": "episode",
+          "start_ms": 1798234242625,
+          "end_ms": 1798234842625,
+          "start": "2026-12-25T23:30:42+02:00",
+          "end": "2026-12-25T23:40:42+02:00",
           "show": "Seinfeld",
           "year": 1995
         }
@@ -1527,15 +1527,6 @@
       "number": 123,
       "name": "Harry Potter",
       "programs": [
-        {
-          "title": "Harry Potter and the Half-Blood Prince",
-          "kind": "movie",
-          "start_ms": 1798051287014,
-          "end_ms": 1798061453999,
-          "start": "2026-12-23T20:41:27+02:00",
-          "end": "2026-12-23T23:30:53+02:00",
-          "year": 2009
-        },
         {
           "title": "Harry Potter and the Deathly Hallows: Part 1",
           "kind": "movie",
@@ -1682,9 +1673,9 @@
           "title": "Fantastic Beasts: The Crimes of Grindelwald",
           "kind": "movie",
           "start_ms": 1798232623338,
-          "end_ms": 1798234652621,
+          "end_ms": 1798234798125,
           "start": "2026-12-25T23:03:43+02:00",
-          "end": "2026-12-25T23:37:32+02:00",
+          "end": "2026-12-25T23:39:58+02:00",
           "year": 2018
         }
       ]
@@ -1948,9 +1939,9 @@
           "title": "Rat Race",
           "kind": "movie",
           "start_ms": 1798230366025,
-          "end_ms": 1798234438477,
+          "end_ms": 1798235137936,
           "start": "2026-12-25T22:26:06+02:00",
-          "end": "2026-12-25T23:33:58+02:00",
+          "end": "2026-12-25T23:45:37+02:00",
           "year": 2001
         }
       ]
