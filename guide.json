@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-23T20:57:48+02:00",
-  "generated_at_ms": 1798052268637,
+  "generated_at": "2026-12-23T21:07:54+02:00",
+  "generated_at_ms": 1798052874941,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1798052268468,
-    "end_ms": 1798225068468,
-    "start": "2026-12-23T20:57:48+02:00",
-    "end": "2026-12-25T20:57:48+02:00"
+    "start_ms": 1798052874767,
+    "end_ms": 1798225674767,
+    "start": "2026-12-23T21:07:54+02:00",
+    "end": "2026-12-25T21:07:54+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Gaza Strip",
-          "kind": "episode",
-          "start_ms": 1798050615116,
-          "end_ms": 1798052414869,
-          "start": "2026-12-23T20:30:15+02:00",
-          "end": "2026-12-23T21:00:14+02:00",
-          "show": "The War at Home",
-          "year": 2006
-        },
         {
           "title": "Corkscrewed",
           "kind": "episode",
@@ -683,11 +673,21 @@
           "title": "Yardena's First Birthday",
           "kind": "episode",
           "start_ms": 1798222042790,
-          "end_ms": 1798225549215,
+          "end_ms": 1798225628099,
           "start": "2026-12-25T20:07:22+02:00",
-          "end": "2026-12-25T21:05:49+02:00",
+          "end": "2026-12-25T21:07:08+02:00",
           "show": "Traffic Light",
           "year": 2014
+        },
+        {
+          "title": "Pilot",
+          "kind": "episode",
+          "start_ms": 1798225628099,
+          "end_ms": 1798226228099,
+          "start": "2026-12-25T21:07:08+02:00",
+          "end": "2026-12-25T21:17:08+02:00",
+          "show": "The War at Home",
+          "year": 2005
         }
       ]
     },
@@ -1505,11 +1505,21 @@
           "title": "Seinfeld.S06E04.The.Chinese.Woman",
           "kind": "episode",
           "start_ms": 1798223429909,
-          "end_ms": 1798225200000,
+          "end_ms": 1798225346601,
           "start": "2026-12-25T20:30:29+02:00",
-          "end": "2026-12-25T21:00:00+02:00",
+          "end": "2026-12-25T21:02:26+02:00",
           "show": "Seinfeld",
           "year": 2007
+        },
+        {
+          "title": "The Couch",
+          "kind": "episode",
+          "start_ms": 1798225346601,
+          "end_ms": 1798225946601,
+          "start": "2026-12-25T21:02:26+02:00",
+          "end": "2026-12-25T21:12:26+02:00",
+          "show": "Seinfeld",
+          "year": 1994
         }
       ]
     },
@@ -1663,9 +1673,9 @@
           "title": "Fantastic Beasts and Where to Find Them",
           "kind": "movie",
           "start_ms": 1798223072245,
-          "end_ms": 1798225191664,
+          "end_ms": 1798225791664,
           "start": "2026-12-25T20:24:32+02:00",
-          "end": "2026-12-25T20:59:51+02:00",
+          "end": "2026-12-25T21:09:51+02:00",
           "year": 2016
         }
       ]
@@ -1929,9 +1939,9 @@
           "title": "Scary Movie",
           "kind": "movie",
           "start_ms": 1798224089439,
-          "end_ms": 1798225418024,
+          "end_ms": 1798226115469,
           "start": "2026-12-25T20:41:29+02:00",
-          "end": "2026-12-25T21:03:38+02:00",
+          "end": "2026-12-25T21:15:15+02:00",
           "year": 2000
         }
       ]
