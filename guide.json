@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-23T22:58:43+02:00",
-  "generated_at_ms": 1798059523666,
+  "generated_at": "2026-12-23T23:08:48+02:00",
+  "generated_at_ms": 1798060128123,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1798059523478,
-    "end_ms": 1798232323478,
-    "start": "2026-12-23T22:58:43+02:00",
-    "end": "2026-12-25T22:58:43+02:00"
+    "start_ms": 1798060127970,
+    "end_ms": 1798232927970,
+    "start": "2026-12-23T23:08:47+02:00",
+    "end": "2026-12-25T23:08:47+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Put on a Happy Face",
-          "kind": "episode",
-          "start_ms": 1798058044104,
-          "end_ms": 1798059843955,
-          "start": "2026-12-23T22:34:04+02:00",
-          "end": "2026-12-23T23:04:03+02:00",
-          "show": "The War at Home",
-          "year": 2007
-        },
         {
           "title": "It's Not Easy Being Green",
           "kind": "episode",
@@ -683,9 +673,19 @@
           "title": "Guess Who's Coming to BBQ?",
           "kind": "episode",
           "start_ms": 1798231027566,
-          "end_ms": 1798232477252,
+          "end_ms": 1798232842882,
           "start": "2026-12-25T22:37:07+02:00",
-          "end": "2026-12-25T23:01:17+02:00",
+          "end": "2026-12-25T23:07:22+02:00",
+          "show": "The War at Home",
+          "year": 2005
+        },
+        {
+          "title": "Like a Virgin",
+          "kind": "episode",
+          "start_ms": 1798232842882,
+          "end_ms": 1798233442882,
+          "start": "2026-12-25T23:07:22+02:00",
+          "end": "2026-12-25T23:17:22+02:00",
           "show": "The War at Home",
           "year": 2005
         }
@@ -695,16 +695,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Van Buren Boys",
-          "kind": "episode",
-          "start_ms": 1798057814976,
-          "end_ms": 1798059616597,
-          "start": "2026-12-23T22:30:14+02:00",
-          "end": "2026-12-23T23:00:16+02:00",
-          "show": "Seinfeld",
-          "year": 1997
-        },
         {
           "title": "The Susie",
           "kind": "episode",
@@ -1515,11 +1505,21 @@
           "title": "The Race",
           "kind": "episode",
           "start_ms": 1798230615069,
-          "end_ms": 1798232400000,
+          "end_ms": 1798232489907,
           "start": "2026-12-25T22:30:15+02:00",
-          "end": "2026-12-25T23:00:00+02:00",
+          "end": "2026-12-25T23:01:29+02:00",
           "show": "Seinfeld",
           "year": 1994
+        },
+        {
+          "title": "The Switch",
+          "kind": "episode",
+          "start_ms": 1798232489907,
+          "end_ms": 1798233089907,
+          "start": "2026-12-25T23:01:29+02:00",
+          "end": "2026-12-25T23:11:29+02:00",
+          "show": "Seinfeld",
+          "year": 1995
         }
       ]
     },
@@ -1673,10 +1673,19 @@
           "title": "Fantastic Beasts and Where to Find Them",
           "kind": "movie",
           "start_ms": 1798223072245,
-          "end_ms": 1798232412527,
+          "end_ms": 1798232623338,
           "start": "2026-12-25T20:24:32+02:00",
-          "end": "2026-12-25T23:00:12+02:00",
+          "end": "2026-12-25T23:03:43+02:00",
           "year": 2016
+        },
+        {
+          "title": "Fantastic Beasts: The Crimes of Grindelwald",
+          "kind": "movie",
+          "start_ms": 1798232623338,
+          "end_ms": 1798233223338,
+          "start": "2026-12-25T23:03:43+02:00",
+          "end": "2026-12-25T23:13:43+02:00",
+          "year": 2018
         }
       ]
     },
@@ -1939,9 +1948,9 @@
           "title": "Rat Race",
           "kind": "movie",
           "start_ms": 1798230366025,
-          "end_ms": 1798232367900,
+          "end_ms": 1798233065447,
           "start": "2026-12-25T22:26:06+02:00",
-          "end": "2026-12-25T22:59:27+02:00",
+          "end": "2026-12-25T23:11:05+02:00",
           "year": 2001
         }
       ]
