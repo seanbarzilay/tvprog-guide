@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-23T20:27:32+02:00",
-  "generated_at_ms": 1798050452219,
+  "generated_at": "2026-12-23T20:37:41+02:00",
+  "generated_at_ms": 1798051061915,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1798050452053,
-    "end_ms": 1798223252053,
-    "start": "2026-12-23T20:27:32+02:00",
-    "end": "2026-12-25T20:27:32+02:00"
+    "start_ms": 1798051061743,
+    "end_ms": 1798223861743,
+    "start": "2026-12-23T20:37:41+02:00",
+    "end": "2026-12-25T20:37:41+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Love This",
-          "kind": "episode",
-          "start_ms": 1798048829930,
-          "end_ms": 1798050615116,
-          "start": "2026-12-23T20:00:29+02:00",
-          "end": "2026-12-23T20:30:15+02:00",
-          "show": "The War at Home",
-          "year": 2006
-        },
         {
           "title": "Gaza Strip",
           "kind": "episode",
@@ -693,9 +683,9 @@
           "title": "Yardena's First Birthday",
           "kind": "episode",
           "start_ms": 1798222042790,
-          "end_ms": 1798223317071,
+          "end_ms": 1798224021656,
           "start": "2026-12-25T20:07:22+02:00",
-          "end": "2026-12-25T20:28:37+02:00",
+          "end": "2026-12-25T20:40:21+02:00",
           "show": "Traffic Light",
           "year": 2014
         }
@@ -705,16 +695,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Shower Head",
-          "kind": "episode",
-          "start_ms": 1798048815046,
-          "end_ms": 1798050823733,
-          "start": "2026-12-23T20:00:15+02:00",
-          "end": "2026-12-23T20:33:43+02:00",
-          "show": "Seinfeld",
-          "year": 1996
-        },
         {
           "title": "The Bottle Deposit (1) / The Bottle Deposit (2)",
           "kind": "episode",
@@ -1515,9 +1495,19 @@
           "title": "Seinfeld.S06E02.The.Big.Salad",
           "kind": "episode",
           "start_ms": 1798221614976,
-          "end_ms": 1798223400000,
+          "end_ms": 1798223429909,
           "start": "2026-12-25T20:00:14+02:00",
-          "end": "2026-12-25T20:30:00+02:00",
+          "end": "2026-12-25T20:30:29+02:00",
+          "show": "Seinfeld",
+          "year": 2007
+        },
+        {
+          "title": "Seinfeld.S06E04.The.Chinese.Woman",
+          "kind": "episode",
+          "start_ms": 1798223429909,
+          "end_ms": 1798224029909,
+          "start": "2026-12-25T20:30:29+02:00",
+          "end": "2026-12-25T20:40:29+02:00",
           "show": "Seinfeld",
           "year": 2007
         }
@@ -1682,9 +1672,9 @@
           "title": "Fantastic Beasts and Where to Find Them",
           "kind": "movie",
           "start_ms": 1798223072245,
-          "end_ms": 1798223672245,
+          "end_ms": 1798224403441,
           "start": "2026-12-25T20:24:32+02:00",
-          "end": "2026-12-25T20:34:32+02:00",
+          "end": "2026-12-25T20:46:43+02:00",
           "year": 2016
         }
       ]
@@ -1948,9 +1938,9 @@
           "title": "Austin Powers: The Spy Who Shagged Me",
           "kind": "movie",
           "start_ms": 1798217137011,
-          "end_ms": 1798223437407,
+          "end_ms": 1798223959238,
           "start": "2026-12-25T18:45:37+02:00",
-          "end": "2026-12-25T20:30:37+02:00",
+          "end": "2026-12-25T20:39:19+02:00",
           "year": 1999
         }
       ]
