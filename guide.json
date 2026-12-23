@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-23T09:22:46+02:00",
-  "generated_at_ms": 1798010566650,
+  "generated_at": "2026-12-23T09:32:48+02:00",
+  "generated_at_ms": 1798011168632,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1798010566478,
-    "end_ms": 1798183366478,
-    "start": "2026-12-23T09:22:46+02:00",
-    "end": "2026-12-25T09:22:46+02:00"
+    "start_ms": 1798011168445,
+    "end_ms": 1798183968445,
+    "start": "2026-12-23T09:32:48+02:00",
+    "end": "2026-12-25T09:32:48+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Cheers",
-          "kind": "episode",
-          "start_ms": 1798009214805,
-          "end_ms": 1798011014933,
-          "start": "2026-12-23T09:00:14+02:00",
-          "end": "2026-12-23T09:30:14+02:00",
-          "show": "The War at Home",
-          "year": 2005
-        },
         {
           "title": "The Empire Spanks Back",
           "kind": "episode",
@@ -803,9 +793,9 @@
           "title": "Reducing Arrivals",
           "kind": "episode",
           "start_ms": 1798182427865,
-          "end_ms": 1798183708117,
+          "end_ms": 1798184422972,
           "start": "2026-12-25T09:07:07+02:00",
-          "end": "2026-12-25T09:28:28+02:00",
+          "end": "2026-12-25T09:40:22+02:00",
           "show": "Traffic Light",
           "year": 2014
         }
@@ -815,16 +805,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "Seinfeld.S03E01.The.Note",
-          "kind": "episode",
-          "start_ms": 1798009291901,
-          "end_ms": 1798011125521,
-          "start": "2026-12-23T09:01:31+02:00",
-          "end": "2026-12-23T09:32:05+02:00",
-          "show": "Seinfeld",
-          "year": 2007
-        },
         {
           "title": "Seinfeld.S03E03.The.Dog",
           "kind": "episode",
@@ -1615,11 +1595,21 @@
           "title": "Seinfeld.S03E02.The.Truth",
           "kind": "episode",
           "start_ms": 1798182029930,
-          "end_ms": 1798183392925,
+          "end_ms": 1798183814976,
           "start": "2026-12-25T09:00:29+02:00",
-          "end": "2026-12-25T09:23:12+02:00",
+          "end": "2026-12-25T09:30:14+02:00",
           "show": "Seinfeld",
           "year": 2007
+        },
+        {
+          "title": "The Nose Job",
+          "kind": "episode",
+          "start_ms": 1798183814976,
+          "end_ms": 1798184414976,
+          "start": "2026-12-25T09:30:14+02:00",
+          "end": "2026-12-25T09:40:14+02:00",
+          "show": "Seinfeld",
+          "year": 1991
         }
       ]
     },
@@ -1773,9 +1763,9 @@
           "title": "Harry Potter and the Order of the Phoenix",
           "kind": "movie",
           "start_ms": 1798182527797,
-          "end_ms": 1798183806850,
+          "end_ms": 1798184529828,
           "start": "2026-12-25T09:08:47+02:00",
-          "end": "2026-12-25T09:30:06+02:00",
+          "end": "2026-12-25T09:42:09+02:00",
           "year": 2007
         }
       ]
@@ -2030,9 +2020,9 @@
           "title": "Kingpin",
           "kind": "movie",
           "start_ms": 1798177595704,
-          "end_ms": 1798183665118,
+          "end_ms": 1798184383499,
           "start": "2026-12-25T07:46:35+02:00",
-          "end": "2026-12-25T09:27:45+02:00",
+          "end": "2026-12-25T09:39:43+02:00",
           "year": 1996
         }
       ]
