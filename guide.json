@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-23T17:26:18+02:00",
-  "generated_at_ms": 1798039578672,
+  "generated_at": "2026-12-23T17:36:22+02:00",
+  "generated_at_ms": 1798040182909,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1798039578486,
-    "end_ms": 1798212378486,
-    "start": "2026-12-23T17:26:18+02:00",
-    "end": "2026-12-25T17:26:18+02:00"
+    "start_ms": 1798040182728,
+    "end_ms": 1798212982728,
+    "start": "2026-12-23T17:36:22+02:00",
+    "end": "2026-12-25T17:36:22+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Back to School",
-          "kind": "episode",
-          "start_ms": 1798038014912,
-          "end_ms": 1798039830000,
-          "start": "2026-12-23T17:00:14+02:00",
-          "end": "2026-12-23T17:30:30+02:00",
-          "show": "The War at Home",
-          "year": 2006
-        },
         {
           "title": "Dream Crusher",
           "kind": "episode",
@@ -723,9 +713,9 @@
           "title": "Living with a Shift Manager",
           "kind": "episode",
           "start_ms": 1798211228099,
-          "end_ms": 1798212496962,
+          "end_ms": 1798213207297,
           "start": "2026-12-25T17:07:08+02:00",
-          "end": "2026-12-25T17:28:16+02:00",
+          "end": "2026-12-25T17:40:07+02:00",
           "show": "Traffic Light",
           "year": 2014
         }
@@ -735,16 +725,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "Seinfeld.S05E04.The.Sniffing.Accountant",
-          "kind": "episode",
-          "start_ms": 1798038059977,
-          "end_ms": 1798040098701,
-          "start": "2026-12-23T17:00:59+02:00",
-          "end": "2026-12-23T17:34:58+02:00",
-          "show": "Seinfeld",
-          "year": 2007
-        },
         {
           "title": "The Non-Fat Yogurt",
           "kind": "episode",
@@ -1545,9 +1525,19 @@
           "title": "The Stall",
           "kind": "episode",
           "start_ms": 1798210815998,
-          "end_ms": 1798212600000,
+          "end_ms": 1798212629909,
           "start": "2026-12-25T17:00:15+02:00",
-          "end": "2026-12-25T17:30:00+02:00",
+          "end": "2026-12-25T17:30:29+02:00",
+          "show": "Seinfeld",
+          "year": 1994
+        },
+        {
+          "title": "The Pie",
+          "kind": "episode",
+          "start_ms": 1798212629909,
+          "end_ms": 1798213229909,
+          "start": "2026-12-25T17:30:29+02:00",
+          "end": "2026-12-25T17:40:29+02:00",
           "show": "Seinfeld",
           "year": 1994
         }
@@ -1703,9 +1693,9 @@
           "title": "Harry Potter and the Deathly Hallows: Part 1",
           "kind": "movie",
           "start_ms": 1798203322780,
-          "end_ms": 1798212501235,
+          "end_ms": 1798213101235,
           "start": "2026-12-25T14:55:22+02:00",
-          "end": "2026-12-25T17:28:21+02:00",
+          "end": "2026-12-25T17:38:21+02:00",
           "year": 2010
         }
       ]
@@ -1714,15 +1704,6 @@
       "number": 124,
       "name": "Slapstick Movies",
       "programs": [
-        {
-          "title": "Revenge of the Pink Panther",
-          "kind": "movie",
-          "start_ms": 1798032801142,
-          "end_ms": 1798039638369,
-          "start": "2026-12-23T15:33:21+02:00",
-          "end": "2026-12-23T17:27:18+02:00",
-          "year": 1978
-        },
         {
           "title": "Airplane!",
           "kind": "movie",
@@ -1978,9 +1959,9 @@
           "title": "Wrongfully Accused",
           "kind": "movie",
           "start_ms": 1798210976167,
-          "end_ms": 1798212444261,
+          "end_ms": 1798213044261,
           "start": "2026-12-25T17:02:56+02:00",
-          "end": "2026-12-25T17:27:24+02:00",
+          "end": "2026-12-25T17:37:24+02:00",
           "year": 1998
         }
       ]
