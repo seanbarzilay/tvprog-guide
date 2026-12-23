@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-23T22:28:26+02:00",
-  "generated_at_ms": 1798057706740,
+  "generated_at": "2026-12-23T22:38:34+02:00",
+  "generated_at_ms": 1798058314660,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1798057706567,
-    "end_ms": 1798230506567,
-    "start": "2026-12-23T22:28:26+02:00",
-    "end": "2026-12-25T22:28:26+02:00"
+    "start_ms": 1798058314474,
+    "end_ms": 1798231114474,
+    "start": "2026-12-23T22:38:34+02:00",
+    "end": "2026-12-25T22:38:34+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Out & In",
-          "kind": "episode",
-          "start_ms": 1798056244019,
-          "end_ms": 1798058044104,
-          "start": "2026-12-23T22:04:04+02:00",
-          "end": "2026-12-23T22:34:04+02:00",
-          "show": "The War at Home",
-          "year": 2007
-        },
         {
           "title": "Put on a Happy Face",
           "kind": "episode",
@@ -683,9 +673,19 @@
           "title": "High Crimes",
           "kind": "episode",
           "start_ms": 1798229227697,
-          "end_ms": 1798230634543,
+          "end_ms": 1798231027566,
           "start": "2026-12-25T22:07:07+02:00",
-          "end": "2026-12-25T22:30:34+02:00",
+          "end": "2026-12-25T22:37:07+02:00",
+          "show": "The War at Home",
+          "year": 2005
+        },
+        {
+          "title": "Guess Who's Coming to BBQ?",
+          "kind": "episode",
+          "start_ms": 1798231027566,
+          "end_ms": 1798231627566,
+          "start": "2026-12-25T22:37:07+02:00",
+          "end": "2026-12-25T22:47:07+02:00",
           "show": "The War at Home",
           "year": 2005
         }
@@ -695,16 +695,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Money",
-          "kind": "episode",
-          "start_ms": 1798056014848,
-          "end_ms": 1798057814976,
-          "start": "2026-12-23T22:00:14+02:00",
-          "end": "2026-12-23T22:30:14+02:00",
-          "show": "Seinfeld",
-          "year": 1997
-        },
         {
           "title": "The Van Buren Boys",
           "kind": "episode",
@@ -1515,9 +1505,19 @@
           "title": "The Soup",
           "kind": "episode",
           "start_ms": 1798228815139,
-          "end_ms": 1798230600000,
+          "end_ms": 1798230615069,
           "start": "2026-12-25T22:00:15+02:00",
-          "end": "2026-12-25T22:30:00+02:00",
+          "end": "2026-12-25T22:30:15+02:00",
+          "show": "Seinfeld",
+          "year": 1994
+        },
+        {
+          "title": "The Race",
+          "kind": "episode",
+          "start_ms": 1798230615069,
+          "end_ms": 1798231215069,
+          "start": "2026-12-25T22:30:15+02:00",
+          "end": "2026-12-25T22:40:15+02:00",
           "show": "Seinfeld",
           "year": 1994
         }
@@ -1673,9 +1673,9 @@
           "title": "Fantastic Beasts and Where to Find Them",
           "kind": "movie",
           "start_ms": 1798223072245,
-          "end_ms": 1798230737564,
+          "end_ms": 1798231404492,
           "start": "2026-12-25T20:24:32+02:00",
-          "end": "2026-12-25T22:32:17+02:00",
+          "end": "2026-12-25T22:43:24+02:00",
           "year": 2016
         }
       ]
@@ -1948,9 +1948,9 @@
           "title": "Rat Race",
           "kind": "movie",
           "start_ms": 1798230366025,
-          "end_ms": 1798230966025,
+          "end_ms": 1798231681186,
           "start": "2026-12-25T22:26:06+02:00",
-          "end": "2026-12-25T22:36:06+02:00",
+          "end": "2026-12-25T22:48:01+02:00",
           "year": 2001
         }
       ]
