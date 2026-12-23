@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-23T18:56:57+02:00",
-  "generated_at_ms": 1798045017647,
+  "generated_at": "2026-12-23T19:07:02+02:00",
+  "generated_at_ms": 1798045622169,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1798045017474,
-    "end_ms": 1798217817474,
-    "start": "2026-12-23T18:56:57+02:00",
-    "end": "2026-12-25T18:56:57+02:00"
+    "start_ms": 1798045621977,
+    "end_ms": 1798218421977,
+    "start": "2026-12-23T19:07:01+02:00",
+    "end": "2026-12-25T19:07:01+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Car Wars",
-          "kind": "episode",
-          "start_ms": 1798043430046,
-          "end_ms": 1798045230116,
-          "start": "2026-12-23T18:30:30+02:00",
-          "end": "2026-12-23T19:00:30+02:00",
-          "show": "The War at Home",
-          "year": 2006
-        },
         {
           "title": "I Wash My Hands of You",
           "kind": "episode",
@@ -703,9 +693,9 @@
           "title": "Nanny Sima",
           "kind": "episode",
           "start_ms": 1798214842650,
-          "end_ms": 1798218412697,
+          "end_ms": 1798218442798,
           "start": "2026-12-25T18:07:22+02:00",
-          "end": "2026-12-25T19:06:52+02:00",
+          "end": "2026-12-25T19:07:22+02:00",
           "show": "Traffic Light",
           "year": 2014
         }
@@ -715,16 +705,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Cigar Store Indian",
-          "kind": "episode",
-          "start_ms": 1798043414805,
-          "end_ms": 1798045230000,
-          "start": "2026-12-23T18:30:14+02:00",
-          "end": "2026-12-23T19:00:30+02:00",
-          "show": "Seinfeld",
-          "year": 1993
-        },
         {
           "title": "The Understudy",
           "kind": "episode",
@@ -1525,9 +1505,19 @@
           "title": "The Wife",
           "kind": "episode",
           "start_ms": 1798216214914,
-          "end_ms": 1798217823237,
+          "end_ms": 1798218173754,
           "start": "2026-12-25T18:30:14+02:00",
-          "end": "2026-12-25T18:57:03+02:00",
+          "end": "2026-12-25T19:02:53+02:00",
+          "show": "Seinfeld",
+          "year": 1994
+        },
+        {
+          "title": "The Hamptons",
+          "kind": "episode",
+          "start_ms": 1798218173754,
+          "end_ms": 1798218773754,
+          "start": "2026-12-25T19:02:53+02:00",
+          "end": "2026-12-25T19:12:53+02:00",
           "show": "Seinfeld",
           "year": 1994
         }
@@ -1683,9 +1673,9 @@
           "title": "Harry Potter and the Deathly Hallows: Part 2",
           "kind": "movie",
           "start_ms": 1798213649856,
-          "end_ms": 1798217834622,
+          "end_ms": 1798218564749,
           "start": "2026-12-25T17:47:29+02:00",
-          "end": "2026-12-25T18:57:14+02:00",
+          "end": "2026-12-25T19:09:24+02:00",
           "year": 2011
         }
       ]
@@ -1958,9 +1948,9 @@
           "title": "Austin Powers: The Spy Who Shagged Me",
           "kind": "movie",
           "start_ms": 1798217137011,
-          "end_ms": 1798217835542,
+          "end_ms": 1798218435542,
           "start": "2026-12-25T18:45:37+02:00",
-          "end": "2026-12-25T18:57:15+02:00",
+          "end": "2026-12-25T19:07:15+02:00",
           "year": 1999
         }
       ]
