@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-24T00:59:37+02:00",
-  "generated_at_ms": 1798066777202,
+  "generated_at": "2026-12-24T01:09:41+02:00",
+  "generated_at_ms": 1798067381681,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1798066777029,
-    "end_ms": 1798239577029,
-    "start": "2026-12-24T00:59:37+02:00",
-    "end": "2026-12-26T00:59:37+02:00"
+    "start_ms": 1798067381506,
+    "end_ms": 1798240181506,
+    "start": "2026-12-24T01:09:41+02:00",
+    "end": "2026-12-26T01:09:41+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "No Weddings and a Funeral",
-          "kind": "episode",
-          "start_ms": 1798065244147,
-          "end_ms": 1798067044232,
-          "start": "2026-12-24T00:34:04+02:00",
-          "end": "2026-12-24T01:04:04+02:00",
-          "show": "The War at Home",
-          "year": 2007
-        },
         {
           "title": "Kenny Doesn't Live Here Anymore",
           "kind": "episode",
@@ -683,9 +673,19 @@
           "title": "The Empire Spanks Back",
           "kind": "episode",
           "start_ms": 1798238272674,
-          "end_ms": 1798239645012,
+          "end_ms": 1798240162442,
           "start": "2026-12-26T00:37:52+02:00",
-          "end": "2026-12-26T01:00:45+02:00",
+          "end": "2026-12-26T01:09:22+02:00",
+          "show": "The War at Home",
+          "year": 2005
+        },
+        {
+          "title": "Dave Get Your Gun",
+          "kind": "episode",
+          "start_ms": 1798240162442,
+          "end_ms": 1798240762442,
+          "start": "2026-12-26T01:09:22+02:00",
+          "end": "2026-12-26T01:19:22+02:00",
           "show": "The War at Home",
           "year": 2005
         }
@@ -695,16 +695,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Bookstore",
-          "kind": "episode",
-          "start_ms": 1798065113360,
-          "end_ms": 1798066898262,
-          "start": "2026-12-24T00:31:53+02:00",
-          "end": "2026-12-24T01:01:38+02:00",
-          "show": "Seinfeld",
-          "year": 1998
-        },
         {
           "title": "The Frogger",
           "kind": "episode",
@@ -1505,9 +1495,19 @@
           "title": "The Highlights of 100 (1) / The Highlights of 100 (2)",
           "kind": "episode",
           "start_ms": 1798236043814,
-          "end_ms": 1798239627607,
+          "end_ms": 1798239642723,
           "start": "2026-12-26T00:00:43+02:00",
-          "end": "2026-12-26T01:00:27+02:00",
+          "end": "2026-12-26T01:00:42+02:00",
+          "show": "Seinfeld",
+          "year": 1995
+        },
+        {
+          "title": "The Beard",
+          "kind": "episode",
+          "start_ms": 1798239642723,
+          "end_ms": 1798240242723,
+          "start": "2026-12-26T01:00:42+02:00",
+          "end": "2026-12-26T01:10:42+02:00",
           "show": "Seinfeld",
           "year": 1995
         }
@@ -1663,9 +1663,9 @@
           "title": "Fantastic Beasts: The Crimes of Grindelwald",
           "kind": "movie",
           "start_ms": 1798232623338,
-          "end_ms": 1798239654535,
+          "end_ms": 1798240317928,
           "start": "2026-12-25T23:03:43+02:00",
-          "end": "2026-12-26T01:00:54+02:00",
+          "end": "2026-12-26T01:11:57+02:00",
           "year": 2018
         }
       ]
