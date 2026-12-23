@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-23T21:28:03+02:00",
-  "generated_at_ms": 1798054083713,
+  "generated_at": "2026-12-23T21:38:07+02:00",
+  "generated_at_ms": 1798054687885,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1798054083513,
-    "end_ms": 1798226883513,
-    "start": "2026-12-23T21:28:03+02:00",
-    "end": "2026-12-25T21:28:03+02:00"
+    "start_ms": 1798054687720,
+    "end_ms": 1798227487720,
+    "start": "2026-12-23T21:38:07+02:00",
+    "end": "2026-12-25T21:38:07+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Corkscrewed",
-          "kind": "episode",
-          "start_ms": 1798052414869,
-          "end_ms": 1798054214907,
-          "start": "2026-12-23T21:00:14+02:00",
-          "end": "2026-12-23T21:30:14+02:00",
-          "show": "The War at Home",
-          "year": 2006
-        },
         {
           "title": "Love is Blind",
           "kind": "episode",
@@ -683,9 +673,19 @@
           "title": "Pilot",
           "kind": "episode",
           "start_ms": 1798225628099,
-          "end_ms": 1798227010054,
+          "end_ms": 1798227427630,
           "start": "2026-12-25T21:07:08+02:00",
-          "end": "2026-12-25T21:30:10+02:00",
+          "end": "2026-12-25T21:37:07+02:00",
+          "show": "The War at Home",
+          "year": 2005
+        },
+        {
+          "title": "I.M. What I.M.",
+          "kind": "episode",
+          "start_ms": 1798227427630,
+          "end_ms": 1798228027630,
+          "start": "2026-12-25T21:37:07+02:00",
+          "end": "2026-12-25T21:47:07+02:00",
           "show": "The War at Home",
           "year": 2005
         }
@@ -695,16 +695,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Bottle Deposit (1) / The Bottle Deposit (2)",
-          "kind": "episode",
-          "start_ms": 1798050823733,
-          "end_ms": 1798054302981,
-          "start": "2026-12-23T20:33:43+02:00",
-          "end": "2026-12-23T21:31:42+02:00",
-          "show": "Seinfeld",
-          "year": 1996
-        },
         {
           "title": "Seinfeld.S08E01.The.Foundation",
           "kind": "episode",
@@ -1515,9 +1505,19 @@
           "title": "The Couch",
           "kind": "episode",
           "start_ms": 1798225346601,
-          "end_ms": 1798227000000,
+          "end_ms": 1798227014869,
           "start": "2026-12-25T21:02:26+02:00",
-          "end": "2026-12-25T21:30:00+02:00",
+          "end": "2026-12-25T21:30:14+02:00",
+          "show": "Seinfeld",
+          "year": 1994
+        },
+        {
+          "title": "The Gymnast",
+          "kind": "episode",
+          "start_ms": 1798227014869,
+          "end_ms": 1798227614869,
+          "start": "2026-12-25T21:30:14+02:00",
+          "end": "2026-12-25T21:40:14+02:00",
           "show": "Seinfeld",
           "year": 1994
         }
@@ -1673,9 +1673,9 @@
           "title": "Fantastic Beasts and Where to Find Them",
           "kind": "movie",
           "start_ms": 1798223072245,
-          "end_ms": 1798227233807,
+          "end_ms": 1798227910270,
           "start": "2026-12-25T20:24:32+02:00",
-          "end": "2026-12-25T21:33:53+02:00",
+          "end": "2026-12-25T21:45:10+02:00",
           "year": 2016
         }
       ]
@@ -1939,9 +1939,9 @@
           "title": "Scary Movie",
           "kind": "movie",
           "start_ms": 1798224089439,
-          "end_ms": 1798226927581,
+          "end_ms": 1798227527581,
           "start": "2026-12-25T20:41:29+02:00",
-          "end": "2026-12-25T21:28:47+02:00",
+          "end": "2026-12-25T21:38:47+02:00",
           "year": 2000
         }
       ]
