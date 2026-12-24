@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-24T13:15:02+02:00",
-  "generated_at_ms": 1798110902956,
+  "generated_at": "2026-12-24T13:25:03+02:00",
+  "generated_at_ms": 1798111503390,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1798110902756,
-    "end_ms": 1798283702756,
-    "start": "2026-12-24T13:15:02+02:00",
-    "end": "2026-12-26T13:15:02+02:00"
+    "start_ms": 1798111503222,
+    "end_ms": 1798284303222,
+    "start": "2026-12-24T13:25:03+02:00",
+    "end": "2026-12-26T13:25:03+02:00"
   },
   "channels": [
     {
@@ -763,9 +763,9 @@
           "title": "An Operation in Gaza",
           "kind": "episode",
           "start_ms": 1798283227737,
-          "end_ms": 1798283827737,
+          "end_ms": 1798284531623,
           "start": "2026-12-26T13:07:07+02:00",
-          "end": "2026-12-26T13:17:07+02:00",
+          "end": "2026-12-26T13:28:51+02:00",
           "show": "Traffic Light",
           "year": 2014
         }
@@ -1565,9 +1565,9 @@
           "title": "Seinfeld.S04E03-4.The.Pitch.and.The.Ticket",
           "kind": "episode",
           "start_ms": 1798282814933,
-          "end_ms": 1798284132739,
+          "end_ms": 1798284839018,
           "start": "2026-12-26T13:00:14+02:00",
-          "end": "2026-12-26T13:22:12+02:00",
+          "end": "2026-12-26T13:33:59+02:00",
           "show": "Seinfeld",
           "year": 2007
         }
@@ -1723,9 +1723,9 @@
           "title": "Harry Potter and the Half-Blood Prince",
           "kind": "movie",
           "start_ms": 1798278889696,
-          "end_ms": 1798283749144,
+          "end_ms": 1798284349144,
           "start": "2026-12-26T11:54:49+02:00",
-          "end": "2026-12-26T13:15:49+02:00",
+          "end": "2026-12-26T13:25:49+02:00",
           "year": 2009
         }
       ]
@@ -1989,10 +1989,19 @@
           "title": "The Nutty Professor",
           "kind": "movie",
           "start_ms": 1798277530704,
-          "end_ms": 1798283806540,
+          "end_ms": 1798284284844,
           "start": "2026-12-26T11:32:10+02:00",
-          "end": "2026-12-26T13:16:46+02:00",
+          "end": "2026-12-26T13:24:44+02:00",
           "year": 1996
+        },
+        {
+          "title": "Austin Powers: International Man of Mystery",
+          "kind": "movie",
+          "start_ms": 1798284284844,
+          "end_ms": 1798284884844,
+          "start": "2026-12-26T13:24:44+02:00",
+          "end": "2026-12-26T13:34:44+02:00",
+          "year": 1997
         }
       ]
     }
