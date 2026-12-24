@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-24T07:02:17+02:00",
-  "generated_at_ms": 1798088537909,
+  "generated_at": "2026-12-24T07:12:22+02:00",
+  "generated_at_ms": 1798089142407,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1798088537727,
-    "end_ms": 1798261337727,
-    "start": "2026-12-24T07:02:17+02:00",
-    "end": "2026-12-26T07:02:17+02:00"
+    "start_ms": 1798089142225,
+    "end_ms": 1798261942225,
+    "start": "2026-12-24T07:12:22+02:00",
+    "end": "2026-12-26T07:12:22+02:00"
   },
   "channels": [
     {
@@ -813,9 +813,19 @@
           "title": "Falafel Friend",
           "kind": "episode",
           "start_ms": 1798259645808,
-          "end_ms": 1798261582651,
+          "end_ms": 1798261627766,
           "start": "2026-12-26T06:34:05+02:00",
-          "end": "2026-12-26T07:06:22+02:00",
+          "end": "2026-12-26T07:07:07+02:00",
+          "show": "Traffic Light",
+          "year": 2011
+        },
+        {
+          "title": "Episode #3.12",
+          "kind": "episode",
+          "start_ms": 1798261627766,
+          "end_ms": 1798262227766,
+          "start": "2026-12-26T07:07:07+02:00",
+          "end": "2026-12-26T07:17:07+02:00",
           "show": "Traffic Light",
           "year": 2011
         }
@@ -1635,9 +1645,9 @@
           "title": "Seinfeld.S04E03-4.The.Pitch.and.The.Ticket",
           "kind": "episode",
           "start_ms": 1798261214976,
-          "end_ms": 1798261814976,
+          "end_ms": 1798262530623,
           "start": "2026-12-26T07:00:14+02:00",
-          "end": "2026-12-26T07:10:14+02:00",
+          "end": "2026-12-26T07:22:10+02:00",
           "show": "Seinfeld",
           "year": 2007
         }
@@ -1793,9 +1803,9 @@
           "title": "Harry Potter and the Goblet of Fire",
           "kind": "movie",
           "start_ms": 1798257725381,
-          "end_ms": 1798261824387,
+          "end_ms": 1798261956701,
           "start": "2026-12-26T06:02:05+02:00",
-          "end": "2026-12-26T07:10:24+02:00",
+          "end": "2026-12-26T07:12:36+02:00",
           "year": 2005
         }
       ]
@@ -1804,15 +1814,6 @@
       "number": 124,
       "name": "Slapstick Movies",
       "programs": [
-        {
-          "title": "The Kid",
-          "kind": "movie",
-          "start_ms": 1798084844401,
-          "end_ms": 1798088568565,
-          "start": "2026-12-24T06:00:44+02:00",
-          "end": "2026-12-24T07:02:48+02:00",
-          "year": 1921
-        },
         {
           "title": "The Pink Panther",
           "kind": "movie",
@@ -2059,9 +2060,9 @@
           "title": "Happy Gilmore",
           "kind": "movie",
           "start_ms": 1798257615048,
-          "end_ms": 1798261692191,
+          "end_ms": 1798262412479,
           "start": "2026-12-26T06:00:15+02:00",
-          "end": "2026-12-26T07:08:12+02:00",
+          "end": "2026-12-26T07:20:12+02:00",
           "year": 1996
         }
       ]
