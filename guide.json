@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-24T17:57:06+02:00",
-  "generated_at_ms": 1798127826638,
+  "generated_at": "2026-12-24T18:07:11+02:00",
+  "generated_at_ms": 1798128431164,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1798127826474,
-    "end_ms": 1798300626474,
-    "start": "2026-12-24T17:57:06+02:00",
-    "end": "2026-12-26T17:57:06+02:00"
+    "start_ms": 1798128430983,
+    "end_ms": 1798301230983,
+    "start": "2026-12-24T18:07:10+02:00",
+    "end": "2026-12-26T18:07:10+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Dream Crusher",
-          "kind": "episode",
-          "start_ms": 1798126230000,
-          "end_ms": 1798128015139,
-          "start": "2026-12-24T17:30:30+02:00",
-          "end": "2026-12-24T18:00:15+02:00",
-          "show": "The War at Home",
-          "year": 2006
-        },
         {
           "title": "Super Dave",
           "kind": "episode",
@@ -713,9 +703,9 @@
           "title": "Living with a Shift Manager",
           "kind": "episode",
           "start_ms": 1798297628099,
-          "end_ms": 1798301212697,
+          "end_ms": 1798301242650,
           "start": "2026-12-26T17:07:08+02:00",
-          "end": "2026-12-26T18:06:52+02:00",
+          "end": "2026-12-26T18:07:22+02:00",
           "show": "Traffic Light",
           "year": 2014
         }
@@ -725,16 +715,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Friars Club",
-          "kind": "episode",
-          "start_ms": 1798126397021,
-          "end_ms": 1798128014805,
-          "start": "2026-12-24T17:33:17+02:00",
-          "end": "2026-12-24T18:00:14+02:00",
-          "show": "Seinfeld",
-          "year": 1996
-        },
         {
           "title": "Male Unbonding",
           "kind": "episode",
@@ -1495,11 +1475,21 @@
           "title": "The Bookstore",
           "kind": "episode",
           "start_ms": 1798299015081,
-          "end_ms": 1798300800000,
+          "end_ms": 1798300814766,
           "start": "2026-12-26T17:30:15+02:00",
-          "end": "2026-12-26T18:00:00+02:00",
+          "end": "2026-12-26T18:00:14+02:00",
           "show": "Seinfeld",
           "year": 1998
+        },
+        {
+          "title": "The Revenge",
+          "kind": "episode",
+          "start_ms": 1798300814766,
+          "end_ms": 1798301414766,
+          "start": "2026-12-26T18:00:14+02:00",
+          "end": "2026-12-26T18:10:14+02:00",
+          "show": "Seinfeld",
+          "year": 1991
         }
       ]
     },
@@ -1507,15 +1497,6 @@
       "number": 123,
       "name": "Harry Potter",
       "programs": [
-        {
-          "title": "Harry Potter and the Goblet of Fire",
-          "kind": "movie",
-          "start_ms": 1798116641912,
-          "end_ms": 1798127875389,
-          "start": "2026-12-24T14:50:41+02:00",
-          "end": "2026-12-24T17:57:55+02:00",
-          "year": 2005
-        },
         {
           "title": "Harry Potter and the Order of the Phoenix",
           "kind": "movie",
@@ -1662,9 +1643,9 @@
           "title": "Harry Potter and the Deathly Hallows: Part 2",
           "kind": "movie",
           "start_ms": 1798300049856,
-          "end_ms": 1798300649856,
+          "end_ms": 1798301367084,
           "start": "2026-12-26T17:47:29+02:00",
-          "end": "2026-12-26T17:57:29+02:00",
+          "end": "2026-12-26T18:09:27+02:00",
           "year": 2011
         }
       ]
@@ -1928,9 +1909,9 @@
           "title": "Wrongfully Accused",
           "kind": "movie",
           "start_ms": 1798297376167,
-          "end_ms": 1798300857380,
+          "end_ms": 1798301570153,
           "start": "2026-12-26T17:02:56+02:00",
-          "end": "2026-12-26T18:00:57+02:00",
+          "end": "2026-12-26T18:12:50+02:00",
           "year": 1998
         }
       ]
