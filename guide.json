@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-24T22:59:20+02:00",
-  "generated_at_ms": 1798145960140,
+  "generated_at": "2026-12-24T23:09:24+02:00",
+  "generated_at_ms": 1798146564632,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1798145959984,
-    "end_ms": 1798318759984,
-    "start": "2026-12-24T22:59:19+02:00",
-    "end": "2026-12-26T22:59:19+02:00"
+    "start_ms": 1798146564468,
+    "end_ms": 1798319364468,
+    "start": "2026-12-24T23:09:24+02:00",
+    "end": "2026-12-26T23:09:24+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Put on a Happy Face",
-          "kind": "episode",
-          "start_ms": 1798144444104,
-          "end_ms": 1798146243955,
-          "start": "2026-12-24T22:34:04+02:00",
-          "end": "2026-12-24T23:04:03+02:00",
-          "show": "The War at Home",
-          "year": 2007
-        },
         {
           "title": "It's Not Easy Being Green",
           "kind": "episode",
@@ -683,9 +673,19 @@
           "title": "Guess Who's Coming to BBQ?",
           "kind": "episode",
           "start_ms": 1798317427566,
-          "end_ms": 1798318877252,
+          "end_ms": 1798319242882,
           "start": "2026-12-26T22:37:07+02:00",
-          "end": "2026-12-26T23:01:17+02:00",
+          "end": "2026-12-26T23:07:22+02:00",
+          "show": "The War at Home",
+          "year": 2005
+        },
+        {
+          "title": "Like a Virgin",
+          "kind": "episode",
+          "start_ms": 1798319242882,
+          "end_ms": 1798319842882,
+          "start": "2026-12-26T23:07:22+02:00",
+          "end": "2026-12-26T23:17:22+02:00",
           "show": "The War at Home",
           "year": 2005
         }
@@ -695,16 +695,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Wife",
-          "kind": "episode",
-          "start_ms": 1798144246143,
-          "end_ms": 1798146060033,
-          "start": "2026-12-24T22:30:46+02:00",
-          "end": "2026-12-24T23:01:00+02:00",
-          "show": "Seinfeld",
-          "year": 1994
-        },
         {
           "title": "The Shower Head",
           "kind": "episode",
@@ -1445,11 +1435,21 @@
           "title": "The Andrea Doria",
           "kind": "episode",
           "start_ms": 1798317047868,
-          "end_ms": 1798318832892,
+          "end_ms": 1798318862801,
           "start": "2026-12-26T22:30:47+02:00",
-          "end": "2026-12-26T23:00:32+02:00",
+          "end": "2026-12-26T23:01:02+02:00",
           "show": "Seinfeld",
           "year": 1996
+        },
+        {
+          "title": "Seinfeld.S09E12.The.Reverse.People",
+          "kind": "episode",
+          "start_ms": 1798318862801,
+          "end_ms": 1798319462801,
+          "start": "2026-12-26T23:01:02+02:00",
+          "end": "2026-12-26T23:11:02+02:00",
+          "show": "Seinfeld",
+          "year": 2007
         }
       ]
     },
@@ -1603,10 +1603,19 @@
           "title": "Fantastic Beasts and Where to Find Them",
           "kind": "movie",
           "start_ms": 1798309472245,
-          "end_ms": 1798318812527,
+          "end_ms": 1798319023338,
           "start": "2026-12-26T20:24:32+02:00",
-          "end": "2026-12-26T23:00:12+02:00",
+          "end": "2026-12-26T23:03:43+02:00",
           "year": 2016
+        },
+        {
+          "title": "Fantastic Beasts: The Crimes of Grindelwald",
+          "kind": "movie",
+          "start_ms": 1798319023338,
+          "end_ms": 1798319623338,
+          "start": "2026-12-26T23:03:43+02:00",
+          "end": "2026-12-26T23:13:43+02:00",
+          "year": 2018
         }
       ]
     },
@@ -1869,9 +1878,9 @@
           "title": "Rat Race",
           "kind": "movie",
           "start_ms": 1798316766025,
-          "end_ms": 1798318767900,
+          "end_ms": 1798319465447,
           "start": "2026-12-26T22:26:06+02:00",
-          "end": "2026-12-26T22:59:27+02:00",
+          "end": "2026-12-26T23:11:05+02:00",
           "year": 2001
         }
       ]
