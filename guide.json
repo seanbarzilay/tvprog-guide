@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-24T11:24:13+02:00",
-  "generated_at_ms": 1798104253884,
+  "generated_at": "2026-12-24T11:34:15+02:00",
+  "generated_at_ms": 1798104855891,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1798104253717,
-    "end_ms": 1798277053717,
-    "start": "2026-12-24T11:24:13+02:00",
-    "end": "2026-12-26T11:24:13+02:00"
+    "start_ms": 1798104855715,
+    "end_ms": 1798277655715,
+    "start": "2026-12-24T11:34:15+02:00",
+    "end": "2026-12-26T11:34:15+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "It's a Living",
-          "kind": "episode",
-          "start_ms": 1798102814976,
-          "end_ms": 1798104718421,
-          "start": "2026-12-24T11:00:14+02:00",
-          "end": "2026-12-24T11:31:58+02:00",
-          "show": "The War at Home",
-          "year": 2006
-        },
         {
           "title": "Gimme A Break",
           "kind": "episode",
@@ -783,9 +773,9 @@
           "title": "Sex Because We Have To",
           "kind": "episode",
           "start_ms": 1798276027766,
-          "end_ms": 1798277358404,
+          "end_ms": 1798278123955,
           "start": "2026-12-26T11:07:07+02:00",
-          "end": "2026-12-26T11:29:18+02:00",
+          "end": "2026-12-26T11:42:03+02:00",
           "show": "Traffic Light",
           "year": 2014
         }
@@ -795,16 +785,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Shower Head",
-          "kind": "episode",
-          "start_ms": 1798102889907,
-          "end_ms": 1798104629973,
-          "start": "2026-12-24T11:01:29+02:00",
-          "end": "2026-12-24T11:30:29+02:00",
-          "show": "Seinfeld",
-          "year": 1996
-        },
         {
           "title": "The Friars Club",
           "kind": "episode",
@@ -1585,11 +1565,21 @@
           "title": "Seinfeld.S09E12.The.Reverse.People",
           "kind": "episode",
           "start_ms": 1798275629930,
-          "end_ms": 1798277160659,
+          "end_ms": 1798277420154,
           "start": "2026-12-26T11:00:29+02:00",
-          "end": "2026-12-26T11:26:00+02:00",
+          "end": "2026-12-26T11:30:20+02:00",
           "show": "Seinfeld",
           "year": 2007
+        },
+        {
+          "title": "The Bookstore",
+          "kind": "episode",
+          "start_ms": 1798277420154,
+          "end_ms": 1798278020154,
+          "start": "2026-12-26T11:30:20+02:00",
+          "end": "2026-12-26T11:40:20+02:00",
+          "show": "Seinfeld",
+          "year": 1998
         }
       ]
     },
@@ -1743,9 +1733,9 @@
           "title": "Harry Potter and the Order of the Phoenix",
           "kind": "movie",
           "start_ms": 1798268927797,
-          "end_ms": 1798277184584,
+          "end_ms": 1798277933663,
           "start": "2026-12-26T09:08:47+02:00",
-          "end": "2026-12-26T11:26:24+02:00",
+          "end": "2026-12-26T11:38:53+02:00",
           "year": 2007
         }
       ]
@@ -2000,9 +1990,18 @@
           "title": "Spy Hard",
           "kind": "movie",
           "start_ms": 1798271846977,
-          "end_ms": 1798277484733,
+          "end_ms": 1798277530704,
           "start": "2026-12-26T09:57:26+02:00",
-          "end": "2026-12-26T11:31:24+02:00",
+          "end": "2026-12-26T11:32:10+02:00",
+          "year": 1996
+        },
+        {
+          "title": "The Nutty Professor",
+          "kind": "movie",
+          "start_ms": 1798277530704,
+          "end_ms": 1798278130704,
+          "start": "2026-12-26T11:32:10+02:00",
+          "end": "2026-12-26T11:42:10+02:00",
           "year": 1996
         }
       ]
