@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-26T00:50:48+02:00",
-  "generated_at_ms": 1798239048659,
+  "generated_at": "2026-12-26T01:00:54+02:00",
+  "generated_at_ms": 1798239654135,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1798239048455,
-    "end_ms": 1798411848455,
-    "start": "2026-12-26T00:50:48+02:00",
-    "end": "2026-12-28T00:50:48+02:00"
+    "start_ms": 1798239653972,
+    "end_ms": 1798412453972,
+    "start": "2026-12-26T01:00:53+02:00",
+    "end": "2026-12-28T01:00:53+02:00"
   },
   "channels": [
     {
@@ -683,9 +683,9 @@
           "title": "The Empire Spanks Back",
           "kind": "episode",
           "start_ms": 1798411072674,
-          "end_ms": 1798412445012,
+          "end_ms": 1798412460058,
           "start": "2026-12-28T00:37:52+02:00",
-          "end": "2026-12-28T01:00:45+02:00",
+          "end": "2026-12-28T01:01:00+02:00",
           "show": "The War at Home",
           "year": 2005
         }
@@ -1415,11 +1415,21 @@
           "title": "The Junior Mint",
           "kind": "episode",
           "start_ms": 1798410621309,
-          "end_ms": 1798412015834,
+          "end_ms": 1798412422498,
           "start": "2026-12-28T00:30:21+02:00",
-          "end": "2026-12-28T00:53:35+02:00",
+          "end": "2026-12-28T01:00:22+02:00",
           "show": "Seinfeld",
           "year": 1993
+        },
+        {
+          "title": "The Marine Biologist",
+          "kind": "episode",
+          "start_ms": 1798412422498,
+          "end_ms": 1798413022498,
+          "start": "2026-12-28T01:00:22+02:00",
+          "end": "2026-12-28T01:10:22+02:00",
+          "show": "Seinfeld",
+          "year": 1994
         }
       ]
     },
@@ -1573,9 +1583,9 @@
           "title": "Fantastic Beasts: The Crimes of Grindelwald",
           "kind": "movie",
           "start_ms": 1798405423338,
-          "end_ms": 1798411854535,
+          "end_ms": 1798412454535,
           "start": "2026-12-27T23:03:43+02:00",
-          "end": "2026-12-28T00:50:54+02:00",
+          "end": "2026-12-28T01:00:54+02:00",
           "year": 2018
         }
       ]
