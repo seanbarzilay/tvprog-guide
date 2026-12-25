@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-25T08:53:43+02:00",
-  "generated_at_ms": 1798181623909,
+  "generated_at": "2026-12-25T09:03:48+02:00",
+  "generated_at_ms": 1798182228369,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1798181623724,
-    "end_ms": 1798354423724,
-    "start": "2026-12-25T08:53:43+02:00",
-    "end": "2026-12-27T08:53:43+02:00"
+    "start_ms": 1798182228218,
+    "end_ms": 1798355028218,
+    "start": "2026-12-25T09:03:48+02:00",
+    "end": "2026-12-27T09:03:48+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "The Bigger They Come",
-          "kind": "episode",
-          "start_ms": 1798180230185,
-          "end_ms": 1798182014805,
-          "start": "2026-12-25T08:30:30+02:00",
-          "end": "2026-12-25T09:00:14+02:00",
-          "show": "The War at Home",
-          "year": 2005
-        },
         {
           "title": "Cheers",
           "kind": "episode",
@@ -816,16 +806,6 @@
       "name": "Seinfeld (JP CMs)",
       "programs": [
         {
-          "title": "The Baby Shower",
-          "kind": "episode",
-          "start_ms": 1798180324621,
-          "end_ms": 1798182091901,
-          "start": "2026-12-25T08:32:04+02:00",
-          "end": "2026-12-25T09:01:31+02:00",
-          "show": "Seinfeld",
-          "year": 1991
-        },
-        {
           "title": "Seinfeld.S03E02.The.Truth",
           "kind": "episode",
           "start_ms": 1798182091901,
@@ -1525,9 +1505,19 @@
           "title": "Male Unbonding",
           "kind": "episode",
           "start_ms": 1798353052107,
-          "end_ms": 1798354439148,
+          "end_ms": 1798354851434,
           "start": "2026-12-27T08:30:52+02:00",
-          "end": "2026-12-27T08:53:59+02:00",
+          "end": "2026-12-27T09:00:51+02:00",
+          "show": "Seinfeld",
+          "year": 1990
+        },
+        {
+          "title": "The Stock Tip",
+          "kind": "episode",
+          "start_ms": 1798354851434,
+          "end_ms": 1798355451434,
+          "start": "2026-12-27T09:00:51+02:00",
+          "end": "2026-12-27T09:10:51+02:00",
           "show": "Seinfeld",
           "year": 1990
         }
@@ -1537,15 +1527,6 @@
       "number": 123,
       "name": "Harry Potter",
       "programs": [
-        {
-          "title": "Harry Potter and the Philosopher's Stone",
-          "kind": "movie",
-          "start_ms": 1798171226461,
-          "end_ms": 1798181978125,
-          "start": "2026-12-25T06:00:26+02:00",
-          "end": "2026-12-25T08:59:38+02:00",
-          "year": 2001
-        },
         {
           "title": "Harry Potter and the Chamber of Secrets",
           "kind": "movie",
@@ -1683,9 +1664,9 @@
           "title": "Harry Potter and the Goblet of Fire",
           "kind": "movie",
           "start_ms": 1798344125381,
-          "end_ms": 1798354592257,
+          "end_ms": 1798355162431,
           "start": "2026-12-27T06:02:05+02:00",
-          "end": "2026-12-27T08:56:32+02:00",
+          "end": "2026-12-27T09:06:02+02:00",
           "year": 2005
         }
       ]
@@ -1949,9 +1930,9 @@
           "title": "Kingpin",
           "kind": "movie",
           "start_ms": 1798350395704,
-          "end_ms": 1798354453314,
+          "end_ms": 1798355053314,
           "start": "2026-12-27T07:46:35+02:00",
-          "end": "2026-12-27T08:54:13+02:00",
+          "end": "2026-12-27T09:04:13+02:00",
           "year": 1996
         }
       ]
