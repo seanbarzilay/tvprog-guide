@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-25T10:54:37+02:00",
-  "generated_at_ms": 1798188877646,
+  "generated_at": "2026-12-25T11:04:42+02:00",
+  "generated_at_ms": 1798189482217,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1798188877476,
-    "end_ms": 1798361677476,
-    "start": "2026-12-25T10:54:37+02:00",
-    "end": "2026-12-27T10:54:37+02:00"
+    "start_ms": 1798189482027,
+    "end_ms": 1798362282027,
+    "start": "2026-12-25T11:04:42+02:00",
+    "end": "2026-12-27T11:04:42+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Breaking Up Is Hard to Do",
-          "kind": "episode",
-          "start_ms": 1798187414933,
-          "end_ms": 1798189214976,
-          "start": "2026-12-25T10:30:14+02:00",
-          "end": "2026-12-25T11:00:14+02:00",
-          "show": "The War at Home",
-          "year": 2005
-        },
         {
           "title": "It's a Living",
           "kind": "episode",
@@ -796,16 +786,6 @@
       "name": "Seinfeld (JP CMs)",
       "programs": [
         {
-          "title": "The Pez Dispenser",
-          "kind": "episode",
-          "start_ms": 1798187415116,
-          "end_ms": 1798189289907,
-          "start": "2026-12-25T10:30:15+02:00",
-          "end": "2026-12-25T11:01:29+02:00",
-          "show": "Seinfeld",
-          "year": 1992
-        },
-        {
           "title": "The Boyfriend (1)",
           "kind": "episode",
           "start_ms": 1798189289907,
@@ -1505,11 +1485,21 @@
           "title": "Seinfeld.S02E03.The.Busboy",
           "kind": "episode",
           "start_ms": 1798360250096,
-          "end_ms": 1798361722432,
+          "end_ms": 1798362258960,
           "start": "2026-12-27T10:30:50+02:00",
-          "end": "2026-12-27T10:55:22+02:00",
+          "end": "2026-12-27T11:04:18+02:00",
           "show": "Seinfeld",
           "year": 2007
+        },
+        {
+          "title": "The Phone Message",
+          "kind": "episode",
+          "start_ms": 1798362258960,
+          "end_ms": 1798362858960,
+          "start": "2026-12-27T11:04:18+02:00",
+          "end": "2026-12-27T11:14:18+02:00",
+          "show": "Seinfeld",
+          "year": 1991
         }
       ]
     },
@@ -1663,9 +1653,9 @@
           "title": "Harry Potter and the Order of the Phoenix",
           "kind": "movie",
           "start_ms": 1798355327797,
-          "end_ms": 1798362198459,
+          "end_ms": 1798362285247,
           "start": "2026-12-27T09:08:47+02:00",
-          "end": "2026-12-27T11:03:18+02:00",
+          "end": "2026-12-27T11:04:45+02:00",
           "year": 2007
         }
       ]
@@ -1929,9 +1919,9 @@
           "title": "Spy Hard",
           "kind": "movie",
           "start_ms": 1798358246977,
-          "end_ms": 1798361716935,
+          "end_ms": 1798362411850,
           "start": "2026-12-27T09:57:26+02:00",
-          "end": "2026-12-27T10:55:16+02:00",
+          "end": "2026-12-27T11:06:51+02:00",
           "year": 1996
         }
       ]
