@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-25T20:49:01+02:00",
-  "generated_at_ms": 1798224541911,
+  "generated_at": "2026-12-25T20:59:06+02:00",
+  "generated_at_ms": 1798225146393,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1798224541725,
-    "end_ms": 1798397341725,
-    "start": "2026-12-25T20:49:01+02:00",
-    "end": "2026-12-27T20:49:01+02:00"
+    "start_ms": 1798225146225,
+    "end_ms": 1798397946225,
+    "start": "2026-12-25T20:59:06+02:00",
+    "end": "2026-12-27T20:59:06+02:00"
   },
   "channels": [
     {
@@ -683,9 +683,9 @@
           "title": "Yardena's First Birthday",
           "kind": "episode",
           "start_ms": 1798394842790,
-          "end_ms": 1798397491455,
+          "end_ms": 1798398349215,
           "start": "2026-12-27T20:07:22+02:00",
-          "end": "2026-12-27T20:51:31+02:00",
+          "end": "2026-12-27T21:05:49+02:00",
           "show": "Traffic Light",
           "year": 2014
         }
@@ -1405,9 +1405,9 @@
           "title": "The Parking Garage",
           "kind": "episode",
           "start_ms": 1798396221096,
-          "end_ms": 1798397644301,
+          "end_ms": 1798398006291,
           "start": "2026-12-27T20:30:21+02:00",
-          "end": "2026-12-27T20:54:04+02:00",
+          "end": "2026-12-27T21:00:06+02:00",
           "show": "Seinfeld",
           "year": 1991
         }
@@ -1563,9 +1563,9 @@
           "title": "Fantastic Beasts and Where to Find Them",
           "kind": "movie",
           "start_ms": 1798395872245,
-          "end_ms": 1798397865667,
+          "end_ms": 1798397991664,
           "start": "2026-12-27T20:24:32+02:00",
-          "end": "2026-12-27T20:57:45+02:00",
+          "end": "2026-12-27T20:59:51+02:00",
           "year": 2016
         }
       ]
@@ -1574,15 +1574,6 @@
       "number": 124,
       "name": "Slapstick Movies",
       "programs": [
-        {
-          "title": "Airplane II: The Sequel",
-          "kind": "movie",
-          "start_ms": 1798218598006,
-          "end_ms": 1798224737727,
-          "start": "2026-12-25T19:09:58+02:00",
-          "end": "2026-12-25T20:52:17+02:00",
-          "year": 1982
-        },
         {
           "title": "National Lampoon's Vacation",
           "kind": "movie",
@@ -1838,9 +1829,9 @@
           "title": "Scary Movie",
           "kind": "movie",
           "start_ms": 1798396889439,
-          "end_ms": 1798397489439,
+          "end_ms": 1798398218024,
           "start": "2026-12-27T20:41:29+02:00",
-          "end": "2026-12-27T20:51:29+02:00",
+          "end": "2026-12-27T21:03:38+02:00",
           "year": 2000
         }
       ]
