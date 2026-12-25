@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-25T08:23:30+02:00",
-  "generated_at_ms": 1798179810664,
+  "generated_at": "2026-12-25T08:33:35+02:00",
+  "generated_at_ms": 1798180415164,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1798179810484,
-    "end_ms": 1798352610484,
-    "start": "2026-12-25T08:23:30+02:00",
-    "end": "2026-12-27T08:23:30+02:00"
+    "start_ms": 1798180414975,
+    "end_ms": 1798353214975,
+    "start": "2026-12-25T08:33:34+02:00",
+    "end": "2026-12-27T08:33:34+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Like a Virgin",
-          "kind": "episode",
-          "start_ms": 1798178416207,
-          "end_ms": 1798180230185,
-          "start": "2026-12-25T08:00:16+02:00",
-          "end": "2026-12-25T08:30:30+02:00",
-          "show": "The War at Home",
-          "year": 2005
-        },
         {
           "title": "The Bigger They Come",
           "kind": "episode",
@@ -813,9 +803,9 @@
           "title": "The Ferret",
           "kind": "episode",
           "start_ms": 1798351628904,
-          "end_ms": 1798352967741,
+          "end_ms": 1798353654203,
           "start": "2026-12-27T08:07:08+02:00",
-          "end": "2026-12-27T08:29:27+02:00",
+          "end": "2026-12-27T08:40:54+02:00",
           "show": "Traffic Light",
           "year": 2014
         }
@@ -825,16 +815,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Deal",
-          "kind": "episode",
-          "start_ms": 1798178440061,
-          "end_ms": 1798180324621,
-          "start": "2026-12-25T08:00:40+02:00",
-          "end": "2026-12-25T08:32:04+02:00",
-          "show": "Seinfeld",
-          "year": 1991
-        },
         {
           "title": "The Baby Shower",
           "kind": "episode",
@@ -1535,11 +1515,21 @@
           "title": "Seinfeld.S01E03.The.Stake.Out",
           "kind": "episode",
           "start_ms": 1798345836179,
-          "end_ms": 1798353017846,
+          "end_ms": 1798353052107,
           "start": "2026-12-27T06:30:36+02:00",
-          "end": "2026-12-27T08:30:17+02:00",
+          "end": "2026-12-27T08:30:52+02:00",
           "show": "Seinfeld",
           "year": 2007
+        },
+        {
+          "title": "Male Unbonding",
+          "kind": "episode",
+          "start_ms": 1798353052107,
+          "end_ms": 1798353652107,
+          "start": "2026-12-27T08:30:52+02:00",
+          "end": "2026-12-27T08:40:52+02:00",
+          "show": "Seinfeld",
+          "year": 1990
         }
       ]
     },
@@ -1693,9 +1683,9 @@
           "title": "Harry Potter and the Goblet of Fire",
           "kind": "movie",
           "start_ms": 1798344125381,
-          "end_ms": 1798352665861,
+          "end_ms": 1798353265861,
           "start": "2026-12-27T06:02:05+02:00",
-          "end": "2026-12-27T08:24:25+02:00",
+          "end": "2026-12-27T08:34:25+02:00",
           "year": 2005
         }
       ]
@@ -1959,9 +1949,9 @@
           "title": "Kingpin",
           "kind": "movie",
           "start_ms": 1798350395704,
-          "end_ms": 1798353026717,
+          "end_ms": 1798353707948,
           "start": "2026-12-27T07:46:35+02:00",
-          "end": "2026-12-27T08:30:26+02:00",
+          "end": "2026-12-27T08:41:47+02:00",
           "year": 1996
         }
       ]
