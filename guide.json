@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-25T12:55:31+02:00",
-  "generated_at_ms": 1798196131143,
+  "generated_at": "2026-12-25T13:05:35+02:00",
+  "generated_at_ms": 1798196735642,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1798196130973,
-    "end_ms": 1798368930973,
-    "start": "2026-12-25T12:55:30+02:00",
-    "end": "2026-12-27T12:55:30+02:00"
+    "start_ms": 1798196735474,
+    "end_ms": 1798369535474,
+    "start": "2026-12-25T13:05:35+02:00",
+    "end": "2026-12-27T13:05:35+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "How Do You Spell Relief?",
-          "kind": "episode",
-          "start_ms": 1798194614933,
-          "end_ms": 1798196406291,
-          "start": "2026-12-25T12:30:14+02:00",
-          "end": "2026-12-25T13:00:06+02:00",
-          "show": "The War at Home",
-          "year": 2006
-        },
         {
           "title": "Looney Tunes",
           "kind": "episode",
@@ -776,16 +766,6 @@
       "name": "Seinfeld (JP CMs)",
       "programs": [
         {
-          "title": "Seinfeld.S04E05.The.Wallet",
-          "kind": "episode",
-          "start_ms": 1798194749745,
-          "end_ms": 1798196415046,
-          "start": "2026-12-25T12:32:29+02:00",
-          "end": "2026-12-25T13:00:15+02:00",
-          "show": "Seinfeld",
-          "year": 2007
-        },
-        {
           "title": "The Watch",
           "kind": "episode",
           "start_ms": 1798196415046,
@@ -1485,9 +1465,19 @@
           "title": "The Boyfriend (2)",
           "kind": "episode",
           "start_ms": 1798367436221,
-          "end_ms": 1798368932708,
+          "end_ms": 1798369221360,
           "start": "2026-12-27T12:30:36+02:00",
-          "end": "2026-12-27T12:55:32+02:00",
+          "end": "2026-12-27T13:00:21+02:00",
+          "show": "Seinfeld",
+          "year": 1992
+        },
+        {
+          "title": "The Letter",
+          "kind": "episode",
+          "start_ms": 1798369221360,
+          "end_ms": 1798369821360,
+          "start": "2026-12-27T13:00:21+02:00",
+          "end": "2026-12-27T13:10:21+02:00",
           "show": "Seinfeld",
           "year": 1992
         }
@@ -1643,9 +1633,9 @@
           "title": "Harry Potter and the Half-Blood Prince",
           "kind": "movie",
           "start_ms": 1798365289696,
-          "end_ms": 1798369361977,
+          "end_ms": 1798370044077,
           "start": "2026-12-27T11:54:49+02:00",
-          "end": "2026-12-27T13:02:41+02:00",
+          "end": "2026-12-27T13:14:04+02:00",
           "year": 2009
         }
       ]
@@ -1909,9 +1899,9 @@
           "title": "The Nutty Professor",
           "kind": "movie",
           "start_ms": 1798363930704,
-          "end_ms": 1798369486367,
+          "end_ms": 1798369606540,
           "start": "2026-12-27T11:32:10+02:00",
-          "end": "2026-12-27T13:04:46+02:00",
+          "end": "2026-12-27T13:06:46+02:00",
           "year": 1996
         }
       ]
