@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-25T17:17:25+02:00",
-  "generated_at_ms": 1798211845882,
+  "generated_at": "2026-12-25T17:27:28+02:00",
+  "generated_at_ms": 1798212448659,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1798211845720,
-    "end_ms": 1798384645720,
-    "start": "2026-12-25T17:17:25+02:00",
-    "end": "2026-12-27T17:17:25+02:00"
+    "start_ms": 1798212448490,
+    "end_ms": 1798385248490,
+    "start": "2026-12-25T17:27:28+02:00",
+    "end": "2026-12-27T17:27:28+02:00"
   },
   "channels": [
     {
@@ -723,9 +723,9 @@
           "title": "Living with a Shift Manager",
           "kind": "episode",
           "start_ms": 1798384028099,
-          "end_ms": 1798384696962,
+          "end_ms": 1798385296962,
           "start": "2026-12-27T17:07:08+02:00",
-          "end": "2026-12-27T17:18:16+02:00",
+          "end": "2026-12-27T17:28:16+02:00",
           "show": "Traffic Light",
           "year": 2014
         }
@@ -1445,9 +1445,9 @@
           "title": "The Hot Tub",
           "kind": "episode",
           "start_ms": 1798383621693,
-          "end_ms": 1798385022337,
+          "end_ms": 1798385406291,
           "start": "2026-12-27T17:00:21+02:00",
-          "end": "2026-12-27T17:23:42+02:00",
+          "end": "2026-12-27T17:30:06+02:00",
           "show": "Seinfeld",
           "year": 1995
         }
@@ -1603,9 +1603,9 @@
           "title": "Harry Potter and the Deathly Hallows: Part 1",
           "kind": "movie",
           "start_ms": 1798376122780,
-          "end_ms": 1798385169947,
+          "end_ms": 1798385301235,
           "start": "2026-12-27T14:55:22+02:00",
-          "end": "2026-12-27T17:26:09+02:00",
+          "end": "2026-12-27T17:28:21+02:00",
           "year": 2010
         }
       ]
@@ -1614,15 +1614,6 @@
       "number": 124,
       "name": "Slapstick Movies",
       "programs": [
-        {
-          "title": "Revenge of the Pink Panther",
-          "kind": "movie",
-          "start_ms": 1798205601142,
-          "end_ms": 1798212438369,
-          "start": "2026-12-25T15:33:21+02:00",
-          "end": "2026-12-25T17:27:18+02:00",
-          "year": 1978
-        },
         {
           "title": "Airplane!",
           "kind": "movie",
@@ -1878,9 +1869,9 @@
           "title": "Wrongfully Accused",
           "kind": "movie",
           "start_ms": 1798383776167,
-          "end_ms": 1798385100629,
+          "end_ms": 1798385844261,
           "start": "2026-12-27T17:02:56+02:00",
-          "end": "2026-12-27T17:25:00+02:00",
+          "end": "2026-12-27T17:37:24+02:00",
           "year": 1998
         }
       ]
