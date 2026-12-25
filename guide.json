@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-25T14:06:02+02:00",
-  "generated_at_ms": 1798200362643,
+  "generated_at": "2026-12-25T14:16:05+02:00",
+  "generated_at_ms": 1798200965210,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1798200362474,
-    "end_ms": 1798373162474,
-    "start": "2026-12-25T14:06:02+02:00",
-    "end": "2026-12-27T14:06:02+02:00"
+    "start_ms": 1798200965028,
+    "end_ms": 1798373765028,
+    "start": "2026-12-25T14:16:05+02:00",
+    "end": "2026-12-27T14:16:05+02:00"
   },
   "channels": [
     {
@@ -743,9 +743,19 @@
           "title": "An Operation in Gaza",
           "kind": "episode",
           "start_ms": 1798369627737,
-          "end_ms": 1798373212697,
+          "end_ms": 1798373228313,
           "start": "2026-12-27T13:07:07+02:00",
-          "end": "2026-12-27T14:06:52+02:00",
+          "end": "2026-12-27T14:07:08+02:00",
+          "show": "Traffic Light",
+          "year": 2014
+        },
+        {
+          "title": "The Sausage",
+          "kind": "episode",
+          "start_ms": 1798373228313,
+          "end_ms": 1798373828313,
+          "start": "2026-12-27T14:07:08+02:00",
+          "end": "2026-12-27T14:17:08+02:00",
           "show": "Traffic Light",
           "year": 2014
         }
@@ -1465,9 +1475,9 @@
           "title": "Seinfeld.S06E01.The.Chaperone",
           "kind": "episode",
           "start_ms": 1798372836337,
-          "end_ms": 1798373436337,
+          "end_ms": 1798374214262,
           "start": "2026-12-27T14:00:36+02:00",
-          "end": "2026-12-27T14:10:36+02:00",
+          "end": "2026-12-27T14:23:34+02:00",
           "show": "Seinfeld",
           "year": 2007
         }
@@ -1623,9 +1633,9 @@
           "title": "Harry Potter and the Half-Blood Prince",
           "kind": "movie",
           "start_ms": 1798365289696,
-          "end_ms": 1798373557836,
+          "end_ms": 1798374283850,
           "start": "2026-12-27T11:54:49+02:00",
-          "end": "2026-12-27T14:12:37+02:00",
+          "end": "2026-12-27T14:24:43+02:00",
           "year": 2009
         }
       ]
@@ -1889,9 +1899,9 @@
           "title": "Austin Powers: International Man of Mystery",
           "kind": "movie",
           "start_ms": 1798370684844,
-          "end_ms": 1798373357859,
+          "end_ms": 1798374055513,
           "start": "2026-12-27T13:24:44+02:00",
-          "end": "2026-12-27T14:09:17+02:00",
+          "end": "2026-12-27T14:20:55+02:00",
           "year": 1997
         }
       ]
