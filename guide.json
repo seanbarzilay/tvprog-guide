@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-25T09:13:48+02:00",
-  "generated_at_ms": 1798182828636,
+  "generated_at": "2026-12-25T09:23:57+02:00",
+  "generated_at_ms": 1798183437368,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1798182828449,
-    "end_ms": 1798355628449,
-    "start": "2026-12-25T09:13:48+02:00",
-    "end": "2026-12-27T09:13:48+02:00"
+    "start_ms": 1798183437222,
+    "end_ms": 1798356237222,
+    "start": "2026-12-25T09:23:57+02:00",
+    "end": "2026-12-27T09:23:57+02:00"
   },
   "channels": [
     {
@@ -803,9 +803,9 @@
           "title": "Reducing Arrivals",
           "kind": "episode",
           "start_ms": 1798355227865,
-          "end_ms": 1798355827865,
+          "end_ms": 1798356508117,
           "start": "2026-12-27T09:07:07+02:00",
-          "end": "2026-12-27T09:17:07+02:00",
+          "end": "2026-12-27T09:28:28+02:00",
           "show": "Traffic Light",
           "year": 2014
         }
@@ -1683,9 +1683,9 @@
           "title": "Harry Potter and the Order of the Phoenix",
           "kind": "movie",
           "start_ms": 1798355327797,
-          "end_ms": 1798355927797,
+          "end_ms": 1798356606850,
           "start": "2026-12-27T09:08:47+02:00",
-          "end": "2026-12-27T09:18:47+02:00",
+          "end": "2026-12-27T09:30:06+02:00",
           "year": 2007
         }
       ]
@@ -1694,15 +1694,6 @@
       "number": 124,
       "name": "Slapstick Movies",
       "programs": [
-        {
-          "title": "The Pink Panther",
-          "kind": "movie",
-          "start_ms": 1798174968565,
-          "end_ms": 1798183082092,
-          "start": "2026-12-25T07:02:48+02:00",
-          "end": "2026-12-25T09:18:02+02:00",
-          "year": 1963
-        },
         {
           "title": "A Shot in the Dark",
           "kind": "movie",
@@ -1949,9 +1940,9 @@
           "title": "Kingpin",
           "kind": "movie",
           "start_ms": 1798350395704,
-          "end_ms": 1798355733266,
+          "end_ms": 1798356465118,
           "start": "2026-12-27T07:46:35+02:00",
-          "end": "2026-12-27T09:15:33+02:00",
+          "end": "2026-12-27T09:27:45+02:00",
           "year": 1996
         }
       ]
