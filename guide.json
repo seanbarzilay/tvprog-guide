@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-26T06:53:31+02:00",
-  "generated_at_ms": 1798260811399,
+  "generated_at": "2026-12-26T07:03:35+02:00",
+  "generated_at_ms": 1798261415884,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1798260811218,
-    "end_ms": 1798433611218,
-    "start": "2026-12-26T06:53:31+02:00",
-    "end": "2026-12-28T06:53:31+02:00"
+    "start_ms": 1798261415719,
+    "end_ms": 1798434215719,
+    "start": "2026-12-26T07:03:35+02:00",
+    "end": "2026-12-28T07:03:35+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "I.M. What I.M.",
-          "kind": "episode",
-          "start_ms": 1798259429953,
-          "end_ms": 1798261230743,
-          "start": "2026-12-26T06:30:29+02:00",
-          "end": "2026-12-26T07:00:30+02:00",
-          "show": "The War at Home",
-          "year": 2005
-        },
         {
           "title": "High Crimes",
           "kind": "episode",
@@ -823,9 +813,9 @@
           "title": "Falafel Friend",
           "kind": "episode",
           "start_ms": 1798432445808,
-          "end_ms": 1798433734606,
+          "end_ms": 1798434382651,
           "start": "2026-12-28T06:34:05+02:00",
-          "end": "2026-12-28T06:55:34+02:00",
+          "end": "2026-12-28T07:06:22+02:00",
           "show": "Traffic Light",
           "year": 2011
         }
@@ -835,16 +825,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Boyfriend (2)",
-          "kind": "episode",
-          "start_ms": 1798259420021,
-          "end_ms": 1798261272181,
-          "start": "2026-12-26T06:30:20+02:00",
-          "end": "2026-12-26T07:01:12+02:00",
-          "show": "Seinfeld",
-          "year": 1992
-        },
         {
           "title": "Seinfeld.S04E03-4.The.Pitch.and.The.Ticket",
           "kind": "episode",
@@ -1555,11 +1535,21 @@
           "title": "The Letter",
           "kind": "episode",
           "start_ms": 1798432267081,
-          "end_ms": 1798433649909,
+          "end_ms": 1798434030116,
           "start": "2026-12-28T06:31:07+02:00",
-          "end": "2026-12-28T06:54:09+02:00",
+          "end": "2026-12-28T07:00:30+02:00",
           "show": "Seinfeld",
           "year": 1992
+        },
+        {
+          "title": "Seinfeld.S04E01.The.Trip.Part1",
+          "kind": "episode",
+          "start_ms": 1798434030116,
+          "end_ms": 1798434630116,
+          "start": "2026-12-28T07:00:30+02:00",
+          "end": "2026-12-28T07:10:30+02:00",
+          "show": "Seinfeld",
+          "year": 2007
         }
       ]
     },
@@ -1713,9 +1703,9 @@
           "title": "Harry Potter and the Goblet of Fire",
           "kind": "movie",
           "start_ms": 1798430525381,
-          "end_ms": 1798433956903,
+          "end_ms": 1798434624387,
           "start": "2026-12-28T06:02:05+02:00",
-          "end": "2026-12-28T06:59:16+02:00",
+          "end": "2026-12-28T07:10:24+02:00",
           "year": 2005
         }
       ]
@@ -1724,15 +1714,6 @@
       "number": 124,
       "name": "Slapstick Movies",
       "programs": [
-        {
-          "title": "The Kid",
-          "kind": "movie",
-          "start_ms": 1798257644401,
-          "end_ms": 1798261368565,
-          "start": "2026-12-26T06:00:44+02:00",
-          "end": "2026-12-26T07:02:48+02:00",
-          "year": 1921
-        },
         {
           "title": "The Pink Panther",
           "kind": "movie",
@@ -1979,9 +1960,9 @@
           "title": "Happy Gilmore",
           "kind": "movie",
           "start_ms": 1798430415048,
-          "end_ms": 1798433825739,
+          "end_ms": 1798434492191,
           "start": "2026-12-28T06:00:15+02:00",
-          "end": "2026-12-28T06:57:05+02:00",
+          "end": "2026-12-28T07:08:12+02:00",
           "year": 1996
         }
       ]
