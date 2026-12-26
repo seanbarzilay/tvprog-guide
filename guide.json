@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-26T22:20:23+02:00",
-  "generated_at_ms": 1798316423885,
+  "generated_at": "2026-12-26T22:30:28+02:00",
+  "generated_at_ms": 1798317028381,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1798316423726,
-    "end_ms": 1798489223726,
-    "start": "2026-12-26T22:20:23+02:00",
-    "end": "2026-12-28T22:20:23+02:00"
+    "start_ms": 1798317028221,
+    "end_ms": 1798489828221,
+    "start": "2026-12-26T22:30:28+02:00",
+    "end": "2026-12-28T22:30:28+02:00"
   },
   "channels": [
     {
@@ -695,16 +695,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Bottle Deposit (1) / The Bottle Deposit (2)",
-          "kind": "episode",
-          "start_ms": 1798313414976,
-          "end_ms": 1798317014912,
-          "start": "2026-12-26T21:30:14+02:00",
-          "end": "2026-12-26T22:30:14+02:00",
-          "show": "Seinfeld",
-          "year": 1996
-        },
         {
           "title": "The Andrea Doria",
           "kind": "episode",
@@ -1475,9 +1465,9 @@
           "title": "Seinfeld.S06E02.The.Big.Salad",
           "kind": "episode",
           "start_ms": 1798488110581,
-          "end_ms": 1798489505081,
+          "end_ms": 1798489949745,
           "start": "2026-12-28T22:01:50+02:00",
-          "end": "2026-12-28T22:25:05+02:00",
+          "end": "2026-12-28T22:32:29+02:00",
           "show": "Seinfeld",
           "year": 2007
         }
@@ -1633,9 +1623,9 @@
           "title": "Fantastic Beasts and Where to Find Them",
           "kind": "movie",
           "start_ms": 1798482272245,
-          "end_ms": 1798489239340,
+          "end_ms": 1798489937564,
           "start": "2026-12-28T20:24:32+02:00",
-          "end": "2026-12-28T22:20:39+02:00",
+          "end": "2026-12-28T22:32:17+02:00",
           "year": 2016
         }
       ]
@@ -1899,10 +1889,19 @@
           "title": "Scary Movie",
           "kind": "movie",
           "start_ms": 1798483289439,
-          "end_ms": 1798489521110,
+          "end_ms": 1798489566025,
           "start": "2026-12-28T20:41:29+02:00",
-          "end": "2026-12-28T22:25:21+02:00",
+          "end": "2026-12-28T22:26:06+02:00",
           "year": 2000
+        },
+        {
+          "title": "Rat Race",
+          "kind": "movie",
+          "start_ms": 1798489566025,
+          "end_ms": 1798490166025,
+          "start": "2026-12-28T22:26:06+02:00",
+          "end": "2026-12-28T22:36:06+02:00",
+          "year": 2001
         }
       ]
     }
