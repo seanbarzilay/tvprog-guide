@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-27T00:51:31+02:00",
-  "generated_at_ms": 1798325491166,
+  "generated_at": "2026-12-27T01:01:35+02:00",
+  "generated_at_ms": 1798326095645,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1798325490979,
-    "end_ms": 1798498290979,
-    "start": "2026-12-27T00:51:30+02:00",
-    "end": "2026-12-29T00:51:30+02:00"
+    "start_ms": 1798326095470,
+    "end_ms": 1798498895470,
+    "start": "2026-12-27T01:01:35+02:00",
+    "end": "2026-12-29T01:01:35+02:00"
   },
   "channels": [
     {
@@ -683,9 +683,9 @@
           "title": "The Empire Spanks Back",
           "kind": "episode",
           "start_ms": 1798497472674,
-          "end_ms": 1798498845012,
+          "end_ms": 1798499212697,
           "start": "2026-12-29T00:37:52+02:00",
-          "end": "2026-12-29T01:00:45+02:00",
+          "end": "2026-12-29T01:06:52+02:00",
           "show": "The War at Home",
           "year": 2005
         }
@@ -695,16 +695,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Boyfriend (2)",
-          "kind": "episode",
-          "start_ms": 1798324214869,
-          "end_ms": 1798326030046,
-          "start": "2026-12-27T00:30:14+02:00",
-          "end": "2026-12-27T01:00:30+02:00",
-          "show": "Seinfeld",
-          "year": 1992
-        },
         {
           "title": "Seinfeld.S04E03-4.The.Pitch.and.The.Ticket",
           "kind": "episode",
@@ -1475,9 +1465,19 @@
           "title": "The Caddy",
           "kind": "episode",
           "start_ms": 1798497014869,
-          "end_ms": 1798498400064,
+          "end_ms": 1798498829963,
           "start": "2026-12-29T00:30:14+02:00",
-          "end": "2026-12-29T00:53:20+02:00",
+          "end": "2026-12-29T01:00:29+02:00",
+          "show": "Seinfeld",
+          "year": 1996
+        },
+        {
+          "title": "The Wait Out",
+          "kind": "episode",
+          "start_ms": 1798498829963,
+          "end_ms": 1798499429963,
+          "start": "2026-12-29T01:00:29+02:00",
+          "end": "2026-12-29T01:10:29+02:00",
           "show": "Seinfeld",
           "year": 1996
         }
@@ -1633,9 +1633,9 @@
           "title": "Fantastic Beasts: The Crimes of Grindelwald",
           "kind": "movie",
           "start_ms": 1798491823338,
-          "end_ms": 1798498854535,
+          "end_ms": 1798498917928,
           "start": "2026-12-28T23:03:43+02:00",
-          "end": "2026-12-29T01:00:54+02:00",
+          "end": "2026-12-29T01:01:57+02:00",
           "year": 2018
         }
       ]
