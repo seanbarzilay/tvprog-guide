@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-26T12:25:59+02:00",
-  "generated_at_ms": 1798280759669,
+  "generated_at": "2026-12-26T12:36:04+02:00",
+  "generated_at_ms": 1798281364151,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1798280759470,
-    "end_ms": 1798453559470,
-    "start": "2026-12-26T12:25:59+02:00",
-    "end": "2026-12-28T12:25:59+02:00"
+    "start_ms": 1798281363973,
+    "end_ms": 1798454163973,
+    "start": "2026-12-26T12:36:03+02:00",
+    "end": "2026-12-28T12:36:03+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Three's Company",
-          "kind": "episode",
-          "start_ms": 1798279214766,
-          "end_ms": 1798281014933,
-          "start": "2026-12-26T12:00:14+02:00",
-          "end": "2026-12-26T12:30:14+02:00",
-          "show": "The War at Home",
-          "year": 2006
-        },
         {
           "title": "How Do You Spell Relief?",
           "kind": "episode",
@@ -773,9 +763,9 @@
           "title": "Bad Luck Hagit",
           "kind": "episode",
           "start_ms": 1798452428695,
-          "end_ms": 1798453699577,
+          "end_ms": 1798454399716,
           "start": "2026-12-28T12:07:08+02:00",
-          "end": "2026-12-28T12:28:19+02:00",
+          "end": "2026-12-28T12:39:59+02:00",
           "show": "Traffic Light",
           "year": 2014
         }
@@ -785,16 +775,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Revenge",
-          "kind": "episode",
-          "start_ms": 1798279289907,
-          "end_ms": 1798281029973,
-          "start": "2026-12-26T12:01:29+02:00",
-          "end": "2026-12-26T12:30:29+02:00",
-          "show": "Seinfeld",
-          "year": 1991
-        },
         {
           "title": "The Boyfriend (2)",
           "kind": "episode",
@@ -1525,11 +1505,21 @@
           "title": "The Pool Guy",
           "kind": "episode",
           "start_ms": 1798452014997,
-          "end_ms": 1798453800000,
+          "end_ms": 1798453942721,
           "start": "2026-12-28T12:00:14+02:00",
-          "end": "2026-12-28T12:30:00+02:00",
+          "end": "2026-12-28T12:32:22+02:00",
           "show": "Seinfeld",
           "year": 1995
+        },
+        {
+          "title": "The Caddy",
+          "kind": "episode",
+          "start_ms": 1798453942721,
+          "end_ms": 1798454542721,
+          "start": "2026-12-28T12:32:22+02:00",
+          "end": "2026-12-28T12:42:22+02:00",
+          "show": "Seinfeld",
+          "year": 1996
         }
       ]
     },
@@ -1683,9 +1673,9 @@
           "title": "Harry Potter and the Half-Blood Prince",
           "kind": "movie",
           "start_ms": 1798451689696,
-          "end_ms": 1798453717944,
+          "end_ms": 1798454378719,
           "start": "2026-12-28T11:54:49+02:00",
-          "end": "2026-12-28T12:28:37+02:00",
+          "end": "2026-12-28T12:39:38+02:00",
           "year": 2009
         }
       ]
@@ -1949,9 +1939,9 @@
           "title": "The Nutty Professor",
           "kind": "movie",
           "start_ms": 1798450330704,
-          "end_ms": 1798453778741,
+          "end_ms": 1798454510278,
           "start": "2026-12-28T11:32:10+02:00",
-          "end": "2026-12-28T12:29:38+02:00",
+          "end": "2026-12-28T12:41:50+02:00",
           "year": 1996
         }
       ]
