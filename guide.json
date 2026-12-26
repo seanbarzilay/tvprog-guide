@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-26T20:39:39+02:00",
-  "generated_at_ms": 1798310379152,
+  "generated_at": "2026-12-26T20:49:43+02:00",
+  "generated_at_ms": 1798310983678,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1798310378974,
-    "end_ms": 1798483178974,
-    "start": "2026-12-26T20:39:38+02:00",
-    "end": "2026-12-28T20:39:38+02:00"
+    "start_ms": 1798310983476,
+    "end_ms": 1798483783476,
+    "start": "2026-12-26T20:49:43+02:00",
+    "end": "2026-12-28T20:49:43+02:00"
   },
   "channels": [
     {
@@ -683,9 +683,9 @@
           "title": "Yardena's First Birthday",
           "kind": "episode",
           "start_ms": 1798481242790,
-          "end_ms": 1798483221656,
+          "end_ms": 1798483891455,
           "start": "2026-12-28T20:07:22+02:00",
-          "end": "2026-12-28T20:40:21+02:00",
+          "end": "2026-12-28T20:51:31+02:00",
           "show": "Traffic Light",
           "year": 2014
         }
@@ -1465,9 +1465,9 @@
           "title": "The Bris",
           "kind": "episode",
           "start_ms": 1798482747881,
-          "end_ms": 1798483347881,
+          "end_ms": 1798484134291,
           "start": "2026-12-28T20:32:27+02:00",
-          "end": "2026-12-28T20:42:27+02:00",
+          "end": "2026-12-28T20:55:34+02:00",
           "show": "Seinfeld",
           "year": 1993
         }
@@ -1477,15 +1477,6 @@
       "number": 123,
       "name": "Harry Potter",
       "programs": [
-        {
-          "title": "Harry Potter and the Order of the Phoenix",
-          "kind": "movie",
-          "start_ms": 1798300675389,
-          "end_ms": 1798310487014,
-          "start": "2026-12-26T17:57:55+02:00",
-          "end": "2026-12-26T20:41:27+02:00",
-          "year": 2007
-        },
         {
           "title": "Harry Potter and the Half-Blood Prince",
           "kind": "movie",
@@ -1632,9 +1623,9 @@
           "title": "Fantastic Beasts and Where to Find Them",
           "kind": "movie",
           "start_ms": 1798482272245,
-          "end_ms": 1798483603441,
+          "end_ms": 1798484265667,
           "start": "2026-12-28T20:24:32+02:00",
-          "end": "2026-12-28T20:46:43+02:00",
+          "end": "2026-12-28T20:57:45+02:00",
           "year": 2016
         }
       ]
@@ -1902,6 +1893,15 @@
           "start": "2026-12-28T18:45:37+02:00",
           "end": "2026-12-28T20:41:29+02:00",
           "year": 1999
+        },
+        {
+          "title": "Scary Movie",
+          "kind": "movie",
+          "start_ms": 1798483289439,
+          "end_ms": 1798483889439,
+          "start": "2026-12-28T20:41:29+02:00",
+          "end": "2026-12-28T20:51:29+02:00",
+          "year": 2000
         }
       ]
     }
