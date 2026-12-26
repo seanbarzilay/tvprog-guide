@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-27T00:21:17+02:00",
-  "generated_at_ms": 1798323677900,
+  "generated_at": "2026-12-27T00:31:22+02:00",
+  "generated_at_ms": 1798324282119,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1798323677723,
-    "end_ms": 1798496477723,
-    "start": "2026-12-27T00:21:17+02:00",
-    "end": "2026-12-29T00:21:17+02:00"
+    "start_ms": 1798324281974,
+    "end_ms": 1798497081974,
+    "start": "2026-12-27T00:31:21+02:00",
+    "end": "2026-12-29T00:31:21+02:00"
   },
   "channels": [
     {
@@ -683,9 +683,9 @@
           "title": "Cheers",
           "kind": "episode",
           "start_ms": 1798495627413,
-          "end_ms": 1798497069190,
+          "end_ms": 1798497084190,
           "start": "2026-12-29T00:07:07+02:00",
-          "end": "2026-12-29T00:31:09+02:00",
+          "end": "2026-12-29T00:31:24+02:00",
           "show": "The War at Home",
           "year": 2005
         }
@@ -695,16 +695,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Revenge",
-          "kind": "episode",
-          "start_ms": 1798322440124,
-          "end_ms": 1798324214869,
-          "start": "2026-12-27T00:00:40+02:00",
-          "end": "2026-12-27T00:30:14+02:00",
-          "show": "Seinfeld",
-          "year": 1991
-        },
         {
           "title": "The Boyfriend (2)",
           "kind": "episode",
@@ -1475,11 +1465,21 @@
           "title": "The Pool Guy",
           "kind": "episode",
           "start_ms": 1798495216880,
-          "end_ms": 1798496615167,
+          "end_ms": 1798497014869,
           "start": "2026-12-29T00:00:16+02:00",
-          "end": "2026-12-29T00:23:35+02:00",
+          "end": "2026-12-29T00:30:14+02:00",
           "show": "Seinfeld",
           "year": 1995
+        },
+        {
+          "title": "The Caddy",
+          "kind": "episode",
+          "start_ms": 1798497014869,
+          "end_ms": 1798497614869,
+          "start": "2026-12-29T00:30:14+02:00",
+          "end": "2026-12-29T00:40:14+02:00",
+          "show": "Seinfeld",
+          "year": 1996
         }
       ]
     },
@@ -1633,9 +1633,9 @@
           "title": "Fantastic Beasts: The Crimes of Grindelwald",
           "kind": "movie",
           "start_ms": 1798491823338,
-          "end_ms": 1798496755484,
+          "end_ms": 1798497462811,
           "start": "2026-12-28T23:03:43+02:00",
-          "end": "2026-12-29T00:25:55+02:00",
+          "end": "2026-12-29T00:37:42+02:00",
           "year": 2018
         }
       ]
@@ -1644,15 +1644,6 @@
       "number": 124,
       "name": "Slapstick Movies",
       "programs": [
-        {
-          "title": "Top Secret!",
-          "kind": "movie",
-          "start_ms": 1798318165799,
-          "end_ms": 1798324064955,
-          "start": "2026-12-26T22:49:25+02:00",
-          "end": "2026-12-27T00:27:44+02:00",
-          "year": 1984
-        },
         {
           "title": "Ernest Goes to Camp",
           "kind": "movie",
@@ -1899,9 +1890,9 @@
           "title": "Rat Race",
           "kind": "movie",
           "start_ms": 1798489566025,
-          "end_ms": 1798496931666,
+          "end_ms": 1798497187168,
           "start": "2026-12-28T22:26:06+02:00",
-          "end": "2026-12-29T00:28:51+02:00",
+          "end": "2026-12-29T00:33:07+02:00",
           "year": 2001
         }
       ]
