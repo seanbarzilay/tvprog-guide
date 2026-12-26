@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-26T07:53:58+02:00",
-  "generated_at_ms": 1798264438386,
+  "generated_at": "2026-12-26T08:04:02+02:00",
+  "generated_at_ms": 1798265042905,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1798264438211,
-    "end_ms": 1798437238211,
-    "start": "2026-12-26T07:53:58+02:00",
-    "end": "2026-12-28T07:53:58+02:00"
+    "start_ms": 1798265042730,
+    "end_ms": 1798437842730,
+    "start": "2026-12-26T08:04:02+02:00",
+    "end": "2026-12-28T08:04:02+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Guess Who's Coming to BBQ?",
-          "kind": "episode",
-          "start_ms": 1798263014506,
-          "end_ms": 1798264816207,
-          "start": "2026-12-26T07:30:14+02:00",
-          "end": "2026-12-26T08:00:16+02:00",
-          "show": "The War at Home",
-          "year": 2005
-        },
         {
           "title": "Like a Virgin",
           "kind": "episode",
@@ -813,9 +803,9 @@
           "title": "Episode #3.12",
           "kind": "episode",
           "start_ms": 1798434427766,
-          "end_ms": 1798437273308,
+          "end_ms": 1798438012697,
           "start": "2026-12-28T07:07:07+02:00",
-          "end": "2026-12-28T07:54:33+02:00",
+          "end": "2026-12-28T08:06:52+02:00",
           "show": "Traffic Light",
           "year": 2011
         }
@@ -825,16 +815,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "Seinfeld.S04E03-4.The.Pitch.and.The.Ticket",
-          "kind": "episode",
-          "start_ms": 1798261272181,
-          "end_ms": 1798264815061,
-          "start": "2026-12-26T07:01:12+02:00",
-          "end": "2026-12-26T08:00:15+02:00",
-          "show": "Seinfeld",
-          "year": 2007
-        },
         {
           "title": "Seinfeld.S06E02.The.Big.Salad",
           "kind": "episode",
@@ -1555,11 +1535,21 @@
           "title": "Seinfeld.S04E02.The.Trip.Part2",
           "kind": "episode",
           "start_ms": 1798435948481,
-          "end_ms": 1798437300620,
+          "end_ms": 1798437750401,
           "start": "2026-12-28T07:32:28+02:00",
-          "end": "2026-12-28T07:55:00+02:00",
+          "end": "2026-12-28T08:02:30+02:00",
           "show": "Seinfeld",
           "year": 2007
+        },
+        {
+          "title": "The Junior Mint",
+          "kind": "episode",
+          "start_ms": 1798437750401,
+          "end_ms": 1798438350401,
+          "start": "2026-12-28T08:02:30+02:00",
+          "end": "2026-12-28T08:12:30+02:00",
+          "show": "Seinfeld",
+          "year": 1993
         }
       ]
     },
@@ -1713,9 +1703,9 @@
           "title": "Harry Potter and the Goblet of Fire",
           "kind": "movie",
           "start_ms": 1798430525381,
-          "end_ms": 1798437491990,
+          "end_ms": 1798438225243,
           "start": "2026-12-28T06:02:05+02:00",
-          "end": "2026-12-28T07:58:11+02:00",
+          "end": "2026-12-28T08:10:25+02:00",
           "year": 2005
         }
       ]
@@ -1979,9 +1969,9 @@
           "title": "Kingpin",
           "kind": "movie",
           "start_ms": 1798436795704,
-          "end_ms": 1798437395704,
+          "end_ms": 1798438080668,
           "start": "2026-12-28T07:46:35+02:00",
-          "end": "2026-12-28T07:56:35+02:00",
+          "end": "2026-12-28T08:08:00+02:00",
           "year": 1996
         }
       ]
