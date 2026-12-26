@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-26T20:59:47+02:00",
-  "generated_at_ms": 1798311587901,
+  "generated_at": "2026-12-26T21:09:48+02:00",
+  "generated_at_ms": 1798312188621,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1798311587731,
-    "end_ms": 1798484387731,
-    "start": "2026-12-26T20:59:47+02:00",
-    "end": "2026-12-28T20:59:47+02:00"
+    "start_ms": 1798312188453,
+    "end_ms": 1798484988453,
+    "start": "2026-12-26T21:09:48+02:00",
+    "end": "2026-12-28T21:09:48+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Gaza Strip",
-          "kind": "episode",
-          "start_ms": 1798309815116,
-          "end_ms": 1798311614869,
-          "start": "2026-12-26T20:30:15+02:00",
-          "end": "2026-12-26T21:00:14+02:00",
-          "show": "The War at Home",
-          "year": 2006
-        },
         {
           "title": "Corkscrewed",
           "kind": "episode",
@@ -683,11 +673,21 @@
           "title": "Yardena's First Birthday",
           "kind": "episode",
           "start_ms": 1798481242790,
-          "end_ms": 1798484749215,
+          "end_ms": 1798484828099,
           "start": "2026-12-28T20:07:22+02:00",
-          "end": "2026-12-28T21:05:49+02:00",
+          "end": "2026-12-28T21:07:08+02:00",
           "show": "Traffic Light",
           "year": 2014
+        },
+        {
+          "title": "Pilot",
+          "kind": "episode",
+          "start_ms": 1798484828099,
+          "end_ms": 1798485428099,
+          "start": "2026-12-28T21:07:08+02:00",
+          "end": "2026-12-28T21:17:08+02:00",
+          "show": "The War at Home",
+          "year": 2005
         }
       ]
     },
@@ -695,16 +695,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Scofflaw",
-          "kind": "episode",
-          "start_ms": 1798309814805,
-          "end_ms": 1798311753785,
-          "start": "2026-12-26T20:30:14+02:00",
-          "end": "2026-12-26T21:02:33+02:00",
-          "show": "Seinfeld",
-          "year": 1995
-        },
         {
           "title": "Seinfeld.S07E01.The.Engagement",
           "kind": "episode",
@@ -1465,9 +1455,19 @@
           "title": "The Bris",
           "kind": "episode",
           "start_ms": 1798482747881,
-          "end_ms": 1798484400000,
+          "end_ms": 1798484415018,
           "start": "2026-12-28T20:32:27+02:00",
-          "end": "2026-12-28T21:00:00+02:00",
+          "end": "2026-12-28T21:00:15+02:00",
+          "show": "Seinfeld",
+          "year": 1993
+        },
+        {
+          "title": "The Conversion",
+          "kind": "episode",
+          "start_ms": 1798484415018,
+          "end_ms": 1798485015018,
+          "start": "2026-12-28T21:00:15+02:00",
+          "end": "2026-12-28T21:10:15+02:00",
           "show": "Seinfeld",
           "year": 1993
         }
@@ -1623,9 +1623,9 @@
           "title": "Fantastic Beasts and Where to Find Them",
           "kind": "movie",
           "start_ms": 1798482272245,
-          "end_ms": 1798484391664,
+          "end_ms": 1798484991664,
           "start": "2026-12-28T20:24:32+02:00",
-          "end": "2026-12-28T20:59:51+02:00",
+          "end": "2026-12-28T21:09:51+02:00",
           "year": 2016
         }
       ]
@@ -1889,9 +1889,9 @@
           "title": "Scary Movie",
           "kind": "movie",
           "start_ms": 1798483289439,
-          "end_ms": 1798484618024,
+          "end_ms": 1798485315469,
           "start": "2026-12-28T20:41:29+02:00",
-          "end": "2026-12-28T21:03:38+02:00",
+          "end": "2026-12-28T21:15:15+02:00",
           "year": 2000
         }
       ]
