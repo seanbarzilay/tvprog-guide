@@ -1,26 +1,18 @@
 {
-  "generated_at": "2026-12-26T05:53:04+02:00",
-  "generated_at_ms": 1798257184395,
+  "generated_at": "2026-12-26T06:03:08+02:00",
+  "generated_at_ms": 1798257788887,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1798257184221,
-    "end_ms": 1798429984221,
-    "start": "2026-12-26T05:53:04+02:00",
-    "end": "2026-12-28T05:53:04+02:00"
+    "start_ms": 1798257788719,
+    "end_ms": 1798430588719,
+    "start": "2026-12-26T06:03:08+02:00",
+    "end": "2026-12-28T06:03:08+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Off air",
-          "kind": "off",
-          "start_ms": 1798257000000,
-          "end_ms": 1798257631045,
-          "start": "2026-12-26T05:50:00+02:00",
-          "end": "2026-12-26T06:00:31+02:00"
-        },
         {
           "title": "Pilot",
           "kind": "episode",
@@ -823,9 +815,19 @@
           "title": "Off air",
           "kind": "off",
           "start_ms": 1798416144755,
-          "end_ms": 1798430400000,
+          "end_ms": 1798430415040,
           "start": "2026-12-28T02:02:24+02:00",
-          "end": "2026-12-28T06:00:00+02:00"
+          "end": "2026-12-28T06:00:15+02:00"
+        },
+        {
+          "title": "Test at Shlomi",
+          "kind": "episode",
+          "start_ms": 1798430415040,
+          "end_ms": 1798431015040,
+          "start": "2026-12-28T06:00:15+02:00",
+          "end": "2026-12-28T06:10:15+02:00",
+          "show": "Traffic Light",
+          "year": 2011
         }
       ]
     },
@@ -833,14 +835,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "Off air",
-          "kind": "off",
-          "start_ms": 1798257000000,
-          "end_ms": 1798257730201,
-          "start": "2026-12-26T05:50:00+02:00",
-          "end": "2026-12-26T06:02:10+02:00"
-        },
         {
           "title": "The Revenge",
           "kind": "episode",
@@ -1553,9 +1547,19 @@
           "title": "Off air",
           "kind": "off",
           "start_ms": 1798415692571,
-          "end_ms": 1798430400000,
+          "end_ms": 1798430414848,
           "start": "2026-12-28T01:54:52+02:00",
-          "end": "2026-12-28T06:00:00+02:00"
+          "end": "2026-12-28T06:00:14+02:00"
+        },
+        {
+          "title": "The Alternate Side",
+          "kind": "episode",
+          "start_ms": 1798430414848,
+          "end_ms": 1798431014848,
+          "start": "2026-12-28T06:00:14+02:00",
+          "end": "2026-12-28T06:10:14+02:00",
+          "show": "Seinfeld",
+          "year": 1991
         }
       ]
     },
@@ -1563,14 +1567,6 @@
       "number": 123,
       "name": "Harry Potter",
       "programs": [
-        {
-          "title": "Off air",
-          "kind": "off",
-          "start_ms": 1798257000000,
-          "end_ms": 1798257626461,
-          "start": "2026-12-26T05:50:00+02:00",
-          "end": "2026-12-26T06:00:26+02:00"
-        },
         {
           "title": "Harry Potter and the Philosopher's Stone",
           "kind": "movie",
@@ -1709,9 +1705,18 @@
           "title": "Off air",
           "kind": "off",
           "start_ms": 1798414194796,
-          "end_ms": 1798430400000,
+          "end_ms": 1798430525381,
           "start": "2026-12-28T01:29:54+02:00",
-          "end": "2026-12-28T06:00:00+02:00"
+          "end": "2026-12-28T06:02:05+02:00"
+        },
+        {
+          "title": "Harry Potter and the Goblet of Fire",
+          "kind": "movie",
+          "start_ms": 1798430525381,
+          "end_ms": 1798431125381,
+          "start": "2026-12-28T06:02:05+02:00",
+          "end": "2026-12-28T06:12:05+02:00",
+          "year": 2005
         }
       ]
     },
@@ -1719,14 +1724,6 @@
       "number": 124,
       "name": "Slapstick Movies",
       "programs": [
-        {
-          "title": "Off air",
-          "kind": "off",
-          "start_ms": 1798257000000,
-          "end_ms": 1798257644401,
-          "start": "2026-12-26T05:50:00+02:00",
-          "end": "2026-12-26T06:00:44+02:00"
-        },
         {
           "title": "The Kid",
           "kind": "movie",
@@ -1973,10 +1970,19 @@
           "title": "The Return of the Pink Panther",
           "kind": "movie",
           "start_ms": 1798423279548,
-          "end_ms": 1798430384861,
+          "end_ms": 1798430415048,
           "start": "2026-12-28T04:01:19+02:00",
-          "end": "2026-12-28T05:59:44+02:00",
+          "end": "2026-12-28T06:00:15+02:00",
           "year": 1975
+        },
+        {
+          "title": "Happy Gilmore",
+          "kind": "movie",
+          "start_ms": 1798430415048,
+          "end_ms": 1798431015048,
+          "start": "2026-12-28T06:00:15+02:00",
+          "end": "2026-12-28T06:10:15+02:00",
+          "year": 1996
         }
       ]
     }
