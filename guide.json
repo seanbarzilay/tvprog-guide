@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-27T15:58:13+02:00",
-  "generated_at_ms": 1798379893914,
+  "generated_at": "2026-12-27T16:08:18+02:00",
+  "generated_at_ms": 1798380498390,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1798379893727,
-    "end_ms": 1798552693727,
-    "start": "2026-12-27T15:58:13+02:00",
-    "end": "2026-12-29T15:58:13+02:00"
+    "start_ms": 1798380498222,
+    "end_ms": 1798553298222,
+    "start": "2026-12-27T16:08:18+02:00",
+    "end": "2026-12-29T16:08:18+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "The West Palm Beach Story",
-          "kind": "episode",
-          "start_ms": 1798378230046,
-          "end_ms": 1798380014933,
-          "start": "2026-12-27T15:30:30+02:00",
-          "end": "2026-12-27T16:00:14+02:00",
-          "show": "The War at Home",
-          "year": 2006
-        },
         {
           "title": "The Runaways",
           "kind": "episode",
@@ -733,9 +723,19 @@
           "title": "Buying an Appartment",
           "kind": "episode",
           "start_ms": 1798549628313,
-          "end_ms": 1798553212697,
+          "end_ms": 1798553227630,
           "start": "2026-12-29T15:07:08+02:00",
-          "end": "2026-12-29T16:06:52+02:00",
+          "end": "2026-12-29T16:07:07+02:00",
+          "show": "Traffic Light",
+          "year": 2014
+        },
+        {
+          "title": "Stupid Diaper",
+          "kind": "episode",
+          "start_ms": 1798553227630,
+          "end_ms": 1798553827630,
+          "start": "2026-12-29T16:07:07+02:00",
+          "end": "2026-12-29T16:17:07+02:00",
           "show": "Traffic Light",
           "year": 2014
         }
@@ -745,16 +745,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Race",
-          "kind": "episode",
-          "start_ms": 1798378224449,
-          "end_ms": 1798380172645,
-          "start": "2026-12-27T15:30:24+02:00",
-          "end": "2026-12-27T16:02:52+02:00",
-          "show": "Seinfeld",
-          "year": 1994
-        },
         {
           "title": "The Jimmy",
           "kind": "episode",
@@ -1525,9 +1515,19 @@
           "title": "The Phone Message",
           "kind": "episode",
           "start_ms": 1798551098576,
-          "end_ms": 1798552884560,
+          "end_ms": 1798552944862,
           "start": "2026-12-29T15:31:38+02:00",
-          "end": "2026-12-29T16:01:24+02:00",
+          "end": "2026-12-29T16:02:24+02:00",
+          "show": "Seinfeld",
+          "year": 1991
+        },
+        {
+          "title": "The Stranded",
+          "kind": "episode",
+          "start_ms": 1798552944862,
+          "end_ms": 1798553544862,
+          "start": "2026-12-29T16:02:24+02:00",
+          "end": "2026-12-29T16:12:24+02:00",
           "show": "Seinfeld",
           "year": 1991
         }
@@ -1683,9 +1683,9 @@
           "title": "Harry Potter and the Deathly Hallows: Part 1",
           "kind": "movie",
           "start_ms": 1798548922780,
-          "end_ms": 1798552938710,
+          "end_ms": 1798553686851,
           "start": "2026-12-29T14:55:22+02:00",
-          "end": "2026-12-29T16:02:18+02:00",
+          "end": "2026-12-29T16:14:46+02:00",
           "year": 2010
         }
       ]
@@ -1949,9 +1949,9 @@
           "title": "The Waterboy",
           "kind": "movie",
           "start_ms": 1798550166928,
-          "end_ms": 1798552889010,
+          "end_ms": 1798553569703,
           "start": "2026-12-29T15:16:06+02:00",
-          "end": "2026-12-29T16:01:29+02:00",
+          "end": "2026-12-29T16:12:49+02:00",
           "year": 1998
         }
       ]
