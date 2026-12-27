@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-27T17:49:02+02:00",
-  "generated_at_ms": 1798386542918,
+  "generated_at": "2026-12-27T17:59:07+02:00",
+  "generated_at_ms": 1798387147394,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1798386542735,
-    "end_ms": 1798559342735,
-    "start": "2026-12-27T17:49:02+02:00",
-    "end": "2026-12-29T17:49:02+02:00"
+    "start_ms": 1798387147228,
+    "end_ms": 1798559947228,
+    "start": "2026-12-27T17:59:07+02:00",
+    "end": "2026-12-29T17:59:07+02:00"
   },
   "channels": [
     {
@@ -713,9 +713,9 @@
           "title": "Living with a Shift Manager",
           "kind": "episode",
           "start_ms": 1798556828099,
-          "end_ms": 1798559358362,
+          "end_ms": 1798560412697,
           "start": "2026-12-29T17:07:08+02:00",
-          "end": "2026-12-29T17:49:18+02:00",
+          "end": "2026-12-29T18:06:52+02:00",
           "show": "Traffic Light",
           "year": 2014
         }
@@ -1505,9 +1505,9 @@
           "title": "The Bubble Boy",
           "kind": "episode",
           "start_ms": 1798558344537,
-          "end_ms": 1798559822616,
+          "end_ms": 1798560084560,
           "start": "2026-12-29T17:32:24+02:00",
-          "end": "2026-12-29T17:57:02+02:00",
+          "end": "2026-12-29T18:01:24+02:00",
           "show": "Seinfeld",
           "year": 1992
         }
@@ -1517,15 +1517,6 @@
       "number": 123,
       "name": "Harry Potter",
       "programs": [
-        {
-          "title": "Harry Potter and the Goblet of Fire",
-          "kind": "movie",
-          "start_ms": 1798375841912,
-          "end_ms": 1798387075389,
-          "start": "2026-12-27T14:50:41+02:00",
-          "end": "2026-12-27T17:57:55+02:00",
-          "year": 2005
-        },
         {
           "title": "Harry Potter and the Order of the Phoenix",
           "kind": "movie",
@@ -1672,9 +1663,9 @@
           "title": "Harry Potter and the Deathly Hallows: Part 2",
           "kind": "movie",
           "start_ms": 1798559249856,
-          "end_ms": 1798559849856,
+          "end_ms": 1798559967084,
           "start": "2026-12-29T17:47:29+02:00",
-          "end": "2026-12-29T17:57:29+02:00",
+          "end": "2026-12-29T17:59:27+02:00",
           "year": 2011
         }
       ]
@@ -1938,9 +1929,9 @@
           "title": "Wrongfully Accused",
           "kind": "movie",
           "start_ms": 1798556576167,
-          "end_ms": 1798559457380,
+          "end_ms": 1798560057380,
           "start": "2026-12-29T17:02:56+02:00",
-          "end": "2026-12-29T17:50:57+02:00",
+          "end": "2026-12-29T18:00:57+02:00",
           "year": 1998
         }
       ]
