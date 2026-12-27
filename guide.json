@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-27T22:31:08+02:00",
-  "generated_at_ms": 1798403468421,
+  "generated_at": "2026-12-27T22:41:12+02:00",
+  "generated_at_ms": 1798404072898,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1798403468229,
-    "end_ms": 1798576268229,
-    "start": "2026-12-27T22:31:08+02:00",
-    "end": "2026-12-29T22:31:08+02:00"
+    "start_ms": 1798404072727,
+    "end_ms": 1798576872727,
+    "start": "2026-12-27T22:41:12+02:00",
+    "end": "2026-12-29T22:41:12+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Out & In",
-          "kind": "episode",
-          "start_ms": 1798401844019,
-          "end_ms": 1798403644104,
-          "start": "2026-12-27T22:04:04+02:00",
-          "end": "2026-12-27T22:34:04+02:00",
-          "show": "The War at Home",
-          "year": 2007
-        },
         {
           "title": "Put on a Happy Face",
           "kind": "episode",
@@ -683,9 +673,19 @@
           "title": "High Crimes",
           "kind": "episode",
           "start_ms": 1798574827697,
-          "end_ms": 1798576612697,
+          "end_ms": 1798576627566,
           "start": "2026-12-29T22:07:07+02:00",
-          "end": "2026-12-29T22:36:52+02:00",
+          "end": "2026-12-29T22:37:07+02:00",
+          "show": "The War at Home",
+          "year": 2005
+        },
+        {
+          "title": "Guess Who's Coming to BBQ?",
+          "kind": "episode",
+          "start_ms": 1798576627566,
+          "end_ms": 1798577227566,
+          "start": "2026-12-29T22:37:07+02:00",
+          "end": "2026-12-29T22:47:07+02:00",
           "show": "The War at Home",
           "year": 2005
         }
@@ -1445,11 +1445,21 @@
           "title": "The Highlights of 100 (1) / The Highlights of 100 (2)",
           "kind": "episode",
           "start_ms": 1798572714606,
-          "end_ms": 1798576284560,
+          "end_ms": 1798576395141,
           "start": "2026-12-29T21:31:54+02:00",
-          "end": "2026-12-29T22:31:24+02:00",
+          "end": "2026-12-29T22:33:15+02:00",
           "show": "Seinfeld",
           "year": 1995
+        },
+        {
+          "title": "The Cadillac (1) / The Cadillac (2)",
+          "kind": "episode",
+          "start_ms": 1798576395141,
+          "end_ms": 1798576995141,
+          "start": "2026-12-29T22:33:15+02:00",
+          "end": "2026-12-29T22:43:15+02:00",
+          "show": "Seinfeld",
+          "year": 1996
         }
       ]
     },
@@ -1603,9 +1613,9 @@
           "title": "Fantastic Beasts and Where to Find Them",
           "kind": "movie",
           "start_ms": 1798568672245,
-          "end_ms": 1798576337564,
+          "end_ms": 1798577004492,
           "start": "2026-12-29T20:24:32+02:00",
-          "end": "2026-12-29T22:32:17+02:00",
+          "end": "2026-12-29T22:43:24+02:00",
           "year": 2016
         }
       ]
@@ -1878,9 +1888,9 @@
           "title": "Rat Race",
           "kind": "movie",
           "start_ms": 1798575966025,
-          "end_ms": 1798576566025,
+          "end_ms": 1798577281186,
           "start": "2026-12-29T22:26:06+02:00",
-          "end": "2026-12-29T22:36:06+02:00",
+          "end": "2026-12-29T22:48:01+02:00",
           "year": 2001
         }
       ]
