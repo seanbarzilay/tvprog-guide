@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-27T09:55:32+02:00",
-  "generated_at_ms": 1798358132908,
+  "generated_at": "2026-12-27T10:05:37+02:00",
+  "generated_at_ms": 1798358737132,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1798358132720,
-    "end_ms": 1798530932720,
-    "start": "2026-12-27T09:55:32+02:00",
-    "end": "2026-12-29T09:55:32+02:00"
+    "start_ms": 1798358736972,
+    "end_ms": 1798531536972,
+    "start": "2026-12-27T10:05:36+02:00",
+    "end": "2026-12-29T10:05:36+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "The Empire Spanks Back",
-          "kind": "episode",
-          "start_ms": 1798356614933,
-          "end_ms": 1798358429836,
-          "start": "2026-12-27T09:30:14+02:00",
-          "end": "2026-12-27T10:00:29+02:00",
-          "show": "The War at Home",
-          "year": 2005
-        },
         {
           "title": "Dave Get Your Gun",
           "kind": "episode",
@@ -805,16 +795,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "Seinfeld.S02E01.The.Ex-Girlfriend",
-          "kind": "episode",
-          "start_ms": 1798356640061,
-          "end_ms": 1798358524621,
-          "start": "2026-12-27T09:30:40+02:00",
-          "end": "2026-12-27T10:02:04+02:00",
-          "show": "Seinfeld",
-          "year": 2007
-        },
         {
           "title": "Seinfeld.S02E02.The.Pony.Remark",
           "kind": "episode",
@@ -1625,9 +1605,19 @@
           "title": "The Dinner Party",
           "kind": "episode",
           "start_ms": 1798529414997,
-          "end_ms": 1798531200000,
+          "end_ms": 1798531342821,
           "start": "2026-12-29T09:30:14+02:00",
-          "end": "2026-12-29T10:00:00+02:00",
+          "end": "2026-12-29T10:02:22+02:00",
+          "show": "Seinfeld",
+          "year": 1994
+        },
+        {
+          "title": "The Raincoats (2) / The Fire",
+          "kind": "episode",
+          "start_ms": 1798531342821,
+          "end_ms": 1798531942821,
+          "start": "2026-12-29T10:02:22+02:00",
+          "end": "2026-12-29T10:12:22+02:00",
           "show": "Seinfeld",
           "year": 1994
         }
@@ -1783,9 +1773,9 @@
           "title": "Harry Potter and the Order of the Phoenix",
           "kind": "movie",
           "start_ms": 1798528127797,
-          "end_ms": 1798531519983,
+          "end_ms": 1798531605862,
           "start": "2026-12-29T09:08:47+02:00",
-          "end": "2026-12-29T10:05:19+02:00",
+          "end": "2026-12-29T10:06:45+02:00",
           "year": 2007
         }
       ]
@@ -2040,9 +2030,18 @@
           "title": "Kingpin",
           "kind": "movie",
           "start_ms": 1798523195704,
-          "end_ms": 1798531002920,
+          "end_ms": 1798531046977,
           "start": "2026-12-29T07:46:35+02:00",
-          "end": "2026-12-29T09:56:42+02:00",
+          "end": "2026-12-29T09:57:26+02:00",
+          "year": 1996
+        },
+        {
+          "title": "Spy Hard",
+          "kind": "movie",
+          "start_ms": 1798531046977,
+          "end_ms": 1798531646977,
+          "start": "2026-12-29T09:57:26+02:00",
+          "end": "2026-12-29T10:07:26+02:00",
           "year": 1996
         }
       ]
