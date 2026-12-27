@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-27T20:20:10+02:00",
-  "generated_at_ms": 1798395610173,
+  "generated_at": "2026-12-27T20:30:14+02:00",
+  "generated_at_ms": 1798396214633,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1798395609977,
-    "end_ms": 1798568409977,
-    "start": "2026-12-27T20:20:09+02:00",
-    "end": "2026-12-29T20:20:09+02:00"
+    "start_ms": 1798396214467,
+    "end_ms": 1798569014467,
+    "start": "2026-12-27T20:30:14+02:00",
+    "end": "2026-12-29T20:30:14+02:00"
   },
   "channels": [
     {
@@ -693,9 +693,9 @@
           "title": "Yardena's First Birthday",
           "kind": "episode",
           "start_ms": 1798567642790,
-          "end_ms": 1798568917071,
+          "end_ms": 1798569021656,
           "start": "2026-12-29T20:07:22+02:00",
-          "end": "2026-12-29T20:28:37+02:00",
+          "end": "2026-12-29T20:30:21+02:00",
           "show": "Traffic Light",
           "year": 2014
         }
@@ -1633,10 +1633,19 @@
           "title": "Harry Potter and the Deathly Hallows: Part 2",
           "kind": "movie",
           "start_ms": 1798559249856,
-          "end_ms": 1798568494523,
+          "end_ms": 1798568672245,
           "start": "2026-12-29T17:47:29+02:00",
-          "end": "2026-12-29T20:21:34+02:00",
+          "end": "2026-12-29T20:24:32+02:00",
           "year": 2011
+        },
+        {
+          "title": "Fantastic Beasts and Where to Find Them",
+          "kind": "movie",
+          "start_ms": 1798568672245,
+          "end_ms": 1798569272245,
+          "start": "2026-12-29T20:24:32+02:00",
+          "end": "2026-12-29T20:34:32+02:00",
+          "year": 2016
         }
       ]
     },
@@ -1899,9 +1908,9 @@
           "title": "Austin Powers: The Spy Who Shagged Me",
           "kind": "movie",
           "start_ms": 1798562737011,
-          "end_ms": 1798568437407,
+          "end_ms": 1798569037407,
           "start": "2026-12-29T18:45:37+02:00",
-          "end": "2026-12-29T20:20:37+02:00",
+          "end": "2026-12-29T20:30:37+02:00",
           "year": 1999
         }
       ]
