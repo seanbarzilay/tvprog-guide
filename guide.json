@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-29T01:23:00+02:00",
-  "generated_at_ms": 1798500180659,
+  "generated_at": "2026-12-29T01:33:04+02:00",
+  "generated_at_ms": 1798500784877,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1798500180481,
-    "end_ms": 1798672980481,
-    "start": "2026-12-29T01:23:00+02:00",
-    "end": "2026-12-31T01:23:00+02:00"
+    "start_ms": 1798500784729,
+    "end_ms": 1798673584729,
+    "start": "2026-12-29T01:33:04+02:00",
+    "end": "2026-12-31T01:33:04+02:00"
   },
   "channels": [
     {
@@ -683,9 +683,9 @@
           "title": "Dave Get Your Gun",
           "kind": "episode",
           "start_ms": 1798672162442,
-          "end_ms": 1798673527605,
+          "end_ms": 1798673768833,
           "start": "2026-12-31T01:09:22+02:00",
-          "end": "2026-12-31T01:32:07+02:00",
+          "end": "2026-12-31T01:36:08+02:00",
           "show": "The War at Home",
           "year": 2005
         }
@@ -695,16 +695,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Wait Out",
-          "kind": "episode",
-          "start_ms": 1798498903058,
-          "end_ms": 1798500703058,
-          "start": "2026-12-29T01:01:43+02:00",
-          "end": "2026-12-29T01:31:43+02:00",
-          "show": "Seinfeld",
-          "year": 1996
-        },
         {
           "title": "The Chicken Roaster",
           "kind": "episode",
@@ -1415,11 +1405,21 @@
           "title": "The Frogger",
           "kind": "episode",
           "start_ms": 1798671614869,
-          "end_ms": 1798672996028,
+          "end_ms": 1798673460101,
           "start": "2026-12-31T01:00:14+02:00",
-          "end": "2026-12-31T01:23:16+02:00",
+          "end": "2026-12-31T01:31:00+02:00",
           "show": "Seinfeld",
           "year": 1998
+        },
+        {
+          "title": "The Understudy",
+          "kind": "episode",
+          "start_ms": 1798673460101,
+          "end_ms": 1798674060101,
+          "start": "2026-12-31T01:31:00+02:00",
+          "end": "2026-12-31T01:41:00+02:00",
+          "show": "Seinfeld",
+          "year": 1995
         }
       ]
     },
@@ -1573,9 +1573,9 @@
           "title": "Fantastic Beasts: The Crimes of Grindelwald",
           "kind": "movie",
           "start_ms": 1798664623338,
-          "end_ms": 1798673067654,
+          "end_ms": 1798673812935,
           "start": "2026-12-30T23:03:43+02:00",
-          "end": "2026-12-31T01:24:27+02:00",
+          "end": "2026-12-31T01:36:52+02:00",
           "year": 2018
         }
       ]
