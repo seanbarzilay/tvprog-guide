@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-28T17:59:46+02:00",
-  "generated_at_ms": 1798473586879,
+  "generated_at": "2026-12-28T18:09:48+02:00",
+  "generated_at_ms": 1798474188668,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1798473586720,
-    "end_ms": 1798646386720,
-    "start": "2026-12-28T17:59:46+02:00",
-    "end": "2026-12-30T17:59:46+02:00"
+    "start_ms": 1798474188479,
+    "end_ms": 1798646988479,
+    "start": "2026-12-28T18:09:48+02:00",
+    "end": "2026-12-30T18:09:48+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Dream Crusher",
-          "kind": "episode",
-          "start_ms": 1798471830000,
-          "end_ms": 1798473615139,
-          "start": "2026-12-28T17:30:30+02:00",
-          "end": "2026-12-28T18:00:15+02:00",
-          "show": "The War at Home",
-          "year": 2006
-        },
         {
           "title": "Super Dave",
           "kind": "episode",
@@ -713,9 +703,19 @@
           "title": "Living with a Shift Manager",
           "kind": "episode",
           "start_ms": 1798643228099,
-          "end_ms": 1798646812697,
+          "end_ms": 1798646842650,
           "start": "2026-12-30T17:07:08+02:00",
-          "end": "2026-12-30T18:06:52+02:00",
+          "end": "2026-12-30T18:07:22+02:00",
+          "show": "Traffic Light",
+          "year": 2014
+        },
+        {
+          "title": "Nanny Sima",
+          "kind": "episode",
+          "start_ms": 1798646842650,
+          "end_ms": 1798647442650,
+          "start": "2026-12-30T18:07:22+02:00",
+          "end": "2026-12-30T18:17:22+02:00",
           "show": "Traffic Light",
           "year": 2014
         }
@@ -725,16 +725,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Wizard",
-          "kind": "episode",
-          "start_ms": 1798471997021,
-          "end_ms": 1798473614805,
-          "start": "2026-12-28T17:33:17+02:00",
-          "end": "2026-12-28T18:00:14+02:00",
-          "show": "Seinfeld",
-          "year": 1998
-        },
         {
           "title": "The Alternate Side",
           "kind": "episode",
@@ -1455,9 +1445,19 @@
           "title": "The Non-Fat Yogurt",
           "kind": "episode",
           "start_ms": 1798644614848,
-          "end_ms": 1798646400000,
+          "end_ms": 1798646414766,
           "start": "2026-12-30T17:30:14+02:00",
-          "end": "2026-12-30T18:00:00+02:00",
+          "end": "2026-12-30T18:00:14+02:00",
+          "show": "Seinfeld",
+          "year": 1993
+        },
+        {
+          "title": "The Masseuse",
+          "kind": "episode",
+          "start_ms": 1798646414766,
+          "end_ms": 1798647014766,
+          "start": "2026-12-30T18:00:14+02:00",
+          "end": "2026-12-30T18:10:14+02:00",
           "show": "Seinfeld",
           "year": 1993
         }
@@ -1613,9 +1613,9 @@
           "title": "Harry Potter and the Deathly Hallows: Part 2",
           "kind": "movie",
           "start_ms": 1798645649856,
-          "end_ms": 1798646967084,
+          "end_ms": 1798647073568,
           "start": "2026-12-30T17:47:29+02:00",
-          "end": "2026-12-30T18:09:27+02:00",
+          "end": "2026-12-30T18:11:13+02:00",
           "year": 2011
         }
       ]
@@ -1879,9 +1879,9 @@
           "title": "Wrongfully Accused",
           "kind": "movie",
           "start_ms": 1798642976167,
-          "end_ms": 1798646457380,
+          "end_ms": 1798647170153,
           "start": "2026-12-30T17:02:56+02:00",
-          "end": "2026-12-30T18:00:57+02:00",
+          "end": "2026-12-30T18:12:50+02:00",
           "year": 1998
         }
       ]
