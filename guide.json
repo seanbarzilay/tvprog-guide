@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-28T21:01:06+02:00",
-  "generated_at_ms": 1798484466157,
+  "generated_at": "2026-12-28T21:11:10+02:00",
+  "generated_at_ms": 1798485070786,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1798484465991,
-    "end_ms": 1798657265991,
-    "start": "2026-12-28T21:01:05+02:00",
-    "end": "2026-12-30T21:01:05+02:00"
+    "start_ms": 1798485070565,
+    "end_ms": 1798657870565,
+    "start": "2026-12-28T21:11:10+02:00",
+    "end": "2026-12-30T21:11:10+02:00"
   },
   "channels": [
     {
@@ -673,11 +673,21 @@
           "title": "Yardena's First Birthday",
           "kind": "episode",
           "start_ms": 1798654042790,
-          "end_ms": 1798657549215,
+          "end_ms": 1798657628099,
           "start": "2026-12-30T20:07:22+02:00",
-          "end": "2026-12-30T21:05:49+02:00",
+          "end": "2026-12-30T21:07:08+02:00",
           "show": "Traffic Light",
           "year": 2014
+        },
+        {
+          "title": "Pilot",
+          "kind": "episode",
+          "start_ms": 1798657628099,
+          "end_ms": 1798658228099,
+          "start": "2026-12-30T21:07:08+02:00",
+          "end": "2026-12-30T21:17:08+02:00",
+          "show": "The War at Home",
+          "year": 2005
         }
       ]
     },
@@ -685,16 +695,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Bris",
-          "kind": "episode",
-          "start_ms": 1798482718241,
-          "end_ms": 1798484528249,
-          "start": "2026-12-28T20:31:58+02:00",
-          "end": "2026-12-28T21:02:08+02:00",
-          "show": "Seinfeld",
-          "year": 1993
-        },
         {
           "title": "The Conversion",
           "kind": "episode",
@@ -1415,9 +1415,9 @@
           "title": "The Bottle Deposit (1) / The Bottle Deposit (2)",
           "kind": "episode",
           "start_ms": 1798655510581,
-          "end_ms": 1798657465175,
+          "end_ms": 1798658218051,
           "start": "2026-12-30T20:31:50+02:00",
-          "end": "2026-12-30T21:04:25+02:00",
+          "end": "2026-12-30T21:16:58+02:00",
           "show": "Seinfeld",
           "year": 1996
         }
@@ -1573,9 +1573,9 @@
           "title": "Fantastic Beasts and Where to Find Them",
           "kind": "movie",
           "start_ms": 1798655072245,
-          "end_ms": 1798657791664,
+          "end_ms": 1798657932609,
           "start": "2026-12-30T20:24:32+02:00",
-          "end": "2026-12-30T21:09:51+02:00",
+          "end": "2026-12-30T21:12:12+02:00",
           "year": 2016
         }
       ]
@@ -1839,9 +1839,9 @@
           "title": "Scary Movie",
           "kind": "movie",
           "start_ms": 1798656089439,
-          "end_ms": 1798657418024,
+          "end_ms": 1798658115469,
           "start": "2026-12-30T20:41:29+02:00",
-          "end": "2026-12-30T21:03:38+02:00",
+          "end": "2026-12-30T21:15:15+02:00",
           "year": 2000
         }
       ]
