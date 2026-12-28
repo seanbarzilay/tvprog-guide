@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-28T10:56:39+02:00",
-  "generated_at_ms": 1798448199901,
+  "generated_at": "2026-12-28T11:06:42+02:00",
+  "generated_at_ms": 1798448802122,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1798448199739,
-    "end_ms": 1798620999739,
-    "start": "2026-12-28T10:56:39+02:00",
-    "end": "2026-12-30T10:56:39+02:00"
+    "start_ms": 1798448801920,
+    "end_ms": 1798621601920,
+    "start": "2026-12-28T11:06:41+02:00",
+    "end": "2026-12-30T11:06:41+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Breaking Up Is Hard to Do",
-          "kind": "episode",
-          "start_ms": 1798446614933,
-          "end_ms": 1798448414976,
-          "start": "2026-12-28T10:30:14+02:00",
-          "end": "2026-12-28T11:00:14+02:00",
-          "show": "The War at Home",
-          "year": 2005
-        },
         {
           "title": "It's a Living",
           "kind": "episode",
@@ -796,16 +786,6 @@
       "name": "Seinfeld (JP CMs)",
       "programs": [
         {
-          "title": "The Doorman",
-          "kind": "episode",
-          "start_ms": 1798446615116,
-          "end_ms": 1798448489907,
-          "start": "2026-12-28T10:30:15+02:00",
-          "end": "2026-12-28T11:01:29+02:00",
-          "show": "Seinfeld",
-          "year": 1995
-        },
-        {
           "title": "The Fusilli Jerry",
           "kind": "episode",
           "start_ms": 1798448489907,
@@ -1535,11 +1515,21 @@
           "title": "The Red Dot",
           "kind": "episode",
           "start_ms": 1798619430093,
-          "end_ms": 1798621049346,
+          "end_ms": 1798621215580,
           "start": "2026-12-30T10:30:30+02:00",
-          "end": "2026-12-30T10:57:29+02:00",
+          "end": "2026-12-30T11:00:15+02:00",
           "show": "Seinfeld",
           "year": 1991
+        },
+        {
+          "title": "The Suicide / The Fix-Up",
+          "kind": "episode",
+          "start_ms": 1798621215580,
+          "end_ms": 1798621815580,
+          "start": "2026-12-30T11:00:15+02:00",
+          "end": "2026-12-30T11:10:15+02:00",
+          "show": "Seinfeld",
+          "year": 1992
         }
       ]
     },
@@ -1693,9 +1683,9 @@
           "title": "Harry Potter and the Order of the Phoenix",
           "kind": "movie",
           "start_ms": 1798614527797,
-          "end_ms": 1798621398459,
+          "end_ms": 1798622085247,
           "start": "2026-12-30T09:08:47+02:00",
-          "end": "2026-12-30T11:03:18+02:00",
+          "end": "2026-12-30T11:14:45+02:00",
           "year": 2007
         }
       ]
@@ -1959,9 +1949,9 @@
           "title": "Spy Hard",
           "kind": "movie",
           "start_ms": 1798617446977,
-          "end_ms": 1798621011850,
+          "end_ms": 1798621611850,
           "start": "2026-12-30T09:57:26+02:00",
-          "end": "2026-12-30T10:56:51+02:00",
+          "end": "2026-12-30T11:06:51+02:00",
           "year": 1996
         }
       ]
