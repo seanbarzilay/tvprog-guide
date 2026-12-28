@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-28T22:41:48+02:00",
-  "generated_at_ms": 1798490508614,
+  "generated_at": "2026-12-28T22:51:54+02:00",
+  "generated_at_ms": 1798491114166,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1798490508444,
-    "end_ms": 1798663308444,
-    "start": "2026-12-28T22:41:48+02:00",
-    "end": "2026-12-30T22:41:48+02:00"
+    "start_ms": 1798491113981,
+    "end_ms": 1798663913981,
+    "start": "2026-12-28T22:51:53+02:00",
+    "end": "2026-12-30T22:51:53+02:00"
   },
   "channels": [
     {
@@ -683,9 +683,9 @@
           "title": "Guess Who's Coming to BBQ?",
           "kind": "episode",
           "start_ms": 1798663027566,
-          "end_ms": 1798663627566,
+          "end_ms": 1798664477252,
           "start": "2026-12-30T22:37:07+02:00",
-          "end": "2026-12-30T22:47:07+02:00",
+          "end": "2026-12-30T23:01:17+02:00",
           "show": "The War at Home",
           "year": 2005
         }
@@ -1573,9 +1573,9 @@
           "title": "Fantastic Beasts and Where to Find Them",
           "kind": "movie",
           "start_ms": 1798655072245,
-          "end_ms": 1798663404492,
+          "end_ms": 1798664125744,
           "start": "2026-12-30T20:24:32+02:00",
-          "end": "2026-12-30T22:43:24+02:00",
+          "end": "2026-12-30T22:55:25+02:00",
           "year": 2016
         }
       ]
@@ -1584,15 +1584,6 @@
       "number": 124,
       "name": "Slapstick Movies",
       "programs": [
-        {
-          "title": "National Lampoon's Vacation",
-          "kind": "movie",
-          "start_ms": 1798483937727,
-          "end_ms": 1798490965799,
-          "start": "2026-12-28T20:52:17+02:00",
-          "end": "2026-12-28T22:49:25+02:00",
-          "year": 1983
-        },
         {
           "title": "Top Secret!",
           "kind": "movie",
@@ -1848,9 +1839,9 @@
           "title": "Rat Race",
           "kind": "movie",
           "start_ms": 1798662366025,
-          "end_ms": 1798663681186,
+          "end_ms": 1798664367900,
           "start": "2026-12-30T22:26:06+02:00",
-          "end": "2026-12-30T22:48:01+02:00",
+          "end": "2026-12-30T22:59:27+02:00",
           "year": 2001
         }
       ]
