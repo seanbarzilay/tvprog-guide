@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-28T13:27:47+02:00",
-  "generated_at_ms": 1798457267031,
+  "generated_at": "2026-12-28T13:37:48+02:00",
+  "generated_at_ms": 1798457868632,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1798457266785,
-    "end_ms": 1798630066785,
-    "start": "2026-12-28T13:27:46+02:00",
-    "end": "2026-12-30T13:27:46+02:00"
+    "start_ms": 1798457868449,
+    "end_ms": 1798630668449,
+    "start": "2026-12-28T13:37:48+02:00",
+    "end": "2026-12-30T13:37:48+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Looney Tunes",
-          "kind": "episode",
-          "start_ms": 1798455606291,
-          "end_ms": 1798457415018,
-          "start": "2026-12-28T13:00:06+02:00",
-          "end": "2026-12-28T13:30:15+02:00",
-          "show": "The War at Home",
-          "year": 2006
-        },
         {
           "title": "Oh, Grow Up",
           "kind": "episode",
@@ -763,9 +753,9 @@
           "title": "An Operation in Gaza",
           "kind": "episode",
           "start_ms": 1798628827737,
-          "end_ms": 1798630131623,
+          "end_ms": 1798630872565,
           "start": "2026-12-30T13:07:07+02:00",
-          "end": "2026-12-30T13:28:51+02:00",
+          "end": "2026-12-30T13:41:12+02:00",
           "show": "Traffic Light",
           "year": 2014
         }
@@ -775,16 +765,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Wait Out",
-          "kind": "episode",
-          "start_ms": 1798455615046,
-          "end_ms": 1798457499321,
-          "start": "2026-12-28T13:00:15+02:00",
-          "end": "2026-12-28T13:31:39+02:00",
-          "show": "Seinfeld",
-          "year": 1996
-        },
         {
           "title": "The Chicken Roaster",
           "kind": "episode",
@@ -1505,9 +1485,19 @@
           "title": "The Opera",
           "kind": "episode",
           "start_ms": 1798628430603,
-          "end_ms": 1798630200000,
+          "end_ms": 1798630214933,
           "start": "2026-12-30T13:00:30+02:00",
-          "end": "2026-12-30T13:30:00+02:00",
+          "end": "2026-12-30T13:30:14+02:00",
+          "show": "Seinfeld",
+          "year": 1992
+        },
+        {
+          "title": "The Virgin",
+          "kind": "episode",
+          "start_ms": 1798630214933,
+          "end_ms": 1798630814933,
+          "start": "2026-12-30T13:30:14+02:00",
+          "end": "2026-12-30T13:40:14+02:00",
           "show": "Seinfeld",
           "year": 1992
         }
@@ -1663,9 +1653,9 @@
           "title": "Harry Potter and the Half-Blood Prince",
           "kind": "movie",
           "start_ms": 1798624489696,
-          "end_ms": 1798630072686,
+          "end_ms": 1798630672686,
           "start": "2026-12-30T11:54:49+02:00",
-          "end": "2026-12-30T13:27:52+02:00",
+          "end": "2026-12-30T13:37:52+02:00",
           "year": 2009
         }
       ]
@@ -1674,15 +1664,6 @@
       "number": 124,
       "name": "Slapstick Movies",
       "programs": [
-        {
-          "title": "The Return of the Pink Panther",
-          "kind": "movie",
-          "start_ms": 1798449307204,
-          "end_ms": 1798457529921,
-          "start": "2026-12-28T11:15:07+02:00",
-          "end": "2026-12-28T13:32:09+02:00",
-          "year": 1975
-        },
         {
           "title": "The Pink Panther Strikes Again",
           "kind": "movie",
@@ -1938,9 +1919,9 @@
           "title": "Austin Powers: International Man of Mystery",
           "kind": "movie",
           "start_ms": 1798629884844,
-          "end_ms": 1798630484844,
+          "end_ms": 1798631174119,
           "start": "2026-12-30T13:24:44+02:00",
-          "end": "2026-12-30T13:34:44+02:00",
+          "end": "2026-12-30T13:46:14+02:00",
           "year": 1997
         }
       ]
