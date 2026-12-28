@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-29T00:02:25+02:00",
-  "generated_at_ms": 1798495345163,
+  "generated_at": "2026-12-29T00:12:29+02:00",
+  "generated_at_ms": 1798495949398,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1798495344975,
-    "end_ms": 1798668144975,
-    "start": "2026-12-29T00:02:24+02:00",
-    "end": "2026-12-31T00:02:24+02:00"
+    "start_ms": 1798495949215,
+    "end_ms": 1798668749215,
+    "start": "2026-12-29T00:12:29+02:00",
+    "end": "2026-12-31T00:12:29+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "A Lower-Middle-Upper-Middle-Class Problem",
-          "kind": "episode",
-          "start_ms": 1798493659059,
-          "end_ms": 1798495444147,
-          "start": "2026-12-28T23:34:19+02:00",
-          "end": "2026-12-29T00:04:04+02:00",
-          "show": "The War at Home",
-          "year": 2007
-        },
         {
           "title": "Zero Tolerance",
           "kind": "episode",
@@ -683,9 +673,19 @@
           "title": "The Bigger They Come",
           "kind": "episode",
           "start_ms": 1798666642743,
-          "end_ms": 1798668412697,
+          "end_ms": 1798668427413,
           "start": "2026-12-30T23:37:22+02:00",
-          "end": "2026-12-31T00:06:52+02:00",
+          "end": "2026-12-31T00:07:07+02:00",
+          "show": "The War at Home",
+          "year": 2005
+        },
+        {
+          "title": "Cheers",
+          "kind": "episode",
+          "start_ms": 1798668427413,
+          "end_ms": 1798669027413,
+          "start": "2026-12-31T00:07:07+02:00",
+          "end": "2026-12-31T00:17:07+02:00",
           "show": "The War at Home",
           "year": 2005
         }
@@ -1415,9 +1415,9 @@
           "title": "The Muffin Tops",
           "kind": "episode",
           "start_ms": 1798668029973,
-          "end_ms": 1798668629973,
+          "end_ms": 1798669469350,
           "start": "2026-12-31T00:00:29+02:00",
-          "end": "2026-12-31T00:10:29+02:00",
+          "end": "2026-12-31T00:24:29+02:00",
           "show": "Seinfeld",
           "year": 1997
         }
@@ -1573,9 +1573,9 @@
           "title": "Fantastic Beasts: The Crimes of Grindelwald",
           "kind": "movie",
           "start_ms": 1798664623338,
-          "end_ms": 1798668269903,
+          "end_ms": 1798668869903,
           "start": "2026-12-30T23:03:43+02:00",
-          "end": "2026-12-31T00:04:29+02:00",
+          "end": "2026-12-31T00:14:29+02:00",
           "year": 2018
         }
       ]
