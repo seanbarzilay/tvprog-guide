@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-28T08:25:33+02:00",
-  "generated_at_ms": 1798439133390,
+  "generated_at": "2026-12-28T08:35:37+02:00",
+  "generated_at_ms": 1798439737888,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1798439133218,
-    "end_ms": 1798611933218,
-    "start": "2026-12-28T08:25:33+02:00",
-    "end": "2026-12-30T08:25:33+02:00"
+    "start_ms": 1798439737725,
+    "end_ms": 1798612537725,
+    "start": "2026-12-28T08:35:37+02:00",
+    "end": "2026-12-30T08:35:37+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Like a Virgin",
-          "kind": "episode",
-          "start_ms": 1798437616207,
-          "end_ms": 1798439430185,
-          "start": "2026-12-28T08:00:16+02:00",
-          "end": "2026-12-28T08:30:30+02:00",
-          "show": "The War at Home",
-          "year": 2005
-        },
         {
           "title": "The Bigger They Come",
           "kind": "episode",
@@ -813,9 +803,9 @@
           "title": "The Ferret",
           "kind": "episode",
           "start_ms": 1798610828904,
-          "end_ms": 1798612167741,
+          "end_ms": 1798612854203,
           "start": "2026-12-30T08:07:08+02:00",
-          "end": "2026-12-30T08:29:27+02:00",
+          "end": "2026-12-30T08:40:54+02:00",
           "show": "Traffic Light",
           "year": 2014
         }
@@ -825,16 +815,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Junior Mint",
-          "kind": "episode",
-          "start_ms": 1798437640061,
-          "end_ms": 1798439524621,
-          "start": "2026-12-28T08:00:40+02:00",
-          "end": "2026-12-28T08:32:04+02:00",
-          "show": "Seinfeld",
-          "year": 1993
-        },
         {
           "title": "The Bris",
           "kind": "episode",
@@ -1565,9 +1545,19 @@
           "title": "The Deal",
           "kind": "episode",
           "start_ms": 1798610430603,
-          "end_ms": 1798612200000,
+          "end_ms": 1798612293701,
           "start": "2026-12-30T08:00:30+02:00",
-          "end": "2026-12-30T08:30:00+02:00",
+          "end": "2026-12-30T08:31:33+02:00",
+          "show": "Seinfeld",
+          "year": 1991
+        },
+        {
+          "title": "The Chinese Restaurant",
+          "kind": "episode",
+          "start_ms": 1798612293701,
+          "end_ms": 1798612893701,
+          "start": "2026-12-30T08:31:33+02:00",
+          "end": "2026-12-30T08:41:33+02:00",
           "show": "Seinfeld",
           "year": 1991
         }
@@ -1723,9 +1713,9 @@
           "title": "Harry Potter and the Goblet of Fire",
           "kind": "movie",
           "start_ms": 1798603325381,
-          "end_ms": 1798612465861,
+          "end_ms": 1798613131922,
           "start": "2026-12-30T06:02:05+02:00",
-          "end": "2026-12-30T08:34:25+02:00",
+          "end": "2026-12-30T08:45:31+02:00",
           "year": 2005
         }
       ]
@@ -1989,9 +1979,9 @@
           "title": "Kingpin",
           "kind": "movie",
           "start_ms": 1798609595704,
-          "end_ms": 1798612226717,
+          "end_ms": 1798612907948,
           "start": "2026-12-30T07:46:35+02:00",
-          "end": "2026-12-30T08:30:26+02:00",
+          "end": "2026-12-30T08:41:47+02:00",
           "year": 1996
         }
       ]
