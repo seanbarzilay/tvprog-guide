@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-28T17:49:39+02:00",
-  "generated_at_ms": 1798472979604,
+  "generated_at": "2026-12-28T17:59:46+02:00",
+  "generated_at_ms": 1798473586879,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1798472979464,
-    "end_ms": 1798645779464,
-    "start": "2026-12-28T17:49:39+02:00",
-    "end": "2026-12-30T17:49:39+02:00"
+    "start_ms": 1798473586720,
+    "end_ms": 1798646386720,
+    "start": "2026-12-28T17:59:46+02:00",
+    "end": "2026-12-30T17:59:46+02:00"
   },
   "channels": [
     {
@@ -1455,9 +1455,9 @@
           "title": "The Non-Fat Yogurt",
           "kind": "episode",
           "start_ms": 1798644614848,
-          "end_ms": 1798646072514,
+          "end_ms": 1798646400000,
           "start": "2026-12-30T17:30:14+02:00",
-          "end": "2026-12-30T17:54:32+02:00",
+          "end": "2026-12-30T18:00:00+02:00",
           "show": "Seinfeld",
           "year": 1993
         }
@@ -1467,15 +1467,6 @@
       "number": 123,
       "name": "Harry Potter",
       "programs": [
-        {
-          "title": "Harry Potter and the Goblet of Fire",
-          "kind": "movie",
-          "start_ms": 1798462241912,
-          "end_ms": 1798473475389,
-          "start": "2026-12-28T14:50:41+02:00",
-          "end": "2026-12-28T17:57:55+02:00",
-          "year": 2005
-        },
         {
           "title": "Harry Potter and the Order of the Phoenix",
           "kind": "movie",
@@ -1622,9 +1613,9 @@
           "title": "Harry Potter and the Deathly Hallows: Part 2",
           "kind": "movie",
           "start_ms": 1798645649856,
-          "end_ms": 1798646249856,
+          "end_ms": 1798646967084,
           "start": "2026-12-30T17:47:29+02:00",
-          "end": "2026-12-30T17:57:29+02:00",
+          "end": "2026-12-30T18:09:27+02:00",
           "year": 2011
         }
       ]
@@ -1888,9 +1879,9 @@
           "title": "Wrongfully Accused",
           "kind": "movie",
           "start_ms": 1798642976167,
-          "end_ms": 1798645857380,
+          "end_ms": 1798646457380,
           "start": "2026-12-30T17:02:56+02:00",
-          "end": "2026-12-30T17:50:57+02:00",
+          "end": "2026-12-30T18:00:57+02:00",
           "year": 1998
         }
       ]
