@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-28T20:30:48+02:00",
-  "generated_at_ms": 1798482648620,
+  "generated_at": "2026-12-28T20:40:56+02:00",
+  "generated_at_ms": 1798483256675,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1798482648447,
-    "end_ms": 1798655448447,
-    "start": "2026-12-28T20:30:48+02:00",
-    "end": "2026-12-30T20:30:48+02:00"
+    "start_ms": 1798483256418,
+    "end_ms": 1798656056418,
+    "start": "2026-12-28T20:40:56+02:00",
+    "end": "2026-12-30T20:40:56+02:00"
   },
   "channels": [
     {
@@ -683,9 +683,9 @@
           "title": "Yardena's First Birthday",
           "kind": "episode",
           "start_ms": 1798654042790,
-          "end_ms": 1798656021656,
+          "end_ms": 1798656091455,
           "start": "2026-12-30T20:07:22+02:00",
-          "end": "2026-12-30T20:40:21+02:00",
+          "end": "2026-12-30T20:41:31+02:00",
           "show": "Traffic Light",
           "year": 2014
         }
@@ -695,16 +695,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Junior Mint",
-          "kind": "episode",
-          "start_ms": 1798481061826,
-          "end_ms": 1798482718241,
-          "start": "2026-12-28T20:04:21+02:00",
-          "end": "2026-12-28T20:31:58+02:00",
-          "show": "Seinfeld",
-          "year": 1993
-        },
         {
           "title": "The Bris",
           "kind": "episode",
@@ -1430,6 +1420,16 @@
           "end": "2026-12-30T20:31:50+02:00",
           "show": "Seinfeld",
           "year": 1996
+        },
+        {
+          "title": "The Bottle Deposit (1) / The Bottle Deposit (2)",
+          "kind": "episode",
+          "start_ms": 1798655510581,
+          "end_ms": 1798656110581,
+          "start": "2026-12-30T20:31:50+02:00",
+          "end": "2026-12-30T20:41:50+02:00",
+          "show": "Seinfeld",
+          "year": 1996
         }
       ]
     },
@@ -1592,9 +1592,9 @@
           "title": "Fantastic Beasts and Where to Find Them",
           "kind": "movie",
           "start_ms": 1798655072245,
-          "end_ms": 1798655672245,
+          "end_ms": 1798656403441,
           "start": "2026-12-30T20:24:32+02:00",
-          "end": "2026-12-30T20:34:32+02:00",
+          "end": "2026-12-30T20:46:43+02:00",
           "year": 2016
         }
       ]
@@ -1858,9 +1858,9 @@
           "title": "Austin Powers: The Spy Who Shagged Me",
           "kind": "movie",
           "start_ms": 1798649137011,
-          "end_ms": 1798655528671,
+          "end_ms": 1798656089439,
           "start": "2026-12-30T18:45:37+02:00",
-          "end": "2026-12-30T20:32:08+02:00",
+          "end": "2026-12-30T20:41:29+02:00",
           "year": 1999
         }
       ]
