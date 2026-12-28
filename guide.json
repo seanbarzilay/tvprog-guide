@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-28T11:57:06+02:00",
-  "generated_at_ms": 1798451826908,
+  "generated_at": "2026-12-28T12:07:11+02:00",
+  "generated_at_ms": 1798452431397,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1798451826723,
-    "end_ms": 1798624626723,
-    "start": "2026-12-28T11:57:06+02:00",
-    "end": "2026-12-30T11:57:06+02:00"
+    "start_ms": 1798452431228,
+    "end_ms": 1798625231228,
+    "start": "2026-12-28T12:07:11+02:00",
+    "end": "2026-12-30T12:07:11+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Gimme A Break",
-          "kind": "episode",
-          "start_ms": 1798450318421,
-          "end_ms": 1798452014766,
-          "start": "2026-12-28T11:31:58+02:00",
-          "end": "2026-12-28T12:00:14+02:00",
-          "show": "The War at Home",
-          "year": 2006
-        },
         {
           "title": "Three's Company",
           "kind": "episode",
@@ -773,9 +763,19 @@
           "title": "Sex Because We Have To",
           "kind": "episode",
           "start_ms": 1798621627766,
-          "end_ms": 1798625212697,
+          "end_ms": 1798625228695,
           "start": "2026-12-30T11:07:07+02:00",
-          "end": "2026-12-30T12:06:52+02:00",
+          "end": "2026-12-30T12:07:08+02:00",
+          "show": "Traffic Light",
+          "year": 2014
+        },
+        {
+          "title": "Bad Luck Hagit",
+          "kind": "episode",
+          "start_ms": 1798625228695,
+          "end_ms": 1798625828695,
+          "start": "2026-12-30T12:07:08+02:00",
+          "end": "2026-12-30T12:17:08+02:00",
           "show": "Traffic Light",
           "year": 2014
         }
@@ -785,16 +785,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Hot Tub",
-          "kind": "episode",
-          "start_ms": 1798450229973,
-          "end_ms": 1798452029909,
-          "start": "2026-12-28T11:30:29+02:00",
-          "end": "2026-12-28T12:00:29+02:00",
-          "show": "Seinfeld",
-          "year": 1995
-        },
         {
           "title": "The Pool Guy",
           "kind": "episode",
@@ -1515,11 +1505,21 @@
           "title": "The Suicide / The Fix-Up",
           "kind": "episode",
           "start_ms": 1798621215580,
-          "end_ms": 1798624800000,
+          "end_ms": 1798624815018,
           "start": "2026-12-30T11:00:15+02:00",
-          "end": "2026-12-30T12:00:00+02:00",
+          "end": "2026-12-30T12:00:15+02:00",
           "show": "Seinfeld",
           "year": 1992
+        },
+        {
+          "title": "Seinfeld.S04E05.The.Wallet",
+          "kind": "episode",
+          "start_ms": 1798624815018,
+          "end_ms": 1798625415018,
+          "start": "2026-12-30T12:00:15+02:00",
+          "end": "2026-12-30T12:10:15+02:00",
+          "show": "Seinfeld",
+          "year": 2007
         }
       ]
     },
@@ -1682,9 +1682,9 @@
           "title": "Harry Potter and the Half-Blood Prince",
           "kind": "movie",
           "start_ms": 1798624489696,
-          "end_ms": 1798625089696,
+          "end_ms": 1798625820839,
           "start": "2026-12-30T11:54:49+02:00",
-          "end": "2026-12-30T12:04:49+02:00",
+          "end": "2026-12-30T12:17:00+02:00",
           "year": 2009
         }
       ]
@@ -1948,9 +1948,9 @@
           "title": "The Nutty Professor",
           "kind": "movie",
           "start_ms": 1798623130704,
-          "end_ms": 1798625166422,
+          "end_ms": 1798625271277,
           "start": "2026-12-30T11:32:10+02:00",
-          "end": "2026-12-30T12:06:06+02:00",
+          "end": "2026-12-30T12:07:51+02:00",
           "year": 1996
         }
       ]
