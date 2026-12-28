@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-28T23:22:07+02:00",
-  "generated_at_ms": 1798492927509,
+  "generated_at": "2026-12-28T23:32:11+02:00",
+  "generated_at_ms": 1798493531652,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1798492927335,
-    "end_ms": 1798665727335,
-    "start": "2026-12-28T23:22:07+02:00",
-    "end": "2026-12-30T23:22:07+02:00"
+    "start_ms": 1798493531470,
+    "end_ms": 1798666331470,
+    "start": "2026-12-28T23:32:11+02:00",
+    "end": "2026-12-30T23:32:11+02:00"
   },
   "channels": [
     {
@@ -683,9 +683,9 @@
           "title": "Like a Virgin",
           "kind": "episode",
           "start_ms": 1798664842882,
-          "end_ms": 1798666280797,
+          "end_ms": 1798666612697,
           "start": "2026-12-30T23:07:22+02:00",
-          "end": "2026-12-30T23:31:20+02:00",
+          "end": "2026-12-30T23:36:52+02:00",
           "show": "The War at Home",
           "year": 2005
         }
@@ -695,16 +695,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Fusilli Jerry",
-          "kind": "episode",
-          "start_ms": 1798491718013,
-          "end_ms": 1798493503039,
-          "start": "2026-12-28T23:01:58+02:00",
-          "end": "2026-12-28T23:31:43+02:00",
-          "show": "Seinfeld",
-          "year": 1995
-        },
         {
           "title": "The Hot Tub",
           "kind": "episode",
@@ -1415,9 +1405,19 @@
           "title": "The Susie",
           "kind": "episode",
           "start_ms": 1798664429744,
-          "end_ms": 1798665811114,
+          "end_ms": 1798666214869,
           "start": "2026-12-30T23:00:29+02:00",
-          "end": "2026-12-30T23:23:31+02:00",
+          "end": "2026-12-30T23:30:14+02:00",
+          "show": "Seinfeld",
+          "year": 1997
+        },
+        {
+          "title": "The English Patient",
+          "kind": "episode",
+          "start_ms": 1798666214869,
+          "end_ms": 1798666814869,
+          "start": "2026-12-30T23:30:14+02:00",
+          "end": "2026-12-30T23:40:14+02:00",
           "show": "Seinfeld",
           "year": 1997
         }
@@ -1427,15 +1427,6 @@
       "number": 123,
       "name": "Harry Potter",
       "programs": [
-        {
-          "title": "Harry Potter and the Half-Blood Prince",
-          "kind": "movie",
-          "start_ms": 1798483287014,
-          "end_ms": 1798493453999,
-          "start": "2026-12-28T20:41:27+02:00",
-          "end": "2026-12-28T23:30:53+02:00",
-          "year": 2009
-        },
         {
           "title": "Harry Potter and the Deathly Hallows: Part 1",
           "kind": "movie",
@@ -1582,9 +1573,9 @@
           "title": "Fantastic Beasts: The Crimes of Grindelwald",
           "kind": "movie",
           "start_ms": 1798664623338,
-          "end_ms": 1798665957903,
+          "end_ms": 1798666652621,
           "start": "2026-12-30T23:03:43+02:00",
-          "end": "2026-12-30T23:25:57+02:00",
+          "end": "2026-12-30T23:37:32+02:00",
           "year": 2018
         }
       ]
@@ -1848,9 +1839,9 @@
           "title": "Rat Race",
           "kind": "movie",
           "start_ms": 1798662366025,
-          "end_ms": 1798665776147,
+          "end_ms": 1798666438477,
           "start": "2026-12-30T22:26:06+02:00",
-          "end": "2026-12-30T23:22:56+02:00",
+          "end": "2026-12-30T23:33:58+02:00",
           "year": 2001
         }
       ]
