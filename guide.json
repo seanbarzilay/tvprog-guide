@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-29T12:58:10+02:00",
-  "generated_at_ms": 1798541890695,
+  "generated_at": "2026-12-29T13:08:15+02:00",
+  "generated_at_ms": 1798542495137,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1798541890490,
-    "end_ms": 1798714690490,
-    "start": "2026-12-29T12:58:10+02:00",
-    "end": "2026-12-31T12:58:10+02:00"
+    "start_ms": 1798542494969,
+    "end_ms": 1798715294969,
+    "start": "2026-12-29T13:08:14+02:00",
+    "end": "2026-12-31T13:08:14+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "How Do You Spell Relief?",
-          "kind": "episode",
-          "start_ms": 1798540214933,
-          "end_ms": 1798542006291,
-          "start": "2026-12-29T12:30:14+02:00",
-          "end": "2026-12-29T13:00:06+02:00",
-          "show": "The War at Home",
-          "year": 2006
-        },
         {
           "title": "Looney Tunes",
           "kind": "episode",
@@ -763,9 +753,19 @@
           "title": "Bad Luck Hagit",
           "kind": "episode",
           "start_ms": 1798711628695,
-          "end_ms": 1798715212697,
+          "end_ms": 1798715227737,
           "start": "2026-12-31T12:07:08+02:00",
-          "end": "2026-12-31T13:06:52+02:00",
+          "end": "2026-12-31T13:07:07+02:00",
+          "show": "Traffic Light",
+          "year": 2014
+        },
+        {
+          "title": "An Operation in Gaza",
+          "kind": "episode",
+          "start_ms": 1798715227737,
+          "end_ms": 1798715827737,
+          "start": "2026-12-31T13:07:07+02:00",
+          "end": "2026-12-31T13:17:07+02:00",
           "show": "Traffic Light",
           "year": 2014
         }
@@ -775,16 +775,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Highlights of 100 (1) / The Highlights of 100 (2)",
-          "kind": "episode",
-          "start_ms": 1798538429973,
-          "end_ms": 1798542029909,
-          "start": "2026-12-29T12:00:29+02:00",
-          "end": "2026-12-29T13:00:29+02:00",
-          "show": "Seinfeld",
-          "year": 1995
-        },
         {
           "title": "The Cadillac (1) / The Cadillac (2)",
           "kind": "episode",
@@ -1515,11 +1505,21 @@
           "title": "Seinfeld.S03E03.The.Dog",
           "kind": "episode",
           "start_ms": 1798713029930,
-          "end_ms": 1798714800000,
+          "end_ms": 1798714814976,
           "start": "2026-12-31T12:30:29+02:00",
-          "end": "2026-12-31T13:00:00+02:00",
+          "end": "2026-12-31T13:00:14+02:00",
           "show": "Seinfeld",
           "year": 2007
+        },
+        {
+          "title": "The Library",
+          "kind": "episode",
+          "start_ms": 1798714814976,
+          "end_ms": 1798715414976,
+          "start": "2026-12-31T13:00:14+02:00",
+          "end": "2026-12-31T13:10:14+02:00",
+          "show": "Seinfeld",
+          "year": 1991
         }
       ]
     },
@@ -1673,9 +1673,9 @@
           "title": "Harry Potter and the Half-Blood Prince",
           "kind": "movie",
           "start_ms": 1798710889696,
-          "end_ms": 1798714961977,
+          "end_ms": 1798715644077,
           "start": "2026-12-31T11:54:49+02:00",
-          "end": "2026-12-31T13:02:41+02:00",
+          "end": "2026-12-31T13:14:04+02:00",
           "year": 2009
         }
       ]
@@ -1939,9 +1939,9 @@
           "title": "The Nutty Professor",
           "kind": "movie",
           "start_ms": 1798709530704,
-          "end_ms": 1798715086367,
+          "end_ms": 1798715806540,
           "start": "2026-12-31T11:32:10+02:00",
-          "end": "2026-12-31T13:04:46+02:00",
+          "end": "2026-12-31T13:16:46+02:00",
           "year": 1996
         }
       ]
