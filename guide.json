@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-29T16:59:57+02:00",
-  "generated_at_ms": 1798556397157,
+  "generated_at": "2026-12-29T17:10:01+02:00",
+  "generated_at_ms": 1798557001655,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1798556396972,
-    "end_ms": 1798729196972,
-    "start": "2026-12-29T16:59:56+02:00",
-    "end": "2026-12-31T16:59:56+02:00"
+    "start_ms": 1798557001477,
+    "end_ms": 1798729801477,
+    "start": "2026-12-29T17:10:01+02:00",
+    "end": "2026-12-31T17:10:01+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Drive Me Crazy",
-          "kind": "episode",
-          "start_ms": 1798554615000,
-          "end_ms": 1798556414912,
-          "start": "2026-12-29T16:30:15+02:00",
-          "end": "2026-12-29T17:00:14+02:00",
-          "show": "The War at Home",
-          "year": 2006
-        },
         {
           "title": "Back to School",
           "kind": "episode",
@@ -723,9 +713,19 @@
           "title": "Stupid Diaper",
           "kind": "episode",
           "start_ms": 1798726027630,
-          "end_ms": 1798729612697,
+          "end_ms": 1798729628099,
           "start": "2026-12-31T16:07:07+02:00",
-          "end": "2026-12-31T17:06:52+02:00",
+          "end": "2026-12-31T17:07:08+02:00",
+          "show": "Traffic Light",
+          "year": 2014
+        },
+        {
+          "title": "Living with a Shift Manager",
+          "kind": "episode",
+          "start_ms": 1798729628099,
+          "end_ms": 1798730228099,
+          "start": "2026-12-31T17:07:08+02:00",
+          "end": "2026-12-31T17:17:08+02:00",
           "show": "Traffic Light",
           "year": 2014
         }
@@ -735,16 +735,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Limo",
-          "kind": "episode",
-          "start_ms": 1798554739745,
-          "end_ms": 1798556522027,
-          "start": "2026-12-29T16:32:19+02:00",
-          "end": "2026-12-29T17:02:02+02:00",
-          "show": "Seinfeld",
-          "year": 1992
-        },
         {
           "title": "The Parking Space",
           "kind": "episode",
@@ -1495,11 +1485,21 @@
           "title": "The Wife",
           "kind": "episode",
           "start_ms": 1798727429953,
-          "end_ms": 1798729200000,
+          "end_ms": 1798729215053,
           "start": "2026-12-31T16:30:29+02:00",
-          "end": "2026-12-31T17:00:00+02:00",
+          "end": "2026-12-31T17:00:15+02:00",
           "show": "Seinfeld",
           "year": 1994
+        },
+        {
+          "title": "The Shower Head",
+          "kind": "episode",
+          "start_ms": 1798729215053,
+          "end_ms": 1798729815053,
+          "start": "2026-12-31T17:00:15+02:00",
+          "end": "2026-12-31T17:10:15+02:00",
+          "show": "Seinfeld",
+          "year": 1996
         }
       ]
     },
@@ -1653,9 +1653,9 @@
           "title": "Harry Potter and the Deathly Hallows: Part 1",
           "kind": "movie",
           "start_ms": 1798721722780,
-          "end_ms": 1798729379732,
+          "end_ms": 1798730069239,
           "start": "2026-12-31T14:55:22+02:00",
-          "end": "2026-12-31T17:02:59+02:00",
+          "end": "2026-12-31T17:14:29+02:00",
           "year": 2010
         }
       ]
@@ -1919,9 +1919,18 @@
           "title": "The Waterboy",
           "kind": "movie",
           "start_ms": 1798722966928,
-          "end_ms": 1798729231610,
+          "end_ms": 1798729376167,
           "start": "2026-12-31T15:16:06+02:00",
-          "end": "2026-12-31T17:00:31+02:00",
+          "end": "2026-12-31T17:02:56+02:00",
+          "year": 1998
+        },
+        {
+          "title": "Wrongfully Accused",
+          "kind": "movie",
+          "start_ms": 1798729376167,
+          "end_ms": 1798729976167,
+          "start": "2026-12-31T17:02:56+02:00",
+          "end": "2026-12-31T17:12:56+02:00",
           "year": 1998
         }
       ]
