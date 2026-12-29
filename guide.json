@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-29T14:59:03+02:00",
-  "generated_at_ms": 1798549143916,
+  "generated_at": "2026-12-29T15:09:04+02:00",
+  "generated_at_ms": 1798549744752,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1798549143729,
-    "end_ms": 1798721943729,
-    "start": "2026-12-29T14:59:03+02:00",
-    "end": "2026-12-31T14:59:03+02:00"
+    "start_ms": 1798549744493,
+    "end_ms": 1798722544493,
+    "start": "2026-12-29T15:09:04+02:00",
+    "end": "2026-12-31T15:09:04+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "13 Going On $30,000",
-          "kind": "episode",
-          "start_ms": 1798547430116,
-          "end_ms": 1798549214016,
-          "start": "2026-12-29T14:30:30+02:00",
-          "end": "2026-12-29T15:00:14+02:00",
-          "show": "The War at Home",
-          "year": 2006
-        },
         {
           "title": "Snow Job",
           "kind": "episode",
@@ -743,9 +733,19 @@
           "title": "The Sausage",
           "kind": "episode",
           "start_ms": 1798718828313,
-          "end_ms": 1798722412697,
+          "end_ms": 1798722428313,
           "start": "2026-12-31T14:07:08+02:00",
-          "end": "2026-12-31T15:06:52+02:00",
+          "end": "2026-12-31T15:07:08+02:00",
+          "show": "Traffic Light",
+          "year": 2014
+        },
+        {
+          "title": "Buying an Appartment",
+          "kind": "episode",
+          "start_ms": 1798722428313,
+          "end_ms": 1798723028313,
+          "start": "2026-12-31T15:07:08+02:00",
+          "end": "2026-12-31T15:17:08+02:00",
           "show": "Traffic Light",
           "year": 2014
         }
@@ -1505,9 +1505,19 @@
           "title": "The Implant",
           "kind": "episode",
           "start_ms": 1798720220154,
-          "end_ms": 1798722000000,
+          "end_ms": 1798722040124,
           "start": "2026-12-31T14:30:20+02:00",
-          "end": "2026-12-31T15:00:00+02:00",
+          "end": "2026-12-31T15:00:40+02:00",
+          "show": "Seinfeld",
+          "year": 1993
+        },
+        {
+          "title": "The Junior Mint",
+          "kind": "episode",
+          "start_ms": 1798722040124,
+          "end_ms": 1798722640124,
+          "start": "2026-12-31T15:00:40+02:00",
+          "end": "2026-12-31T15:10:40+02:00",
           "show": "Seinfeld",
           "year": 1993
         }
@@ -1663,9 +1673,9 @@
           "title": "Harry Potter and the Deathly Hallows: Part 1",
           "kind": "movie",
           "start_ms": 1798721722780,
-          "end_ms": 1798722322780,
+          "end_ms": 1798722993526,
           "start": "2026-12-31T14:55:22+02:00",
-          "end": "2026-12-31T15:05:22+02:00",
+          "end": "2026-12-31T15:16:33+02:00",
           "year": 2010
         }
       ]
@@ -1929,9 +1939,9 @@
           "title": "Austin Powers: International Man of Mystery",
           "kind": "movie",
           "start_ms": 1798716284844,
-          "end_ms": 1798721960523,
+          "end_ms": 1798722560523,
           "start": "2026-12-31T13:24:44+02:00",
-          "end": "2026-12-31T14:59:20+02:00",
+          "end": "2026-12-31T15:09:20+02:00",
           "year": 1997
         }
       ]
