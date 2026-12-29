@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-29T18:30:36+02:00",
-  "generated_at_ms": 1798561836894,
+  "generated_at": "2026-12-29T18:40:41+02:00",
+  "generated_at_ms": 1798562441180,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1798561836730,
-    "end_ms": 1798734636730,
-    "start": "2026-12-29T18:30:36+02:00",
-    "end": "2026-12-31T18:30:36+02:00"
+    "start_ms": 1798562440984,
+    "end_ms": 1798735240984,
+    "start": "2026-12-29T18:40:40+02:00",
+    "end": "2026-12-31T18:40:40+02:00"
   },
   "channels": [
     {
@@ -703,9 +703,9 @@
           "title": "Nanny Sima",
           "kind": "episode",
           "start_ms": 1798733242650,
-          "end_ms": 1798734645468,
+          "end_ms": 1798735245468,
           "start": "2026-12-31T18:07:22+02:00",
-          "end": "2026-12-31T18:30:45+02:00",
+          "end": "2026-12-31T18:40:45+02:00",
           "show": "Traffic Light",
           "year": 2014
         }
@@ -715,16 +715,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Lip Reader",
-          "kind": "episode",
-          "start_ms": 1798560124211,
-          "end_ms": 1798561969119,
-          "start": "2026-12-29T18:02:04+02:00",
-          "end": "2026-12-29T18:32:49+02:00",
-          "show": "Seinfeld",
-          "year": 1993
-        },
         {
           "title": "The Barber",
           "kind": "episode",
@@ -1485,9 +1475,9 @@
           "title": "Seinfeld.S03E03.The.Dog",
           "kind": "episode",
           "start_ms": 1798734615061,
-          "end_ms": 1798735215061,
+          "end_ms": 1798735342866,
           "start": "2026-12-31T18:30:15+02:00",
-          "end": "2026-12-31T18:40:15+02:00",
+          "end": "2026-12-31T18:42:22+02:00",
           "show": "Seinfeld",
           "year": 2007
         }
@@ -1643,9 +1633,9 @@
           "title": "Harry Potter and the Deathly Hallows: Part 2",
           "kind": "movie",
           "start_ms": 1798732049856,
-          "end_ms": 1798734790698,
+          "end_ms": 1798735536521,
           "start": "2026-12-31T17:47:29+02:00",
-          "end": "2026-12-31T18:33:10+02:00",
+          "end": "2026-12-31T18:45:36+02:00",
           "year": 2011
         }
       ]
@@ -1909,9 +1899,9 @@
           "title": "Wrongfully Accused",
           "kind": "movie",
           "start_ms": 1798729376167,
-          "end_ms": 1798734937789,
+          "end_ms": 1798735388313,
           "start": "2026-12-31T17:02:56+02:00",
-          "end": "2026-12-31T18:35:37+02:00",
+          "end": "2026-12-31T18:43:08+02:00",
           "year": 1998
         }
       ]
