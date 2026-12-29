@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-29T19:31:02+02:00",
-  "generated_at_ms": 1798565462764,
+  "generated_at": "2026-12-29T19:41:08+02:00",
+  "generated_at_ms": 1798566068169,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1798565462572,
-    "end_ms": 1798738262572,
-    "start": "2026-12-29T19:31:02+02:00",
-    "end": "2026-12-31T19:31:02+02:00"
+    "start_ms": 1798566067993,
+    "end_ms": 1798738867993,
+    "start": "2026-12-29T19:41:07+02:00",
+    "end": "2026-12-31T19:41:07+02:00"
   },
   "channels": [
     {
@@ -693,9 +693,9 @@
           "title": "Hefer Gets a Degree",
           "kind": "episode",
           "start_ms": 1798736842798,
-          "end_ms": 1798738780770,
+          "end_ms": 1798738875951,
           "start": "2026-12-31T19:07:22+02:00",
-          "end": "2026-12-31T19:39:40+02:00",
+          "end": "2026-12-31T19:41:15+02:00",
           "show": "Traffic Light",
           "year": 2014
         }
@@ -705,16 +705,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Dinner Party",
-          "kind": "episode",
-          "start_ms": 1798564007843,
-          "end_ms": 1798565706163,
-          "start": "2026-12-29T19:06:47+02:00",
-          "end": "2026-12-29T19:35:06+02:00",
-          "show": "Seinfeld",
-          "year": 1994
-        },
         {
           "title": "The Raincoats (2) / The Fire",
           "kind": "episode",
@@ -1475,9 +1465,9 @@
           "title": "The Good Samaritan",
           "kind": "episode",
           "start_ms": 1798738215081,
-          "end_ms": 1798738815081,
+          "end_ms": 1798738926248,
           "start": "2026-12-31T19:30:15+02:00",
-          "end": "2026-12-31T19:40:15+02:00",
+          "end": "2026-12-31T19:42:06+02:00",
           "show": "Seinfeld",
           "year": 1992
         }
@@ -1633,9 +1623,9 @@
           "title": "Harry Potter and the Deathly Hallows: Part 2",
           "kind": "movie",
           "start_ms": 1798732049856,
-          "end_ms": 1798738332122,
+          "end_ms": 1798739076061,
           "start": "2026-12-31T17:47:29+02:00",
-          "end": "2026-12-31T19:32:12+02:00",
+          "end": "2026-12-31T19:44:36+02:00",
           "year": 2011
         }
       ]
@@ -1899,9 +1889,9 @@
           "title": "Austin Powers: The Spy Who Shagged Me",
           "kind": "movie",
           "start_ms": 1798735537011,
-          "end_ms": 1798738281981,
+          "end_ms": 1798738985785,
           "start": "2026-12-31T18:45:37+02:00",
-          "end": "2026-12-31T19:31:21+02:00",
+          "end": "2026-12-31T19:43:05+02:00",
           "year": 1999
         }
       ]
