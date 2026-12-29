@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-29T22:22:18+02:00",
-  "generated_at_ms": 1798575738918,
+  "generated_at": "2026-12-29T22:32:23+02:00",
+  "generated_at_ms": 1798576343196,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1798575738724,
-    "end_ms": 1798748538724,
-    "start": "2026-12-29T22:22:18+02:00",
-    "end": "2026-12-31T22:22:18+02:00"
+    "start_ms": 1798576342987,
+    "end_ms": 1798749142987,
+    "start": "2026-12-29T22:32:22+02:00",
+    "end": "2026-12-31T22:32:22+02:00"
   },
   "channels": [
     {
@@ -683,9 +683,9 @@
           "title": "High Crimes",
           "kind": "episode",
           "start_ms": 1798747627697,
-          "end_ms": 1798749034543,
+          "end_ms": 1798749412697,
           "start": "2026-12-31T22:07:07+02:00",
-          "end": "2026-12-31T22:30:34+02:00",
+          "end": "2026-12-31T22:36:52+02:00",
           "show": "The War at Home",
           "year": 2005
         }
@@ -695,16 +695,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Highlights of 100 (1) / The Highlights of 100 (2)",
-          "kind": "episode",
-          "start_ms": 1798572724118,
-          "end_ms": 1798576324054,
-          "start": "2026-12-29T21:32:04+02:00",
-          "end": "2026-12-29T22:32:04+02:00",
-          "show": "Seinfeld",
-          "year": 1995
-        },
         {
           "title": "The Cadillac (1) / The Cadillac (2)",
           "kind": "episode",
@@ -1475,9 +1465,9 @@
           "title": "The Non-Fat Yogurt",
           "kind": "episode",
           "start_ms": 1798747214912,
-          "end_ms": 1798748654587,
+          "end_ms": 1798749173754,
           "start": "2026-12-31T22:00:14+02:00",
-          "end": "2026-12-31T22:24:14+02:00",
+          "end": "2026-12-31T22:32:53+02:00",
           "show": "Seinfeld",
           "year": 1993
         }
@@ -1633,9 +1623,9 @@
           "title": "Fantastic Beasts and Where to Find Them",
           "kind": "movie",
           "start_ms": 1798741472245,
-          "end_ms": 1798749137564,
+          "end_ms": 1798749204492,
           "start": "2026-12-31T20:24:32+02:00",
-          "end": "2026-12-31T22:32:17+02:00",
+          "end": "2026-12-31T22:33:24+02:00",
           "year": 2016
         }
       ]
@@ -1899,10 +1889,19 @@
           "title": "Scary Movie",
           "kind": "movie",
           "start_ms": 1798742489439,
-          "end_ms": 1798748721110,
+          "end_ms": 1798748766025,
           "start": "2026-12-31T20:41:29+02:00",
-          "end": "2026-12-31T22:25:21+02:00",
+          "end": "2026-12-31T22:26:06+02:00",
           "year": 2000
+        },
+        {
+          "title": "Rat Race",
+          "kind": "movie",
+          "start_ms": 1798748766025,
+          "end_ms": 1798749366025,
+          "start": "2026-12-31T22:26:06+02:00",
+          "end": "2026-12-31T22:36:06+02:00",
+          "year": 2001
         }
       ]
     }
