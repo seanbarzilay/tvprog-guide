@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-29T21:31:56+02:00",
-  "generated_at_ms": 1798572716911,
+  "generated_at": "2026-12-29T21:42:01+02:00",
+  "generated_at_ms": 1798573321211,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1798572716719,
-    "end_ms": 1798745516719,
-    "start": "2026-12-29T21:31:56+02:00",
-    "end": "2026-12-31T21:31:56+02:00"
+    "start_ms": 1798573321015,
+    "end_ms": 1798746121015,
+    "start": "2026-12-29T21:42:01+02:00",
+    "end": "2026-12-31T21:42:01+02:00"
   },
   "channels": [
     {
@@ -673,9 +673,19 @@
           "title": "Pilot",
           "kind": "episode",
           "start_ms": 1798744028099,
-          "end_ms": 1798745812697,
+          "end_ms": 1798745827630,
           "start": "2026-12-31T21:07:08+02:00",
-          "end": "2026-12-31T21:36:52+02:00",
+          "end": "2026-12-31T21:37:07+02:00",
+          "show": "The War at Home",
+          "year": 2005
+        },
+        {
+          "title": "I.M. What I.M.",
+          "kind": "episode",
+          "start_ms": 1798745827630,
+          "end_ms": 1798746427630,
+          "start": "2026-12-31T21:37:07+02:00",
+          "end": "2026-12-31T21:47:07+02:00",
           "show": "The War at Home",
           "year": 2005
         }
@@ -685,16 +695,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Label Maker",
-          "kind": "episode",
-          "start_ms": 1798571062927,
-          "end_ms": 1798572724118,
-          "start": "2026-12-29T21:04:22+02:00",
-          "end": "2026-12-29T21:32:04+02:00",
-          "show": "Seinfeld",
-          "year": 1995
-        },
         {
           "title": "The Highlights of 100 (1) / The Highlights of 100 (2)",
           "kind": "episode",
@@ -1465,9 +1465,9 @@
           "title": "The Smelly Car",
           "kind": "episode",
           "start_ms": 1798745415046,
-          "end_ms": 1798746015046,
+          "end_ms": 1798746798832,
           "start": "2026-12-31T21:30:15+02:00",
-          "end": "2026-12-31T21:40:15+02:00",
+          "end": "2026-12-31T21:53:18+02:00",
           "show": "Seinfeld",
           "year": 1993
         }
@@ -1623,9 +1623,9 @@
           "title": "Fantastic Beasts and Where to Find Them",
           "kind": "movie",
           "start_ms": 1798741472245,
-          "end_ms": 1798745633807,
+          "end_ms": 1798746310270,
           "start": "2026-12-31T20:24:32+02:00",
-          "end": "2026-12-31T21:33:53+02:00",
+          "end": "2026-12-31T21:45:10+02:00",
           "year": 2016
         }
       ]
@@ -1889,9 +1889,9 @@
           "title": "Scary Movie",
           "kind": "movie",
           "start_ms": 1798742489439,
-          "end_ms": 1798745927581,
+          "end_ms": 1798746673262,
           "start": "2026-12-31T20:41:29+02:00",
-          "end": "2026-12-31T21:38:47+02:00",
+          "end": "2026-12-31T21:51:13+02:00",
           "year": 2000
         }
       ]
