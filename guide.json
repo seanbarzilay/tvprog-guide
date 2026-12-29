@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-29T07:55:56+02:00",
-  "generated_at_ms": 1798523756637,
+  "generated_at": "2026-12-29T08:06:01+02:00",
+  "generated_at_ms": 1798524361178,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1798523756467,
-    "end_ms": 1798696556467,
-    "start": "2026-12-29T07:55:56+02:00",
-    "end": "2026-12-31T07:55:56+02:00"
+    "start_ms": 1798524360970,
+    "end_ms": 1798697160970,
+    "start": "2026-12-29T08:06:00+02:00",
+    "end": "2026-12-31T08:06:00+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Guess Who's Coming to BBQ?",
-          "kind": "episode",
-          "start_ms": 1798522214506,
-          "end_ms": 1798524016207,
-          "start": "2026-12-29T07:30:14+02:00",
-          "end": "2026-12-29T08:00:16+02:00",
-          "show": "The War at Home",
-          "year": 2005
-        },
         {
           "title": "Like a Virgin",
           "kind": "episode",
@@ -826,16 +816,6 @@
       "name": "Seinfeld (JP CMs)",
       "programs": [
         {
-          "title": "The Parking Space",
-          "kind": "episode",
-          "start_ms": 1798522215061,
-          "end_ms": 1798524040061,
-          "start": "2026-12-29T07:30:15+02:00",
-          "end": "2026-12-29T08:00:40+02:00",
-          "show": "Seinfeld",
-          "year": 1992
-        },
-        {
           "title": "The Bubble Boy",
           "kind": "episode",
           "start_ms": 1798524040061,
@@ -1545,9 +1525,19 @@
           "title": "The Good Samaritan",
           "kind": "episode",
           "start_ms": 1798695031601,
-          "end_ms": 1798696558260,
+          "end_ms": 1798696830093,
           "start": "2026-12-31T07:30:31+02:00",
-          "end": "2026-12-31T07:55:58+02:00",
+          "end": "2026-12-31T08:00:30+02:00",
+          "show": "Seinfeld",
+          "year": 1992
+        },
+        {
+          "title": "The Opera",
+          "kind": "episode",
+          "start_ms": 1798696830093,
+          "end_ms": 1798697430093,
+          "start": "2026-12-31T08:00:30+02:00",
+          "end": "2026-12-31T08:10:30+02:00",
           "show": "Seinfeld",
           "year": 1992
         }
@@ -1703,9 +1693,9 @@
           "title": "Harry Potter and the Goblet of Fire",
           "kind": "movie",
           "start_ms": 1798689725381,
-          "end_ms": 1798696691990,
+          "end_ms": 1798697425243,
           "start": "2026-12-31T06:02:05+02:00",
-          "end": "2026-12-31T07:58:11+02:00",
+          "end": "2026-12-31T08:10:25+02:00",
           "year": 2005
         }
       ]
@@ -1969,9 +1959,9 @@
           "title": "Kingpin",
           "kind": "movie",
           "start_ms": 1798695995704,
-          "end_ms": 1798696595704,
+          "end_ms": 1798697280668,
           "start": "2026-12-31T07:46:35+02:00",
-          "end": "2026-12-31T07:56:35+02:00",
+          "end": "2026-12-31T08:08:00+02:00",
           "year": 1996
         }
       ]
