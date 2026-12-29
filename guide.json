@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-29T12:27:57+02:00",
-  "generated_at_ms": 1798540077479,
+  "generated_at": "2026-12-29T12:38:01+02:00",
+  "generated_at_ms": 1798540681670,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1798540077313,
-    "end_ms": 1798712877313,
-    "start": "2026-12-29T12:27:57+02:00",
-    "end": "2026-12-31T12:27:57+02:00"
+    "start_ms": 1798540681489,
+    "end_ms": 1798713481489,
+    "start": "2026-12-29T12:38:01+02:00",
+    "end": "2026-12-31T12:38:01+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Three's Company",
-          "kind": "episode",
-          "start_ms": 1798538414766,
-          "end_ms": 1798540214933,
-          "start": "2026-12-29T12:00:14+02:00",
-          "end": "2026-12-29T12:30:14+02:00",
-          "show": "The War at Home",
-          "year": 2006
-        },
         {
           "title": "How Do You Spell Relief?",
           "kind": "episode",
@@ -773,9 +763,9 @@
           "title": "Bad Luck Hagit",
           "kind": "episode",
           "start_ms": 1798711628695,
-          "end_ms": 1798712899577,
+          "end_ms": 1798713599716,
           "start": "2026-12-31T12:07:08+02:00",
-          "end": "2026-12-31T12:28:19+02:00",
+          "end": "2026-12-31T12:39:59+02:00",
           "show": "Traffic Light",
           "year": 2014
         }
@@ -1515,11 +1505,21 @@
           "title": "Male Unbonding",
           "kind": "episode",
           "start_ms": 1798711214549,
-          "end_ms": 1798713000000,
+          "end_ms": 1798713029930,
           "start": "2026-12-31T12:00:14+02:00",
-          "end": "2026-12-31T12:30:00+02:00",
+          "end": "2026-12-31T12:30:29+02:00",
           "show": "Seinfeld",
           "year": 1990
+        },
+        {
+          "title": "Seinfeld.S03E03.The.Dog",
+          "kind": "episode",
+          "start_ms": 1798713029930,
+          "end_ms": 1798713629930,
+          "start": "2026-12-31T12:30:29+02:00",
+          "end": "2026-12-31T12:40:29+02:00",
+          "show": "Seinfeld",
+          "year": 2007
         }
       ]
     },
@@ -1673,9 +1673,9 @@
           "title": "Harry Potter and the Half-Blood Prince",
           "kind": "movie",
           "start_ms": 1798710889696,
-          "end_ms": 1798712917944,
+          "end_ms": 1798713578719,
           "start": "2026-12-31T11:54:49+02:00",
-          "end": "2026-12-31T12:28:37+02:00",
+          "end": "2026-12-31T12:39:38+02:00",
           "year": 2009
         }
       ]
@@ -1939,9 +1939,9 @@
           "title": "The Nutty Professor",
           "kind": "movie",
           "start_ms": 1798709530704,
-          "end_ms": 1798712978741,
+          "end_ms": 1798713710278,
           "start": "2026-12-31T11:32:10+02:00",
-          "end": "2026-12-31T12:29:38+02:00",
+          "end": "2026-12-31T12:41:50+02:00",
           "year": 1996
         }
       ]
