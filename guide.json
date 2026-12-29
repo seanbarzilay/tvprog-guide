@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-29T08:56:23+02:00",
-  "generated_at_ms": 1798527383686,
+  "generated_at": "2026-12-29T09:06:28+02:00",
+  "generated_at_ms": 1798527988130,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1798527383485,
-    "end_ms": 1798700183485,
-    "start": "2026-12-29T08:56:23+02:00",
-    "end": "2026-12-31T08:56:23+02:00"
+    "start_ms": 1798527987970,
+    "end_ms": 1798700787970,
+    "start": "2026-12-29T09:06:27+02:00",
+    "end": "2026-12-31T09:06:27+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "The Bigger They Come",
-          "kind": "episode",
-          "start_ms": 1798525830185,
-          "end_ms": 1798527614805,
-          "start": "2026-12-29T08:30:30+02:00",
-          "end": "2026-12-29T09:00:14+02:00",
-          "show": "The War at Home",
-          "year": 2005
-        },
         {
           "title": "Cheers",
           "kind": "episode",
@@ -816,16 +806,6 @@
       "name": "Seinfeld (JP CMs)",
       "programs": [
         {
-          "title": "The Lip Reader",
-          "kind": "episode",
-          "start_ms": 1798525924621,
-          "end_ms": 1798527691901,
-          "start": "2026-12-29T08:32:04+02:00",
-          "end": "2026-12-29T09:01:31+02:00",
-          "show": "Seinfeld",
-          "year": 1993
-        },
-        {
           "title": "The Barber",
           "kind": "episode",
           "start_ms": 1798527691901,
@@ -1535,9 +1515,19 @@
           "title": "The Implant",
           "kind": "episode",
           "start_ms": 1798698689907,
-          "end_ms": 1798700400000,
+          "end_ms": 1798700536141,
           "start": "2026-12-31T08:31:29+02:00",
-          "end": "2026-12-31T09:00:00+02:00",
+          "end": "2026-12-31T09:02:16+02:00",
+          "show": "Seinfeld",
+          "year": 1993
+        },
+        {
+          "title": "The Junior Mint",
+          "kind": "episode",
+          "start_ms": 1798700536141,
+          "end_ms": 1798701136141,
+          "start": "2026-12-31T09:02:16+02:00",
+          "end": "2026-12-31T09:12:16+02:00",
           "show": "Seinfeld",
           "year": 1993
         }
@@ -1547,15 +1537,6 @@
       "number": 123,
       "name": "Harry Potter",
       "programs": [
-        {
-          "title": "Harry Potter and the Philosopher's Stone",
-          "kind": "movie",
-          "start_ms": 1798516826461,
-          "end_ms": 1798527578125,
-          "start": "2026-12-29T06:00:26+02:00",
-          "end": "2026-12-29T08:59:38+02:00",
-          "year": 2001
-        },
         {
           "title": "Harry Potter and the Chamber of Secrets",
           "kind": "movie",
@@ -1693,9 +1674,9 @@
           "title": "Harry Potter and the Goblet of Fire",
           "kind": "movie",
           "start_ms": 1798689725381,
-          "end_ms": 1798700192257,
+          "end_ms": 1798700912992,
           "start": "2026-12-31T06:02:05+02:00",
-          "end": "2026-12-31T08:56:32+02:00",
+          "end": "2026-12-31T09:08:32+02:00",
           "year": 2005
         }
       ]
@@ -1959,9 +1940,9 @@
           "title": "Kingpin",
           "kind": "movie",
           "start_ms": 1798695995704,
-          "end_ms": 1798700653314,
+          "end_ms": 1798701333266,
           "start": "2026-12-31T07:46:35+02:00",
-          "end": "2026-12-31T09:04:13+02:00",
+          "end": "2026-12-31T09:15:33+02:00",
           "year": 1996
         }
       ]
