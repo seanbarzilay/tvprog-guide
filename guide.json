@@ -1,78 +1,18 @@
 {
-  "generated_at": "2026-12-30T07:06:10+02:00",
-  "generated_at_ms": 1798607170894,
+  "generated_at": "2026-12-30T10:27:56+02:00",
+  "generated_at_ms": 1798619276900,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1798607170716,
-    "end_ms": 1798779970716,
-    "start": "2026-12-30T07:06:10+02:00",
-    "end": "2027-01-01T07:06:10+02:00"
+    "start_ms": 1798619276713,
+    "end_ms": 1798792076713,
+    "start": "2026-12-30T10:27:56+02:00",
+    "end": "2027-01-01T10:27:56+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "High Crimes",
-          "kind": "episode",
-          "start_ms": 1798606830743,
-          "end_ms": 1798608614506,
-          "start": "2026-12-30T07:00:30+02:00",
-          "end": "2026-12-30T07:30:14+02:00",
-          "show": "The War at Home",
-          "year": 2005
-        },
-        {
-          "title": "Guess Who's Coming to BBQ?",
-          "kind": "episode",
-          "start_ms": 1798608614506,
-          "end_ms": 1798610416207,
-          "start": "2026-12-30T07:30:14+02:00",
-          "end": "2026-12-30T08:00:16+02:00",
-          "show": "The War at Home",
-          "year": 2005
-        },
-        {
-          "title": "Like a Virgin",
-          "kind": "episode",
-          "start_ms": 1798610416207,
-          "end_ms": 1798612230185,
-          "start": "2026-12-30T08:00:16+02:00",
-          "end": "2026-12-30T08:30:30+02:00",
-          "show": "The War at Home",
-          "year": 2005
-        },
-        {
-          "title": "The Bigger They Come",
-          "kind": "episode",
-          "start_ms": 1798612230185,
-          "end_ms": 1798614014805,
-          "start": "2026-12-30T08:30:30+02:00",
-          "end": "2026-12-30T09:00:14+02:00",
-          "show": "The War at Home",
-          "year": 2005
-        },
-        {
-          "title": "Cheers",
-          "kind": "episode",
-          "start_ms": 1798614014805,
-          "end_ms": 1798615814933,
-          "start": "2026-12-30T09:00:14+02:00",
-          "end": "2026-12-30T09:30:14+02:00",
-          "show": "The War at Home",
-          "year": 2005
-        },
-        {
-          "title": "The Empire Spanks Back",
-          "kind": "episode",
-          "start_ms": 1798615814933,
-          "end_ms": 1798617629836,
-          "start": "2026-12-30T09:30:14+02:00",
-          "end": "2026-12-30T10:00:29+02:00",
-          "show": "The War at Home",
-          "year": 2005
-        },
         {
           "title": "Dave Get Your Gun",
           "kind": "episode",
@@ -813,11 +753,51 @@
           "title": "Falafel Friend",
           "kind": "episode",
           "start_ms": 1798778045808,
-          "end_ms": 1798779982651,
+          "end_ms": 1798780027766,
           "start": "2027-01-01T06:34:05+02:00",
-          "end": "2027-01-01T07:06:22+02:00",
+          "end": "2027-01-01T07:07:07+02:00",
           "show": "Traffic Light",
           "year": 2011
+        },
+        {
+          "title": "Episode #3.12",
+          "kind": "episode",
+          "start_ms": 1798780027766,
+          "end_ms": 1798783628904,
+          "start": "2027-01-01T07:07:07+02:00",
+          "end": "2027-01-01T08:07:08+02:00",
+          "show": "Traffic Light",
+          "year": 2011
+        },
+        {
+          "title": "The Ferret",
+          "kind": "episode",
+          "start_ms": 1798783628904,
+          "end_ms": 1798787227865,
+          "start": "2027-01-01T08:07:08+02:00",
+          "end": "2027-01-01T09:07:07+02:00",
+          "show": "Traffic Light",
+          "year": 2014
+        },
+        {
+          "title": "Reducing Arrivals",
+          "kind": "episode",
+          "start_ms": 1798787227865,
+          "end_ms": 1798790827566,
+          "start": "2027-01-01T09:07:07+02:00",
+          "end": "2027-01-01T10:07:07+02:00",
+          "show": "Traffic Light",
+          "year": 2014
+        },
+        {
+          "title": "Cigarette Break",
+          "kind": "episode",
+          "start_ms": 1798790827566,
+          "end_ms": 1798792112427,
+          "start": "2027-01-01T10:07:07+02:00",
+          "end": "2027-01-01T10:28:32+02:00",
+          "show": "Traffic Light",
+          "year": 2014
         }
       ]
     },
@@ -825,66 +805,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "Seinfeld.S02E01.The.Ex-Girlfriend",
-          "kind": "episode",
-          "start_ms": 1798606872181,
-          "end_ms": 1798608615061,
-          "start": "2026-12-30T07:01:12+02:00",
-          "end": "2026-12-30T07:30:15+02:00",
-          "show": "Seinfeld",
-          "year": 2007
-        },
-        {
-          "title": "The Statue",
-          "kind": "episode",
-          "start_ms": 1798608615061,
-          "end_ms": 1798610440061,
-          "start": "2026-12-30T07:30:15+02:00",
-          "end": "2026-12-30T08:00:40+02:00",
-          "show": "Seinfeld",
-          "year": 1991
-        },
-        {
-          "title": "The Deal",
-          "kind": "episode",
-          "start_ms": 1798610440061,
-          "end_ms": 1798612324621,
-          "start": "2026-12-30T08:00:40+02:00",
-          "end": "2026-12-30T08:32:04+02:00",
-          "show": "Seinfeld",
-          "year": 1991
-        },
-        {
-          "title": "The Chinese Restaurant",
-          "kind": "episode",
-          "start_ms": 1798612324621,
-          "end_ms": 1798614091901,
-          "start": "2026-12-30T08:32:04+02:00",
-          "end": "2026-12-30T09:01:31+02:00",
-          "show": "Seinfeld",
-          "year": 1991
-        },
-        {
-          "title": "Seinfeld.S03E01.The.Note",
-          "kind": "episode",
-          "start_ms": 1798614091901,
-          "end_ms": 1798615925521,
-          "start": "2026-12-30T09:01:31+02:00",
-          "end": "2026-12-30T09:32:05+02:00",
-          "show": "Seinfeld",
-          "year": 2007
-        },
-        {
-          "title": "Seinfeld.S03E03.The.Dog",
-          "kind": "episode",
-          "start_ms": 1798615925521,
-          "end_ms": 1798617616880,
-          "start": "2026-12-30T09:32:05+02:00",
-          "end": "2026-12-30T10:00:16+02:00",
-          "show": "Seinfeld",
-          "year": 2007
-        },
         {
           "title": "The Tape",
           "kind": "episode",
@@ -1625,9 +1545,69 @@
           "title": "The Phone Message",
           "kind": "episode",
           "start_ms": 1798779630185,
-          "end_ms": 1798780230185,
+          "end_ms": 1798781414976,
           "start": "2027-01-01T07:00:30+02:00",
-          "end": "2027-01-01T07:10:30+02:00",
+          "end": "2027-01-01T07:30:14+02:00",
+          "show": "Seinfeld",
+          "year": 1991
+        },
+        {
+          "title": "The Statue",
+          "kind": "episode",
+          "start_ms": 1798781414976,
+          "end_ms": 1798783215000,
+          "start": "2027-01-01T07:30:14+02:00",
+          "end": "2027-01-01T08:00:15+02:00",
+          "show": "Seinfeld",
+          "year": 1991
+        },
+        {
+          "title": "The Deal",
+          "kind": "episode",
+          "start_ms": 1798783215000,
+          "end_ms": 1798785014549,
+          "start": "2027-01-01T08:00:15+02:00",
+          "end": "2027-01-01T08:30:14+02:00",
+          "show": "Seinfeld",
+          "year": 1991
+        },
+        {
+          "title": "The Baby Shower",
+          "kind": "episode",
+          "start_ms": 1798785014549,
+          "end_ms": 1798786829930,
+          "start": "2027-01-01T08:30:14+02:00",
+          "end": "2027-01-01T09:00:29+02:00",
+          "show": "Seinfeld",
+          "year": 1991
+        },
+        {
+          "title": "Seinfeld.S03E02.The.Truth",
+          "kind": "episode",
+          "start_ms": 1798786829930,
+          "end_ms": 1798788614976,
+          "start": "2027-01-01T09:00:29+02:00",
+          "end": "2027-01-01T09:30:14+02:00",
+          "show": "Seinfeld",
+          "year": 2007
+        },
+        {
+          "title": "The Nose Job",
+          "kind": "episode",
+          "start_ms": 1798788614976,
+          "end_ms": 1798790573441,
+          "start": "2027-01-01T09:30:14+02:00",
+          "end": "2027-01-01T10:02:53+02:00",
+          "show": "Seinfeld",
+          "year": 1991
+        },
+        {
+          "title": "The Alternate Side",
+          "kind": "episode",
+          "start_ms": 1798790573441,
+          "end_ms": 1798792200000,
+          "start": "2027-01-01T10:02:53+02:00",
+          "end": "2027-01-01T10:30:00+02:00",
           "show": "Seinfeld",
           "year": 1991
         }
@@ -1637,15 +1617,6 @@
       "number": 123,
       "name": "Harry Potter",
       "programs": [
-        {
-          "title": "Harry Potter and the Philosopher's Stone",
-          "kind": "movie",
-          "start_ms": 1798603226461,
-          "end_ms": 1798613978125,
-          "start": "2026-12-30T06:00:26+02:00",
-          "end": "2026-12-30T08:59:38+02:00",
-          "year": 2001
-        },
         {
           "title": "Harry Potter and the Chamber of Secrets",
           "kind": "movie",
@@ -1783,10 +1754,19 @@
           "title": "Harry Potter and the Goblet of Fire",
           "kind": "movie",
           "start_ms": 1798776125381,
-          "end_ms": 1798780224387,
+          "end_ms": 1798787327797,
           "start": "2027-01-01T06:02:05+02:00",
-          "end": "2027-01-01T07:10:24+02:00",
+          "end": "2027-01-01T09:08:47+02:00",
           "year": 2005
+        },
+        {
+          "title": "Harry Potter and the Order of the Phoenix",
+          "kind": "movie",
+          "start_ms": 1798787327797,
+          "end_ms": 1798792082733,
+          "start": "2027-01-01T09:08:47+02:00",
+          "end": "2027-01-01T10:28:02+02:00",
+          "year": 2007
         }
       ]
     },
@@ -1794,15 +1774,6 @@
       "number": 124,
       "name": "Slapstick Movies",
       "programs": [
-        {
-          "title": "The Pink Panther",
-          "kind": "movie",
-          "start_ms": 1798606968565,
-          "end_ms": 1798615082092,
-          "start": "2026-12-30T07:02:48+02:00",
-          "end": "2026-12-30T09:18:02+02:00",
-          "year": 1963
-        },
         {
           "title": "A Shot in the Dark",
           "kind": "movie",
@@ -2040,9 +2011,27 @@
           "title": "Happy Gilmore",
           "kind": "movie",
           "start_ms": 1798776015048,
-          "end_ms": 1798780092191,
+          "end_ms": 1798782395704,
           "start": "2027-01-01T06:00:15+02:00",
-          "end": "2027-01-01T07:08:12+02:00",
+          "end": "2027-01-01T07:46:35+02:00",
+          "year": 1996
+        },
+        {
+          "title": "Kingpin",
+          "kind": "movie",
+          "start_ms": 1798782395704,
+          "end_ms": 1798790246977,
+          "start": "2027-01-01T07:46:35+02:00",
+          "end": "2027-01-01T09:57:26+02:00",
+          "year": 1996
+        },
+        {
+          "title": "Spy Hard",
+          "kind": "movie",
+          "start_ms": 1798790246977,
+          "end_ms": 1798792333391,
+          "start": "2027-01-01T09:57:26+02:00",
+          "end": "2027-01-01T10:32:13+02:00",
           "year": 1996
         }
       ]
