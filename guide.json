@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-30T11:51:04+02:00",
-  "generated_at_ms": 1798624264722,
+  "generated_at": "2026-12-30T12:01:34+02:00",
+  "generated_at_ms": 1798624894748,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1798624264549,
-    "end_ms": 1798797064549,
-    "start": "2026-12-30T11:51:04+02:00",
-    "end": "2027-01-01T11:51:04+02:00"
+    "start_ms": 1798624894552,
+    "end_ms": 1798797694552,
+    "start": "2026-12-30T12:01:34+02:00",
+    "end": "2027-01-01T12:01:34+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Gimme A Break",
-          "kind": "episode",
-          "start_ms": 1798623118421,
-          "end_ms": 1798624814766,
-          "start": "2026-12-30T11:31:58+02:00",
-          "end": "2026-12-30T12:00:14+02:00",
-          "show": "The War at Home",
-          "year": 2006
-        },
         {
           "title": "Three's Company",
           "kind": "episode",
@@ -785,16 +775,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Suicide / The Fix-Up",
-          "kind": "episode",
-          "start_ms": 1798621289907,
-          "end_ms": 1798624829973,
-          "start": "2026-12-30T11:01:29+02:00",
-          "end": "2026-12-30T12:00:29+02:00",
-          "show": "Seinfeld",
-          "year": 1992
-        },
         {
           "title": "Seinfeld.S04E05.The.Wallet",
           "kind": "episode",
@@ -1595,9 +1575,19 @@
           "title": "The Boyfriend (2)",
           "kind": "episode",
           "start_ms": 1798795840124,
-          "end_ms": 1798797174088,
+          "end_ms": 1798797626958,
           "start": "2027-01-01T11:30:40+02:00",
-          "end": "2027-01-01T11:52:54+02:00",
+          "end": "2027-01-01T12:00:26+02:00",
+          "show": "Seinfeld",
+          "year": 1992
+        },
+        {
+          "title": "The Letter",
+          "kind": "episode",
+          "start_ms": 1798797626958,
+          "end_ms": 1798798226958,
+          "start": "2027-01-01T12:00:26+02:00",
+          "end": "2027-01-01T12:10:26+02:00",
           "show": "Seinfeld",
           "year": 1992
         }
@@ -1753,10 +1743,19 @@
           "title": "Harry Potter and the Order of the Phoenix",
           "kind": "movie",
           "start_ms": 1798787327797,
-          "end_ms": 1798797229719,
+          "end_ms": 1798797289696,
           "start": "2027-01-01T09:08:47+02:00",
-          "end": "2027-01-01T11:53:49+02:00",
+          "end": "2027-01-01T11:54:49+02:00",
           "year": 2007
+        },
+        {
+          "title": "Harry Potter and the Half-Blood Prince",
+          "kind": "movie",
+          "start_ms": 1798797289696,
+          "end_ms": 1798797889696,
+          "start": "2027-01-01T11:54:49+02:00",
+          "end": "2027-01-01T12:04:49+02:00",
+          "year": 2009
         }
       ]
     },
@@ -2019,9 +2018,9 @@
           "title": "The Nutty Professor",
           "kind": "movie",
           "start_ms": 1798795930704,
-          "end_ms": 1798797257952,
+          "end_ms": 1798797966422,
           "start": "2027-01-01T11:32:10+02:00",
-          "end": "2027-01-01T11:54:17+02:00",
+          "end": "2027-01-01T12:06:06+02:00",
           "year": 1996
         }
       ]
