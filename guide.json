@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-31T18:56:56+02:00",
-  "generated_at_ms": 1798736216276,
+  "generated_at": "2026-12-31T19:06:58+02:00",
+  "generated_at_ms": 1798736818636,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1798736216091,
-    "end_ms": 1798909016091,
-    "start": "2026-12-31T18:56:56+02:00",
-    "end": "2027-01-02T18:56:56+02:00"
+    "start_ms": 1798736818465,
+    "end_ms": 1798909618465,
+    "start": "2026-12-31T19:06:58+02:00",
+    "end": "2027-01-02T19:06:58+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Car Wars",
-          "kind": "episode",
-          "start_ms": 1798734630046,
-          "end_ms": 1798736430116,
-          "start": "2026-12-31T18:30:30+02:00",
-          "end": "2026-12-31T19:00:30+02:00",
-          "show": "The War at Home",
-          "year": 2006
-        },
         {
           "title": "I Wash My Hands of You",
           "kind": "episode",
@@ -703,9 +693,9 @@
           "title": "Nanny Sima",
           "kind": "episode",
           "start_ms": 1798906042650,
-          "end_ms": 1798909612697,
+          "end_ms": 1798909642798,
           "start": "2027-01-02T18:07:22+02:00",
-          "end": "2027-01-02T19:06:52+02:00",
+          "end": "2027-01-02T19:07:22+02:00",
           "show": "Traffic Light",
           "year": 2014
         }
@@ -715,16 +705,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "Seinfeld.S03E03.The.Dog",
-          "kind": "episode",
-          "start_ms": 1798734753785,
-          "end_ms": 1798736414976,
-          "start": "2026-12-31T18:32:33+02:00",
-          "end": "2026-12-31T19:00:14+02:00",
-          "show": "Seinfeld",
-          "year": 2007
-        },
         {
           "title": "The Library",
           "kind": "episode",
@@ -1485,11 +1465,21 @@
           "title": "The Boyfriend (2)",
           "kind": "episode",
           "start_ms": 1798907415998,
-          "end_ms": 1798909200000,
+          "end_ms": 1798909229909,
           "start": "2027-01-02T18:30:15+02:00",
-          "end": "2027-01-02T19:00:00+02:00",
+          "end": "2027-01-02T19:00:29+02:00",
           "show": "Seinfeld",
           "year": 1992
+        },
+        {
+          "title": "Seinfeld.S04E03-4.The.Pitch.and.The.Ticket",
+          "kind": "episode",
+          "start_ms": 1798909229909,
+          "end_ms": 1798909829909,
+          "start": "2027-01-02T19:00:29+02:00",
+          "end": "2027-01-02T19:10:29+02:00",
+          "show": "Seinfeld",
+          "year": 2007
         }
       ]
     },
@@ -1643,9 +1633,9 @@
           "title": "Harry Potter and the Deathly Hallows: Part 2",
           "kind": "movie",
           "start_ms": 1798904849856,
-          "end_ms": 1798909034622,
+          "end_ms": 1798909764749,
           "start": "2027-01-02T17:47:29+02:00",
-          "end": "2027-01-02T18:57:14+02:00",
+          "end": "2027-01-02T19:09:24+02:00",
           "year": 2011
         }
       ]
@@ -1918,9 +1908,9 @@
           "title": "Austin Powers: The Spy Who Shagged Me",
           "kind": "movie",
           "start_ms": 1798908337011,
-          "end_ms": 1798909035542,
+          "end_ms": 1798909635542,
           "start": "2027-01-02T18:45:37+02:00",
-          "end": "2027-01-02T18:57:15+02:00",
+          "end": "2027-01-02T19:07:15+02:00",
           "year": 1999
         }
       ]
