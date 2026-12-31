@@ -1,28 +1,18 @@
 {
-  "generated_at": "2027-01-01T00:59:36+02:00",
-  "generated_at_ms": 1798757976745,
+  "generated_at": "2027-01-01T01:09:41+02:00",
+  "generated_at_ms": 1798758581285,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1798757976565,
-    "end_ms": 1798930776565,
-    "start": "2027-01-01T00:59:36+02:00",
-    "end": "2027-01-03T00:59:36+02:00"
+    "start_ms": 1798758581079,
+    "end_ms": 1798931381079,
+    "start": "2027-01-01T01:09:41+02:00",
+    "end": "2027-01-03T01:09:41+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "No Weddings and a Funeral",
-          "kind": "episode",
-          "start_ms": 1798756444147,
-          "end_ms": 1798758244232,
-          "start": "2027-01-01T00:34:04+02:00",
-          "end": "2027-01-01T01:04:04+02:00",
-          "show": "The War at Home",
-          "year": 2007
-        },
         {
           "title": "Kenny Doesn't Live Here Anymore",
           "kind": "episode",
@@ -683,9 +673,19 @@
           "title": "The Empire Spanks Back",
           "kind": "episode",
           "start_ms": 1798929472674,
-          "end_ms": 1798930845012,
+          "end_ms": 1798931362442,
           "start": "2027-01-03T00:37:52+02:00",
-          "end": "2027-01-03T01:00:45+02:00",
+          "end": "2027-01-03T01:09:22+02:00",
+          "show": "The War at Home",
+          "year": 2005
+        },
+        {
+          "title": "Dave Get Your Gun",
+          "kind": "episode",
+          "start_ms": 1798931362442,
+          "end_ms": 1798931962442,
+          "start": "2027-01-03T01:09:22+02:00",
+          "end": "2027-01-03T01:19:22+02:00",
           "show": "The War at Home",
           "year": 2005
         }
@@ -695,16 +695,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "Seinfeld.S03E03.The.Dog",
-          "kind": "episode",
-          "start_ms": 1798756387486,
-          "end_ms": 1798758045078,
-          "start": "2027-01-01T00:33:07+02:00",
-          "end": "2027-01-01T01:00:45+02:00",
-          "show": "Seinfeld",
-          "year": 2007
-        },
         {
           "title": "The Library",
           "kind": "episode",
@@ -1445,11 +1435,21 @@
           "title": "The Boyfriend (2)",
           "kind": "episode",
           "start_ms": 1798929048031,
-          "end_ms": 1798930832892,
+          "end_ms": 1798930847961,
           "start": "2027-01-03T00:30:48+02:00",
-          "end": "2027-01-03T01:00:32+02:00",
+          "end": "2027-01-03T01:00:47+02:00",
           "show": "Seinfeld",
           "year": 1992
+        },
+        {
+          "title": "Seinfeld.S04E03-4.The.Pitch.and.The.Ticket",
+          "kind": "episode",
+          "start_ms": 1798930847961,
+          "end_ms": 1798931447961,
+          "start": "2027-01-03T01:00:47+02:00",
+          "end": "2027-01-03T01:10:47+02:00",
+          "show": "Seinfeld",
+          "year": 2007
         }
       ]
     },
@@ -1603,9 +1603,9 @@
           "title": "Fantastic Beasts: The Crimes of Grindelwald",
           "kind": "movie",
           "start_ms": 1798923823338,
-          "end_ms": 1798930854535,
+          "end_ms": 1798931517928,
           "start": "2027-01-02T23:03:43+02:00",
-          "end": "2027-01-03T01:00:54+02:00",
+          "end": "2027-01-03T01:11:57+02:00",
           "year": 2018
         }
       ]
