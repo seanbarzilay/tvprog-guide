@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-31T09:31:36+02:00",
-  "generated_at_ms": 1798702296507,
+  "generated_at": "2026-12-31T09:41:40+02:00",
+  "generated_at_ms": 1798702900748,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1798702296322,
-    "end_ms": 1798875096322,
-    "start": "2026-12-31T09:31:36+02:00",
-    "end": "2027-01-02T09:31:36+02:00"
+    "start_ms": 1798702900577,
+    "end_ms": 1798875700577,
+    "start": "2026-12-31T09:41:40+02:00",
+    "end": "2027-01-02T09:41:40+02:00"
   },
   "channels": [
     {
@@ -793,9 +793,9 @@
           "title": "Reducing Arrivals",
           "kind": "episode",
           "start_ms": 1798873627865,
-          "end_ms": 1798875622972,
+          "end_ms": 1798875848068,
           "start": "2027-01-02T09:07:07+02:00",
-          "end": "2027-01-02T09:40:22+02:00",
+          "end": "2027-01-02T09:44:08+02:00",
           "show": "Traffic Light",
           "year": 2014
         }
@@ -805,16 +805,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Junior Mint",
-          "kind": "episode",
-          "start_ms": 1798700491901,
-          "end_ms": 1798702325521,
-          "start": "2026-12-31T09:01:31+02:00",
-          "end": "2026-12-31T09:32:05+02:00",
-          "show": "Seinfeld",
-          "year": 1993
-        },
         {
           "title": "The Smelly Car",
           "kind": "episode",
@@ -1615,9 +1605,9 @@
           "title": "The Bottle Deposit (1) / The Bottle Deposit (2)",
           "kind": "episode",
           "start_ms": 1798875014976,
-          "end_ms": 1798875614976,
+          "end_ms": 1798876282321,
           "start": "2027-01-02T09:30:14+02:00",
-          "end": "2027-01-02T09:40:14+02:00",
+          "end": "2027-01-02T09:51:22+02:00",
           "show": "Seinfeld",
           "year": 1996
         }
@@ -1773,9 +1763,9 @@
           "title": "Harry Potter and the Order of the Phoenix",
           "kind": "movie",
           "start_ms": 1798873727797,
-          "end_ms": 1798875129828,
+          "end_ms": 1798875729828,
           "start": "2027-01-02T09:08:47+02:00",
-          "end": "2027-01-02T09:32:09+02:00",
+          "end": "2027-01-02T09:42:09+02:00",
           "year": 2007
         }
       ]
@@ -2030,9 +2020,9 @@
           "title": "Kingpin",
           "kind": "movie",
           "start_ms": 1798868795704,
-          "end_ms": 1798875583499,
+          "end_ms": 1798875713183,
           "start": "2027-01-02T07:46:35+02:00",
-          "end": "2027-01-02T09:39:43+02:00",
+          "end": "2027-01-02T09:41:53+02:00",
           "year": 1996
         }
       ]
