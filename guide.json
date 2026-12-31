@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-31T09:51:45+02:00",
-  "generated_at_ms": 1798703505285,
+  "generated_at": "2026-12-31T10:01:49+02:00",
+  "generated_at_ms": 1798704109761,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1798703505077,
-    "end_ms": 1798876305077,
-    "start": "2026-12-31T09:51:45+02:00",
-    "end": "2027-01-02T09:51:45+02:00"
+    "start_ms": 1798704109573,
+    "end_ms": 1798876909573,
+    "start": "2026-12-31T10:01:49+02:00",
+    "end": "2027-01-02T10:01:49+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "The Empire Spanks Back",
-          "kind": "episode",
-          "start_ms": 1798702214933,
-          "end_ms": 1798704029836,
-          "start": "2026-12-31T09:30:14+02:00",
-          "end": "2026-12-31T10:00:29+02:00",
-          "show": "The War at Home",
-          "year": 2005
-        },
         {
           "title": "Dave Get Your Gun",
           "kind": "episode",
@@ -805,16 +795,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Smelly Car",
-          "kind": "episode",
-          "start_ms": 1798702325521,
-          "end_ms": 1798704016880,
-          "start": "2026-12-31T09:32:05+02:00",
-          "end": "2026-12-31T10:00:16+02:00",
-          "show": "Seinfeld",
-          "year": 1993
-        },
         {
           "title": "The Non-Fat Yogurt",
           "kind": "episode",
@@ -1605,9 +1585,9 @@
           "title": "The Bottle Deposit (1) / The Bottle Deposit (2)",
           "kind": "episode",
           "start_ms": 1798875014976,
-          "end_ms": 1798876424597,
+          "end_ms": 1798877024597,
           "start": "2027-01-02T09:30:14+02:00",
-          "end": "2027-01-02T09:53:44+02:00",
+          "end": "2027-01-02T10:03:44+02:00",
           "show": "Seinfeld",
           "year": 1996
         }
@@ -1763,9 +1743,9 @@
           "title": "Harry Potter and the Order of the Phoenix",
           "kind": "movie",
           "start_ms": 1798873727797,
-          "end_ms": 1798876426911,
+          "end_ms": 1798877119983,
           "start": "2027-01-02T09:08:47+02:00",
-          "end": "2027-01-02T09:53:46+02:00",
+          "end": "2027-01-02T10:05:19+02:00",
           "year": 2007
         }
       ]
@@ -2020,9 +2000,18 @@
           "title": "Kingpin",
           "kind": "movie",
           "start_ms": 1798868795704,
-          "end_ms": 1798876313183,
+          "end_ms": 1798876646977,
           "start": "2027-01-02T07:46:35+02:00",
-          "end": "2027-01-02T09:51:53+02:00",
+          "end": "2027-01-02T09:57:26+02:00",
+          "year": 1996
+        },
+        {
+          "title": "Spy Hard",
+          "kind": "movie",
+          "start_ms": 1798876646977,
+          "end_ms": 1798877246977,
+          "start": "2027-01-02T09:57:26+02:00",
+          "end": "2027-01-02T10:07:26+02:00",
           "year": 1996
         }
       ]
