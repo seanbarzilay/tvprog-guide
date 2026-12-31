@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-31T10:21:58+02:00",
-  "generated_at_ms": 1798705318520,
+  "generated_at": "2026-12-31T10:32:03+02:00",
+  "generated_at_ms": 1798705923027,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1798705318326,
-    "end_ms": 1798878118326,
-    "start": "2026-12-31T10:21:58+02:00",
-    "end": "2027-01-02T10:21:58+02:00"
+    "start_ms": 1798705922826,
+    "end_ms": 1798878722826,
+    "start": "2026-12-31T10:32:02+02:00",
+    "end": "2027-01-02T10:32:02+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Dave Get Your Gun",
-          "kind": "episode",
-          "start_ms": 1798704029836,
-          "end_ms": 1798705814933,
-          "start": "2026-12-31T10:00:29+02:00",
-          "end": "2026-12-31T10:30:14+02:00",
-          "show": "The War at Home",
-          "year": 2005
-        },
         {
           "title": "Breaking Up Is Hard to Do",
           "kind": "episode",
@@ -793,9 +783,9 @@
           "title": "Cigarette Break",
           "kind": "episode",
           "start_ms": 1798877227566,
-          "end_ms": 1798878512427,
+          "end_ms": 1798879260142,
           "start": "2027-01-02T10:07:07+02:00",
-          "end": "2027-01-02T10:28:32+02:00",
+          "end": "2027-01-02T10:41:00+02:00",
           "show": "Traffic Light",
           "year": 2014
         }
@@ -805,16 +795,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Non-Fat Yogurt",
-          "kind": "episode",
-          "start_ms": 1798704016880,
-          "end_ms": 1798705815116,
-          "start": "2026-12-31T10:00:16+02:00",
-          "end": "2026-12-31T10:30:15+02:00",
-          "show": "Seinfeld",
-          "year": 1993
-        },
         {
           "title": "The Wife",
           "kind": "episode",
@@ -1595,9 +1575,9 @@
           "title": "The Bottle Deposit (1) / The Bottle Deposit (2)",
           "kind": "episode",
           "start_ms": 1798875014976,
-          "end_ms": 1798878600000,
+          "end_ms": 1798878772321,
           "start": "2027-01-02T09:30:14+02:00",
-          "end": "2027-01-02T10:30:00+02:00",
+          "end": "2027-01-02T10:32:52+02:00",
           "show": "Seinfeld",
           "year": 1996
         }
@@ -1753,9 +1733,9 @@
           "title": "Harry Potter and the Order of the Phoenix",
           "kind": "movie",
           "start_ms": 1798873727797,
-          "end_ms": 1798878482733,
+          "end_ms": 1798879193554,
           "start": "2027-01-02T09:08:47+02:00",
-          "end": "2027-01-02T10:28:02+02:00",
+          "end": "2027-01-02T10:39:53+02:00",
           "year": 2007
         }
       ]
@@ -2019,9 +1999,9 @@
           "title": "Spy Hard",
           "kind": "movie",
           "start_ms": 1798876646977,
-          "end_ms": 1798878133391,
+          "end_ms": 1798878733391,
           "start": "2027-01-02T09:57:26+02:00",
-          "end": "2027-01-02T10:22:13+02:00",
+          "end": "2027-01-02T10:32:13+02:00",
           "year": 1996
         }
       ]
