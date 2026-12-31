@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-31T07:50:52+02:00",
-  "generated_at_ms": 1798696252267,
+  "generated_at": "2026-12-31T08:00:56+02:00",
+  "generated_at_ms": 1798696856748,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1798696252073,
-    "end_ms": 1798869052073,
-    "start": "2026-12-31T07:50:52+02:00",
-    "end": "2027-01-02T07:50:52+02:00"
+    "start_ms": 1798696856578,
+    "end_ms": 1798869656578,
+    "start": "2026-12-31T08:00:56+02:00",
+    "end": "2027-01-02T08:00:56+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Guess Who's Coming to BBQ?",
-          "kind": "episode",
-          "start_ms": 1798695014506,
-          "end_ms": 1798696816207,
-          "start": "2026-12-31T07:30:14+02:00",
-          "end": "2026-12-31T08:00:16+02:00",
-          "show": "The War at Home",
-          "year": 2005
-        },
         {
           "title": "Like a Virgin",
           "kind": "episode",
@@ -813,9 +803,9 @@
           "title": "Episode #3.12",
           "kind": "episode",
           "start_ms": 1798866427766,
-          "end_ms": 1798869273308,
+          "end_ms": 1798870012697,
           "start": "2027-01-02T07:07:07+02:00",
-          "end": "2027-01-02T07:54:33+02:00",
+          "end": "2027-01-02T08:06:52+02:00",
           "show": "Traffic Light",
           "year": 2011
         }
@@ -825,16 +815,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Good Samaritan",
-          "kind": "episode",
-          "start_ms": 1798695015061,
-          "end_ms": 1798696840061,
-          "start": "2026-12-31T07:30:15+02:00",
-          "end": "2026-12-31T08:00:40+02:00",
-          "show": "Seinfeld",
-          "year": 1992
-        },
         {
           "title": "The Opera",
           "kind": "episode",
@@ -1625,9 +1605,19 @@
           "title": "Seinfeld.S04E03-4.The.Pitch.and.The.Ticket",
           "kind": "episode",
           "start_ms": 1798866014976,
-          "end_ms": 1798869066912,
+          "end_ms": 1798869614997,
           "start": "2027-01-02T07:00:14+02:00",
-          "end": "2027-01-02T07:51:06+02:00",
+          "end": "2027-01-02T08:00:14+02:00",
+          "show": "Seinfeld",
+          "year": 2007
+        },
+        {
+          "title": "Seinfeld.S06E02.The.Big.Salad",
+          "kind": "episode",
+          "start_ms": 1798869614997,
+          "end_ms": 1798870214997,
+          "start": "2027-01-02T08:00:14+02:00",
+          "end": "2027-01-02T08:10:14+02:00",
           "show": "Seinfeld",
           "year": 2007
         }
@@ -1783,9 +1773,9 @@
           "title": "Harry Potter and the Goblet of Fire",
           "kind": "movie",
           "start_ms": 1798862525381,
-          "end_ms": 1798869491990,
+          "end_ms": 1798870225243,
           "start": "2027-01-02T06:02:05+02:00",
-          "end": "2027-01-02T07:58:11+02:00",
+          "end": "2027-01-02T08:10:25+02:00",
           "year": 2005
         }
       ]
@@ -2049,9 +2039,9 @@
           "title": "Kingpin",
           "kind": "movie",
           "start_ms": 1798868795704,
-          "end_ms": 1798869395704,
+          "end_ms": 1798870080668,
           "start": "2027-01-02T07:46:35+02:00",
-          "end": "2027-01-02T07:56:35+02:00",
+          "end": "2027-01-02T08:08:00+02:00",
           "year": 1996
         }
       ]
