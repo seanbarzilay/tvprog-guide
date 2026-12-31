@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-31T22:28:30+02:00",
-  "generated_at_ms": 1798748910083,
+  "generated_at": "2026-12-31T22:38:34+02:00",
+  "generated_at_ms": 1798749514308,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1798748909885,
-    "end_ms": 1798921709885,
-    "start": "2026-12-31T22:28:29+02:00",
-    "end": "2027-01-02T22:28:29+02:00"
+    "start_ms": 1798749514096,
+    "end_ms": 1798922314096,
+    "start": "2026-12-31T22:38:34+02:00",
+    "end": "2027-01-02T22:38:34+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Out & In",
-          "kind": "episode",
-          "start_ms": 1798747444019,
-          "end_ms": 1798749244104,
-          "start": "2026-12-31T22:04:04+02:00",
-          "end": "2026-12-31T22:34:04+02:00",
-          "show": "The War at Home",
-          "year": 2007
-        },
         {
           "title": "Put on a Happy Face",
           "kind": "episode",
@@ -683,9 +673,19 @@
           "title": "High Crimes",
           "kind": "episode",
           "start_ms": 1798920427697,
-          "end_ms": 1798921834543,
+          "end_ms": 1798922227566,
           "start": "2027-01-02T22:07:07+02:00",
-          "end": "2027-01-02T22:30:34+02:00",
+          "end": "2027-01-02T22:37:07+02:00",
+          "show": "The War at Home",
+          "year": 2005
+        },
+        {
+          "title": "Guess Who's Coming to BBQ?",
+          "kind": "episode",
+          "start_ms": 1798922227566,
+          "end_ms": 1798922827566,
+          "start": "2027-01-02T22:37:07+02:00",
+          "end": "2027-01-02T22:47:07+02:00",
           "show": "The War at Home",
           "year": 2005
         }
@@ -695,16 +695,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Non-Fat Yogurt",
-          "kind": "episode",
-          "start_ms": 1798747260191,
-          "end_ms": 1798749046143,
-          "start": "2026-12-31T22:01:00+02:00",
-          "end": "2026-12-31T22:30:46+02:00",
-          "show": "Seinfeld",
-          "year": 1993
-        },
         {
           "title": "The Wife",
           "kind": "episode",
@@ -1445,9 +1435,19 @@
           "title": "The Bottle Deposit (1) / The Bottle Deposit (2)",
           "kind": "episode",
           "start_ms": 1798918247697,
-          "end_ms": 1798921832892,
+          "end_ms": 1798921847868,
           "start": "2027-01-02T21:30:47+02:00",
-          "end": "2027-01-02T22:30:32+02:00",
+          "end": "2027-01-02T22:30:47+02:00",
+          "show": "Seinfeld",
+          "year": 1996
+        },
+        {
+          "title": "The Andrea Doria",
+          "kind": "episode",
+          "start_ms": 1798921847868,
+          "end_ms": 1798922447868,
+          "start": "2027-01-02T22:30:47+02:00",
+          "end": "2027-01-02T22:40:47+02:00",
           "show": "Seinfeld",
           "year": 1996
         }
@@ -1603,9 +1603,9 @@
           "title": "Fantastic Beasts and Where to Find Them",
           "kind": "movie",
           "start_ms": 1798914272245,
-          "end_ms": 1798921937564,
+          "end_ms": 1798922604492,
           "start": "2027-01-02T20:24:32+02:00",
-          "end": "2027-01-02T22:32:17+02:00",
+          "end": "2027-01-02T22:43:24+02:00",
           "year": 2016
         }
       ]
@@ -1878,9 +1878,9 @@
           "title": "Rat Race",
           "kind": "movie",
           "start_ms": 1798921566025,
-          "end_ms": 1798922166025,
+          "end_ms": 1798922881186,
           "start": "2027-01-02T22:26:06+02:00",
-          "end": "2027-01-02T22:36:06+02:00",
+          "end": "2027-01-02T22:48:01+02:00",
           "year": 2001
         }
       ]
