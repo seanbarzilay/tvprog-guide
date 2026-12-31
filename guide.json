@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-31T14:45:04+02:00",
-  "generated_at_ms": 1798721104736,
+  "generated_at": "2026-12-31T14:55:09+02:00",
+  "generated_at_ms": 1798721709755,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1798721104550,
-    "end_ms": 1798893904550,
-    "start": "2026-12-31T14:45:04+02:00",
-    "end": "2027-01-02T14:45:04+02:00"
+    "start_ms": 1798721709574,
+    "end_ms": 1798894509574,
+    "start": "2026-12-31T14:55:09+02:00",
+    "end": "2027-01-02T14:55:09+02:00"
   },
   "channels": [
     {
@@ -743,9 +743,9 @@
           "title": "The Sausage",
           "kind": "episode",
           "start_ms": 1798891628313,
-          "end_ms": 1798894043576,
+          "end_ms": 1798895212697,
           "start": "2027-01-02T14:07:08+02:00",
-          "end": "2027-01-02T14:47:23+02:00",
+          "end": "2027-01-02T15:06:52+02:00",
           "show": "Traffic Light",
           "year": 2014
         }
@@ -1535,9 +1535,9 @@
           "title": "The Scofflaw",
           "kind": "episode",
           "start_ms": 1798893015053,
-          "end_ms": 1798894455338,
+          "end_ms": 1798894547379,
           "start": "2027-01-02T14:30:15+02:00",
-          "end": "2027-01-02T14:54:15+02:00",
+          "end": "2027-01-02T14:55:47+02:00",
           "show": "Seinfeld",
           "year": 1995
         }
@@ -1547,15 +1547,6 @@
       "number": 123,
       "name": "Harry Potter",
       "programs": [
-        {
-          "title": "Harry Potter and the Prisoner of Azkaban",
-          "kind": "movie",
-          "start_ms": 1798711634869,
-          "end_ms": 1798721441912,
-          "start": "2026-12-31T12:07:14+02:00",
-          "end": "2026-12-31T14:50:41+02:00",
-          "year": 2004
-        },
         {
           "title": "Harry Potter and the Goblet of Fire",
           "kind": "movie",
@@ -1693,9 +1684,9 @@
           "title": "Harry Potter and the Half-Blood Prince",
           "kind": "movie",
           "start_ms": 1798883689696,
-          "end_ms": 1798894064921,
+          "end_ms": 1798894522780,
           "start": "2027-01-02T11:54:49+02:00",
-          "end": "2027-01-02T14:47:44+02:00",
+          "end": "2027-01-02T14:55:22+02:00",
           "year": 2009
         }
       ]
@@ -1959,9 +1950,9 @@
           "title": "Austin Powers: International Man of Mystery",
           "kind": "movie",
           "start_ms": 1798889084844,
-          "end_ms": 1798894034654,
+          "end_ms": 1798894634654,
           "start": "2027-01-02T13:24:44+02:00",
-          "end": "2027-01-02T14:47:14+02:00",
+          "end": "2027-01-02T14:57:14+02:00",
           "year": 1997
         }
       ]
