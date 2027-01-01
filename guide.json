@@ -1,28 +1,18 @@
 {
-  "generated_at": "2027-01-01T07:22:25+02:00",
-  "generated_at_ms": 1798780945498,
+  "generated_at": "2027-01-01T07:32:30+02:00",
+  "generated_at_ms": 1798781550021,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1798780945316,
-    "end_ms": 1798953745316,
-    "start": "2027-01-01T07:22:25+02:00",
-    "end": "2027-01-03T07:22:25+02:00"
+    "start_ms": 1798781549822,
+    "end_ms": 1798954349822,
+    "start": "2027-01-01T07:32:29+02:00",
+    "end": "2027-01-03T07:32:29+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "High Crimes",
-          "kind": "episode",
-          "start_ms": 1798779630743,
-          "end_ms": 1798781414506,
-          "start": "2027-01-01T07:00:30+02:00",
-          "end": "2027-01-01T07:30:14+02:00",
-          "show": "The War at Home",
-          "year": 2005
-        },
         {
           "title": "Guess Who's Coming to BBQ?",
           "kind": "episode",
@@ -823,9 +813,9 @@
           "title": "Episode #3.12",
           "kind": "episode",
           "start_ms": 1798952827766,
-          "end_ms": 1798954158321,
+          "end_ms": 1798954883619,
           "start": "2027-01-03T07:07:07+02:00",
-          "end": "2027-01-03T07:29:18+02:00",
+          "end": "2027-01-03T07:41:23+02:00",
           "show": "Traffic Light",
           "year": 2011
         }
@@ -835,16 +825,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Phone Message",
-          "kind": "episode",
-          "start_ms": 1798779672181,
-          "end_ms": 1798781415061,
-          "start": "2027-01-01T07:01:12+02:00",
-          "end": "2027-01-01T07:30:15+02:00",
-          "show": "Seinfeld",
-          "year": 1991
-        },
         {
           "title": "The Statue",
           "kind": "episode",
@@ -1723,9 +1703,9 @@
           "title": "Harry Potter and the Goblet of Fire",
           "kind": "movie",
           "start_ms": 1798948925381,
-          "end_ms": 1798953756701,
+          "end_ms": 1798954500018,
           "start": "2027-01-03T06:02:05+02:00",
-          "end": "2027-01-03T07:22:36+02:00",
+          "end": "2027-01-03T07:35:00+02:00",
           "year": 2005
         }
       ]
@@ -1980,9 +1960,9 @@
           "title": "Happy Gilmore",
           "kind": "movie",
           "start_ms": 1798948815048,
-          "end_ms": 1798954301995,
+          "end_ms": 1798954395016,
           "start": "2027-01-03T06:00:15+02:00",
-          "end": "2027-01-03T07:31:41+02:00",
+          "end": "2027-01-03T07:33:15+02:00",
           "year": 1996
         }
       ]
