@@ -1,12 +1,12 @@
 {
-  "generated_at": "2027-01-02T01:20:31+02:00",
-  "generated_at_ms": 1798845631477,
+  "generated_at": "2027-01-02T01:30:36+02:00",
+  "generated_at_ms": 1798846236039,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1798845631317,
-    "end_ms": 1799018431317,
-    "start": "2027-01-02T01:20:31+02:00",
-    "end": "2027-01-04T01:20:31+02:00"
+    "start_ms": 1798846235830,
+    "end_ms": 1799019035830,
+    "start": "2027-01-02T01:30:35+02:00",
+    "end": "2027-01-04T01:30:35+02:00"
   },
   "channels": [
     {
@@ -695,16 +695,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Beard",
-          "kind": "episode",
-          "start_ms": 1798844557268,
-          "end_ms": 1798846214933,
-          "start": "2027-01-02T01:02:37+02:00",
-          "end": "2027-01-02T01:30:14+02:00",
-          "show": "Seinfeld",
-          "year": 1995
-        },
         {
           "title": "The Jimmy",
           "kind": "episode",
@@ -1415,9 +1405,19 @@
           "title": "The Marine Biologist",
           "kind": "episode",
           "start_ms": 1799017222498,
-          "end_ms": 1799018631070,
+          "end_ms": 1799019021407,
           "start": "2027-01-04T01:00:22+02:00",
-          "end": "2027-01-04T01:23:51+02:00",
+          "end": "2027-01-04T01:30:21+02:00",
+          "show": "Seinfeld",
+          "year": 1994
+        },
+        {
+          "title": "The Hamptons",
+          "kind": "episode",
+          "start_ms": 1799019021407,
+          "end_ms": 1799019621407,
+          "start": "2027-01-04T01:30:21+02:00",
+          "end": "2027-01-04T01:40:21+02:00",
           "show": "Seinfeld",
           "year": 1994
         }
@@ -1573,9 +1573,9 @@
           "title": "Fantastic Beasts: The Crimes of Grindelwald",
           "kind": "movie",
           "start_ms": 1799010223358,
-          "end_ms": 1799018667674,
+          "end_ms": 1799019412955,
           "start": "2027-01-03T23:03:43+02:00",
-          "end": "2027-01-04T01:24:27+02:00",
+          "end": "2027-01-04T01:36:52+02:00",
           "year": 2018
         }
       ]
