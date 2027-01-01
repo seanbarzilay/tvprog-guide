@@ -1,28 +1,18 @@
 {
-  "generated_at": "2027-01-01T12:24:40+02:00",
-  "generated_at_ms": 1798799080004,
+  "generated_at": "2027-01-01T12:34:44+02:00",
+  "generated_at_ms": 1798799684524,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1798799079813,
-    "end_ms": 1798971879813,
-    "start": "2027-01-01T12:24:39+02:00",
-    "end": "2027-01-03T12:24:39+02:00"
+    "start_ms": 1798799684341,
+    "end_ms": 1798972484341,
+    "start": "2027-01-01T12:34:44+02:00",
+    "end": "2027-01-03T12:34:44+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Three's Company",
-          "kind": "episode",
-          "start_ms": 1798797614766,
-          "end_ms": 1798799414933,
-          "start": "2027-01-01T12:00:14+02:00",
-          "end": "2027-01-01T12:30:14+02:00",
-          "show": "The War at Home",
-          "year": 2006
-        },
         {
           "title": "How Do You Spell Relief?",
           "kind": "episode",
@@ -773,9 +763,9 @@
           "title": "Bad Luck Hagit",
           "kind": "episode",
           "start_ms": 1798970828695,
-          "end_ms": 1798972099577,
+          "end_ms": 1798972799716,
           "start": "2027-01-03T12:07:08+02:00",
-          "end": "2027-01-03T12:28:19+02:00",
+          "end": "2027-01-03T12:39:59+02:00",
           "show": "Traffic Light",
           "year": 2014
         }
@@ -785,16 +775,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Letter",
-          "kind": "episode",
-          "start_ms": 1798797629909,
-          "end_ms": 1798799549745,
-          "start": "2027-01-01T12:00:29+02:00",
-          "end": "2027-01-01T12:32:29+02:00",
-          "show": "Seinfeld",
-          "year": 1992
-        },
         {
           "title": "Seinfeld.S04E05.The.Wallet",
           "kind": "episode",
@@ -1495,9 +1475,19 @@
           "title": "The Boyfriend (1)",
           "kind": "episode",
           "start_ms": 1798970421267,
-          "end_ms": 1798972206291,
+          "end_ms": 1798972236221,
           "start": "2027-01-03T12:00:21+02:00",
-          "end": "2027-01-03T12:30:06+02:00",
+          "end": "2027-01-03T12:30:36+02:00",
+          "show": "Seinfeld",
+          "year": 1992
+        },
+        {
+          "title": "The Boyfriend (2)",
+          "kind": "episode",
+          "start_ms": 1798972236221,
+          "end_ms": 1798972836221,
+          "start": "2027-01-03T12:30:36+02:00",
+          "end": "2027-01-03T12:40:36+02:00",
           "show": "Seinfeld",
           "year": 1992
         }
@@ -1653,9 +1643,9 @@
           "title": "Harry Potter and the Half-Blood Prince",
           "kind": "movie",
           "start_ms": 1798970089696,
-          "end_ms": 1798972117944,
+          "end_ms": 1798972778719,
           "start": "2027-01-03T11:54:49+02:00",
-          "end": "2027-01-03T12:28:37+02:00",
+          "end": "2027-01-03T12:39:38+02:00",
           "year": 2009
         }
       ]
@@ -1919,9 +1909,9 @@
           "title": "The Nutty Professor",
           "kind": "movie",
           "start_ms": 1798968730704,
-          "end_ms": 1798972178741,
+          "end_ms": 1798972910278,
           "start": "2027-01-03T11:32:10+02:00",
-          "end": "2027-01-03T12:29:38+02:00",
+          "end": "2027-01-03T12:41:50+02:00",
           "year": 1996
         }
       ]
