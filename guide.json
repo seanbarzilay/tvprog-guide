@@ -1,28 +1,18 @@
 {
-  "generated_at": "2027-01-01T20:28:13+02:00",
-  "generated_at_ms": 1798828093991,
+  "generated_at": "2027-01-01T20:38:18+02:00",
+  "generated_at_ms": 1798828698497,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1798828093823,
-    "end_ms": 1799000893823,
-    "start": "2027-01-01T20:28:13+02:00",
-    "end": "2027-01-03T20:28:13+02:00"
+    "start_ms": 1798828698325,
+    "end_ms": 1799001498325,
+    "start": "2027-01-01T20:38:18+02:00",
+    "end": "2027-01-03T20:38:18+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Love This",
-          "kind": "episode",
-          "start_ms": 1798826429930,
-          "end_ms": 1798828215116,
-          "start": "2027-01-01T20:00:29+02:00",
-          "end": "2027-01-01T20:30:15+02:00",
-          "show": "The War at Home",
-          "year": 2006
-        },
         {
           "title": "Gaza Strip",
           "kind": "episode",
@@ -693,9 +683,9 @@
           "title": "Yardena's First Birthday",
           "kind": "episode",
           "start_ms": 1798999642790,
-          "end_ms": 1799000917071,
+          "end_ms": 1799001621656,
           "start": "2027-01-03T20:07:22+02:00",
-          "end": "2027-01-03T20:28:37+02:00",
+          "end": "2027-01-03T20:40:21+02:00",
           "show": "Traffic Light",
           "year": 2014
         }
@@ -705,16 +695,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "Seinfeld.S06E02.The.Big.Salad",
-          "kind": "episode",
-          "start_ms": 1798826573701,
-          "end_ms": 1798828230116,
-          "start": "2027-01-01T20:02:53+02:00",
-          "end": "2027-01-01T20:30:30+02:00",
-          "show": "Seinfeld",
-          "year": 2007
-        },
         {
           "title": "Seinfeld.S06E04.The.Chinese.Woman",
           "kind": "episode",
@@ -1415,9 +1395,19 @@
           "title": "The Chinese Restaurant",
           "kind": "episode",
           "start_ms": 1798999380045,
-          "end_ms": 1799001006291,
+          "end_ms": 1799001021096,
           "start": "2027-01-03T20:03:00+02:00",
-          "end": "2027-01-03T20:30:06+02:00",
+          "end": "2027-01-03T20:30:21+02:00",
+          "show": "Seinfeld",
+          "year": 1991
+        },
+        {
+          "title": "The Parking Garage",
+          "kind": "episode",
+          "start_ms": 1799001021096,
+          "end_ms": 1799001621096,
+          "start": "2027-01-03T20:30:21+02:00",
+          "end": "2027-01-03T20:40:21+02:00",
           "show": "Seinfeld",
           "year": 1991
         }
@@ -1582,9 +1572,9 @@
           "title": "Fantastic Beasts and Where to Find Them",
           "kind": "movie",
           "start_ms": 1799000672265,
-          "end_ms": 1799001272265,
+          "end_ms": 1799002003461,
           "start": "2027-01-03T20:24:32+02:00",
-          "end": "2027-01-03T20:34:32+02:00",
+          "end": "2027-01-03T20:46:43+02:00",
           "year": 2016
         }
       ]
@@ -1848,9 +1838,9 @@
           "title": "Austin Powers: The Spy Who Shagged Me",
           "kind": "movie",
           "start_ms": 1798994737591,
-          "end_ms": 1799001037987,
+          "end_ms": 1799001560058,
           "start": "2027-01-03T18:45:37+02:00",
-          "end": "2027-01-03T20:30:37+02:00",
+          "end": "2027-01-03T20:39:20+02:00",
           "year": 1999
         }
       ]
