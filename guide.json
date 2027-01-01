@@ -1,28 +1,18 @@
 {
-  "generated_at": "2027-01-01T20:58:27+02:00",
-  "generated_at_ms": 1798829907519,
+  "generated_at": "2027-01-01T21:08:31+02:00",
+  "generated_at_ms": 1798830511997,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1798829907319,
-    "end_ms": 1799002707319,
-    "start": "2027-01-01T20:58:27+02:00",
-    "end": "2027-01-03T20:58:27+02:00"
+    "start_ms": 1798830511831,
+    "end_ms": 1799003311831,
+    "start": "2027-01-01T21:08:31+02:00",
+    "end": "2027-01-03T21:08:31+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Gaza Strip",
-          "kind": "episode",
-          "start_ms": 1798828215116,
-          "end_ms": 1798830014869,
-          "start": "2027-01-01T20:30:15+02:00",
-          "end": "2027-01-01T21:00:14+02:00",
-          "show": "The War at Home",
-          "year": 2006
-        },
         {
           "title": "Corkscrewed",
           "kind": "episode",
@@ -683,11 +673,21 @@
           "title": "Yardena's First Birthday",
           "kind": "episode",
           "start_ms": 1798999642790,
-          "end_ms": 1799003149215,
+          "end_ms": 1799003228099,
           "start": "2027-01-03T20:07:22+02:00",
-          "end": "2027-01-03T21:05:49+02:00",
+          "end": "2027-01-03T21:07:08+02:00",
           "show": "Traffic Light",
           "year": 2014
+        },
+        {
+          "title": "Pilot",
+          "kind": "episode",
+          "start_ms": 1799003228099,
+          "end_ms": 1799003828099,
+          "start": "2027-01-03T21:07:08+02:00",
+          "end": "2027-01-03T21:17:08+02:00",
+          "show": "The War at Home",
+          "year": 2005
         }
       ]
     },
@@ -695,16 +695,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "Seinfeld.S06E04.The.Chinese.Woman",
-          "kind": "episode",
-          "start_ms": 1798828230116,
-          "end_ms": 1798830040124,
-          "start": "2027-01-01T20:30:30+02:00",
-          "end": "2027-01-01T21:00:40+02:00",
-          "show": "Seinfeld",
-          "year": 2007
-        },
         {
           "title": "The Couch",
           "kind": "episode",
@@ -1405,11 +1395,21 @@
           "title": "The Parking Garage",
           "kind": "episode",
           "start_ms": 1799001021096,
-          "end_ms": 1799002806291,
+          "end_ms": 1799002821267,
           "start": "2027-01-03T20:30:21+02:00",
-          "end": "2027-01-03T21:00:06+02:00",
+          "end": "2027-01-03T21:00:21+02:00",
           "show": "Seinfeld",
           "year": 1991
+        },
+        {
+          "title": "The Pez Dispenser",
+          "kind": "episode",
+          "start_ms": 1799002821267,
+          "end_ms": 1799003421267,
+          "start": "2027-01-03T21:00:21+02:00",
+          "end": "2027-01-03T21:10:21+02:00",
+          "show": "Seinfeld",
+          "year": 1992
         }
       ]
     },
@@ -1563,9 +1563,9 @@
           "title": "Fantastic Beasts and Where to Find Them",
           "kind": "movie",
           "start_ms": 1799000672265,
-          "end_ms": 1799002791684,
+          "end_ms": 1799003391684,
           "start": "2027-01-03T20:24:32+02:00",
-          "end": "2027-01-03T20:59:51+02:00",
+          "end": "2027-01-03T21:09:51+02:00",
           "year": 2016
         }
       ]
@@ -1829,9 +1829,9 @@
           "title": "Scary Movie",
           "kind": "movie",
           "start_ms": 1799001690419,
-          "end_ms": 1799003019004,
+          "end_ms": 1799003716449,
           "start": "2027-01-03T20:41:30+02:00",
-          "end": "2027-01-03T21:03:39+02:00",
+          "end": "2027-01-03T21:15:16+02:00",
           "year": 2000
         }
       ]
