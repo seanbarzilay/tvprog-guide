@@ -1,28 +1,18 @@
 {
-  "generated_at": "2027-01-01T17:26:54+02:00",
-  "generated_at_ms": 1798817214001,
+  "generated_at": "2027-01-01T17:36:58+02:00",
+  "generated_at_ms": 1798817818517,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1798817213819,
-    "end_ms": 1798990013819,
-    "start": "2027-01-01T17:26:53+02:00",
-    "end": "2027-01-03T17:26:53+02:00"
+    "start_ms": 1798817818324,
+    "end_ms": 1798990618324,
+    "start": "2027-01-01T17:36:58+02:00",
+    "end": "2027-01-03T17:36:58+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Back to School",
-          "kind": "episode",
-          "start_ms": 1798815614912,
-          "end_ms": 1798817430000,
-          "start": "2027-01-01T17:00:14+02:00",
-          "end": "2027-01-01T17:30:30+02:00",
-          "show": "The War at Home",
-          "year": 2006
-        },
         {
           "title": "Dream Crusher",
           "kind": "episode",
@@ -723,9 +713,9 @@
           "title": "Living with a Shift Manager",
           "kind": "episode",
           "start_ms": 1798988828099,
-          "end_ms": 1798990096962,
+          "end_ms": 1798990807297,
           "start": "2027-01-03T17:07:08+02:00",
-          "end": "2027-01-03T17:28:16+02:00",
+          "end": "2027-01-03T17:40:07+02:00",
           "show": "Traffic Light",
           "year": 2014
         }
@@ -735,16 +725,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Stall",
-          "kind": "episode",
-          "start_ms": 1798815898701,
-          "end_ms": 1798817597021,
-          "start": "2027-01-01T17:04:58+02:00",
-          "end": "2027-01-01T17:33:17+02:00",
-          "show": "Seinfeld",
-          "year": 1994
-        },
         {
           "title": "The Pie",
           "kind": "episode",
@@ -1445,11 +1425,21 @@
           "title": "The Hot Tub",
           "kind": "episode",
           "start_ms": 1798988421693,
-          "end_ms": 1798990206291,
+          "end_ms": 1798990221224,
           "start": "2027-01-03T17:00:21+02:00",
-          "end": "2027-01-03T17:30:06+02:00",
+          "end": "2027-01-03T17:30:21+02:00",
           "show": "Seinfeld",
           "year": 1995
+        },
+        {
+          "title": "The Caddy",
+          "kind": "episode",
+          "start_ms": 1798990221224,
+          "end_ms": 1798990821224,
+          "start": "2027-01-03T17:30:21+02:00",
+          "end": "2027-01-03T17:40:21+02:00",
+          "show": "Seinfeld",
+          "year": 1996
         }
       ]
     },
@@ -1603,9 +1593,9 @@
           "title": "Harry Potter and the Deathly Hallows: Part 1",
           "kind": "movie",
           "start_ms": 1798980922800,
-          "end_ms": 1798990101255,
+          "end_ms": 1798990701255,
           "start": "2027-01-03T14:55:22+02:00",
-          "end": "2027-01-03T17:28:21+02:00",
+          "end": "2027-01-03T17:38:21+02:00",
           "year": 2010
         }
       ]
@@ -1614,15 +1604,6 @@
       "number": 124,
       "name": "Slapstick Movies",
       "programs": [
-        {
-          "title": "Revenge of the Pink Panther",
-          "kind": "movie",
-          "start_ms": 1798810401822,
-          "end_ms": 1798817239049,
-          "start": "2027-01-01T15:33:21+02:00",
-          "end": "2027-01-01T17:27:19+02:00",
-          "year": 1978
-        },
         {
           "title": "Airplane!",
           "kind": "movie",
@@ -1878,9 +1859,9 @@
           "title": "Wrongfully Accused",
           "kind": "movie",
           "start_ms": 1798988576747,
-          "end_ms": 1798990044841,
+          "end_ms": 1798990644841,
           "start": "2027-01-03T17:02:56+02:00",
-          "end": "2027-01-03T17:27:24+02:00",
+          "end": "2027-01-03T17:37:24+02:00",
           "year": 1998
         }
       ]
