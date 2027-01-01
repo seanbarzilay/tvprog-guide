@@ -1,12 +1,12 @@
 {
-  "generated_at": "2027-01-01T14:45:42+02:00",
-  "generated_at_ms": 1798807542501,
+  "generated_at": "2027-01-01T14:55:47+02:00",
+  "generated_at_ms": 1798808147022,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1798807542322,
-    "end_ms": 1798980342322,
-    "start": "2027-01-01T14:45:42+02:00",
-    "end": "2027-01-03T14:45:42+02:00"
+    "start_ms": 1798808146828,
+    "end_ms": 1798980946828,
+    "start": "2027-01-01T14:55:46+02:00",
+    "end": "2027-01-03T14:55:46+02:00"
   },
   "channels": [
     {
@@ -743,9 +743,9 @@
           "title": "The Sausage",
           "kind": "episode",
           "start_ms": 1798978028313,
-          "end_ms": 1798980443576,
+          "end_ms": 1798981612697,
           "start": "2027-01-03T14:07:08+02:00",
-          "end": "2027-01-03T14:47:23+02:00",
+          "end": "2027-01-03T15:06:52+02:00",
           "show": "Traffic Light",
           "year": 2014
         }
@@ -1465,9 +1465,9 @@
           "title": "Seinfeld.S06E03.The.Pledge.Drive",
           "kind": "episode",
           "start_ms": 1798979436267,
-          "end_ms": 1798980837128,
+          "end_ms": 1798981206291,
           "start": "2027-01-03T14:30:36+02:00",
-          "end": "2027-01-03T14:53:57+02:00",
+          "end": "2027-01-03T15:00:06+02:00",
           "show": "Seinfeld",
           "year": 2007
         }
@@ -1477,15 +1477,6 @@
       "number": 123,
       "name": "Harry Potter",
       "programs": [
-        {
-          "title": "Harry Potter and the Prisoner of Azkaban",
-          "kind": "movie",
-          "start_ms": 1798798034656,
-          "end_ms": 1798807841699,
-          "start": "2027-01-01T12:07:14+02:00",
-          "end": "2027-01-01T14:50:41+02:00",
-          "year": 2004
-        },
         {
           "title": "Harry Potter and the Goblet of Fire",
           "kind": "movie",
@@ -1623,10 +1614,19 @@
           "title": "Harry Potter and the Half-Blood Prince",
           "kind": "movie",
           "start_ms": 1798970089696,
-          "end_ms": 1798980464921,
+          "end_ms": 1798980922800,
           "start": "2027-01-03T11:54:49+02:00",
-          "end": "2027-01-03T14:47:44+02:00",
+          "end": "2027-01-03T14:55:22+02:00",
           "year": 2009
+        },
+        {
+          "title": "Harry Potter and the Deathly Hallows: Part 1",
+          "kind": "movie",
+          "start_ms": 1798980922800,
+          "end_ms": 1798981522800,
+          "start": "2027-01-03T14:55:22+02:00",
+          "end": "2027-01-03T15:05:22+02:00",
+          "year": 2010
         }
       ]
     },
@@ -1889,9 +1889,9 @@
           "title": "Austin Powers: International Man of Mystery",
           "kind": "movie",
           "start_ms": 1798975484844,
-          "end_ms": 1798980434654,
+          "end_ms": 1798981034654,
           "start": "2027-01-03T13:24:44+02:00",
-          "end": "2027-01-03T14:47:14+02:00",
+          "end": "2027-01-03T14:57:14+02:00",
           "year": 1997
         }
       ]
