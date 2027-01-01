@@ -1,28 +1,18 @@
 {
-  "generated_at": "2027-01-01T07:52:39+02:00",
-  "generated_at_ms": 1798782759038,
+  "generated_at": "2027-01-01T08:02:43+02:00",
+  "generated_at_ms": 1798783363510,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1798782758825,
-    "end_ms": 1798955558825,
-    "start": "2027-01-01T07:52:38+02:00",
-    "end": "2027-01-03T07:52:38+02:00"
+    "start_ms": 1798783363327,
+    "end_ms": 1798956163327,
+    "start": "2027-01-01T08:02:43+02:00",
+    "end": "2027-01-03T08:02:43+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Guess Who's Coming to BBQ?",
-          "kind": "episode",
-          "start_ms": 1798781414506,
-          "end_ms": 1798783216207,
-          "start": "2027-01-01T07:30:14+02:00",
-          "end": "2027-01-01T08:00:16+02:00",
-          "show": "The War at Home",
-          "year": 2005
-        },
         {
           "title": "Like a Virgin",
           "kind": "episode",
@@ -813,9 +803,9 @@
           "title": "Episode #3.12",
           "kind": "episode",
           "start_ms": 1798952827766,
-          "end_ms": 1798955673308,
+          "end_ms": 1798956412697,
           "start": "2027-01-03T07:07:07+02:00",
-          "end": "2027-01-03T07:54:33+02:00",
+          "end": "2027-01-03T08:06:52+02:00",
           "show": "Traffic Light",
           "year": 2011
         }
@@ -825,16 +815,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Statue",
-          "kind": "episode",
-          "start_ms": 1798781415061,
-          "end_ms": 1798783240061,
-          "start": "2027-01-01T07:30:15+02:00",
-          "end": "2027-01-01T08:00:40+02:00",
-          "show": "Seinfeld",
-          "year": 1991
-        },
         {
           "title": "The Deal",
           "kind": "episode",
@@ -1703,9 +1683,9 @@
           "title": "Harry Potter and the Goblet of Fire",
           "kind": "movie",
           "start_ms": 1798948925381,
-          "end_ms": 1798955891990,
+          "end_ms": 1798956625243,
           "start": "2027-01-03T06:02:05+02:00",
-          "end": "2027-01-03T07:58:11+02:00",
+          "end": "2027-01-03T08:10:25+02:00",
           "year": 2005
         }
       ]
@@ -1969,9 +1949,9 @@
           "title": "Kingpin",
           "kind": "movie",
           "start_ms": 1798955195704,
-          "end_ms": 1798955795704,
+          "end_ms": 1798956480668,
           "start": "2027-01-03T07:46:35+02:00",
-          "end": "2027-01-03T07:56:35+02:00",
+          "end": "2027-01-03T08:08:00+02:00",
           "year": 1996
         }
       ]
