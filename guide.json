@@ -1,12 +1,12 @@
 {
-  "generated_at": "2027-01-01T20:38:18+02:00",
-  "generated_at_ms": 1798828698497,
+  "generated_at": "2027-01-01T20:48:23+02:00",
+  "generated_at_ms": 1798829303018,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1798828698325,
-    "end_ms": 1799001498325,
-    "start": "2027-01-01T20:38:18+02:00",
-    "end": "2027-01-03T20:38:18+02:00"
+    "start_ms": 1798829302819,
+    "end_ms": 1799002102819,
+    "start": "2027-01-01T20:48:22+02:00",
+    "end": "2027-01-03T20:48:22+02:00"
   },
   "channels": [
     {
@@ -683,9 +683,9 @@
           "title": "Yardena's First Birthday",
           "kind": "episode",
           "start_ms": 1798999642790,
-          "end_ms": 1799001621656,
+          "end_ms": 1799002291455,
           "start": "2027-01-03T20:07:22+02:00",
-          "end": "2027-01-03T20:40:21+02:00",
+          "end": "2027-01-03T20:51:31+02:00",
           "show": "Traffic Light",
           "year": 2014
         }
@@ -1405,9 +1405,9 @@
           "title": "The Parking Garage",
           "kind": "episode",
           "start_ms": 1799001021096,
-          "end_ms": 1799001621096,
+          "end_ms": 1799002444301,
           "start": "2027-01-03T20:30:21+02:00",
-          "end": "2027-01-03T20:40:21+02:00",
+          "end": "2027-01-03T20:54:04+02:00",
           "show": "Seinfeld",
           "year": 1991
         }
@@ -1417,15 +1417,6 @@
       "number": 123,
       "name": "Harry Potter",
       "programs": [
-        {
-          "title": "Harry Potter and the Order of the Phoenix",
-          "kind": "movie",
-          "start_ms": 1798819075176,
-          "end_ms": 1798828887014,
-          "start": "2027-01-01T17:57:55+02:00",
-          "end": "2027-01-01T20:41:27+02:00",
-          "year": 2007
-        },
         {
           "title": "Harry Potter and the Half-Blood Prince",
           "kind": "movie",
@@ -1572,9 +1563,9 @@
           "title": "Fantastic Beasts and Where to Find Them",
           "kind": "movie",
           "start_ms": 1799000672265,
-          "end_ms": 1799002003461,
+          "end_ms": 1799002665687,
           "start": "2027-01-03T20:24:32+02:00",
-          "end": "2027-01-03T20:46:43+02:00",
+          "end": "2027-01-03T20:57:45+02:00",
           "year": 2016
         }
       ]
@@ -1838,10 +1829,19 @@
           "title": "Austin Powers: The Spy Who Shagged Me",
           "kind": "movie",
           "start_ms": 1798994737591,
-          "end_ms": 1799001560058,
+          "end_ms": 1799001690419,
           "start": "2027-01-03T18:45:37+02:00",
-          "end": "2027-01-03T20:39:20+02:00",
+          "end": "2027-01-03T20:41:30+02:00",
           "year": 1999
+        },
+        {
+          "title": "Scary Movie",
+          "kind": "movie",
+          "start_ms": 1799001690419,
+          "end_ms": 1799002290419,
+          "start": "2027-01-03T20:41:30+02:00",
+          "end": "2027-01-03T20:51:30+02:00",
+          "year": 2000
         }
       ]
     }
