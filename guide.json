@@ -1,28 +1,18 @@
 {
-  "generated_at": "2027-01-01T15:26:00+02:00",
-  "generated_at_ms": 1798809960261,
+  "generated_at": "2027-01-01T15:36:01+02:00",
+  "generated_at_ms": 1798810561219,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1798809960068,
-    "end_ms": 1798982760068,
-    "start": "2027-01-01T15:26:00+02:00",
-    "end": "2027-01-03T15:26:00+02:00"
+    "start_ms": 1798810561034,
+    "end_ms": 1798983361034,
+    "start": "2027-01-01T15:36:01+02:00",
+    "end": "2027-01-03T15:36:01+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Snow Job",
-          "kind": "episode",
-          "start_ms": 1798808414016,
-          "end_ms": 1798810230046,
-          "start": "2027-01-01T15:00:14+02:00",
-          "end": "2027-01-01T15:30:30+02:00",
-          "show": "The War at Home",
-          "year": 2006
-        },
         {
           "title": "The West Palm Beach Story",
           "kind": "episode",
@@ -743,9 +733,9 @@
           "title": "Buying an Appartment",
           "kind": "episode",
           "start_ms": 1798981628313,
-          "end_ms": 1798982954913,
+          "end_ms": 1798983692548,
           "start": "2027-01-03T15:07:08+02:00",
-          "end": "2027-01-03T15:29:14+02:00",
+          "end": "2027-01-03T15:41:32+02:00",
           "show": "Traffic Light",
           "year": 2014
         }
@@ -755,16 +745,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "Seinfeld.S05E01.The.Mango",
-          "kind": "episode",
-          "start_ms": 1798808412885,
-          "end_ms": 1798810361081,
-          "start": "2027-01-01T15:00:12+02:00",
-          "end": "2027-01-01T15:32:41+02:00",
-          "show": "Seinfeld",
-          "year": 2007
-        },
         {
           "title": "Seinfeld.S05E02.The.Glasses",
           "kind": "episode",
@@ -1465,9 +1445,19 @@
           "title": "The Secretary",
           "kind": "episode",
           "start_ms": 1798981236243,
-          "end_ms": 1798983006291,
+          "end_ms": 1798983115572,
           "start": "2027-01-03T15:00:36+02:00",
-          "end": "2027-01-03T15:30:06+02:00",
+          "end": "2027-01-03T15:31:55+02:00",
+          "show": "Seinfeld",
+          "year": 1994
+        },
+        {
+          "title": "The Race",
+          "kind": "episode",
+          "start_ms": 1798983115572,
+          "end_ms": 1798983715572,
+          "start": "2027-01-03T15:31:55+02:00",
+          "end": "2027-01-03T15:41:55+02:00",
           "show": "Seinfeld",
           "year": 1994
         }
@@ -1623,9 +1613,9 @@
           "title": "Harry Potter and the Deathly Hallows: Part 1",
           "kind": "movie",
           "start_ms": 1798980922800,
-          "end_ms": 1798982872716,
+          "end_ms": 1798983547687,
           "start": "2027-01-03T14:55:22+02:00",
-          "end": "2027-01-03T15:27:52+02:00",
+          "end": "2027-01-03T15:39:07+02:00",
           "year": 2010
         }
       ]
@@ -1634,15 +1624,6 @@
       "number": 124,
       "name": "Slapstick Movies",
       "programs": [
-        {
-          "title": "The Pink Panther Strikes Again",
-          "kind": "movie",
-          "start_ms": 1798803130601,
-          "end_ms": 1798810401822,
-          "start": "2027-01-01T13:32:10+02:00",
-          "end": "2027-01-01T15:33:21+02:00",
-          "year": 1976
-        },
         {
           "title": "Revenge of the Pink Panther",
           "kind": "movie",
@@ -1898,9 +1879,9 @@
           "title": "The Waterboy",
           "kind": "movie",
           "start_ms": 1798982166928,
-          "end_ms": 1798982766928,
+          "end_ms": 1798983437429,
           "start": "2027-01-03T15:16:06+02:00",
-          "end": "2027-01-03T15:26:06+02:00",
+          "end": "2027-01-03T15:37:17+02:00",
           "year": 1998
         }
       ]
