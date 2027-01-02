@@ -1,28 +1,18 @@
 {
-  "generated_at": "2027-01-02T21:27:29+02:00",
-  "generated_at_ms": 1798918049146,
+  "generated_at": "2027-01-02T21:37:29+02:00",
+  "generated_at_ms": 1798918649477,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1798918048952,
-    "end_ms": 1799090848952,
-    "start": "2027-01-02T21:27:28+02:00",
-    "end": "2027-01-04T21:27:28+02:00"
+    "start_ms": 1798918649301,
+    "end_ms": 1799091449301,
+    "start": "2027-01-02T21:37:29+02:00",
+    "end": "2027-01-04T21:37:29+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "Corkscrewed",
-          "kind": "episode",
-          "start_ms": 1798916414869,
-          "end_ms": 1798918214907,
-          "start": "2027-01-02T21:00:14+02:00",
-          "end": "2027-01-02T21:30:14+02:00",
-          "show": "The War at Home",
-          "year": 2006
-        },
         {
           "title": "Love is Blind",
           "kind": "episode",
@@ -683,9 +673,19 @@
           "title": "Pilot",
           "kind": "episode",
           "start_ms": 1799089628099,
-          "end_ms": 1799091010054,
+          "end_ms": 1799091427630,
           "start": "2027-01-04T21:07:08+02:00",
-          "end": "2027-01-04T21:30:10+02:00",
+          "end": "2027-01-04T21:37:07+02:00",
+          "show": "The War at Home",
+          "year": 2005
+        },
+        {
+          "title": "I.M. What I.M.",
+          "kind": "episode",
+          "start_ms": 1799091427630,
+          "end_ms": 1799092027630,
+          "start": "2027-01-04T21:37:07+02:00",
+          "end": "2027-01-04T21:47:07+02:00",
           "show": "The War at Home",
           "year": 2005
         }
@@ -695,16 +695,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "Seinfeld.S07E01.The.Engagement",
-          "kind": "episode",
-          "start_ms": 1798916553785,
-          "end_ms": 1798918214976,
-          "start": "2027-01-02T21:02:33+02:00",
-          "end": "2027-01-02T21:30:14+02:00",
-          "show": "Seinfeld",
-          "year": 2007
-        },
         {
           "title": "The Bottle Deposit (1) / The Bottle Deposit (2)",
           "kind": "episode",
@@ -1465,11 +1455,21 @@
           "title": "The Conversion",
           "kind": "episode",
           "start_ms": 1799089215018,
-          "end_ms": 1799091000000,
+          "end_ms": 1799091030046,
           "start": "2027-01-04T21:00:15+02:00",
-          "end": "2027-01-04T21:30:00+02:00",
+          "end": "2027-01-04T21:30:30+02:00",
           "show": "Seinfeld",
           "year": 1993
+        },
+        {
+          "title": "Seinfeld.S06E01.The.Chaperone",
+          "kind": "episode",
+          "start_ms": 1799091030046,
+          "end_ms": 1799091630046,
+          "start": "2027-01-04T21:30:30+02:00",
+          "end": "2027-01-04T21:40:30+02:00",
+          "show": "Seinfeld",
+          "year": 2007
         }
       ]
     },
@@ -1623,9 +1623,9 @@
           "title": "Fantastic Beasts and Where to Find Them",
           "kind": "movie",
           "start_ms": 1799087072265,
-          "end_ms": 1799091233827,
+          "end_ms": 1799091910290,
           "start": "2027-01-04T20:24:32+02:00",
-          "end": "2027-01-04T21:33:53+02:00",
+          "end": "2027-01-04T21:45:10+02:00",
           "year": 2016
         }
       ]
@@ -1889,9 +1889,9 @@
           "title": "Scary Movie",
           "kind": "movie",
           "start_ms": 1799088090419,
-          "end_ms": 1799090928561,
+          "end_ms": 1799091528561,
           "start": "2027-01-04T20:41:30+02:00",
-          "end": "2027-01-04T21:28:48+02:00",
+          "end": "2027-01-04T21:38:48+02:00",
           "year": 2000
         }
       ]
