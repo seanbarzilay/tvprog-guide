@@ -1,28 +1,18 @@
 {
-  "generated_at": "2027-01-02T16:25:11+02:00",
-  "generated_at_ms": 1798899911340,
+  "generated_at": "2027-01-02T16:35:15+02:00",
+  "generated_at_ms": 1798900515842,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1798899911162,
-    "end_ms": 1799072711162,
-    "start": "2027-01-02T16:25:11+02:00",
-    "end": "2027-01-04T16:25:11+02:00"
+    "start_ms": 1798900515670,
+    "end_ms": 1799073315670,
+    "start": "2027-01-02T16:35:15+02:00",
+    "end": "2027-01-04T16:35:15+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "The Runaways",
-          "kind": "episode",
-          "start_ms": 1798898414933,
-          "end_ms": 1798900215000,
-          "start": "2027-01-02T16:00:14+02:00",
-          "end": "2027-01-02T16:30:15+02:00",
-          "show": "The War at Home",
-          "year": 2006
-        },
         {
           "title": "Drive Me Crazy",
           "kind": "episode",
@@ -733,9 +723,9 @@
           "title": "Stupid Diaper",
           "kind": "episode",
           "start_ms": 1799071627630,
-          "end_ms": 1799072956870,
+          "end_ms": 1799073690731,
           "start": "2027-01-04T16:07:07+02:00",
-          "end": "2027-01-04T16:29:16+02:00",
+          "end": "2027-01-04T16:41:30+02:00",
           "show": "Traffic Light",
           "year": 2014
         }
@@ -745,16 +735,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Bottle Deposit (1) / The Bottle Deposit (2)",
-          "kind": "episode",
-          "start_ms": 1798896615168,
-          "end_ms": 1798900230603,
-          "start": "2027-01-02T15:30:15+02:00",
-          "end": "2027-01-02T16:30:30+02:00",
-          "show": "Seinfeld",
-          "year": 1996
-        },
         {
           "title": "The Andrea Doria",
           "kind": "episode",
@@ -1505,9 +1485,19 @@
           "title": "The Merv Griffin Show",
           "kind": "episode",
           "start_ms": 1799071214016,
-          "end_ms": 1799073000000,
+          "end_ms": 1799073060302,
           "start": "2027-01-04T16:00:14+02:00",
-          "end": "2027-01-04T16:30:00+02:00",
+          "end": "2027-01-04T16:31:00+02:00",
+          "show": "Seinfeld",
+          "year": 1997
+        },
+        {
+          "title": "The Strike",
+          "kind": "episode",
+          "start_ms": 1799073060302,
+          "end_ms": 1799073660302,
+          "start": "2027-01-04T16:31:00+02:00",
+          "end": "2027-01-04T16:41:00+02:00",
           "show": "Seinfeld",
           "year": 1997
         }
@@ -1663,9 +1653,9 @@
           "title": "Harry Potter and the Deathly Hallows: Part 1",
           "kind": "movie",
           "start_ms": 1799067322800,
-          "end_ms": 1799072833418,
+          "end_ms": 1799073558572,
           "start": "2027-01-04T14:55:22+02:00",
-          "end": "2027-01-04T16:27:13+02:00",
+          "end": "2027-01-04T16:39:18+02:00",
           "year": 2010
         }
       ]
@@ -1929,9 +1919,9 @@
           "title": "The Waterboy",
           "kind": "movie",
           "start_ms": 1799068566928,
-          "end_ms": 1799072713495,
+          "end_ms": 1799073435249,
           "start": "2027-01-04T15:16:06+02:00",
-          "end": "2027-01-04T16:25:13+02:00",
+          "end": "2027-01-04T16:37:15+02:00",
           "year": 1998
         }
       ]
