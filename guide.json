@@ -1,12 +1,12 @@
 {
-  "generated_at": "2027-01-02T20:16:58+02:00",
-  "generated_at_ms": 1798913818092,
+  "generated_at": "2027-01-02T20:27:02+02:00",
+  "generated_at_ms": 1798914422627,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1798913817902,
-    "end_ms": 1799086617902,
-    "start": "2027-01-02T20:16:57+02:00",
-    "end": "2027-01-04T20:16:57+02:00"
+    "start_ms": 1798914422421,
+    "end_ms": 1799087222421,
+    "start": "2027-01-02T20:27:02+02:00",
+    "end": "2027-01-04T20:27:02+02:00"
   },
   "channels": [
     {
@@ -693,9 +693,9 @@
           "title": "Yardena's First Birthday",
           "kind": "episode",
           "start_ms": 1799086042790,
-          "end_ms": 1799086642790,
+          "end_ms": 1799087317071,
           "start": "2027-01-04T20:07:22+02:00",
-          "end": "2027-01-04T20:17:22+02:00",
+          "end": "2027-01-04T20:28:37+02:00",
           "show": "Traffic Light",
           "year": 2014
         }
@@ -1475,9 +1475,9 @@
           "title": "The Junior Mint",
           "kind": "episode",
           "start_ms": 1799085630116,
-          "end_ms": 1799087034283,
+          "end_ms": 1799087400000,
           "start": "2027-01-04T20:00:30+02:00",
-          "end": "2027-01-04T20:23:54+02:00",
+          "end": "2027-01-04T20:30:00+02:00",
           "show": "Seinfeld",
           "year": 1993
         }
@@ -1633,10 +1633,19 @@
           "title": "Harry Potter and the Deathly Hallows: Part 2",
           "kind": "movie",
           "start_ms": 1799077649876,
-          "end_ms": 1799086894543,
+          "end_ms": 1799087072265,
           "start": "2027-01-04T17:47:29+02:00",
-          "end": "2027-01-04T20:21:34+02:00",
+          "end": "2027-01-04T20:24:32+02:00",
           "year": 2011
+        },
+        {
+          "title": "Fantastic Beasts and Where to Find Them",
+          "kind": "movie",
+          "start_ms": 1799087072265,
+          "end_ms": 1799087672265,
+          "start": "2027-01-04T20:24:32+02:00",
+          "end": "2027-01-04T20:34:32+02:00",
+          "year": 2016
         }
       ]
     },
@@ -1899,9 +1908,9 @@
           "title": "Austin Powers: The Spy Who Shagged Me",
           "kind": "movie",
           "start_ms": 1799081137591,
-          "end_ms": 1799086711577,
+          "end_ms": 1799087437987,
           "start": "2027-01-04T18:45:37+02:00",
-          "end": "2027-01-04T20:18:31+02:00",
+          "end": "2027-01-04T20:30:37+02:00",
           "year": 1999
         }
       ]
