@@ -1,28 +1,18 @@
 {
-  "generated_at": "2027-01-02T09:52:17+02:00",
-  "generated_at_ms": 1798876337626,
+  "generated_at": "2027-01-02T10:02:21+02:00",
+  "generated_at_ms": 1798876941879,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1798876337435,
-    "end_ms": 1799049137435,
-    "start": "2027-01-02T09:52:17+02:00",
-    "end": "2027-01-04T09:52:17+02:00"
+    "start_ms": 1798876941708,
+    "end_ms": 1799049741708,
+    "start": "2027-01-02T10:02:21+02:00",
+    "end": "2027-01-04T10:02:21+02:00"
   },
   "channels": [
     {
       "number": 120,
       "name": "Sitcoms (JP CMs)",
       "programs": [
-        {
-          "title": "The Empire Spanks Back",
-          "kind": "episode",
-          "start_ms": 1798875014933,
-          "end_ms": 1798876829836,
-          "start": "2027-01-02T09:30:14+02:00",
-          "end": "2027-01-02T10:00:29+02:00",
-          "show": "The War at Home",
-          "year": 2005
-        },
         {
           "title": "Dave Get Your Gun",
           "kind": "episode",
@@ -1535,9 +1525,19 @@
           "title": "Seinfeld.S06E01.The.Chaperone",
           "kind": "episode",
           "start_ms": 1799047830116,
-          "end_ms": 1799049262243,
+          "end_ms": 1799049630116,
           "start": "2027-01-04T09:30:30+02:00",
-          "end": "2027-01-04T09:54:22+02:00",
+          "end": "2027-01-04T10:00:30+02:00",
+          "show": "Seinfeld",
+          "year": 2007
+        },
+        {
+          "title": "Seinfeld.S06E02.The.Big.Salad",
+          "kind": "episode",
+          "start_ms": 1799049630116,
+          "end_ms": 1799050230116,
+          "start": "2027-01-04T10:00:30+02:00",
+          "end": "2027-01-04T10:10:30+02:00",
           "show": "Seinfeld",
           "year": 2007
         }
@@ -1693,9 +1693,9 @@
           "title": "Harry Potter and the Order of the Phoenix",
           "kind": "movie",
           "start_ms": 1799046527797,
-          "end_ms": 1799049226911,
+          "end_ms": 1799049919983,
           "start": "2027-01-04T09:08:47+02:00",
-          "end": "2027-01-04T09:53:46+02:00",
+          "end": "2027-01-04T10:05:19+02:00",
           "year": 2007
         }
       ]
@@ -1950,9 +1950,18 @@
           "title": "Kingpin",
           "kind": "movie",
           "start_ms": 1799041595704,
-          "end_ms": 1799049174468,
+          "end_ms": 1799049446977,
           "start": "2027-01-04T07:46:35+02:00",
-          "end": "2027-01-04T09:52:54+02:00",
+          "end": "2027-01-04T09:57:26+02:00",
+          "year": 1996
+        },
+        {
+          "title": "Spy Hard",
+          "kind": "movie",
+          "start_ms": 1799049446977,
+          "end_ms": 1799050046977,
+          "start": "2027-01-04T09:57:26+02:00",
+          "end": "2027-01-04T10:07:26+02:00",
           "year": 1996
         }
       ]
