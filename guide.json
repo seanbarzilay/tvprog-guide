@@ -1,12 +1,12 @@
 {
-  "generated_at": "2027-01-02T09:01:55+02:00",
-  "generated_at_ms": 1798873315823,
+  "generated_at": "2027-01-02T09:12:00+02:00",
+  "generated_at_ms": 1798873920356,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1798873315663,
-    "end_ms": 1799046115663,
-    "start": "2027-01-02T09:01:55+02:00",
-    "end": "2027-01-04T09:01:55+02:00"
+    "start_ms": 1798873920153,
+    "end_ms": 1799046720153,
+    "start": "2027-01-02T09:12:00+02:00",
+    "end": "2027-01-04T09:12:00+02:00"
   },
   "channels": [
     {
@@ -793,9 +793,19 @@
           "title": "The Ferret",
           "kind": "episode",
           "start_ms": 1799042828904,
-          "end_ms": 1799046412697,
+          "end_ms": 1799046427865,
           "start": "2027-01-04T08:07:08+02:00",
-          "end": "2027-01-04T09:06:52+02:00",
+          "end": "2027-01-04T09:07:07+02:00",
+          "show": "Traffic Light",
+          "year": 2014
+        },
+        {
+          "title": "Reducing Arrivals",
+          "kind": "episode",
+          "start_ms": 1799046427865,
+          "end_ms": 1799047027865,
+          "start": "2027-01-04T09:07:07+02:00",
+          "end": "2027-01-04T09:17:07+02:00",
           "show": "Traffic Light",
           "year": 2014
         }
@@ -805,16 +815,6 @@
       "number": 121,
       "name": "Seinfeld (JP CMs)",
       "programs": [
-        {
-          "title": "The Scofflaw",
-          "kind": "episode",
-          "start_ms": 1798871440061,
-          "end_ms": 1798873325001,
-          "start": "2027-01-02T08:30:40+02:00",
-          "end": "2027-01-02T09:02:05+02:00",
-          "show": "Seinfeld",
-          "year": 1995
-        },
         {
           "title": "Seinfeld.S07E01.The.Engagement",
           "kind": "episode",
@@ -1545,9 +1545,9 @@
           "title": "The Conversion",
           "kind": "episode",
           "start_ms": 1799046029952,
-          "end_ms": 1799046629952,
+          "end_ms": 1799047417909,
           "start": "2027-01-04T09:00:29+02:00",
-          "end": "2027-01-04T09:10:29+02:00",
+          "end": "2027-01-04T09:23:37+02:00",
           "show": "Seinfeld",
           "year": 1993
         }
@@ -1694,10 +1694,19 @@
           "title": "Harry Potter and the Goblet of Fire",
           "kind": "movie",
           "start_ms": 1799035325381,
-          "end_ms": 1799046362431,
+          "end_ms": 1799046527797,
           "start": "2027-01-04T06:02:05+02:00",
-          "end": "2027-01-04T09:06:02+02:00",
+          "end": "2027-01-04T09:08:47+02:00",
           "year": 2005
+        },
+        {
+          "title": "Harry Potter and the Order of the Phoenix",
+          "kind": "movie",
+          "start_ms": 1799046527797,
+          "end_ms": 1799047127797,
+          "start": "2027-01-04T09:08:47+02:00",
+          "end": "2027-01-04T09:18:47+02:00",
+          "year": 2007
         }
       ]
     },
@@ -1960,9 +1969,9 @@
           "title": "Kingpin",
           "kind": "movie",
           "start_ms": 1799041595704,
-          "end_ms": 1799046253314,
+          "end_ms": 1799046933266,
           "start": "2027-01-04T07:46:35+02:00",
-          "end": "2027-01-04T09:04:13+02:00",
+          "end": "2027-01-04T09:15:33+02:00",
           "year": 1996
         }
       ]
