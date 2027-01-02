@@ -1,12 +1,12 @@
 {
-  "generated_at": "2027-01-02T11:12:53+02:00",
-  "generated_at_ms": 1798881173115,
+  "generated_at": "2027-01-02T11:22:57+02:00",
+  "generated_at_ms": 1798881777592,
   "timezone": "Asia/Jerusalem",
   "window": {
-    "start_ms": 1798881172919,
-    "end_ms": 1799053972919,
-    "start": "2027-01-02T11:12:52+02:00",
-    "end": "2027-01-04T11:12:52+02:00"
+    "start_ms": 1798881777413,
+    "end_ms": 1799054577413,
+    "start": "2027-01-02T11:22:57+02:00",
+    "end": "2027-01-04T11:22:57+02:00"
   },
   "channels": [
     {
@@ -783,9 +783,9 @@
           "title": "Sex Because We Have To",
           "kind": "episode",
           "start_ms": 1799053627766,
-          "end_ms": 1799054227766,
+          "end_ms": 1799054958404,
           "start": "2027-01-04T11:07:07+02:00",
-          "end": "2027-01-04T11:17:07+02:00",
+          "end": "2027-01-04T11:29:18+02:00",
           "show": "Traffic Light",
           "year": 2014
         }
@@ -1693,9 +1693,9 @@
           "title": "Harry Potter and the Order of the Phoenix",
           "kind": "movie",
           "start_ms": 1799046527797,
-          "end_ms": 1799054085247,
+          "end_ms": 1799054784584,
           "start": "2027-01-04T09:08:47+02:00",
-          "end": "2027-01-04T11:14:45+02:00",
+          "end": "2027-01-04T11:26:24+02:00",
           "year": 2007
         }
       ]
@@ -1704,15 +1704,6 @@
       "number": 124,
       "name": "Slapstick Movies",
       "programs": [
-        {
-          "title": "A Shot in the Dark",
-          "kind": "movie",
-          "start_ms": 1798874282772,
-          "end_ms": 1798881307884,
-          "start": "2027-01-02T09:18:02+02:00",
-          "end": "2027-01-02T11:15:07+02:00",
-          "year": 1964
-        },
         {
           "title": "The Return of the Pink Panther",
           "kind": "movie",
@@ -1959,9 +1950,9 @@
           "title": "Spy Hard",
           "kind": "movie",
           "start_ms": 1799049446977,
-          "end_ms": 1799054328336,
+          "end_ms": 1799055084733,
           "start": "2027-01-04T09:57:26+02:00",
-          "end": "2027-01-04T11:18:48+02:00",
+          "end": "2027-01-04T11:31:24+02:00",
           "year": 1996
         }
       ]
